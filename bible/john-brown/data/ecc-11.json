@@ -1,0 +1,1381 @@
+{
+  "book": "Ecclesiastes",
+  "bookCode": "ECC",
+  "chapter": 11,
+  "chapterLabel": "XI",
+  "title": "Ecclesiastes 11",
+  "summary": "<b>1</b> Directions for charity. <b>7</b> Death in life, <b>9</b> and the day of judgment, in the days of youth, are to be thought on.",
+  "verses": [
+    {
+      "n": 1,
+      "html": "Cast thy[[ecc11-n01]] bread upon the [[ecc11-n02]]waters: [[ecc11-n03]]for thou shalt find it after many days."
+    },
+    {
+      "n": 2,
+      "html": "Give[[ecc11-n04]] a portion to seven, and also to [[ecc11-n05]]eight; for [[ecc11-n06]]thou knowest not what evil shall be upon the earth."
+    },
+    {
+      "n": 3,
+      "html": "If[[ecc11-n07]] the clouds be full of rain, they empty <em class=\"supplied\">themselves</em> upon the earth: and if the tree fall toward the south, or toward the north, in the place where the tree falleth, there it shall be."
+    },
+    {
+      "n": 4,
+      "html": "He[[ecc11-n08]] that observeth the wind shall not sow; and he that regardeth the clouds shall not reap."
+    },
+    {
+      "n": 5,
+      "html": "As[[ecc11-n09]] thou knowest not what <em class=\"supplied\">is</em> the way of the spirit, <em class=\"supplied\">nor</em> how the bones <em class=\"supplied\">do grow</em> in the womb of her that is with child: [[ecc11-n10]]even so thou knowest not the works of God who maketh all."
+    },
+    {
+      "n": 6,
+      "html": "In[[ecc11-n11]] the morning sow thy seed, and in the evening withhold not thine hand: [[ecc11-n12]]for thou knowest not whether shall prosper,[[ecc11-n13]] either this or that, or whether they both <em class=\"supplied\">shall be</em> alike good."
+    },
+    {
+      "n": 7,
+      "html": "Truly[[ecc11-n14]] the light <em class=\"supplied\">is</em> sweet, and a pleasant <em class=\"supplied\">thing it is</em> for the eyes to behold the sun:"
+    },
+    {
+      "n": 8,
+      "html": "But[[ecc11-n15]] if a man live many years, <em class=\"supplied\">and</em> rejoice in them all; [[ecc11-n16]]yet let him remember the days of darkness; for they shall be many. All that cometh <em class=\"supplied\">is</em> vanity."
+    },
+    {
+      "n": 9,
+      "html": "Rejoice,[[ecc11-n17]] O young man, in thy youth; and let thy heart cheer thee in the days of thy youth, and walk in the ways of thine heart, and in the sight of thine eyes: [[ecc11-n18]]but know thou, that for all these <em class=\"supplied\">things</em> God will bring thee into judgment.[[ecc11-n19]]"
+    },
+    {
+      "n": 10,
+      "html": "Therefore[[ecc11-n20]] remove sorrow[[ecc11-n21]] from thy heart, and put away evil from thy flesh: [[ecc11-n22]]for childhood and youth <em class=\"supplied\">are</em> vanity."
+    }
+  ],
+  "notes": {
+    "ecc11-n01": {
+      "marker": "a",
+      "kind": "ref",
+      "anchor": "thy",
+      "html": "<p class=\"note-refs\">Is. 32. 20. Lu. 6. 30. De. 15. 7. Pr. 21. 26. Ps. 112. 9.</p>",
+      "citations": [
+        {
+          "book": "ISA",
+          "chapter": 32,
+          "verses": [
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Isaiah 32:20"
+        },
+        {
+          "book": "LUK",
+          "chapter": 6,
+          "verses": [
+            [
+              30,
+              30
+            ]
+          ],
+          "label": "Luke 6:30"
+        },
+        {
+          "book": "DEU",
+          "chapter": 15,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Deuteronomy 15:7"
+        },
+        {
+          "book": "PRO",
+          "chapter": 21,
+          "verses": [
+            [
+              26,
+              26
+            ]
+          ],
+          "label": "Proverbs 21:26"
+        },
+        {
+          "book": "PSA",
+          "chapter": 112,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Psalms 112:9"
+        }
+      ]
+    },
+    "ecc11-n02": {
+      "marker": "1",
+      "kind": "reading",
+      "anchor": "waters",
+      "html": "<p>Heb. <i>upon the face of the waters</i>.</p>",
+      "citations": []
+    },
+    "ecc11-n03": {
+      "marker": "b",
+      "kind": "ref",
+      "anchor": "for",
+      "html": "<p class=\"note-refs\">De. 15. 10. Ps. 41. 1, 2. Pr. 11. 25; 19. 17. Is. 32. 8. Mat. 10. 42; 25. 40. Lu. 14. 13, 14; 16. 9. 2 Co. 9. 6–10. He. 6. 10, 11.</p>",
+      "citations": [
+        {
+          "book": "DEU",
+          "chapter": 15,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Deuteronomy 15:10"
+        },
+        {
+          "book": "PSA",
+          "chapter": 41,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Psalms 41:1, 2"
+        },
+        {
+          "book": "PRO",
+          "chapter": 11,
+          "verses": [
+            [
+              25,
+              25
+            ]
+          ],
+          "label": "Proverbs 11:25"
+        },
+        {
+          "book": "PRO",
+          "chapter": 19,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Proverbs 19:17"
+        },
+        {
+          "book": "ISA",
+          "chapter": 32,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Isaiah 32:8"
+        },
+        {
+          "book": "MAT",
+          "chapter": 10,
+          "verses": [
+            [
+              42,
+              42
+            ]
+          ],
+          "label": "Matthew 10:42"
+        },
+        {
+          "book": "MAT",
+          "chapter": 25,
+          "verses": [
+            [
+              40,
+              40
+            ]
+          ],
+          "label": "Matthew 25:40"
+        },
+        {
+          "book": "LUK",
+          "chapter": 14,
+          "verses": [
+            [
+              13,
+              13
+            ],
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Luke 14:13, 14"
+        },
+        {
+          "book": "LUK",
+          "chapter": 16,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Luke 16:9"
+        },
+        {
+          "book": "2CO",
+          "chapter": 9,
+          "verses": [
+            [
+              6,
+              10
+            ]
+          ],
+          "label": "2 Corinthians 9:6–10"
+        },
+        {
+          "book": "HEB",
+          "chapter": 6,
+          "verses": [
+            [
+              10,
+              10
+            ],
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Hebrews 6:10, 11"
+        }
+      ]
+    },
+    "ecc11-n04": {
+      "marker": "c",
+      "kind": "ref",
+      "anchor": "Give",
+      "html": "<p class=\"note-refs\">Mi. 5. 5. Lu. 6. 30. Ga. 6. 9, 10. 1 Ti. 6. 18.</p>",
+      "citations": [
+        {
+          "book": "MIC",
+          "chapter": 5,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Micah 5:5"
+        },
+        {
+          "book": "LUK",
+          "chapter": 6,
+          "verses": [
+            [
+              30,
+              30
+            ]
+          ],
+          "label": "Luke 6:30"
+        },
+        {
+          "book": "GAL",
+          "chapter": 6,
+          "verses": [
+            [
+              9,
+              9
+            ],
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Galatians 6:9, 10"
+        },
+        {
+          "book": "1TI",
+          "chapter": 6,
+          "verses": [
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "1 Timothy 6:18"
+        }
+      ]
+    },
+    "ecc11-n05": {
+      "marker": "2",
+      "kind": "note",
+      "anchor": "eight",
+      "html": "<p>Give the due portion of bread (specific scriptural and spiritual instruction) to individuals; for thou knowest not what poison of error may unexpectedly arise against which sound scriptural instruction is the only antidote.—C.</p>",
+      "citations": []
+    },
+    "ecc11-n06": {
+      "marker": "d",
+      "kind": "ref",
+      "anchor": "thou",
+      "html": "<p class=\"note-refs\">ch. 12. 2; 3. 22; 8. 7; 6. 12. Da. 4. 27. Lu. 16. 19.</p>",
+      "citations": [
+        {
+          "book": "ECC",
+          "chapter": 12,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Ecclesiastes 12:2"
+        },
+        {
+          "book": "ECC",
+          "chapter": 3,
+          "verses": [
+            [
+              22,
+              22
+            ]
+          ],
+          "label": "Ecclesiastes 3:22"
+        },
+        {
+          "book": "ECC",
+          "chapter": 8,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Ecclesiastes 8:7"
+        },
+        {
+          "book": "ECC",
+          "chapter": 6,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Ecclesiastes 6:12"
+        },
+        {
+          "book": "DAN",
+          "chapter": 4,
+          "verses": [
+            [
+              27,
+              27
+            ]
+          ],
+          "label": "Daniel 4:27"
+        },
+        {
+          "book": "LUK",
+          "chapter": 16,
+          "verses": [
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Luke 16:19"
+        }
+      ]
+    },
+    "ecc11-n07": {
+      "marker": "e",
+      "kind": "ref",
+      "anchor": "If",
+      "html": "<p class=\"note-refs\">Ps. 65. 9–13. Mat. 5. 45. Ga. 6. 9, 10. 1 Ti. 6. 18. He. 13. 16. 2 Co. 9. 6, 7.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 65,
+          "verses": [
+            [
+              9,
+              13
+            ]
+          ],
+          "label": "Psalms 65:9–13"
+        },
+        {
+          "book": "MAT",
+          "chapter": 5,
+          "verses": [
+            [
+              45,
+              45
+            ]
+          ],
+          "label": "Matthew 5:45"
+        },
+        {
+          "book": "GAL",
+          "chapter": 6,
+          "verses": [
+            [
+              9,
+              9
+            ],
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Galatians 6:9, 10"
+        },
+        {
+          "book": "1TI",
+          "chapter": 6,
+          "verses": [
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "1 Timothy 6:18"
+        },
+        {
+          "book": "HEB",
+          "chapter": 13,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Hebrews 13:16"
+        },
+        {
+          "book": "2CO",
+          "chapter": 9,
+          "verses": [
+            [
+              6,
+              6
+            ],
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "2 Corinthians 9:6, 7"
+        }
+      ]
+    },
+    "ecc11-n08": {
+      "marker": "g",
+      "kind": "ref",
+      "anchor": "He",
+      "html": "<p class=\"note-refs\">Pr. 3. 28. Mat. 16. 24.</p>",
+      "citations": [
+        {
+          "book": "PRO",
+          "chapter": 3,
+          "verses": [
+            [
+              28,
+              28
+            ]
+          ],
+          "label": "Proverbs 3:28"
+        },
+        {
+          "book": "MAT",
+          "chapter": 16,
+          "verses": [
+            [
+              24,
+              24
+            ]
+          ],
+          "label": "Matthew 16:24"
+        }
+      ]
+    },
+    "ecc11-n09": {
+      "marker": "h",
+      "kind": "ref",
+      "anchor": "As",
+      "html": "<p class=\"note-refs\">Jn. 3. 8. Ps. 139. 14, 15. Ho. 10. 12. Ps. 112. 9. 2 Co. 9. 6–10.</p>",
+      "citations": [
+        {
+          "book": "JHN",
+          "chapter": 3,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "John 3:8"
+        },
+        {
+          "book": "PSA",
+          "chapter": 139,
+          "verses": [
+            [
+              14,
+              14
+            ],
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Psalms 139:14, 15"
+        },
+        {
+          "book": "HOS",
+          "chapter": 10,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Hosea 10:12"
+        },
+        {
+          "book": "PSA",
+          "chapter": 112,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Psalms 112:9"
+        },
+        {
+          "book": "2CO",
+          "chapter": 9,
+          "verses": [
+            [
+              6,
+              10
+            ]
+          ],
+          "label": "2 Corinthians 9:6–10"
+        }
+      ]
+    },
+    "ecc11-n10": {
+      "marker": "i",
+      "kind": "ref",
+      "anchor": "even",
+      "html": "<p class=\"note-refs\">ch. 8. 17. Ro. 11. 33. Ps. 104. 24; 92. 5; 40. 5.</p>",
+      "citations": [
+        {
+          "book": "ECC",
+          "chapter": 8,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Ecclesiastes 8:17"
+        },
+        {
+          "book": "ROM",
+          "chapter": 11,
+          "verses": [
+            [
+              33,
+              33
+            ]
+          ],
+          "label": "Romans 11:33"
+        },
+        {
+          "book": "PSA",
+          "chapter": 104,
+          "verses": [
+            [
+              24,
+              24
+            ]
+          ],
+          "label": "Psalms 104:24"
+        },
+        {
+          "book": "PSA",
+          "chapter": 92,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Psalms 92:5"
+        },
+        {
+          "book": "PSA",
+          "chapter": 40,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Psalms 40:5"
+        }
+      ]
+    },
+    "ecc11-n11": {
+      "marker": "j",
+      "kind": "ref",
+      "anchor": "In",
+      "html": "<p class=\"note-refs\">ch. 9. 10. Pr. 3. 28. 2 Ti. 4. 2.</p>",
+      "citations": [
+        {
+          "book": "ECC",
+          "chapter": 9,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Ecclesiastes 9:10"
+        },
+        {
+          "book": "PRO",
+          "chapter": 3,
+          "verses": [
+            [
+              28,
+              28
+            ]
+          ],
+          "label": "Proverbs 3:28"
+        },
+        {
+          "book": "2TI",
+          "chapter": 4,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "2 Timothy 4:2"
+        }
+      ]
+    },
+    "ecc11-n12": {
+      "marker": "k",
+      "kind": "ref",
+      "anchor": "for",
+      "html": "<p class=\"note-refs\">1 Co. 3. 7. Phi. 4. 6. ch. 8. 7. 1 Pe. 5. 7. Ps. 37. 5.</p>",
+      "citations": [
+        {
+          "book": "1CO",
+          "chapter": 3,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "1 Corinthians 3:7"
+        },
+        {
+          "book": "PHP",
+          "chapter": 4,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Philippians 4:6"
+        },
+        {
+          "book": "ECC",
+          "chapter": 8,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Ecclesiastes 8:7"
+        },
+        {
+          "book": "1PE",
+          "chapter": 5,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "1 Peter 5:7"
+        },
+        {
+          "book": "PSA",
+          "chapter": 37,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Psalms 37:5"
+        }
+      ]
+    },
+    "ecc11-n13": {
+      "marker": "3",
+      "kind": "reading",
+      "anchor": "prosper",
+      "html": "<p>Heb. <i>shall be right</i>.</p>",
+      "citations": []
+    },
+    "ecc11-n14": {
+      "marker": "l",
+      "kind": "ref",
+      "anchor": "Truly",
+      "html": "<p class=\"note-refs\">Job 33. 28, 30; 22. 28. Jn. 1. 7, 9. 2 Co. 4. 4, 6. Mal. 4. 2. Ps. 84. 11; 8. 3. Is. 9. 2; 2. 3, 5; 60. 1, 19, 20.</p>",
+      "citations": [
+        {
+          "book": "JOB",
+          "chapter": 33,
+          "verses": [
+            [
+              28,
+              28
+            ],
+            [
+              30,
+              30
+            ]
+          ],
+          "label": "Job 33:28, 30"
+        },
+        {
+          "book": "JOB",
+          "chapter": 22,
+          "verses": [
+            [
+              28,
+              28
+            ]
+          ],
+          "label": "Job 22:28"
+        },
+        {
+          "book": "JHN",
+          "chapter": 1,
+          "verses": [
+            [
+              7,
+              7
+            ],
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "John 1:7, 9"
+        },
+        {
+          "book": "2CO",
+          "chapter": 4,
+          "verses": [
+            [
+              4,
+              4
+            ],
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "2 Corinthians 4:4, 6"
+        },
+        {
+          "book": "MAL",
+          "chapter": 4,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Malachi 4:2"
+        },
+        {
+          "book": "PSA",
+          "chapter": 84,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Psalms 84:11"
+        },
+        {
+          "book": "PSA",
+          "chapter": 8,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Psalms 8:3"
+        },
+        {
+          "book": "ISA",
+          "chapter": 9,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Isaiah 9:2"
+        },
+        {
+          "book": "ISA",
+          "chapter": 2,
+          "verses": [
+            [
+              3,
+              3
+            ],
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Isaiah 2:3, 5"
+        },
+        {
+          "book": "ISA",
+          "chapter": 60,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              19,
+              19
+            ],
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Isaiah 60:1, 19, 20"
+        }
+      ]
+    },
+    "ecc11-n15": {
+      "marker": "n",
+      "kind": "ref",
+      "anchor": "But",
+      "html": "<p class=\"note-refs\">ch. 6. 6; 8. 12.</p>",
+      "citations": [
+        {
+          "book": "ECC",
+          "chapter": 6,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Ecclesiastes 6:6"
+        },
+        {
+          "book": "ECC",
+          "chapter": 8,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Ecclesiastes 8:12"
+        }
+      ]
+    },
+    "ecc11-n16": {
+      "marker": "o",
+      "kind": "ref",
+      "anchor": "yet",
+      "html": "<p class=\"note-refs\">Jn. 12. 35. De. 32. 29. ch. 7. 14; 1. 2; 12. 5. Mat. 24. 44. Job 14. 10, 12. Lu. 16. 9. 1 Ti. 6. 18, 19.</p>",
+      "citations": [
+        {
+          "book": "JHN",
+          "chapter": 12,
+          "verses": [
+            [
+              35,
+              35
+            ]
+          ],
+          "label": "John 12:35"
+        },
+        {
+          "book": "DEU",
+          "chapter": 32,
+          "verses": [
+            [
+              29,
+              29
+            ]
+          ],
+          "label": "Deuteronomy 32:29"
+        },
+        {
+          "book": "ECC",
+          "chapter": 7,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Ecclesiastes 7:14"
+        },
+        {
+          "book": "ECC",
+          "chapter": 1,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Ecclesiastes 1:2"
+        },
+        {
+          "book": "ECC",
+          "chapter": 12,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Ecclesiastes 12:5"
+        },
+        {
+          "book": "MAT",
+          "chapter": 24,
+          "verses": [
+            [
+              44,
+              44
+            ]
+          ],
+          "label": "Matthew 24:44"
+        },
+        {
+          "book": "JOB",
+          "chapter": 14,
+          "verses": [
+            [
+              10,
+              10
+            ],
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Job 14:10, 12"
+        },
+        {
+          "book": "LUK",
+          "chapter": 16,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Luke 16:9"
+        },
+        {
+          "book": "1TI",
+          "chapter": 6,
+          "verses": [
+            [
+              18,
+              18
+            ],
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "1 Timothy 6:18, 19"
+        }
+      ]
+    },
+    "ecc11-n17": {
+      "marker": "p",
+      "kind": "ref",
+      "anchor": "Rejoice",
+      "html": "<p class=\"note-refs\">1 Ki. 18. 27; 22. 12. Lu. 15. 13. Nu. 15. 39. De. 29. 19, 20.</p>",
+      "citations": [
+        {
+          "book": "1KI",
+          "chapter": 18,
+          "verses": [
+            [
+              27,
+              27
+            ]
+          ],
+          "label": "1 Kings 18:27"
+        },
+        {
+          "book": "1KI",
+          "chapter": 22,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "1 Kings 22:12"
+        },
+        {
+          "book": "LUK",
+          "chapter": 15,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "Luke 15:13"
+        },
+        {
+          "book": "NUM",
+          "chapter": 15,
+          "verses": [
+            [
+              39,
+              39
+            ]
+          ],
+          "label": "Numbers 15:39"
+        },
+        {
+          "book": "DEU",
+          "chapter": 29,
+          "verses": [
+            [
+              19,
+              19
+            ],
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Deuteronomy 29:19, 20"
+        }
+      ]
+    },
+    "ecc11-n18": {
+      "marker": "q",
+      "kind": "ref",
+      "anchor": "but",
+      "html": "<p class=\"note-refs\">De. 32. 29. ch. 3. 17; 12. 14. He. 9. 27. 2 Co. 5. 10. Re. 20. 12; 18. 7. Ro. 15. 12.</p>",
+      "citations": [
+        {
+          "book": "DEU",
+          "chapter": 32,
+          "verses": [
+            [
+              29,
+              29
+            ]
+          ],
+          "label": "Deuteronomy 32:29"
+        },
+        {
+          "book": "ECC",
+          "chapter": 3,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Ecclesiastes 3:17"
+        },
+        {
+          "book": "ECC",
+          "chapter": 12,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Ecclesiastes 12:14"
+        },
+        {
+          "book": "HEB",
+          "chapter": 9,
+          "verses": [
+            [
+              27,
+              27
+            ]
+          ],
+          "label": "Hebrews 9:27"
+        },
+        {
+          "book": "2CO",
+          "chapter": 5,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "2 Corinthians 5:10"
+        },
+        {
+          "book": "REV",
+          "chapter": 20,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Revelation 20:12"
+        },
+        {
+          "book": "REV",
+          "chapter": 18,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Revelation 18:7"
+        },
+        {
+          "book": "ROM",
+          "chapter": 15,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Romans 15:12"
+        }
+      ]
+    },
+    "ecc11-n19": {
+      "marker": "4",
+      "kind": "note",
+      "anchor": "judgment",
+      "html": "<p>See note * below.</p><p>* This is a wise exhortation given to the people of God by the Spirit of God! They are to live in the full yet sanctified enjoyment of life’s comforts and blessings. There is to be no asceticism on the one hand, and no carnal indulgence on the other. God’s hand is to be seen and acknowledged in all things; while we cheerfully and thankfully partake of his bounties, we must keep our eye fixed upon his judgment-seat. It ought to be observed that a cheerful spirit is here not only permitted to the servant of God, but it is represented as a necessary characteristic.—P.</p>",
+      "citations": []
+    },
+    "ecc11-n20": {
+      "marker": "r",
+      "kind": "ref",
+      "anchor": "Therefore",
+      "html": "<p class=\"note-refs\">2 Pe. 3. 11, 14. Tit. 2. 11–14. 2 Co. 7. 1. 2 Ti. 2. 22.</p>",
+      "citations": [
+        {
+          "book": "2PE",
+          "chapter": 3,
+          "verses": [
+            [
+              11,
+              11
+            ],
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "2 Peter 3:11, 14"
+        },
+        {
+          "book": "TIT",
+          "chapter": 2,
+          "verses": [
+            [
+              11,
+              14
+            ]
+          ],
+          "label": "Titus 2:11–14"
+        },
+        {
+          "book": "2CO",
+          "chapter": 7,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "2 Corinthians 7:1"
+        },
+        {
+          "book": "2TI",
+          "chapter": 2,
+          "verses": [
+            [
+              22,
+              22
+            ]
+          ],
+          "label": "2 Timothy 2:22"
+        }
+      ]
+    },
+    "ecc11-n21": {
+      "marker": "5",
+      "kind": "reading",
+      "anchor": "sorrow",
+      "html": "<p>Or, <i>anger</i>.</p>",
+      "citations": []
+    },
+    "ecc11-n22": {
+      "marker": "s",
+      "kind": "ref",
+      "anchor": "for",
+      "html": "<p class=\"note-refs\">Ps. 39. 5. ver. 8. Pr. 22. 15; 29. 15. ch. 1. 2, 14.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 39,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Psalms 39:5"
+        },
+        {
+          "book": "ECC",
+          "chapter": 11,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Ecclesiastes 11:8"
+        },
+        {
+          "book": "PRO",
+          "chapter": 22,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Proverbs 22:15"
+        },
+        {
+          "book": "PRO",
+          "chapter": 29,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Proverbs 29:15"
+        },
+        {
+          "book": "ECC",
+          "chapter": 1,
+          "verses": [
+            [
+              2,
+              2
+            ],
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Ecclesiastes 1:2, 14"
+        }
+      ]
+    }
+  },
+  "verseCommentary": {
+    "title": "CHAPTER XI.",
+    "items": [
+      {
+        "heading": "Ver. 1–10.",
+        "paragraphs": [
+          "Cheerfully lay out thyself to bestow the necessaries of life upon the poor, who are entirely unable to requite thee; and so God shall plentifully reward thee for it in this life, or in that which is to come. And however great the number of needy objects be, bestow that which is necessary upon them all, according to thine utmost ability; for the opportunity of liberality may soon be lost to thee, and an evil time may quickly come, in which thou wilt infinitely need God to be the supplier of thy own wants. 3, 4. He bestows plenty upon men, in order that with it they may do good to others. And however undeserving the objects be on whom they religiously bestow their charity, they shall not lose their reward.—They that withhold it till every objection be answered, will never bestow it. 5, 6. As thou knowest not how the human soul is created or united to the body, or operates in and on it, nay, nor even how the child is formed in the womb, even so thou knowest not how God may deal with thee, or thy estate: and therefore neglect no opportunity of doing or receiving good; and without any curious prying into futurity, leave it entirely to God to recompense thee. 7, 8. Life and its comforts are desirable: but let men enjoy created comforts as long as they may, the lasting period of troubles, death, and eternity will infallibly succeed, and manifest the emptiness and insufficiency of all outward enjoyments. 9, 10. Whatever temptations young persons may have to indulge their own foolish and wicked inclinations and fancies, let them remember, with the deepest concern, that God will, in his awful judgment, call them to account for every part of their conduct. Let them take care to prevent those perplexities and miseries which sinful indulgence will at last bring upon them; for all the empty and short-lived pleasures of youth can never in the least balance the dangers of inexpressible and everlasting misery."
+        ]
+      },
+      {
+        "heading": "Ver. 1.",
+        "paragraphs": [
+          "Cast thy bread upon the waters. Some interpret thus: ‘Cast thy bread-corn (seed) upon the waters,’ as rice is said to be sown in Egypt; others, ‘Sow thy bread-corn (seed) before the coming of the waters,’ that is, before the rainy season. But as the word translated waters signifies multitudes, may not the meaning rather be, ‘Cast thy bread (give forth thy spiritual instruction) before the face of the multitudes?’” See Mat. 5. 1, as contrasted with the portions or more specific instructions prescribed in the second verse. C."
+        ]
+      },
+      {
+        "heading": "Ver. 3.",
+        "paragraphs": [
+          "The clouds of heaven water alike the desert and the garden, obeying chemical laws: and if a tree fall toward north or south, there it abides, obeying mechanical laws; how surely then should the intellectual and spiritual man obey the laws of his condition, and fulfil these beneficent purposes for which God has endowed him? C."
+        ]
+      },
+      {
+        "heading": "Ver. 9.",
+        "paragraphs": [
+          "This is no irony, as some have imagined: it is a simple and beautiful lesson. ‘Rejoice in thy youth:’ not in thy follies and lusts, 2 Ti. 2. 22. ‘Let thy heart,’ thine own conscience, and not vain companions, ‘cheer thee’ in thy course. ‘And walk in the ways of thine heart’—thy conscience—not in the way of evil advisers; ‘and in the sight of thine eyes’—not in the darkness of them that close their eyes, lest they should see, Mat. 13. 15. ‘And know thou, God will bring thee into judgment’—the judgment, not of condemnation, but of ‘Well done, good and faithful servant,’ Mat. 25. 23. C."
+        ]
+      }
+    ]
+  },
+  "reflections": {
+    "title": "Chapter XI. Reflections.",
+    "paragraphs": [
+      "What a plain, profitable, and important duty is that of giving to the poor! Nothing is a more certain mean of making men rich. No objections, drawn from our right to what we have, from the narrowness of our circumstances, from the discouragements which we have already met with in it, or from our not knowing how it can be made up to us, ought to make us neglect so much as one opportunity of charity. But, above all, it is most sinful and foolish for either old or young to indulge their lusts, and live unconcerned about Jesus Christ and his salvation, when heavy troubles, an important death, an awful judgment, and an endless eternity are before them, and they know not how near!"
+    ],
+    "continues": false
+  },
+  "prev": 10,
+  "next": 12,
+  "source": {
+    "pages": "1125-1126"
+  }
+}

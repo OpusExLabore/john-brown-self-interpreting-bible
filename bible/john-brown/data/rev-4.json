@@ -1,0 +1,1798 @@
+{
+  "book": "Revelation",
+  "bookCode": "REV",
+  "chapter": 4,
+  "chapterLabel": "IV",
+  "title": "Revelation 4",
+  "summary": "<b>2</b> John seeth the throne of God in heaven. <b>4</b> The four and twenty elders. <b>6</b> The four beasts full of eyes before and behind. <b>10</b> The elders lay down their crowns, and worship him that sat on the throne.",
+  "verses": [
+    {
+      "n": 1,
+      "html": "After this[[rev4-n01]] I looked, and, behold, [[rev4-n02]]a door <em class=\"supplied\">was</em> opened in heaven: and the [[rev4-n03]]first voice which I heard <em class=\"supplied\">was</em> as it were of a trumpet talking with me; which said, Come up hither, and I will shew thee things which must be hereafter."
+    },
+    {
+      "n": 2,
+      "html": "And immediately [[rev4-n04]]I was in the spirit:[[rev4-n05]] and, behold, [[rev4-n06]]a throne was set in heaven, and <em class=\"supplied\">one</em> sat on the throne."
+    },
+    {
+      "n": 3,
+      "html": "And[[rev4-n07]] he that sat was to look upon like a jasper and a sardine stone: and <em class=\"supplied\">there was</em> [[rev4-n08]]a rainbow round about the throne, in sight like unto an emerald."
+    },
+    {
+      "n": 4,
+      "html": "And[[rev4-n09]] round about the throne <em class=\"supplied\">were</em> four and twenty seats: and upon the seats I saw [[rev4-n10]]four and twenty elders [[rev4-n11]]sitting, clothed in white raiment; and they had on their heads crowns of gold."
+    },
+    {
+      "n": 5,
+      "html": "And [[rev4-n12]]out of the throne proceeded lightnings and thunderings and voices: and <em class=\"supplied\">there were</em> [[rev4-n13]]seven lamps of fire burning before the throne, which are the seven Spirits of God."
+    },
+    {
+      "n": 6,
+      "html": "And before the throne <em class=\"supplied\">there was</em> [[rev4-n14]]a sea of glass like unto crystal: and in the midst of the throne, and round about the throne, <em class=\"supplied\">were</em> [[rev4-n15]]four beasts full of eyes before and behind."
+    },
+    {
+      "n": 7,
+      "html": "And the first beast <em class=\"supplied\">was</em> like a lion, and the second beast like a calf, and the third beast had a face as a man, and the fourth beast <em class=\"supplied\">was</em> like a flying eagle."
+    },
+    {
+      "n": 8,
+      "html": "And the four beasts had each of them [[rev4-n16]]six wings about <em class=\"supplied\">him</em>; and <em class=\"supplied\">they were</em> [[rev4-n17]]full of eyes within: and they [[rev4-n18]]rest not[[rev4-n19]] day and night, saying, [[rev4-n20]]Holy, holy, holy, Lord God Almighty, which was, and is, and is to come.[[rev4-n21]]"
+    },
+    {
+      "n": 9,
+      "html": "And [[rev4-n22]]when those beasts give glory and honour and thanks to him that sat on the throne, who [[rev4-n23]]liveth for ever and ever,"
+    },
+    {
+      "n": 10,
+      "html": "The four and twenty elders [[rev4-n24]]fall down before him that sat on the throne, and worship him that liveth for ever and ever, and cast their crowns before the throne, saying,"
+    },
+    {
+      "n": 11,
+      "html": "Thou[[rev4-n25]] art worthy, O Lord, to receive glory and honour and power: [[rev4-n26]]for thou hast created all things, and for thy pleasure they are and were created."
+    }
+  ],
+  "notes": {
+    "rev4-n01": {
+      "marker": "a",
+      "kind": "ref",
+      "anchor": "this",
+      "html": "<p class=\"note-refs\">ch. i.–iii.</p>",
+      "citations": [
+        {
+          "book": "REV",
+          "chapter": 1,
+          "verses": [
+            [
+              1,
+              20
+            ]
+          ],
+          "whole": true,
+          "label": "Revelation 1"
+        }
+      ]
+    },
+    "rev4-n02": {
+      "marker": "b",
+      "kind": "ref",
+      "anchor": "a",
+      "html": "<p class=\"note-refs\">Eze. 1. 1. Mat. 3. 16. Ac. 7. 56; 10. 10, with ch. 9. 1. Is. 65. 17; 66. 22. Da. 8. 10. Lu. 10. 18. ch. 12. 7.</p>",
+      "citations": [
+        {
+          "book": "EZK",
+          "chapter": 1,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Ezekiel 1:1"
+        },
+        {
+          "book": "MAT",
+          "chapter": 3,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Matthew 3:16"
+        },
+        {
+          "book": "ACT",
+          "chapter": 7,
+          "verses": [
+            [
+              56,
+              56
+            ]
+          ],
+          "label": "Acts 7:56"
+        },
+        {
+          "book": "ACT",
+          "chapter": 10,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Acts 10:10"
+        },
+        {
+          "book": "REV",
+          "chapter": 9,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Revelation 9:1"
+        },
+        {
+          "book": "ISA",
+          "chapter": 65,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Isaiah 65:17"
+        },
+        {
+          "book": "ISA",
+          "chapter": 66,
+          "verses": [
+            [
+              22,
+              22
+            ]
+          ],
+          "label": "Isaiah 66:22"
+        },
+        {
+          "book": "DAN",
+          "chapter": 8,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Daniel 8:10"
+        },
+        {
+          "book": "LUK",
+          "chapter": 10,
+          "verses": [
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Luke 10:18"
+        },
+        {
+          "book": "REV",
+          "chapter": 12,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Revelation 12:7"
+        }
+      ]
+    },
+    "rev4-n03": {
+      "marker": "c",
+      "kind": "ref",
+      "anchor": "first",
+      "html": "<p class=\"note-refs\">ch. 1. 10, 19; 22. 6; 11. 12.</p>",
+      "citations": [
+        {
+          "book": "REV",
+          "chapter": 1,
+          "verses": [
+            [
+              10,
+              10
+            ],
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Revelation 1:10, 19"
+        },
+        {
+          "book": "REV",
+          "chapter": 22,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Revelation 22:6"
+        },
+        {
+          "book": "REV",
+          "chapter": 11,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Revelation 11:12"
+        }
+      ]
+    },
+    "rev4-n04": {
+      "marker": "d",
+      "kind": "ref",
+      "anchor": "I",
+      "html": "<p class=\"note-refs\">ch. 1. 10; 17. 3; 21. 10. Eze. 3. 12–14, 22.</p>",
+      "citations": [
+        {
+          "book": "REV",
+          "chapter": 1,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Revelation 1:10"
+        },
+        {
+          "book": "REV",
+          "chapter": 17,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Revelation 17:3"
+        },
+        {
+          "book": "REV",
+          "chapter": 21,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Revelation 21:10"
+        },
+        {
+          "book": "EZK",
+          "chapter": 3,
+          "verses": [
+            [
+              12,
+              14
+            ],
+            [
+              22,
+              22
+            ]
+          ],
+          "label": "Ezekiel 3:12–14, 22"
+        }
+      ]
+    },
+    "rev4-n05": {
+      "marker": "1",
+      "kind": "note",
+      "anchor": "spirit",
+      "html": "<p>‘I was in the <i>Spirit</i>,’ <i>i.e.</i> I was so under the influence and power of the Spirit that I was able to see what mere mortal eyes could not see, and to hear and comprehend revelations beyond the ken of the human intellect.—P.</p>",
+      "citations": []
+    },
+    "rev4-n06": {
+      "marker": "e",
+      "kind": "ref",
+      "anchor": "a",
+      "html": "<p class=\"note-refs\">Is. 6. 1. Eze. 1. 26, 28; 10. 1. Ex. 24. 10. Da. 7. 9, with Je. 17. 12. Eze. 43. 5, 7. He. 8. 1.</p>",
+      "citations": [
+        {
+          "book": "ISA",
+          "chapter": 6,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Isaiah 6:1"
+        },
+        {
+          "book": "EZK",
+          "chapter": 1,
+          "verses": [
+            [
+              26,
+              26
+            ],
+            [
+              28,
+              28
+            ]
+          ],
+          "label": "Ezekiel 1:26, 28"
+        },
+        {
+          "book": "EZK",
+          "chapter": 10,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Ezekiel 10:1"
+        },
+        {
+          "book": "EXO",
+          "chapter": 24,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Exodus 24:10"
+        },
+        {
+          "book": "DAN",
+          "chapter": 7,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Daniel 7:9"
+        },
+        {
+          "book": "JER",
+          "chapter": 17,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Jeremiah 17:12"
+        },
+        {
+          "book": "EZK",
+          "chapter": 43,
+          "verses": [
+            [
+              5,
+              5
+            ],
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Ezekiel 43:5, 7"
+        },
+        {
+          "book": "HEB",
+          "chapter": 8,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Hebrews 8:1"
+        }
+      ]
+    },
+    "rev4-n07": {
+      "marker": "g",
+      "kind": "ref",
+      "anchor": "And",
+      "html": "<p class=\"note-refs\">Ex. 15. 11. Job 37. 22. Ps. 89. 7, 8. Is. 6. 3.</p>",
+      "citations": [
+        {
+          "book": "EXO",
+          "chapter": 15,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Exodus 15:11"
+        },
+        {
+          "book": "JOB",
+          "chapter": 37,
+          "verses": [
+            [
+              22,
+              22
+            ]
+          ],
+          "label": "Job 37:22"
+        },
+        {
+          "book": "PSA",
+          "chapter": 89,
+          "verses": [
+            [
+              7,
+              7
+            ],
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Psalms 89:7, 8"
+        },
+        {
+          "book": "ISA",
+          "chapter": 6,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Isaiah 6:3"
+        }
+      ]
+    },
+    "rev4-n08": {
+      "marker": "h",
+      "kind": "ref",
+      "anchor": "a",
+      "html": "<p class=\"note-refs\">ch. 10. 1. Eze. 1. 28. Is. 54. 9, 10. Ge. 9. 12, 13, 16.</p>",
+      "citations": [
+        {
+          "book": "REV",
+          "chapter": 10,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Revelation 10:1"
+        },
+        {
+          "book": "EZK",
+          "chapter": 1,
+          "verses": [
+            [
+              28,
+              28
+            ]
+          ],
+          "label": "Ezekiel 1:28"
+        },
+        {
+          "book": "ISA",
+          "chapter": 54,
+          "verses": [
+            [
+              9,
+              9
+            ],
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Isaiah 54:9, 10"
+        },
+        {
+          "book": "GEN",
+          "chapter": 9,
+          "verses": [
+            [
+              12,
+              12
+            ],
+            [
+              13,
+              13
+            ],
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Genesis 9:12, 13, 16"
+        }
+      ]
+    },
+    "rev4-n09": {
+      "marker": "i",
+      "kind": "ref",
+      "anchor": "And",
+      "html": "<p class=\"note-refs\">ch. 11. 16.</p>",
+      "citations": [
+        {
+          "book": "REV",
+          "chapter": 11,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Revelation 11:16"
+        }
+      ]
+    },
+    "rev4-n10": {
+      "marker": "j",
+      "kind": "ref",
+      "anchor": "four",
+      "html": "<p class=\"note-refs\">Nu. 1. 5–16; 34. 17–29. 1 Ch. xxiv. xxv. ch. 7. 4–9. Ga. 4. 5, 28, 31.</p>",
+      "citations": [
+        {
+          "book": "NUM",
+          "chapter": 1,
+          "verses": [
+            [
+              5,
+              16
+            ]
+          ],
+          "label": "Numbers 1:5–16"
+        },
+        {
+          "book": "NUM",
+          "chapter": 34,
+          "verses": [
+            [
+              17,
+              29
+            ]
+          ],
+          "label": "Numbers 34:17–29"
+        },
+        {
+          "book": "1CH",
+          "chapter": 24,
+          "verses": [
+            [
+              1,
+              31
+            ]
+          ],
+          "whole": true,
+          "label": "1 Chronicles 24"
+        },
+        {
+          "book": "REV",
+          "chapter": 7,
+          "verses": [
+            [
+              4,
+              9
+            ]
+          ],
+          "label": "Revelation 7:4–9"
+        },
+        {
+          "book": "GAL",
+          "chapter": 4,
+          "verses": [
+            [
+              5,
+              5
+            ],
+            [
+              28,
+              28
+            ],
+            [
+              31,
+              31
+            ]
+          ],
+          "label": "Galatians 4:5, 28, 31"
+        }
+      ]
+    },
+    "rev4-n11": {
+      "marker": "k",
+      "kind": "ref",
+      "anchor": "sitting",
+      "html": "<p class=\"note-refs\">ch. 3. 21; 1. 6; 5. 10; 3. 4, 5; 6. 11; 7. 9, 14; ver. 10. 1 Pe. 2. 9. Ex. 28. 40. 2 Ti. 4. 8.</p>",
+      "citations": [
+        {
+          "book": "REV",
+          "chapter": 3,
+          "verses": [
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "Revelation 3:21"
+        },
+        {
+          "book": "REV",
+          "chapter": 1,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Revelation 1:6"
+        },
+        {
+          "book": "REV",
+          "chapter": 5,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Revelation 5:10"
+        },
+        {
+          "book": "REV",
+          "chapter": 3,
+          "verses": [
+            [
+              4,
+              4
+            ],
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Revelation 3:4, 5"
+        },
+        {
+          "book": "REV",
+          "chapter": 6,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Revelation 6:11"
+        },
+        {
+          "book": "REV",
+          "chapter": 7,
+          "verses": [
+            [
+              9,
+              9
+            ],
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Revelation 7:9, 14"
+        },
+        {
+          "book": "REV",
+          "chapter": 4,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Revelation 4:10"
+        },
+        {
+          "book": "1PE",
+          "chapter": 2,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "1 Peter 2:9"
+        },
+        {
+          "book": "EXO",
+          "chapter": 28,
+          "verses": [
+            [
+              40,
+              40
+            ]
+          ],
+          "label": "Exodus 28:40"
+        },
+        {
+          "book": "2TI",
+          "chapter": 4,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "2 Timothy 4:8"
+        }
+      ]
+    },
+    "rev4-n12": {
+      "marker": "l",
+      "kind": "ref",
+      "anchor": "out",
+      "html": "<p class=\"note-refs\">Ex. 20. 18. Ps. 68. 35. Je. 25. 30. Joel 3. 16. Am. 1. 2. ch. 8. 5; 10. 3; 11. 19; 14. 2; 16. 18; 19. 6. Ex. 19. 16. Ps. 18. 13, 14.</p>",
+      "citations": [
+        {
+          "book": "EXO",
+          "chapter": 20,
+          "verses": [
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Exodus 20:18"
+        },
+        {
+          "book": "PSA",
+          "chapter": 68,
+          "verses": [
+            [
+              35,
+              35
+            ]
+          ],
+          "label": "Psalms 68:35"
+        },
+        {
+          "book": "JER",
+          "chapter": 25,
+          "verses": [
+            [
+              30,
+              30
+            ]
+          ],
+          "label": "Jeremiah 25:30"
+        },
+        {
+          "book": "JOL",
+          "chapter": 3,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Joel 3:16"
+        },
+        {
+          "book": "AMO",
+          "chapter": 1,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Amos 1:2"
+        },
+        {
+          "book": "REV",
+          "chapter": 8,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Revelation 8:5"
+        },
+        {
+          "book": "REV",
+          "chapter": 10,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Revelation 10:3"
+        },
+        {
+          "book": "REV",
+          "chapter": 11,
+          "verses": [
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Revelation 11:19"
+        },
+        {
+          "book": "REV",
+          "chapter": 14,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Revelation 14:2"
+        },
+        {
+          "book": "REV",
+          "chapter": 16,
+          "verses": [
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Revelation 16:18"
+        },
+        {
+          "book": "REV",
+          "chapter": 19,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Revelation 19:6"
+        },
+        {
+          "book": "EXO",
+          "chapter": 19,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Exodus 19:16"
+        },
+        {
+          "book": "PSA",
+          "chapter": 18,
+          "verses": [
+            [
+              13,
+              13
+            ],
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Psalms 18:13, 14"
+        }
+      ]
+    },
+    "rev4-n13": {
+      "marker": "n",
+      "kind": "ref",
+      "anchor": "seven",
+      "html": "<p class=\"note-refs\">ch. 1. 4; 3. 1; 5. 6. Mat. 3. 11. Ac. 2. 3. 1 Co. 12. 4, &amp;c. Ge. 15. 17. Ex. 37. 23. Zec. 4. 2. Jn. 6. 63.</p>",
+      "citations": [
+        {
+          "book": "REV",
+          "chapter": 1,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Revelation 1:4"
+        },
+        {
+          "book": "REV",
+          "chapter": 3,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Revelation 3:1"
+        },
+        {
+          "book": "REV",
+          "chapter": 5,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Revelation 5:6"
+        },
+        {
+          "book": "MAT",
+          "chapter": 3,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Matthew 3:11"
+        },
+        {
+          "book": "ACT",
+          "chapter": 2,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Acts 2:3"
+        },
+        {
+          "book": "1CO",
+          "chapter": 12,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "1 Corinthians 12:4"
+        },
+        {
+          "book": "GEN",
+          "chapter": 15,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Genesis 15:17"
+        },
+        {
+          "book": "EXO",
+          "chapter": 37,
+          "verses": [
+            [
+              23,
+              23
+            ]
+          ],
+          "label": "Exodus 37:23"
+        },
+        {
+          "book": "ZEC",
+          "chapter": 4,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Zechariah 4:2"
+        },
+        {
+          "book": "JHN",
+          "chapter": 6,
+          "verses": [
+            [
+              63,
+              63
+            ]
+          ],
+          "label": "John 6:63"
+        }
+      ]
+    },
+    "rev4-n14": {
+      "marker": "o",
+      "kind": "ref",
+      "anchor": "a",
+      "html": "<p class=\"note-refs\">Ex. 38. 8. 1 Ki. 7. 23. ch. 15. 2; 7. 14. He. 10. 19. 1 Pe. 1. 19. Zec. 13. 1.</p>",
+      "citations": [
+        {
+          "book": "EXO",
+          "chapter": 38,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Exodus 38:8"
+        },
+        {
+          "book": "1KI",
+          "chapter": 7,
+          "verses": [
+            [
+              23,
+              23
+            ]
+          ],
+          "label": "1 Kings 7:23"
+        },
+        {
+          "book": "REV",
+          "chapter": 15,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Revelation 15:2"
+        },
+        {
+          "book": "REV",
+          "chapter": 7,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Revelation 7:14"
+        },
+        {
+          "book": "HEB",
+          "chapter": 10,
+          "verses": [
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Hebrews 10:19"
+        },
+        {
+          "book": "1PE",
+          "chapter": 1,
+          "verses": [
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "1 Peter 1:19"
+        },
+        {
+          "book": "ZEC",
+          "chapter": 13,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Zechariah 13:1"
+        }
+      ]
+    },
+    "rev4-n15": {
+      "marker": "p",
+      "kind": "ref",
+      "anchor": "four",
+      "html": "<p class=\"note-refs\">Eze. 1. 5–25; 10. 8–22. 1 Co. 12. 28. Ep. 4. 11. 1 Ti. iii. Tit. i. He. 13. 17.</p>",
+      "citations": [
+        {
+          "book": "EZK",
+          "chapter": 1,
+          "verses": [
+            [
+              5,
+              25
+            ]
+          ],
+          "label": "Ezekiel 1:5–25"
+        },
+        {
+          "book": "EZK",
+          "chapter": 10,
+          "verses": [
+            [
+              8,
+              22
+            ]
+          ],
+          "label": "Ezekiel 10:8–22"
+        },
+        {
+          "book": "1CO",
+          "chapter": 12,
+          "verses": [
+            [
+              28,
+              28
+            ]
+          ],
+          "label": "1 Corinthians 12:28"
+        },
+        {
+          "book": "EPH",
+          "chapter": 4,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Ephesians 4:11"
+        },
+        {
+          "book": "1TI",
+          "chapter": 3,
+          "verses": [
+            [
+              1,
+              16
+            ]
+          ],
+          "whole": true,
+          "label": "1 Timothy 3"
+        },
+        {
+          "book": "TIT",
+          "chapter": 1,
+          "verses": [
+            [
+              1,
+              16
+            ]
+          ],
+          "whole": true,
+          "label": "Titus 1"
+        },
+        {
+          "book": "HEB",
+          "chapter": 13,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Hebrews 13:17"
+        }
+      ]
+    },
+    "rev4-n16": {
+      "marker": "q",
+      "kind": "ref",
+      "anchor": "six",
+      "html": "<p class=\"note-refs\">Is. 6. 2. Eze. 1. 6. 2 Ti. 4. 2.</p>",
+      "citations": [
+        {
+          "book": "ISA",
+          "chapter": 6,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Isaiah 6:2"
+        },
+        {
+          "book": "EZK",
+          "chapter": 1,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Ezekiel 1:6"
+        },
+        {
+          "book": "2TI",
+          "chapter": 4,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "2 Timothy 4:2"
+        }
+      ]
+    },
+    "rev4-n17": {
+      "marker": "r",
+      "kind": "ref",
+      "anchor": "full",
+      "html": "<p class=\"note-refs\">ver. 6. Tit. i. 9. 1 Ti. 4. 16. Mat. 13. 52. Ep. 3. 4.</p>",
+      "citations": [
+        {
+          "book": "REV",
+          "chapter": 4,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Revelation 4:6"
+        },
+        {
+          "book": "TIT",
+          "chapter": 1,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Titus 1:9"
+        },
+        {
+          "book": "1TI",
+          "chapter": 4,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "1 Timothy 4:16"
+        },
+        {
+          "book": "MAT",
+          "chapter": 13,
+          "verses": [
+            [
+              52,
+              52
+            ]
+          ],
+          "label": "Matthew 13:52"
+        },
+        {
+          "book": "EPH",
+          "chapter": 3,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Ephesians 3:4"
+        }
+      ]
+    },
+    "rev4-n18": {
+      "marker": "s",
+      "kind": "ref",
+      "anchor": "rest",
+      "html": "<p class=\"note-refs\">Is. 62. 1, 6, 7. 2 Ti. 4. 2. Ac. 20. 18, 24, 31. Ga. 4. 19. Mat. 23. 37.</p>",
+      "citations": [
+        {
+          "book": "ISA",
+          "chapter": 62,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              6,
+              6
+            ],
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Isaiah 62:1, 6, 7"
+        },
+        {
+          "book": "2TI",
+          "chapter": 4,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "2 Timothy 4:2"
+        },
+        {
+          "book": "ACT",
+          "chapter": 20,
+          "verses": [
+            [
+              18,
+              18
+            ],
+            [
+              24,
+              24
+            ],
+            [
+              31,
+              31
+            ]
+          ],
+          "label": "Acts 20:18, 24, 31"
+        },
+        {
+          "book": "GAL",
+          "chapter": 4,
+          "verses": [
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Galatians 4:19"
+        },
+        {
+          "book": "MAT",
+          "chapter": 23,
+          "verses": [
+            [
+              37,
+              37
+            ]
+          ],
+          "label": "Matthew 23:37"
+        }
+      ]
+    },
+    "rev4-n19": {
+      "marker": "2",
+      "kind": "reading",
+      "anchor": "not",
+      "html": "<p>Gr. <i>they have no rest</i>.</p>",
+      "citations": []
+    },
+    "rev4-n20": {
+      "marker": "t",
+      "kind": "ref",
+      "anchor": "Holy",
+      "html": "<p class=\"note-refs\">Is. 6. 3. Ex. 15. 11. ch. 1. 4, 8; 11. 17; 16. 5; 19. 1–6. De. 32. 3, 4.</p>",
+      "citations": [
+        {
+          "book": "ISA",
+          "chapter": 6,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Isaiah 6:3"
+        },
+        {
+          "book": "EXO",
+          "chapter": 15,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Exodus 15:11"
+        },
+        {
+          "book": "REV",
+          "chapter": 1,
+          "verses": [
+            [
+              4,
+              4
+            ],
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Revelation 1:4, 8"
+        },
+        {
+          "book": "REV",
+          "chapter": 11,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Revelation 11:17"
+        },
+        {
+          "book": "REV",
+          "chapter": 16,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Revelation 16:5"
+        },
+        {
+          "book": "REV",
+          "chapter": 19,
+          "verses": [
+            [
+              1,
+              6
+            ]
+          ],
+          "label": "Revelation 19:1–6"
+        },
+        {
+          "book": "DEU",
+          "chapter": 32,
+          "verses": [
+            [
+              3,
+              3
+            ],
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Deuteronomy 32:3, 4"
+        }
+      ]
+    },
+    "rev4-n21": {
+      "marker": "3",
+      "kind": "note",
+      "anchor": "come",
+      "html": "<p>These four ‘<i>living creatures</i>,’ or ‘<i>living beings</i>,’ represent the four great departments of animated nature. They are full of eyes, because they exhibit or flash forth in every part the divine glory; they cease not to give praise to God, because in instinct, habit, act, or reasoning power—each in its own way—they display the wonders of divine wisdom; they have each six wings, to symbolize their readiness to obey the divine commands. We have thus a magnificent and most instructive vision—the throne of God surrounded by his church and his animated world; the church represented by twenty-four elders, twelve for the old dispensation, and twelve for the new—nature represented by the four <i>living beings</i>.—P.</p>",
+      "citations": []
+    },
+    "rev4-n22": {
+      "marker": "u",
+      "kind": "ref",
+      "anchor": "when",
+      "html": "<p class=\"note-refs\">1 Ti. 4. 12. 1 Pe. 4. 11; 5. 3.</p>",
+      "citations": [
+        {
+          "book": "1TI",
+          "chapter": 4,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "1 Timothy 4:12"
+        },
+        {
+          "book": "1PE",
+          "chapter": 4,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "1 Peter 4:11"
+        },
+        {
+          "book": "1PE",
+          "chapter": 5,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "1 Peter 5:3"
+        }
+      ]
+    },
+    "rev4-n23": {
+      "marker": "v",
+      "kind": "ref",
+      "anchor": "liveth",
+      "html": "<p class=\"note-refs\">Je. 10. 10. ch. 1. 4, 18; 5. 14; 10. 6; 15. 7.</p>",
+      "citations": [
+        {
+          "book": "JER",
+          "chapter": 10,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Jeremiah 10:10"
+        },
+        {
+          "book": "REV",
+          "chapter": 1,
+          "verses": [
+            [
+              4,
+              4
+            ],
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Revelation 1:4, 18"
+        },
+        {
+          "book": "REV",
+          "chapter": 5,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Revelation 5:14"
+        },
+        {
+          "book": "REV",
+          "chapter": 10,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Revelation 10:6"
+        },
+        {
+          "book": "REV",
+          "chapter": 15,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Revelation 15:7"
+        }
+      ]
+    },
+    "rev4-n24": {
+      "marker": "x",
+      "kind": "ref",
+      "anchor": "fall",
+      "html": "<p class=\"note-refs\">ch. 5. 14. Ps. xcv.–c. cxxxv. cxxxvi. ver. 9, 4.</p>",
+      "citations": [
+        {
+          "book": "REV",
+          "chapter": 5,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Revelation 5:14"
+        },
+        {
+          "book": "PSA",
+          "chapter": 95,
+          "verses": [
+            [
+              1,
+              11
+            ]
+          ],
+          "whole": true,
+          "label": "Psalms 95"
+        },
+        {
+          "book": "REV",
+          "chapter": 4,
+          "verses": [
+            [
+              9,
+              9
+            ],
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Revelation 4:9, 4"
+        }
+      ]
+    },
+    "rev4-n25": {
+      "marker": "y",
+      "kind": "ref",
+      "anchor": "Thou",
+      "html": "<p class=\"note-refs\">ch. 5. 9, 12; 15. 3, 4. Col. 1. 16. Ps. xxix. xciii. c. cxxxvi. ciii.–cv. cvii. Ne. 9. 5.</p>",
+      "citations": [
+        {
+          "book": "REV",
+          "chapter": 5,
+          "verses": [
+            [
+              9,
+              9
+            ],
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Revelation 5:9, 12"
+        },
+        {
+          "book": "REV",
+          "chapter": 15,
+          "verses": [
+            [
+              3,
+              3
+            ],
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Revelation 15:3, 4"
+        },
+        {
+          "book": "COL",
+          "chapter": 1,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Colossians 1:16"
+        },
+        {
+          "book": "PSA",
+          "chapter": 29,
+          "verses": [
+            [
+              1,
+              11
+            ]
+          ],
+          "whole": true,
+          "label": "Psalms 29"
+        },
+        {
+          "book": "NEH",
+          "chapter": 9,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Nehemiah 9:5"
+        }
+      ]
+    },
+    "rev4-n26": {
+      "marker": "z",
+      "kind": "ref",
+      "anchor": "for",
+      "html": "<p class=\"note-refs\">Ge. i. Ex. 20. 11. Pr. 16. 4. Ro. 11. 36.</p>",
+      "citations": [
+        {
+          "book": "GEN",
+          "chapter": 1,
+          "verses": [
+            [
+              1,
+              31
+            ]
+          ],
+          "whole": true,
+          "label": "Genesis 1"
+        },
+        {
+          "book": "EXO",
+          "chapter": 20,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Exodus 20:11"
+        },
+        {
+          "book": "PRO",
+          "chapter": 16,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Proverbs 16:4"
+        },
+        {
+          "book": "ROM",
+          "chapter": 11,
+          "verses": [
+            [
+              36,
+              36
+            ]
+          ],
+          "label": "Romans 11:36"
+        }
+      ]
+    }
+  },
+  "verseCommentary": {
+    "title": "CHAPTER IV.",
+    "items": [
+      {
+        "heading": "Ver. 3–10.",
+        "paragraphs": [
+          "Ver. 3. God’s being like the whitish transparent jasper denotes his infinite holiness and glory; the marvellously-mingled display of his perfections in his works of providence and grace; and his gracious regard to his people. His likeness to the bloody-coloured sardine denotes his justice and fiery indignation against his enemies. The greenish rainbow round about the throne represents the covenant of grace as ever in God’s eye, and the perpetual rule of all that he does in the government of the world or the church. 4. The twenty-four crowned elders, represent the saints of the Old and New Testaments enjoying fixed and familiar fellowship with God by virtue of their faith in Christ; and they are called twenty-four, in allusion to the courses of the Hebrew priests; or the twelve patriarchs of the Jewish church, and twelve apostolic founders of the Christian. 5. The seven lamps of fire before the throne represent the Holy Ghost in the variety and perfection of his gifts and graces, which he distributes for enlightening, purifying, and warming the souls of his ministers and people. 6. The clear sea of glass before the throne is Jesus’ blood, in which all the redeemed worshippers must be washed from their iniquities. 6–8. The four living creatures, full of eyes before, behind, and within, denote gospel ministers, sent to preach the gospel to all the ends of the earth, remarkable for spiritual knowledge, prudence, and exact observation and attention to receive direction and influences from God, and to watch over and feed their people, and to look well into and keep their own hearts. Their having six wings each denotes their readiness, alacrity, and diligence in their work. Their being likened to lions, oxen, men, eagles, denotes their undaunted boldness and courage; patience and fitness for labour; wisdom, prudence, and compassion; deep penetration into the mysteries of God; sublime sentiments and devotion; together with their eminent zeal, activity, and vigour in the service of God. 10. The elders falling down and casting their crowns before the throne, denotes their deep humility, holy reverence, and profound adoration; and their professing themselves unworthy of any honour in God’s presence, and that all their honour proceeds from him."
+        ]
+      },
+      {
+        "heading": "Ver. 1.",
+        "paragraphs": [
+          "‘From this point begins the Revelation proper, extending to the end of the book. And herein we have a first great portion, embracing ch. iv.–xi., the opening of the seals and the sounding of the trumpets. But preparatory to both these series of revelations, we have described to us, in ch. iv. v., the heavenly scenery which furnishes the local ground for these visions. Of these, ch. iv. is properly the scene itself—ch. v. being a farther unfolding of its details with a view to the vision of the seals which is to follow. So that we have in ch. iv. 1–14 the vision of God’s presence in heaven’ (Alford). The apostle is now introduced to the immediate presence of God, that he may there have developed before and to him the future history of the church. P.—After this. Literally, ‘After these things;’ that is, after the vision, ch. i. 10–20, and the messages, ch. ii. iii.—And the first voice. Rather, ‘and the voice, the first which I had heard;’ to wit, in ch. i. 10. C."
+        ]
+      },
+      {
+        "heading": "Ver. 3.",
+        "paragraphs": [
+          "The jasper was the symbol of Naphtali (comp. Ex. 28. 20 with Nu. 2. 29); the sardine was the emblem of Judah, the first tribe, while Naphtali was the last in the Mosaic camp (comp. Ex. 28. 17 with Nu. 2. 3); the amethyst was the emblem of Benjamin (comp. Ex. 28. 19 with Nu. 2. 22); and the emerald the emblem of Reuben (comp. Ex. 28. 19 with Nu. 2. 10). Now, the jasper being interpreted by ‘Naphtali,’ signifies ‘the fighting’ of the enthroned one against his enemies. The sardine, being interpreted by ‘Judah,’ signifies ‘the praise of the Lord’ about to be proclaimed. The amethyst, being interpreted by ‘Benjamin,’ signifies ‘the son of the right hand;’ and the emerald, being interpreted by ‘Reuben,’ signifies ‘a vision of the Son.’ All which things seem exactly descriptive of the exalted Saviour, who appears crowned with a rainbow diadem, the emblem of the covenant of promise, of the curse reversed, of a world baptized and renovated, and guaranteed by its Creator against any return of destruction.—Note, This view, though unsupported by the authority of expositors, is humbly submitted as apparently coincident with the nature of Scripture emblems, and authorized by the interpretation of Scripture names. See, for example, He. 7. 2. C."
+        ]
+      },
+      {
+        "heading": "Ver. 9.",
+        "paragraphs": [
+          "He ‘that sat on the throne’ was the ‘Lord God of hosts,’ whom Isaiah saw, ch. 6. 1–5, who, as appears from Jn. 12. 41, was Christ manifested in glory. Comp. also ver. 11 with Jn. 1. 2; Col. 1. 16. C."
+        ]
+      }
+    ]
+  },
+  "reflections": {
+    "title": "Chapter IV. Reflections.",
+    "paragraphs": [
+      "Great is the mercy that an abundant entrance into heaven is opened by Jesus’ blood for every one washed in it. Happy are they who, directed and drawn by the Holy Ghost, now enter by faith as a pledge and earnest of their personal admission hereafter! With what awful majesty and grandeur, new-covenant faithfulness and grace towards his people, and just terribleness to his enemies, nay, with all-adorable perfections, does God manifest himself on his imperial throne! Yea, high are the honours to which his servants and people are exalted in connection with him, and profound their holy reverence and cordial their adoration of him. Faithful ministers ought to be filled with spiritual knowledge; and should be prudent, vigilant, courageous, laborious, compassionate, and active in the discharge of their office, and in the exercise of their gifts and graces, under the direction and assistance of the Holy Ghost. With diligent care should they lead the religion and worship of the churches, and unweariedly ascribe to God alone all the glories of Godhead, and of the works of creation, providence, and redemption."
+    ],
+    "continues": false
+  },
+  "prev": 3,
+  "next": 5,
+  "source": {
+    "pages": "520, 522"
+  }
+}

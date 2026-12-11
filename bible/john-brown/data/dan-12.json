@@ -1,0 +1,2171 @@
+{
+  "book": "Daniel",
+  "bookCode": "DAN",
+  "chapter": 12,
+  "chapterLabel": "XII",
+  "title": "Daniel 12",
+  "summary": "<b>1</b> Michael shall deliver Israel from their troubles. <b>5</b> Daniel is informed of the times.",
+  "verses": [
+    {
+      "n": 1,
+      "html": "And [[dan12-n01]]at that time shall [[dan12-n02]]Michael stand up, the great prince which standeth for the children of thy people: and there shall be [[dan12-n03]]a time of trouble, such as never was since there was a nation <em class=\"supplied\">even</em> to that same time: and at that time thy people [[dan12-n04]]shall be delivered, every one that shall be found [[dan12-n05]]written in the book.[[dan12-n06]]"
+    },
+    {
+      "n": 2,
+      "html": "And [[dan12-n07]]many of them that sleep in the dust of the earth shall awake, some to everlasting life, and some to shame <em class=\"supplied\">and</em> everlasting contempt.[[dan12-n08]]"
+    },
+    {
+      "n": 3,
+      "html": "And they that be wise[[dan12-n09]] shall shine as the brightness of the firmament; and they that turn many to righteousness as the stars for ever and ever."
+    },
+    {
+      "n": 4,
+      "html": "But thou, O Daniel, [[dan12-n10]]shut up the words, and seal the book, <em class=\"supplied\">even</em> to the time of the end: [[dan12-n11]]many shall run to and fro, and knowledge shall be increased."
+    },
+    {
+      "n": 5,
+      "html": "Then I Daniel looked, and, behold, there stood [[dan12-n12]]other two, the one on this side of the bank[[dan12-n13]] of the river, and the other on that side of the bank of the river."
+    },
+    {
+      "n": 6,
+      "html": "And [[dan12-n14]]<em class=\"supplied\">one</em> said to [[dan12-n15]]the man clothed in linen, which <em class=\"supplied\">was</em> upon[[dan12-n16]] the waters of the river, [[dan12-n17]]How long <em class=\"supplied\">shall it be to</em> the end of these wonders?"
+    },
+    {
+      "n": 7,
+      "html": "And I heard the man clothed in linen, which <em class=\"supplied\">was</em> upon the waters of the river, when he [[dan12-n18]]held up his right hand and his left hand unto heaven, and sware by him that liveth for ever that <em class=\"supplied\">it shall be</em> [[dan12-n19]]for a time,[[dan12-n20]] times, and an half;[[dan12-n21]] and when he [[dan12-n22]]shall have accomplished to scatter the power of the holy people, all these <em class=\"supplied\">things</em> shall be finished."
+    },
+    {
+      "n": 8,
+      "html": "And I heard, but [[dan12-n23]]I understood not:[[dan12-n24]] then said I, O my Lord, [[dan12-n25]]what <em class=\"supplied\">shall be</em> the end of these <em class=\"supplied\">things</em>?"
+    },
+    {
+      "n": 9,
+      "html": "And he said, [[dan12-n26]]Go thy way, Daniel: for the words [[dan12-n27]]<em class=\"supplied\">are</em> closed up and sealed till the time of the end."
+    },
+    {
+      "n": 10,
+      "html": "[[dan12-n28]]Many shall be purified, and made white, and tried; [[dan12-n29]]but the wicked shall do wickedly: and none of the wicked shall understand; but the wise shall understand."
+    },
+    {
+      "n": 11,
+      "html": "And from the time <em class=\"supplied\">that</em> [[dan12-n30]]the daily <em class=\"supplied\">sacrifice</em> shall be taken away, and the[[dan12-n31]] abomination that maketh desolate[[dan12-n32]] set up, <em class=\"supplied\">there shall be</em> [[dan12-n33]]a thousand two hundred and ninety days."
+    },
+    {
+      "n": 12,
+      "html": "[[dan12-n34]]Blessed <em class=\"supplied\">is</em> he that waiteth, and cometh to the thousand three hundred and five and thirty days."
+    },
+    {
+      "n": 13,
+      "html": "[[dan12-n35]]But go thou thy way till the end <em class=\"supplied\">be</em>: for[[dan12-n36]] [[dan12-n37]]thou shalt rest, and stand in thy lot at the end of the days."
+    }
+  ],
+  "notes": {
+    "dan12-n01": {
+      "marker": "a",
+      "kind": "ref",
+      "anchor": "at",
+      "html": "<p class=\"note-refs\">ch. 11. 45. Eze. 38. 8.</p>",
+      "citations": [
+        {
+          "book": "DAN",
+          "chapter": 11,
+          "verses": [
+            [
+              45,
+              45
+            ]
+          ],
+          "label": "Daniel 11:45"
+        },
+        {
+          "book": "EZK",
+          "chapter": 38,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Ezekiel 38:8"
+        }
+      ]
+    },
+    "dan12-n02": {
+      "marker": "b",
+      "kind": "ref",
+      "anchor": "Michael",
+      "html": "<p class=\"note-refs\">ch. 10. 13, 21. Jude 9. Re. 12. 7; 19. 11–16; 17. 14. Eze. 34. 24. Ep. 1. 21.</p>",
+      "citations": [
+        {
+          "book": "DAN",
+          "chapter": 10,
+          "verses": [
+            [
+              13,
+              13
+            ],
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "Daniel 10:13, 21"
+        },
+        {
+          "book": "JUD",
+          "chapter": 1,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Jude 1:9"
+        },
+        {
+          "book": "REV",
+          "chapter": 12,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Revelation 12:7"
+        },
+        {
+          "book": "REV",
+          "chapter": 19,
+          "verses": [
+            [
+              11,
+              16
+            ]
+          ],
+          "label": "Revelation 19:11–16"
+        },
+        {
+          "book": "REV",
+          "chapter": 17,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Revelation 17:14"
+        },
+        {
+          "book": "EZK",
+          "chapter": 34,
+          "verses": [
+            [
+              24,
+              24
+            ]
+          ],
+          "label": "Ezekiel 34:24"
+        },
+        {
+          "book": "EPH",
+          "chapter": 1,
+          "verses": [
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "Ephesians 1:21"
+        }
+      ]
+    },
+    "dan12-n03": {
+      "marker": "c",
+      "kind": "ref",
+      "anchor": "a",
+      "html": "<p class=\"note-refs\">Is. 26. 21. Je. 30. 7. Mat. 24. 21. Re. 7. 14; 16. 18; 14. 14–20.</p>",
+      "citations": [
+        {
+          "book": "ISA",
+          "chapter": 26,
+          "verses": [
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "Isaiah 26:21"
+        },
+        {
+          "book": "JER",
+          "chapter": 30,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Jeremiah 30:7"
+        },
+        {
+          "book": "MAT",
+          "chapter": 24,
+          "verses": [
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "Matthew 24:21"
+        },
+        {
+          "book": "REV",
+          "chapter": 7,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Revelation 7:14"
+        },
+        {
+          "book": "REV",
+          "chapter": 16,
+          "verses": [
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Revelation 16:18"
+        },
+        {
+          "book": "REV",
+          "chapter": 14,
+          "verses": [
+            [
+              14,
+              20
+            ]
+          ],
+          "label": "Revelation 14:14–20"
+        }
+      ]
+    },
+    "dan12-n04": {
+      "marker": "d",
+      "kind": "ref",
+      "anchor": "shall",
+      "html": "<p class=\"note-refs\">Ro. 11. 26. Is. 11. 11; 27. 12, 13; 66. 12. Je. 3. 18; 30. 3, 7; 31. 1, 8. Eze. 20. 38–41, &amp;c.</p>",
+      "citations": [
+        {
+          "book": "ROM",
+          "chapter": 11,
+          "verses": [
+            [
+              26,
+              26
+            ]
+          ],
+          "label": "Romans 11:26"
+        },
+        {
+          "book": "ISA",
+          "chapter": 11,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Isaiah 11:11"
+        },
+        {
+          "book": "ISA",
+          "chapter": 27,
+          "verses": [
+            [
+              12,
+              12
+            ],
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "Isaiah 27:12, 13"
+        },
+        {
+          "book": "ISA",
+          "chapter": 66,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Isaiah 66:12"
+        },
+        {
+          "book": "JER",
+          "chapter": 3,
+          "verses": [
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Jeremiah 3:18"
+        },
+        {
+          "book": "JER",
+          "chapter": 30,
+          "verses": [
+            [
+              3,
+              3
+            ],
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Jeremiah 30:3, 7"
+        },
+        {
+          "book": "JER",
+          "chapter": 31,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Jeremiah 31:1, 8"
+        },
+        {
+          "book": "EZK",
+          "chapter": 20,
+          "verses": [
+            [
+              38,
+              41
+            ]
+          ],
+          "label": "Ezekiel 20:38–41"
+        }
+      ]
+    },
+    "dan12-n05": {
+      "marker": "e",
+      "kind": "ref",
+      "anchor": "written",
+      "html": "<p class=\"note-refs\">Ex. 32. 32. Ps. 69. 28. Eze. 13. 9. Is. 4. 3. Phi. 4. 3. Re. 3. 5; 13. 8; 20. 13.</p>",
+      "citations": [
+        {
+          "book": "EXO",
+          "chapter": 32,
+          "verses": [
+            [
+              32,
+              32
+            ]
+          ],
+          "label": "Exodus 32:32"
+        },
+        {
+          "book": "PSA",
+          "chapter": 69,
+          "verses": [
+            [
+              28,
+              28
+            ]
+          ],
+          "label": "Psalms 69:28"
+        },
+        {
+          "book": "EZK",
+          "chapter": 13,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Ezekiel 13:9"
+        },
+        {
+          "book": "ISA",
+          "chapter": 4,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Isaiah 4:3"
+        },
+        {
+          "book": "PHP",
+          "chapter": 4,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Philippians 4:3"
+        },
+        {
+          "book": "REV",
+          "chapter": 3,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Revelation 3:5"
+        },
+        {
+          "book": "REV",
+          "chapter": 13,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Revelation 13:8"
+        },
+        {
+          "book": "REV",
+          "chapter": 20,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "Revelation 20:13"
+        }
+      ]
+    },
+    "dan12-n06": {
+      "marker": "1",
+      "kind": "note",
+      "anchor": "book",
+      "html": "<p>The book of God’s remembrance. See Mal. 3. 16. Lu. 10. 20. Re. 20. 12.—C.</p>",
+      "citations": [
+        {
+          "book": "MAL",
+          "chapter": 3,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Malachi 3:16"
+        },
+        {
+          "book": "LUK",
+          "chapter": 10,
+          "verses": [
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Luke 10:20"
+        },
+        {
+          "book": "REV",
+          "chapter": 20,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Revelation 20:12"
+        }
+      ]
+    },
+    "dan12-n07": {
+      "marker": "g",
+      "kind": "ref",
+      "anchor": "many",
+      "html": "<p class=\"note-refs\">Ro. 11. 15. Re. 20. 4, or Job 19. 25–27. Is. 26. 19; 25. 8. Eze. 37. 1–4, 12. Ho. 13. 14. Mat. 22. 29–32. Ac. 24. 15; 26. 8. Jn. 5. 28, 29. Mat. 25. 46. Ro. 6. 21. Je. 2. 26. Is. 66. 24. Ro. 9. 21, 22.</p>",
+      "citations": [
+        {
+          "book": "ROM",
+          "chapter": 11,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Romans 11:15"
+        },
+        {
+          "book": "REV",
+          "chapter": 20,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Revelation 20:4"
+        },
+        {
+          "book": "JOB",
+          "chapter": 19,
+          "verses": [
+            [
+              25,
+              27
+            ]
+          ],
+          "label": "Job 19:25–27"
+        },
+        {
+          "book": "ISA",
+          "chapter": 26,
+          "verses": [
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Isaiah 26:19"
+        },
+        {
+          "book": "ISA",
+          "chapter": 25,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Isaiah 25:8"
+        },
+        {
+          "book": "EZK",
+          "chapter": 37,
+          "verses": [
+            [
+              1,
+              4
+            ],
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Ezekiel 37:1–4, 12"
+        },
+        {
+          "book": "HOS",
+          "chapter": 13,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Hosea 13:14"
+        },
+        {
+          "book": "MAT",
+          "chapter": 22,
+          "verses": [
+            [
+              29,
+              32
+            ]
+          ],
+          "label": "Matthew 22:29–32"
+        },
+        {
+          "book": "ACT",
+          "chapter": 24,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Acts 24:15"
+        },
+        {
+          "book": "ACT",
+          "chapter": 26,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Acts 26:8"
+        },
+        {
+          "book": "JHN",
+          "chapter": 5,
+          "verses": [
+            [
+              28,
+              28
+            ],
+            [
+              29,
+              29
+            ]
+          ],
+          "label": "John 5:28, 29"
+        },
+        {
+          "book": "MAT",
+          "chapter": 25,
+          "verses": [
+            [
+              46,
+              46
+            ]
+          ],
+          "label": "Matthew 25:46"
+        },
+        {
+          "book": "ROM",
+          "chapter": 6,
+          "verses": [
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "Romans 6:21"
+        },
+        {
+          "book": "JER",
+          "chapter": 2,
+          "verses": [
+            [
+              26,
+              26
+            ]
+          ],
+          "label": "Jeremiah 2:26"
+        },
+        {
+          "book": "ISA",
+          "chapter": 66,
+          "verses": [
+            [
+              24,
+              24
+            ]
+          ],
+          "label": "Isaiah 66:24"
+        },
+        {
+          "book": "ROM",
+          "chapter": 9,
+          "verses": [
+            [
+              21,
+              21
+            ],
+            [
+              22,
+              22
+            ]
+          ],
+          "label": "Romans 9:21, 22"
+        }
+      ]
+    },
+    "dan12-n08": {
+      "marker": "2",
+      "kind": "note",
+      "anchor": "contempt",
+      "html": "<p>The doctrine of the resurrection is here clearly taught, as it is in some other passages of the Old Testament; for instance, Is. 66. 24. Eze. 37. 1–10. Is. 24. 21–23.—P.</p>",
+      "citations": [
+        {
+          "book": "ISA",
+          "chapter": 66,
+          "verses": [
+            [
+              24,
+              24
+            ]
+          ],
+          "label": "Isaiah 66:24"
+        },
+        {
+          "book": "EZK",
+          "chapter": 37,
+          "verses": [
+            [
+              1,
+              10
+            ]
+          ],
+          "label": "Ezekiel 37:1–10"
+        },
+        {
+          "book": "ISA",
+          "chapter": 24,
+          "verses": [
+            [
+              21,
+              23
+            ]
+          ],
+          "label": "Isaiah 24:21–23"
+        }
+      ]
+    },
+    "dan12-n09": {
+      "marker": "3",
+      "kind": "reading",
+      "anchor": "wise",
+      "html": "<p>Or, <i>teachers</i>, ch. 11. 33, 35. Re. 20. 4. Mat. 19. 28; 13. 43. 1 Co. 15. 41, 42. Phi. 3. 21. Re. 1. 20. 1 Th. 2. 19, 20. Ja. 5. 20. Ps. 149. 4–9.</p>",
+      "citations": [
+        {
+          "book": "DAN",
+          "chapter": 11,
+          "verses": [
+            [
+              33,
+              33
+            ],
+            [
+              35,
+              35
+            ]
+          ],
+          "label": "Daniel 11:33, 35"
+        },
+        {
+          "book": "REV",
+          "chapter": 20,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Revelation 20:4"
+        },
+        {
+          "book": "MAT",
+          "chapter": 19,
+          "verses": [
+            [
+              28,
+              28
+            ]
+          ],
+          "label": "Matthew 19:28"
+        },
+        {
+          "book": "MAT",
+          "chapter": 13,
+          "verses": [
+            [
+              43,
+              43
+            ]
+          ],
+          "label": "Matthew 13:43"
+        },
+        {
+          "book": "1CO",
+          "chapter": 15,
+          "verses": [
+            [
+              41,
+              41
+            ],
+            [
+              42,
+              42
+            ]
+          ],
+          "label": "1 Corinthians 15:41, 42"
+        },
+        {
+          "book": "PHP",
+          "chapter": 3,
+          "verses": [
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "Philippians 3:21"
+        },
+        {
+          "book": "REV",
+          "chapter": 1,
+          "verses": [
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Revelation 1:20"
+        },
+        {
+          "book": "1TH",
+          "chapter": 2,
+          "verses": [
+            [
+              19,
+              19
+            ],
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "1 Thessalonians 2:19, 20"
+        },
+        {
+          "book": "JAS",
+          "chapter": 5,
+          "verses": [
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "James 5:20"
+        },
+        {
+          "book": "PSA",
+          "chapter": 149,
+          "verses": [
+            [
+              4,
+              9
+            ]
+          ],
+          "label": "Psalms 149:4–9"
+        }
+      ]
+    },
+    "dan12-n10": {
+      "marker": "h",
+      "kind": "ref",
+      "anchor": "shut",
+      "html": "<p class=\"note-refs\">ch. 8. 26. Re. 10. 4. ver. 9, with Re. 22. 10.</p>",
+      "citations": [
+        {
+          "book": "DAN",
+          "chapter": 8,
+          "verses": [
+            [
+              26,
+              26
+            ]
+          ],
+          "label": "Daniel 8:26"
+        },
+        {
+          "book": "REV",
+          "chapter": 10,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Revelation 10:4"
+        },
+        {
+          "book": "DAN",
+          "chapter": 12,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Daniel 12:9"
+        },
+        {
+          "book": "REV",
+          "chapter": 22,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Revelation 22:10"
+        }
+      ]
+    },
+    "dan12-n11": {
+      "marker": "i",
+      "kind": "ref",
+      "anchor": "many",
+      "html": "<p class=\"note-refs\">Mat. 11. 12. Ac. 17. 11. Ho. 6. 3. Is. 29. 18; 30. 26; 11. 9.</p>",
+      "citations": [
+        {
+          "book": "MAT",
+          "chapter": 11,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Matthew 11:12"
+        },
+        {
+          "book": "ACT",
+          "chapter": 17,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Acts 17:11"
+        },
+        {
+          "book": "HOS",
+          "chapter": 6,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Hosea 6:3"
+        },
+        {
+          "book": "ISA",
+          "chapter": 29,
+          "verses": [
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Isaiah 29:18"
+        },
+        {
+          "book": "ISA",
+          "chapter": 30,
+          "verses": [
+            [
+              26,
+              26
+            ]
+          ],
+          "label": "Isaiah 30:26"
+        },
+        {
+          "book": "ISA",
+          "chapter": 11,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Isaiah 11:9"
+        }
+      ]
+    },
+    "dan12-n12": {
+      "marker": "j",
+      "kind": "ref",
+      "anchor": "other",
+      "html": "<p class=\"note-refs\">See ch. 10. 5, 6, 10, 16.</p>",
+      "citations": [
+        {
+          "book": "DAN",
+          "chapter": 10,
+          "verses": [
+            [
+              5,
+              5
+            ],
+            [
+              6,
+              6
+            ],
+            [
+              10,
+              10
+            ],
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Daniel 10:5, 6, 10, 16"
+        }
+      ]
+    },
+    "dan12-n13": {
+      "marker": "4",
+      "kind": "reading",
+      "anchor": "bank",
+      "html": "<p>Heb. <i>lip</i>.</p>",
+      "citations": []
+    },
+    "dan12-n14": {
+      "marker": "k",
+      "kind": "ref",
+      "anchor": "one",
+      "html": "<p class=\"note-refs\">ch. 8. 13. Ep. 3. 10. 1 Pe. 1. 12.</p>",
+      "citations": [
+        {
+          "book": "DAN",
+          "chapter": 8,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "Daniel 8:13"
+        },
+        {
+          "book": "EPH",
+          "chapter": 3,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Ephesians 3:10"
+        },
+        {
+          "book": "1PE",
+          "chapter": 1,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "1 Peter 1:12"
+        }
+      ]
+    },
+    "dan12-n15": {
+      "marker": "l",
+      "kind": "ref",
+      "anchor": "the",
+      "html": "<p class=\"note-refs\">ch. 10. 5, 6. Re. 1. 13–18, 10. 1, 2.</p>",
+      "citations": [
+        {
+          "book": "DAN",
+          "chapter": 10,
+          "verses": [
+            [
+              5,
+              5
+            ],
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Daniel 10:5, 6"
+        },
+        {
+          "book": "REV",
+          "chapter": 1,
+          "verses": [
+            [
+              13,
+              18
+            ],
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Revelation 1:13–18, 10"
+        },
+        {
+          "book": "REV",
+          "chapter": 1,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Revelation 1:1, 2"
+        }
+      ]
+    },
+    "dan12-n16": {
+      "marker": "5",
+      "kind": "reading",
+      "anchor": "upon",
+      "html": "<p>Or, <i>from above</i>, ch. 10. 5. Re. 10. 2, 5. ch. 10. 4; 8. 16. Job 9. 8. Ps. 93. 4.</p>",
+      "citations": [
+        {
+          "book": "DAN",
+          "chapter": 10,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Daniel 10:5"
+        },
+        {
+          "book": "REV",
+          "chapter": 10,
+          "verses": [
+            [
+              2,
+              2
+            ],
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Revelation 10:2, 5"
+        },
+        {
+          "book": "DAN",
+          "chapter": 10,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Daniel 10:4"
+        },
+        {
+          "book": "DAN",
+          "chapter": 8,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Daniel 8:16"
+        },
+        {
+          "book": "JOB",
+          "chapter": 9,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Job 9:8"
+        },
+        {
+          "book": "PSA",
+          "chapter": 93,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Psalms 93:4"
+        }
+      ]
+    },
+    "dan12-n17": {
+      "marker": "n",
+      "kind": "ref",
+      "anchor": "How",
+      "html": "<p class=\"note-refs\">ch. 8. 13. 1 Pe. 1. 12.</p>",
+      "citations": [
+        {
+          "book": "DAN",
+          "chapter": 8,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "Daniel 8:13"
+        },
+        {
+          "book": "1PE",
+          "chapter": 1,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "1 Peter 1:12"
+        }
+      ]
+    },
+    "dan12-n18": {
+      "marker": "o",
+      "kind": "ref",
+      "anchor": "held",
+      "html": "<p class=\"note-refs\">Re. 10. 5–7. De. 32. 40.</p>",
+      "citations": [
+        {
+          "book": "REV",
+          "chapter": 10,
+          "verses": [
+            [
+              5,
+              7
+            ]
+          ],
+          "label": "Revelation 10:5–7"
+        },
+        {
+          "book": "DEU",
+          "chapter": 32,
+          "verses": [
+            [
+              40,
+              40
+            ]
+          ],
+          "label": "Deuteronomy 32:40"
+        }
+      ]
+    },
+    "dan12-n19": {
+      "marker": "p",
+      "kind": "ref",
+      "anchor": "for",
+      "html": "<p class=\"note-refs\">ch. 7. 25; ver. 11, 12. Re. 11. 2, 3; 12. 6, 14; 13. 5.</p>",
+      "citations": [
+        {
+          "book": "DAN",
+          "chapter": 7,
+          "verses": [
+            [
+              25,
+              25
+            ]
+          ],
+          "label": "Daniel 7:25"
+        },
+        {
+          "book": "DAN",
+          "chapter": 12,
+          "verses": [
+            [
+              11,
+              11
+            ],
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Daniel 12:11, 12"
+        },
+        {
+          "book": "REV",
+          "chapter": 11,
+          "verses": [
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Revelation 11:2, 3"
+        },
+        {
+          "book": "REV",
+          "chapter": 12,
+          "verses": [
+            [
+              6,
+              6
+            ],
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Revelation 12:6, 14"
+        },
+        {
+          "book": "REV",
+          "chapter": 13,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Revelation 13:5"
+        }
+      ]
+    },
+    "dan12-n20": {
+      "marker": "6",
+      "kind": "note",
+      "anchor": "time",
+      "html": "<p><i>A time, a year; times, two years; an half, half a year,</i> which, reckoning, according to prophetic calculations, 360 days for a year, gives 1260 years. See ch. 7. 25.—C.</p>",
+      "citations": [
+        {
+          "book": "DAN",
+          "chapter": 7,
+          "verses": [
+            [
+              25,
+              25
+            ]
+          ],
+          "label": "Daniel 7:25"
+        }
+      ]
+    },
+    "dan12-n21": {
+      "marker": "7",
+      "kind": "reading",
+      "anchor": "half",
+      "html": "<p>Or <i>a part</i>.</p>",
+      "citations": []
+    },
+    "dan12-n22": {
+      "marker": "q",
+      "kind": "ref",
+      "anchor": "shall",
+      "html": "<p class=\"note-refs\">Lu. 21. 24, with ch. 8. 24. De. 32. 36, or Re. vi.–xix.; 11. 7–10; 10. 7. ch. 7. 25.</p>",
+      "citations": [
+        {
+          "book": "LUK",
+          "chapter": 21,
+          "verses": [
+            [
+              24,
+              24
+            ]
+          ],
+          "label": "Luke 21:24"
+        },
+        {
+          "book": "DAN",
+          "chapter": 8,
+          "verses": [
+            [
+              24,
+              24
+            ]
+          ],
+          "label": "Daniel 8:24"
+        },
+        {
+          "book": "DEU",
+          "chapter": 32,
+          "verses": [
+            [
+              36,
+              36
+            ]
+          ],
+          "label": "Deuteronomy 32:36"
+        },
+        {
+          "book": "REV",
+          "chapter": 6,
+          "verses": [
+            [
+              1,
+              17
+            ]
+          ],
+          "whole": true,
+          "label": "Revelation 6"
+        },
+        {
+          "book": "REV",
+          "chapter": 11,
+          "verses": [
+            [
+              7,
+              10
+            ]
+          ],
+          "label": "Revelation 11:7–10"
+        },
+        {
+          "book": "REV",
+          "chapter": 10,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Revelation 10:7"
+        },
+        {
+          "book": "DAN",
+          "chapter": 7,
+          "verses": [
+            [
+              25,
+              25
+            ]
+          ],
+          "label": "Daniel 7:25"
+        }
+      ]
+    },
+    "dan12-n23": {
+      "marker": "r",
+      "kind": "ref",
+      "anchor": "I",
+      "html": "<p class=\"note-refs\">Ac. 1. 7. Pr. 30. 2, 3. Ps. 73. 22.</p>",
+      "citations": [
+        {
+          "book": "ACT",
+          "chapter": 1,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Acts 1:7"
+        },
+        {
+          "book": "PRO",
+          "chapter": 30,
+          "verses": [
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Proverbs 30:2, 3"
+        },
+        {
+          "book": "PSA",
+          "chapter": 73,
+          "verses": [
+            [
+              22,
+              22
+            ]
+          ],
+          "label": "Psalms 73:22"
+        }
+      ]
+    },
+    "dan12-n24": {
+      "marker": "8",
+      "kind": "note",
+      "anchor": "not",
+      "html": "<p>This throws some light upon the doctrine of the inspiration of Scripture. Daniel heard the words. The divine messenger spake them in his hearing. He was gifted with power to record them with infallible accuracy Yet he did not understand what he heard and what he wrote. This is no inspiration of mere ideas. It is no elevation of mind, no increase of intellectual power—it is a direct and special revelation of truth from God, accompanied by a power of recording so as to preserve it.—P.</p>",
+      "citations": []
+    },
+    "dan12-n25": {
+      "marker": "s",
+      "kind": "ref",
+      "anchor": "what",
+      "html": "<p class=\"note-refs\">ch. 10. 14; ver. 6.</p>",
+      "citations": [
+        {
+          "book": "DAN",
+          "chapter": 10,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Daniel 10:14"
+        },
+        {
+          "book": "DAN",
+          "chapter": 12,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Daniel 12:6"
+        }
+      ]
+    },
+    "dan12-n26": {
+      "marker": "t",
+      "kind": "ref",
+      "anchor": "Go",
+      "html": "<p class=\"note-refs\">ver. 13. He. 13. 5. 1 Co. 7. 24; 15. 58. Ro. 12. 3.</p>",
+      "citations": [
+        {
+          "book": "DAN",
+          "chapter": 12,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "Daniel 12:13"
+        },
+        {
+          "book": "HEB",
+          "chapter": 13,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Hebrews 13:5"
+        },
+        {
+          "book": "1CO",
+          "chapter": 7,
+          "verses": [
+            [
+              24,
+              24
+            ]
+          ],
+          "label": "1 Corinthians 7:24"
+        },
+        {
+          "book": "1CO",
+          "chapter": 15,
+          "verses": [
+            [
+              58,
+              58
+            ]
+          ],
+          "label": "1 Corinthians 15:58"
+        },
+        {
+          "book": "ROM",
+          "chapter": 12,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Romans 12:3"
+        }
+      ]
+    },
+    "dan12-n27": {
+      "marker": "u",
+      "kind": "ref",
+      "anchor": "are",
+      "html": "<p class=\"note-refs\">ver. 4; ch. 8. 26. Is. 29. 11. Re. 10. 4.</p>",
+      "citations": [
+        {
+          "book": "DAN",
+          "chapter": 12,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Daniel 12:4"
+        },
+        {
+          "book": "DAN",
+          "chapter": 8,
+          "verses": [
+            [
+              26,
+              26
+            ]
+          ],
+          "label": "Daniel 8:26"
+        },
+        {
+          "book": "ISA",
+          "chapter": 29,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Isaiah 29:11"
+        },
+        {
+          "book": "REV",
+          "chapter": 10,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Revelation 10:4"
+        }
+      ]
+    },
+    "dan12-n28": {
+      "marker": "v",
+      "kind": "ref",
+      "anchor": "Many",
+      "html": "<p class=\"note-refs\">ch. 11. 35. Zec. 13. 9. Re. 7. 14; 11. 3–12.</p>",
+      "citations": [
+        {
+          "book": "DAN",
+          "chapter": 11,
+          "verses": [
+            [
+              35,
+              35
+            ]
+          ],
+          "label": "Daniel 11:35"
+        },
+        {
+          "book": "ZEC",
+          "chapter": 13,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Zechariah 13:9"
+        },
+        {
+          "book": "REV",
+          "chapter": 7,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Revelation 7:14"
+        },
+        {
+          "book": "REV",
+          "chapter": 11,
+          "verses": [
+            [
+              3,
+              12
+            ]
+          ],
+          "label": "Revelation 11:3–12"
+        }
+      ]
+    },
+    "dan12-n29": {
+      "marker": "x",
+      "kind": "ref",
+      "anchor": "but",
+      "html": "<p class=\"note-refs\">Ho. 14. 9. Ro. 11. 8–10. 2 Th. 2. 8, 11. Re. 9. 20, 21; 22. 11. 1 Sa. 24. 13.</p>",
+      "citations": [
+        {
+          "book": "HOS",
+          "chapter": 14,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Hosea 14:9"
+        },
+        {
+          "book": "ROM",
+          "chapter": 11,
+          "verses": [
+            [
+              8,
+              10
+            ]
+          ],
+          "label": "Romans 11:8–10"
+        },
+        {
+          "book": "2TH",
+          "chapter": 2,
+          "verses": [
+            [
+              8,
+              8
+            ],
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "2 Thessalonians 2:8, 11"
+        },
+        {
+          "book": "REV",
+          "chapter": 9,
+          "verses": [
+            [
+              20,
+              20
+            ],
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "Revelation 9:20, 21"
+        },
+        {
+          "book": "REV",
+          "chapter": 22,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Revelation 22:11"
+        },
+        {
+          "book": "1SA",
+          "chapter": 24,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "1 Samuel 24:13"
+        }
+      ]
+    },
+    "dan12-n30": {
+      "marker": "y",
+      "kind": "ref",
+      "anchor": "the",
+      "html": "<p class=\"note-refs\">ch. 8. 11, 12; 11. 31, 36, 37. Re. xiii. 2 Th. 2. 3, 4.</p>",
+      "citations": [
+        {
+          "book": "DAN",
+          "chapter": 8,
+          "verses": [
+            [
+              11,
+              11
+            ],
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Daniel 8:11, 12"
+        },
+        {
+          "book": "DAN",
+          "chapter": 11,
+          "verses": [
+            [
+              31,
+              31
+            ],
+            [
+              36,
+              36
+            ],
+            [
+              37,
+              37
+            ]
+          ],
+          "label": "Daniel 11:31, 36, 37"
+        },
+        {
+          "book": "REV",
+          "chapter": 13,
+          "verses": [
+            [
+              1,
+              18
+            ]
+          ],
+          "whole": true,
+          "label": "Revelation 13"
+        },
+        {
+          "book": "2TH",
+          "chapter": 2,
+          "verses": [
+            [
+              3,
+              3
+            ],
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "2 Thessalonians 2:3, 4"
+        }
+      ]
+    },
+    "dan12-n31": {
+      "marker": "9",
+      "kind": "reading",
+      "anchor": "the",
+      "html": "<p>Heb. <i>to set up the</i> abomination, &amp;c.</p>",
+      "citations": []
+    },
+    "dan12-n32": {
+      "marker": "1",
+      "kind": "reading",
+      "anchor": "desolate",
+      "html": "<p>Or, <i>astonisheth</i>.</p>",
+      "citations": []
+    },
+    "dan12-n33": {
+      "marker": "z",
+      "kind": "ref",
+      "anchor": "a",
+      "html": "<p class=\"note-refs\">See ch. 7. 25. Re. 11. 2, 3; 12. 6; 13. 5.</p>",
+      "citations": [
+        {
+          "book": "DAN",
+          "chapter": 7,
+          "verses": [
+            [
+              25,
+              25
+            ]
+          ],
+          "label": "Daniel 7:25"
+        },
+        {
+          "book": "REV",
+          "chapter": 11,
+          "verses": [
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Revelation 11:2, 3"
+        },
+        {
+          "book": "REV",
+          "chapter": 12,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Revelation 12:6"
+        },
+        {
+          "book": "REV",
+          "chapter": 13,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Revelation 13:5"
+        }
+      ]
+    },
+    "dan12-n34": {
+      "marker": "a",
+      "kind": "ref",
+      "anchor": "Blessed",
+      "html": "<p class=\"note-refs\">Re. 20. 4. Ro. 11. 15, 26, 31. Is. liv. lx. Eze. xl.–xlviii.</p>",
+      "citations": [
+        {
+          "book": "REV",
+          "chapter": 20,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Revelation 20:4"
+        },
+        {
+          "book": "ROM",
+          "chapter": 11,
+          "verses": [
+            [
+              15,
+              15
+            ],
+            [
+              26,
+              26
+            ],
+            [
+              31,
+              31
+            ]
+          ],
+          "label": "Romans 11:15, 26, 31"
+        },
+        {
+          "book": "ISA",
+          "chapter": 54,
+          "verses": [
+            [
+              1,
+              17
+            ]
+          ],
+          "whole": true,
+          "label": "Isaiah 54"
+        },
+        {
+          "book": "EZK",
+          "chapter": 40,
+          "verses": [
+            [
+              1,
+              49
+            ]
+          ],
+          "whole": true,
+          "label": "Ezekiel 40"
+        }
+      ]
+    },
+    "dan12-n35": {
+      "marker": "b",
+      "kind": "ref",
+      "anchor": "But",
+      "html": "<p class=\"note-refs\">See ver. 9.</p>",
+      "citations": [
+        {
+          "book": "DAN",
+          "chapter": 12,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Daniel 12:9"
+        }
+      ]
+    },
+    "dan12-n36": {
+      "marker": "2",
+      "kind": "reading",
+      "anchor": "for",
+      "html": "<p>Or, <i>and thou</i>, &amp;c.</p>",
+      "citations": []
+    },
+    "dan12-n37": {
+      "marker": "c",
+      "kind": "ref",
+      "anchor": "thou",
+      "html": "<p class=\"note-refs\">Is. 57. 1, 2. Zec. 3. 7. Ps. 1. 5. 1 Co. 15. 23. ver. 3. Mat. 19. 28. 2 Ti. 4. 7, 8. Re. 3. 21.</p>",
+      "citations": [
+        {
+          "book": "ISA",
+          "chapter": 57,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Isaiah 57:1, 2"
+        },
+        {
+          "book": "ZEC",
+          "chapter": 3,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Zechariah 3:7"
+        },
+        {
+          "book": "PSA",
+          "chapter": 1,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Psalms 1:5"
+        },
+        {
+          "book": "1CO",
+          "chapter": 15,
+          "verses": [
+            [
+              23,
+              23
+            ]
+          ],
+          "label": "1 Corinthians 15:23"
+        },
+        {
+          "book": "DAN",
+          "chapter": 12,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Daniel 12:3"
+        },
+        {
+          "book": "MAT",
+          "chapter": 19,
+          "verses": [
+            [
+              28,
+              28
+            ]
+          ],
+          "label": "Matthew 19:28"
+        },
+        {
+          "book": "2TI",
+          "chapter": 4,
+          "verses": [
+            [
+              7,
+              7
+            ],
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "2 Timothy 4:7, 8"
+        },
+        {
+          "book": "REV",
+          "chapter": 3,
+          "verses": [
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "Revelation 3:21"
+        }
+      ]
+    }
+  },
+  "verseCommentary": {
+    "title": "CHAPTER XII.",
+    "items": [
+      {
+        "heading": "Ver. 1–13.",
+        "paragraphs": [
+          "Jesus Christ shall preserve his people under, and at last deliver them from, the terrible harassments of Antiochus, Romish heathens, Antichrist, Turks, &c., and at the last day he will reward them according to their faithfulness and usefulness. 4, 9, 10. These predictions shall never be fully understood before the fulfilment. And as there will be then a mixture of persons good and bad, it will be only the former who will be bettered by these troubles, or who, by diligent observation, will understand the fulfilled predictions. 7, 11, 12. The time, times, and a half, or 1260 days, denote the 1260 years reign of wickedness. Thirty years of terrible wars at the destruction of wickedness bring it to 1290; and by the end of 1335 we expect the millennium will be introduced in its full glory. 9, 13. Daniel must rest contented with the discoveries which he had obtained, and prepare for the eternal state, in the assurance of happiness and honour in it."
+        ]
+      },
+      {
+        "heading": "Ver. 1.",
+        "paragraphs": [
+          "Shall Michael stand up. Christ now ‘sitteth on the right hand of power, ‘waiting till his enemies be made his footstool;’ at the period here predicted he will ‘stand up’ for the deliverance of his covenant people. C."
+        ]
+      },
+      {
+        "heading": "Ver. 4.",
+        "paragraphs": [
+          "Shut up the words, &c. Inquire no farther; enough has been revealed for faith and hope; let ‘the time of the end’ supply the fearful details, of which the dark outline has now been drawn.—Many shall run to and fro, &c. The intercourse of nations shall be greatly facilitated, the taste for travelling shall be almost universal, and ‘knowledge’ shall be proportionally ‘increased.’ But is divine knowledge intended? Is it not rather that superficial knowledge of the world that may be acquired by ‘running to and fro?’—a knowledge which, in proportion as it improves the understanding, so often ‘destroys the heart.’ C."
+        ]
+      },
+      {
+        "heading": "Ver. 7.",
+        "paragraphs": [
+          "And when he shall have accomplished, &c. ‘And when the dispersion of the holy people is finished, all these things shall be accomplished’ (Boothroyd). The holy people are the Jews; ‘holy’ being taken in the sense of separated and dedicated, in which sense they are still, and ever have been, ‘the holy people,’ though they have rebelled against their King, and ‘denied the Lord that bought them,’ De. 32. 6. C."
+        ]
+      },
+      {
+        "heading": "Ver. 11.",
+        "paragraphs": [
+          "The daily sacrifice was taken away by Antiochus. ‘The abomination that maketh desolate’ was brought in by the Romans, Mat. 24. 15, but was never completely ‘set up’ till the mosque of Omar was erected on the site of the temple of Solomon, A.D. 637. C."
+        ]
+      }
+    ]
+  },
+  "reflections": {
+    "title": "Chapter XII. Reflections.",
+    "paragraphs": [
+      "Seasonable and effectual are Jesus’ assistance, protection, deliverances, and comforts. He is a present help in times of trouble to his people. And to all his chosen sheep he gives eternal life, and none shall pluck them out of his hand. O how great is the happiness of saints, and especially of faithful ministers, in the resurrection and in the eternal state! But, on the contrary, inexpressible the infamy and ruin of the wicked! Neither angels nor saints know anything more of future events but as God is pleased to reveal them. Yet, by humble searching of the Scriptures, and careful observation of providences, every prediction will at length appear plain. And it is Christ to whom we must apply for all necessary illumination. Never must we, except by death and the last judgment, expect complete deliverances all at once. And it is not the curious scrutinizer into God’s secrets, but the firm believer of his promises and observer of his laws, who may then expect safety and happiness."
+    ],
+    "continues": false
+  },
+  "bookConclusion": {
+    "title": "CONCLUDING REMARKS ON THE BOOK OF DANIEL.",
+    "paragraphs": [
+      "1. In Daniel we may observe a glorious example of the power of early religious impressions in resisting subsequent temptations. He was one of the Jewish captives selected, according to eastern custom, for the courtly education in Babylon. His religious distinction between ‘clean and unclean’ food, and his fixed objections against wine offered to idols, conducted him to a course of temperance as favourable to the health of his body as to the development of his mind.",
+      "2. We observe the blessed influence of his principles and example upon his three friends—from which every pious youth should take courage to be decided in his profession of religion, as he shall thereby not only save his own soul, but may be the happy and blessed instrument of saving the souls of his youthful companions, 1 Ti. 4. 16.",
+      "3. Daniel presents us with a striking example of the worldly advancement that often accompanies or flows from the sincere profession of religion. No doubt his success exposed him to envy, and his religious principles were readily turned into instruments for his overthrow; but the God whom he served delivered him out of the snare, not merely to display his miraculous power over the ravenous lions, but to exhibit, in the most striking manner, the watchful care of his providence, and the all-sufficiency of his grace; and practically to exemplify the consolatory fact, that ‘godliness is profitable unto all things, having the promise of the life that now is, and also of that which is to come.’",
+      "4. In Daniel there is also exhibited the importance of an early education in secular knowledge, when combined with piety; and the duty, advantage, and necessity of the continued studying of the Holy Scriptures, which is not superseded even by prophetic inspiration. Daniel, though a man so pre-eminent that the Spirit ranks him with Noah and Job—a man ‘greatly beloved’ of Heaven, and favoured with the visions of futurity—has yet left upon record that ‘he knew by books’—the books he had read and prayerfully studied—and not by any immediate revelation, the things that God designed, and the times of their accomplishment. But while this fact affords a gracious encouragement to the study of the Sacred Scriptures in general, it guides to the study of the prophecies in particular. Of the profitableness of the study of fulfilled prophecy there can be no question. Were it true, which it is not, that the evidence of testimony diminishes in proportion to the lapse and distance of time, the evidence from fulfilled and fulfilling prophecy would constantly supply the deficiency; for if the one did decrease, the other is constantly on the increase. And every traveller who returns from the great field of prophetic vision, furnishes—even where he intends it not—some new illustration of the historic accuracy with which the Spirit that was in the prophets foretold the events to come. But does not the record of Daniel’s successful study of the prophetic books furnish a light and encouragement to the study of unfulfilled prophecy also? The record of his success is not a mere fact, but a fact intended to teach its own peculiar lesson; and that lesson is, the hopefulness of studying unfulfilled prophecy. This, like every other department of sacred study, must be undertaken, not in the spirit of an eager and anxious curiosity, but in the spirit of deep humility, childlike teachableness, earnest prayer, and patient waiting. And were it so, that every attempt to penetrate the future ended but in the conviction of the weakness of our vision, and the depth of the darkness that shrouds it, still the deep thoughtfulness and prayer into which the attempt has conducted, would alone repay the time and pains bestowed. But a total want of success in such studies we hold to be unexampled, if not impossible. Taking the language of prophecy fulfilled as the key to what is still future; and taking the attitude, not of a dogmatizing teacher, but of a humble learner, the student of unfulfilled prophecy, though he may be utterly unable to fill up the minor details, will yet discover the great outlines so broad and distinct, that he can have as little hesitation about anticipating the future as about verifying the past. Indeed one of the chief errors to be avoided in the study of unfulfilled prophecy, is the attempt at filling up those minor details which the Spirit of God has been pleased to withhold. Let the student of prophecy never attempt to pass the barriers of the written Word, nor endeavour to supply by imagination one image which the Spirit has not drawn. That Spirit best knew how much should be revealed for the establishment of faith, the encouragement of hope, and the support of patience; and wise are they who follow where the Spirit leads, but pause and stand still where he commands to ‘shut up the words, and seal the book.’",
+      "The prophecies of Daniel, being chiefly visional, should be studied in conjunction with the visional portions of Isaiah, Ezekiel, Amos, and Zechariah, but particularly in the light of the ‘Revelation’ of John, which may justly be regarded as an expansion of Daniel, and a supply of as much detail as the Spirit wills or the church requires. C."
+    ]
+  },
+  "prev": 11,
+  "next": null,
+  "source": {
+    "pages": "1405, 1407"
+  }
+}

@@ -1,0 +1,863 @@
+{
+  "book": "Ezekiel",
+  "bookCode": "EZK",
+  "chapter": 15,
+  "chapterLabel": "XV",
+  "title": "Ezekiel 15",
+  "summary": "<b>3</b> By the unfitness of the vine branch for any work, <b>6</b> is showed the rejection of Jerusalem.",
+  "verses": [
+    {
+      "n": 1,
+      "html": "And the word of the LORD came unto me, saying,"
+    },
+    {
+      "n": 2,
+      "html": "Son of man, What is the [[ez15-n01]]vine-tree more than any tree, <em class=\"supplied\">or than</em> a branch which is among the trees of the forest?"
+    },
+    {
+      "n": 3,
+      "html": "Shall wood be taken thereof to do any work? or will <em class=\"supplied\">men</em> take a pin of it to hang any vessel thereon?"
+    },
+    {
+      "n": 4,
+      "html": "Behold,[[ez15-n02]] it is cast into the fire for fuel; [[ez15-n03]]the fire devoureth both the ends of it, and the midst of it is burned. Is it meet[[ez15-n04]] for <em class=\"supplied\">any</em> work?"
+    },
+    {
+      "n": 5,
+      "html": "Behold, when it was whole it was meet[[ez15-n05]] for no work: how much less shall it be meet yet for <em class=\"supplied\">any</em> work, when the fire hath devoured it, and it is burned?"
+    },
+    {
+      "n": 6,
+      "html": "Therefore thus saith the Lord GOD, [[ez15-n06]]As the vine-tree among the trees of the forest, which I have given to the fire for fuel, so will I give the inhabitants of Jerusalem.[[ez15-n07]]"
+    },
+    {
+      "n": 7,
+      "html": "And[[ez15-n08]] I will set my face against them; [[ez15-n09]]they shall go out from <em class=\"supplied\">one</em> fire, and <em class=\"supplied\">another</em> fire shall devour them; and [[ez15-n10]]ye shall know that I <em class=\"supplied\">am</em> the LORD, when I set my face against them."
+    },
+    {
+      "n": 8,
+      "html": "And[[ez15-n11]] I will make the land desolate, because they have committed a trespass,[[ez15-n12]] saith the Lord GOD."
+    }
+  ],
+  "notes": {
+    "ez15-n01": {
+      "marker": "a",
+      "kind": "ref",
+      "anchor": "vine-tree",
+      "html": "<p class=\"note-refs\">Is. 5. 1, 2, 7. Ps. 80. 8. Ho. 10. 1. Je. 2. 21. Mat. 21. 33. Lu. 13. 6–9. Jn. 15. 6, with 1 Co. 4. 7. Ps. 115. 1.</p>",
+      "citations": [
+        {
+          "book": "ISA",
+          "chapter": 5,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Isaiah 5:1, 2, 7"
+        },
+        {
+          "book": "PSA",
+          "chapter": 80,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Psalms 80:8"
+        },
+        {
+          "book": "HOS",
+          "chapter": 10,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Hosea 10:1"
+        },
+        {
+          "book": "JER",
+          "chapter": 2,
+          "verses": [
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "Jeremiah 2:21"
+        },
+        {
+          "book": "MAT",
+          "chapter": 21,
+          "verses": [
+            [
+              33,
+              33
+            ]
+          ],
+          "label": "Matthew 21:33"
+        },
+        {
+          "book": "LUK",
+          "chapter": 13,
+          "verses": [
+            [
+              6,
+              9
+            ]
+          ],
+          "label": "Luke 13:6–9"
+        },
+        {
+          "book": "JHN",
+          "chapter": 15,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "John 15:6"
+        },
+        {
+          "book": "1CO",
+          "chapter": 4,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "1 Corinthians 4:7"
+        },
+        {
+          "book": "PSA",
+          "chapter": 115,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Psalms 115:1"
+        }
+      ]
+    },
+    "ez15-n02": {
+      "marker": "b",
+      "kind": "ref",
+      "anchor": "Behold",
+      "html": "<p class=\"note-refs\">Jn. 15. 6. He. 6. 8.</p>",
+      "citations": [
+        {
+          "book": "JHN",
+          "chapter": 15,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "John 15:6"
+        },
+        {
+          "book": "HEB",
+          "chapter": 6,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Hebrews 6:8"
+        }
+      ]
+    },
+    "ez15-n03": {
+      "marker": "c",
+      "kind": "ref",
+      "anchor": "the",
+      "html": "<p class=\"note-refs\">2 Ki. 24. 2, 11–16. Am. 4. 11. Ps. 80. 16.</p>",
+      "citations": [
+        {
+          "book": "2KI",
+          "chapter": 24,
+          "verses": [
+            [
+              2,
+              2
+            ],
+            [
+              11,
+              16
+            ]
+          ],
+          "label": "2 Kings 24:2, 11–16"
+        },
+        {
+          "book": "AMO",
+          "chapter": 4,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Amos 4:11"
+        },
+        {
+          "book": "PSA",
+          "chapter": 80,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Psalms 80:16"
+        }
+      ]
+    },
+    "ez15-n04": {
+      "marker": "1",
+      "kind": "reading",
+      "anchor": "meet",
+      "html": "<p>Heb. <i>will it prosper?</i></p>",
+      "citations": []
+    },
+    "ez15-n05": {
+      "marker": "2",
+      "kind": "reading",
+      "anchor": "meet",
+      "html": "<p>Heb. <i>made fit</i>.</p>",
+      "citations": []
+    },
+    "ez15-n06": {
+      "marker": "d",
+      "kind": "ref",
+      "anchor": "As",
+      "html": "<p class=\"note-refs\">Is. 5. 1–7, 24, 25. Ps. 80. 8–16. Je. 4. 7; 12. 9–13; 21. 7; 24. 8, 10; 25. 9–11, 18. ch. 20. 47, 48.</p>",
+      "citations": [
+        {
+          "book": "ISA",
+          "chapter": 5,
+          "verses": [
+            [
+              1,
+              7
+            ],
+            [
+              24,
+              24
+            ],
+            [
+              25,
+              25
+            ]
+          ],
+          "label": "Isaiah 5:1–7, 24, 25"
+        },
+        {
+          "book": "PSA",
+          "chapter": 80,
+          "verses": [
+            [
+              8,
+              16
+            ]
+          ],
+          "label": "Psalms 80:8–16"
+        },
+        {
+          "book": "JER",
+          "chapter": 4,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Jeremiah 4:7"
+        },
+        {
+          "book": "JER",
+          "chapter": 12,
+          "verses": [
+            [
+              9,
+              13
+            ]
+          ],
+          "label": "Jeremiah 12:9–13"
+        },
+        {
+          "book": "JER",
+          "chapter": 21,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Jeremiah 21:7"
+        },
+        {
+          "book": "JER",
+          "chapter": 24,
+          "verses": [
+            [
+              8,
+              8
+            ],
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Jeremiah 24:8, 10"
+        },
+        {
+          "book": "JER",
+          "chapter": 25,
+          "verses": [
+            [
+              9,
+              11
+            ],
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Jeremiah 25:9–11, 18"
+        },
+        {
+          "book": "EZK",
+          "chapter": 20,
+          "verses": [
+            [
+              47,
+              47
+            ],
+            [
+              48,
+              48
+            ]
+          ],
+          "label": "Ezekiel 20:47, 48"
+        }
+      ]
+    },
+    "ez15-n07": {
+      "marker": "3",
+      "kind": "note",
+      "anchor": "Jerusalem",
+      "html": "<p>See note * in first column.</p><p>* The force of the metaphor lies in the fact, that the only value of the vine is in its fruit. If it be fruitless it is absolutely worthless. Israel was a vine. The Lord had planted it. It had proved entirely fruitless, and it was consequently without value. The wood of other trees may be employed for some good purpose, but nothing can be made of the vine, branch or stock. It is only fit for the fire. ‘The application is this:—A people to whom God makes himself known, and who turn his grace into lasciviousness, sink far beneath those who have not known God. A heathen nation may have still much good and a future; degenerate Israel, that dwells at present at Jerusalem (this limitation is given by ver. 6, and by the nature of the thing), is utterly miserable, and must perish without remedy,’ He. 6. 4–8.—P.</p>",
+      "citations": [
+        {
+          "book": "EZK",
+          "chapter": 15,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Ezekiel 15:6"
+        },
+        {
+          "book": "HEB",
+          "chapter": 6,
+          "verses": [
+            [
+              4,
+              8
+            ]
+          ],
+          "label": "Hebrews 6:4–8"
+        }
+      ]
+    },
+    "ez15-n08": {
+      "marker": "e",
+      "kind": "ref",
+      "anchor": "And",
+      "html": "<p class=\"note-refs\">ch. 14. 8. Je. 44. 11. Le. 17. 10; 20. 3, 6; 26. 17. Ps. 34. 16; 50. 21, 22.</p>",
+      "citations": [
+        {
+          "book": "EZK",
+          "chapter": 14,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Ezekiel 14:8"
+        },
+        {
+          "book": "JER",
+          "chapter": 44,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Jeremiah 44:11"
+        },
+        {
+          "book": "LEV",
+          "chapter": 17,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Leviticus 17:10"
+        },
+        {
+          "book": "LEV",
+          "chapter": 20,
+          "verses": [
+            [
+              3,
+              3
+            ],
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Leviticus 20:3, 6"
+        },
+        {
+          "book": "LEV",
+          "chapter": 26,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Leviticus 26:17"
+        },
+        {
+          "book": "PSA",
+          "chapter": 34,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Psalms 34:16"
+        },
+        {
+          "book": "PSA",
+          "chapter": 50,
+          "verses": [
+            [
+              21,
+              21
+            ],
+            [
+              22,
+              22
+            ]
+          ],
+          "label": "Psalms 50:21, 22"
+        }
+      ]
+    },
+    "ez15-n09": {
+      "marker": "g",
+      "kind": "ref",
+      "anchor": "they",
+      "html": "<p class=\"note-refs\">1 Ki. 19. 17. Is. 24. 18. Je. 48. 43, 44. Am. 5. 18, 19; 1. 4, 7, 10, 12, 14. Je. 7. 20.</p>",
+      "citations": [
+        {
+          "book": "1KI",
+          "chapter": 19,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "1 Kings 19:17"
+        },
+        {
+          "book": "ISA",
+          "chapter": 24,
+          "verses": [
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Isaiah 24:18"
+        },
+        {
+          "book": "JER",
+          "chapter": 48,
+          "verses": [
+            [
+              43,
+              43
+            ],
+            [
+              44,
+              44
+            ]
+          ],
+          "label": "Jeremiah 48:43, 44"
+        },
+        {
+          "book": "AMO",
+          "chapter": 5,
+          "verses": [
+            [
+              18,
+              18
+            ],
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Amos 5:18, 19"
+        },
+        {
+          "book": "AMO",
+          "chapter": 1,
+          "verses": [
+            [
+              4,
+              4
+            ],
+            [
+              7,
+              7
+            ],
+            [
+              10,
+              10
+            ],
+            [
+              12,
+              12
+            ],
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Amos 1:4, 7, 10, 12, 14"
+        },
+        {
+          "book": "JER",
+          "chapter": 7,
+          "verses": [
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Jeremiah 7:20"
+        }
+      ]
+    },
+    "ez15-n10": {
+      "marker": "h",
+      "kind": "ref",
+      "anchor": "ye",
+      "html": "<p class=\"note-refs\">ch. 6. 7; 7. 4; 14. 8; 20. 38, 42–44. Ps. 9. 16; 58. 11.</p>",
+      "citations": [
+        {
+          "book": "EZK",
+          "chapter": 6,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Ezekiel 6:7"
+        },
+        {
+          "book": "EZK",
+          "chapter": 7,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Ezekiel 7:4"
+        },
+        {
+          "book": "EZK",
+          "chapter": 14,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Ezekiel 14:8"
+        },
+        {
+          "book": "EZK",
+          "chapter": 20,
+          "verses": [
+            [
+              38,
+              38
+            ],
+            [
+              42,
+              44
+            ]
+          ],
+          "label": "Ezekiel 20:38, 42–44"
+        },
+        {
+          "book": "PSA",
+          "chapter": 9,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Psalms 9:16"
+        },
+        {
+          "book": "PSA",
+          "chapter": 58,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Psalms 58:11"
+        }
+      ]
+    },
+    "ez15-n11": {
+      "marker": "i",
+      "kind": "ref",
+      "anchor": "And",
+      "html": "<p class=\"note-refs\">ch. 14. 13, 15, 17, 19, 21; 6. 14; 7. 2–15; 12. 20. Lu. 13. 6–9.</p>",
+      "citations": [
+        {
+          "book": "EZK",
+          "chapter": 14,
+          "verses": [
+            [
+              13,
+              13
+            ],
+            [
+              15,
+              15
+            ],
+            [
+              17,
+              17
+            ],
+            [
+              19,
+              19
+            ],
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "Ezekiel 14:13, 15, 17, 19, 21"
+        },
+        {
+          "book": "EZK",
+          "chapter": 6,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Ezekiel 6:14"
+        },
+        {
+          "book": "EZK",
+          "chapter": 7,
+          "verses": [
+            [
+              2,
+              15
+            ]
+          ],
+          "label": "Ezekiel 7:2–15"
+        },
+        {
+          "book": "EZK",
+          "chapter": 12,
+          "verses": [
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Ezekiel 12:20"
+        },
+        {
+          "book": "LUK",
+          "chapter": 13,
+          "verses": [
+            [
+              6,
+              9
+            ]
+          ],
+          "label": "Luke 13:6–9"
+        }
+      ]
+    },
+    "ez15-n12": {
+      "marker": "4",
+      "kind": "reading",
+      "anchor": "trespass",
+      "html": "<p>Heb. <i>trespassed a trespass</i>, ch. xvi. xxii.–xxiv. Is. i.–v. ix. lix. Je. ii.–xix. 2 Ki. 17. 7–23; xvi. xxi.; 24. 3, 4. 2 Ch. 36. 14–16. Je. 29. 16–19.</p>",
+      "citations": [
+        {
+          "book": "EZK",
+          "chapter": 16,
+          "verses": [
+            [
+              1,
+              63
+            ]
+          ],
+          "whole": true,
+          "label": "Ezekiel 16"
+        },
+        {
+          "book": "ISA",
+          "chapter": 1,
+          "verses": [
+            [
+              1,
+              31
+            ]
+          ],
+          "whole": true,
+          "label": "Isaiah 1"
+        },
+        {
+          "book": "JER",
+          "chapter": 2,
+          "verses": [
+            [
+              1,
+              37
+            ]
+          ],
+          "whole": true,
+          "label": "Jeremiah 2"
+        },
+        {
+          "book": "2KI",
+          "chapter": 17,
+          "verses": [
+            [
+              7,
+              23
+            ]
+          ],
+          "label": "2 Kings 17:7–23"
+        },
+        {
+          "book": "2KI",
+          "chapter": 24,
+          "verses": [
+            [
+              3,
+              3
+            ],
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "2 Kings 24:3, 4"
+        },
+        {
+          "book": "2CH",
+          "chapter": 36,
+          "verses": [
+            [
+              14,
+              16
+            ]
+          ],
+          "label": "2 Chronicles 36:14–16"
+        },
+        {
+          "book": "JER",
+          "chapter": 29,
+          "verses": [
+            [
+              16,
+              19
+            ]
+          ],
+          "label": "Jeremiah 29:16–19"
+        }
+      ]
+    }
+  },
+  "verseCommentary": {
+    "title": "CHAPTER XV.",
+    "items": [
+      {
+        "heading": "Ver. 2.",
+        "paragraphs": [
+          "Vine-tree. Israel is beautifully compared to a vine, spreading from the Mediterranean to the Euphrates, and covering the hills with its shadow, Ps. 80. 8; and our Lord takes it as an emblem of his body and his members, and of that godly discipline which, by his providence or by his church, he exercises for their purification and fruitfulness, Jn. 15. 1–8. C."
+        ]
+      },
+      {
+        "heading": "Ver. 7.",
+        "paragraphs": [
+          "They rejected the word of the prophet, and fled from Jerusalem into Egypt to escape the Chaldeans, but in Egypt they met the destruction they had vainly hoped to avoid, Je. 42. 7–22. C."
+        ]
+      }
+    ]
+  },
+  "reflections": {
+    "title": "Chapter XV. Reflections.",
+    "paragraphs": [
+      "In great condescension, God often explains his providences for the satisfaction of his servants and people. But none are more unprofitable than degenerate professors of the true religion. They who will not be useful for the glory of God and his grace, must be made fuel for the fire of his wrath; and must pass from one trouble into another till they be consumed. And the complete ruin of his implacable adversaries will manifest his excellencies, as well as the perfect happiness of his obedient friends."
+    ],
+    "continues": false
+  },
+  "prev": 14,
+  "next": 16,
+  "source": {
+    "pages": "1329-1330"
+  }
+}

@@ -1,0 +1,1147 @@
+{
+  "book": "Psalms",
+  "bookCode": "PSA",
+  "chapter": 46,
+  "chapterLabel": "XLVI",
+  "title": "Psalms 46",
+  "summary": "<b>1</b> The confidence of the church in God’s protection. <b>8</b> An exhortation to contemplate his works.",
+  "verses": [
+    {
+      "n": 1,
+      "html": "God <em class=\"supplied\">is</em> [[psa46-n01]]our refuge and strength, a very present help in trouble."
+    },
+    {
+      "n": 2,
+      "html": "Therefore[[psa46-n02]] will not we fear, though the earth be removed, and though the mountains be carried into the midst of the sea;[[psa46-n03]]"
+    },
+    {
+      "n": 3,
+      "html": "<em class=\"supplied\">Though</em>[[psa46-n04]] the waters thereof roar <em class=\"supplied\">and</em> be troubled, <em class=\"supplied\">though</em> the mountains shake with the swelling thereof. Selah.[[psa46-n05]]"
+    },
+    {
+      "n": 4,
+      "html": "<em class=\"supplied\">There[[psa46-n06]] is</em> a river, the streams whereof shall make glad [[psa46-n07]]the city of God, the holy <em class=\"supplied\">place</em> of the tabernacles of the most High."
+    },
+    {
+      "n": 5,
+      "html": "God[[psa46-n08]] <em class=\"supplied\">is</em> in the midst of her; she shall not be moved: God shall help her, <em class=\"supplied\">and that</em> right early.[[psa46-n09]]"
+    },
+    {
+      "n": 6,
+      "html": "The[[psa46-n10]] heathen raged, the kingdoms were moved: he uttered his voice, the earth melted."
+    },
+    {
+      "n": 7,
+      "html": "The LORD of hosts <em class=\"supplied\">is</em> [[psa46-n11]]with us; the God of Jacob[[psa46-n12]] <em class=\"supplied\">is</em> our refuge.[[psa46-n13]] Selah."
+    },
+    {
+      "n": 8,
+      "html": "Come,[[psa46-n14]] behold the works of the LORD, what desolations he hath made in the earth."
+    },
+    {
+      "n": 9,
+      "html": "He[[psa46-n15]] maketh wars to cease unto the end of the earth; he breaketh the bow, and cutteth the spear in sunder; he burneth the chariot in the fire."
+    },
+    {
+      "n": 10,
+      "html": "Be[[psa46-n16]] still,[[psa46-n17]] and know that I <em class=\"supplied\">am</em> God: [[psa46-n18]]I will be exalted among the heathen, I will be exalted in the earth."
+    },
+    {
+      "n": 11,
+      "html": "The[[psa46-n19]] LORD of hosts <em class=\"supplied\">is</em> with us; the God of Jacob <em class=\"supplied\">is</em> our refuge. Selah."
+    }
+  ],
+  "notes": {
+    "psa46-n01": {
+      "marker": "c",
+      "kind": "ref",
+      "anchor": "our",
+      "html": "<p class=\"note-refs\">ver. 5, 7, 11; Ps. 3. 3; 18. 1–18; 91. 1–16; 145. 18. De. 4. 7. Ge. 19. 15–28; 22. 14.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 46,
+          "verses": [
+            [
+              5,
+              5
+            ],
+            [
+              7,
+              7
+            ],
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Psalms 46:5, 7, 11"
+        },
+        {
+          "book": "PSA",
+          "chapter": 3,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Psalms 3:3"
+        },
+        {
+          "book": "PSA",
+          "chapter": 18,
+          "verses": [
+            [
+              1,
+              18
+            ]
+          ],
+          "label": "Psalms 18:1–18"
+        },
+        {
+          "book": "PSA",
+          "chapter": 91,
+          "verses": [
+            [
+              1,
+              16
+            ]
+          ],
+          "label": "Psalms 91:1–16"
+        },
+        {
+          "book": "PSA",
+          "chapter": 145,
+          "verses": [
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Psalms 145:18"
+        },
+        {
+          "book": "DEU",
+          "chapter": 4,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Deuteronomy 4:7"
+        },
+        {
+          "book": "GEN",
+          "chapter": 19,
+          "verses": [
+            [
+              15,
+              28
+            ]
+          ],
+          "label": "Genesis 19:15–28"
+        },
+        {
+          "book": "GEN",
+          "chapter": 22,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Genesis 22:14"
+        }
+      ]
+    },
+    "psa46-n02": {
+      "marker": "d",
+      "kind": "ref",
+      "anchor": "Therefore",
+      "html": "<p class=\"note-refs\">Ps. 23. 4. Is. 41. 10, 14; 43. 1, 2, 5. 1 Pe. 3. 14. Phi. 1. 28.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 23,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Psalms 23:4"
+        },
+        {
+          "book": "ISA",
+          "chapter": 41,
+          "verses": [
+            [
+              10,
+              10
+            ],
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Isaiah 41:10, 14"
+        },
+        {
+          "book": "ISA",
+          "chapter": 43,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Isaiah 43:1, 2, 5"
+        },
+        {
+          "book": "1PE",
+          "chapter": 3,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "1 Peter 3:14"
+        },
+        {
+          "book": "PHP",
+          "chapter": 1,
+          "verses": [
+            [
+              28,
+              28
+            ]
+          ],
+          "label": "Philippians 1:28"
+        }
+      ]
+    },
+    "psa46-n03": {
+      "marker": "2",
+      "kind": "reading",
+      "anchor": "sea",
+      "html": "<p>Heb. <i>the heart of the seas</i>.</p>",
+      "citations": []
+    },
+    "psa46-n04": {
+      "marker": "e",
+      "kind": "ref",
+      "anchor": "Though",
+      "html": "<p class=\"note-refs\">Ps. 93. 3, 4; 18. 4. Je. 5. 22. Mat. 7. 25. Is. 57. 20; 17. 12, 13; 5. 29, 30.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 93,
+          "verses": [
+            [
+              3,
+              3
+            ],
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Psalms 93:3, 4"
+        },
+        {
+          "book": "PSA",
+          "chapter": 18,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Psalms 18:4"
+        },
+        {
+          "book": "JER",
+          "chapter": 5,
+          "verses": [
+            [
+              22,
+              22
+            ]
+          ],
+          "label": "Jeremiah 5:22"
+        },
+        {
+          "book": "MAT",
+          "chapter": 7,
+          "verses": [
+            [
+              25,
+              25
+            ]
+          ],
+          "label": "Matthew 7:25"
+        },
+        {
+          "book": "ISA",
+          "chapter": 57,
+          "verses": [
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Isaiah 57:20"
+        },
+        {
+          "book": "ISA",
+          "chapter": 17,
+          "verses": [
+            [
+              12,
+              12
+            ],
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "Isaiah 17:12, 13"
+        },
+        {
+          "book": "ISA",
+          "chapter": 5,
+          "verses": [
+            [
+              29,
+              29
+            ],
+            [
+              30,
+              30
+            ]
+          ],
+          "label": "Isaiah 5:29, 30"
+        }
+      ]
+    },
+    "psa46-n05": {
+      "marker": "3",
+      "kind": "note",
+      "anchor": "Selah",
+      "html": "<p>See note on Ps. 3. 2.—C.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 3,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Psalms 3:2"
+        }
+      ]
+    },
+    "psa46-n06": {
+      "marker": "g",
+      "kind": "ref",
+      "anchor": "There",
+      "html": "<p class=\"note-refs\">Eze. 47. 1–12. ver. 5. Is. 33. 21; 12. 3. Je. 2. 13. Ps. 36. 9, 10; 23. 2. Re. 22. 1.</p>",
+      "citations": [
+        {
+          "book": "EZK",
+          "chapter": 47,
+          "verses": [
+            [
+              1,
+              12
+            ]
+          ],
+          "label": "Ezekiel 47:1–12"
+        },
+        {
+          "book": "PSA",
+          "chapter": 46,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Psalms 46:5"
+        },
+        {
+          "book": "ISA",
+          "chapter": 33,
+          "verses": [
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "Isaiah 33:21"
+        },
+        {
+          "book": "ISA",
+          "chapter": 12,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Isaiah 12:3"
+        },
+        {
+          "book": "JER",
+          "chapter": 2,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "Jeremiah 2:13"
+        },
+        {
+          "book": "PSA",
+          "chapter": 36,
+          "verses": [
+            [
+              9,
+              9
+            ],
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Psalms 36:9, 10"
+        },
+        {
+          "book": "PSA",
+          "chapter": 23,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Psalms 23:2"
+        },
+        {
+          "book": "REV",
+          "chapter": 22,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Revelation 22:1"
+        }
+      ]
+    },
+    "psa46-n07": {
+      "marker": "h",
+      "kind": "ref",
+      "anchor": "the",
+      "html": "<p class=\"note-refs\">2 Ch. 6. 6. Re. 21. 2, 3.</p>",
+      "citations": [
+        {
+          "book": "2CH",
+          "chapter": 6,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "2 Chronicles 6:6"
+        },
+        {
+          "book": "REV",
+          "chapter": 21,
+          "verses": [
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Revelation 21:2, 3"
+        }
+      ]
+    },
+    "psa46-n08": {
+      "marker": "i",
+      "kind": "ref",
+      "anchor": "God",
+      "html": "<p class=\"note-refs\">Eze. 48. 35. Re. 21. 11, 23. Mat. 16. 18.</p>",
+      "citations": [
+        {
+          "book": "EZK",
+          "chapter": 48,
+          "verses": [
+            [
+              35,
+              35
+            ]
+          ],
+          "label": "Ezekiel 48:35"
+        },
+        {
+          "book": "REV",
+          "chapter": 21,
+          "verses": [
+            [
+              11,
+              11
+            ],
+            [
+              23,
+              23
+            ]
+          ],
+          "label": "Revelation 21:11, 23"
+        },
+        {
+          "book": "MAT",
+          "chapter": 16,
+          "verses": [
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Matthew 16:18"
+        }
+      ]
+    },
+    "psa46-n09": {
+      "marker": "4",
+      "kind": "reading",
+      "anchor": "early",
+      "html": "<p>Heb. <i>when the morning appeareth</i>, Ex. 14. 21, 27. 2 Ch. 20. 20. Ps. 143. 8; 30. 5. Lu. 18. 8.</p>",
+      "citations": [
+        {
+          "book": "EXO",
+          "chapter": 14,
+          "verses": [
+            [
+              21,
+              21
+            ],
+            [
+              27,
+              27
+            ]
+          ],
+          "label": "Exodus 14:21, 27"
+        },
+        {
+          "book": "2CH",
+          "chapter": 20,
+          "verses": [
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "2 Chronicles 20:20"
+        },
+        {
+          "book": "PSA",
+          "chapter": 143,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Psalms 143:8"
+        },
+        {
+          "book": "PSA",
+          "chapter": 30,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Psalms 30:5"
+        },
+        {
+          "book": "LUK",
+          "chapter": 18,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Luke 18:8"
+        }
+      ]
+    },
+    "psa46-n10": {
+      "marker": "j",
+      "kind": "ref",
+      "anchor": "The",
+      "html": "<p class=\"note-refs\">Ps. 2. 1–5. Is. 17. 12–14. Jos. x. xi. 2 Ch. xiv. xx. xxxii. Re. 6. 12–17; 11. 18.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 2,
+          "verses": [
+            [
+              1,
+              5
+            ]
+          ],
+          "label": "Psalms 2:1–5"
+        },
+        {
+          "book": "ISA",
+          "chapter": 17,
+          "verses": [
+            [
+              12,
+              14
+            ]
+          ],
+          "label": "Isaiah 17:12–14"
+        },
+        {
+          "book": "JOS",
+          "chapter": 10,
+          "verses": [
+            [
+              1,
+              43
+            ]
+          ],
+          "whole": true,
+          "label": "Joshua 10"
+        },
+        {
+          "book": "2CH",
+          "chapter": 14,
+          "verses": [
+            [
+              1,
+              15
+            ]
+          ],
+          "whole": true,
+          "label": "2 Chronicles 14"
+        },
+        {
+          "book": "REV",
+          "chapter": 6,
+          "verses": [
+            [
+              12,
+              17
+            ]
+          ],
+          "label": "Revelation 6:12–17"
+        },
+        {
+          "book": "REV",
+          "chapter": 11,
+          "verses": [
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Revelation 11:18"
+        }
+      ]
+    },
+    "psa46-n11": {
+      "marker": "k",
+      "kind": "ref",
+      "anchor": "with",
+      "html": "<p class=\"note-refs\">2 Ch. 13. 12. ver. 1, 11. Ro. 8. 31.</p>",
+      "citations": [
+        {
+          "book": "2CH",
+          "chapter": 13,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "2 Chronicles 13:12"
+        },
+        {
+          "book": "PSA",
+          "chapter": 46,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Psalms 46:1, 11"
+        },
+        {
+          "book": "ROM",
+          "chapter": 8,
+          "verses": [
+            [
+              31,
+              31
+            ]
+          ],
+          "label": "Romans 8:31"
+        }
+      ]
+    },
+    "psa46-n12": {
+      "marker": "5",
+      "kind": "note",
+      "anchor": "Jacob",
+      "html": "<p>God of Jacob as an exile, a stranger, a faithful servant, a tender husband and father, an humble supplicator, but courageous wrestler with the angel of the covenant, Ge. 32. 24–28. Ho. 12. 3, 4.—C.</p>",
+      "citations": [
+        {
+          "book": "GEN",
+          "chapter": 32,
+          "verses": [
+            [
+              24,
+              28
+            ]
+          ],
+          "label": "Genesis 32:24–28"
+        },
+        {
+          "book": "HOS",
+          "chapter": 12,
+          "verses": [
+            [
+              3,
+              3
+            ],
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Hosea 12:3, 4"
+        }
+      ]
+    },
+    "psa46-n13": {
+      "marker": "6",
+      "kind": "reading",
+      "anchor": "refuge",
+      "html": "<p>Heb. <i>an high place for us</i>.</p>",
+      "citations": []
+    },
+    "psa46-n14": {
+      "marker": "l",
+      "kind": "ref",
+      "anchor": "Come",
+      "html": "<p class=\"note-refs\">Ge. 7. 21. Ps. 111. 2; 107. 34. Is. 24. 1; 34. 2.</p>",
+      "citations": [
+        {
+          "book": "GEN",
+          "chapter": 7,
+          "verses": [
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "Genesis 7:21"
+        },
+        {
+          "book": "PSA",
+          "chapter": 111,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Psalms 111:2"
+        },
+        {
+          "book": "PSA",
+          "chapter": 107,
+          "verses": [
+            [
+              34,
+              34
+            ]
+          ],
+          "label": "Psalms 107:34"
+        },
+        {
+          "book": "ISA",
+          "chapter": 24,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Isaiah 24:1"
+        },
+        {
+          "book": "ISA",
+          "chapter": 34,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Isaiah 34:2"
+        }
+      ]
+    },
+    "psa46-n15": {
+      "marker": "n",
+      "kind": "ref",
+      "anchor": "He",
+      "html": "<p class=\"note-refs\">Is. 2. 4; 11. 9; 25. 4, 5; 60. 18; 9. 5, 7. Mi. 4. 3, 4; 5. 9, 10. Ps. 76. 3. Eze. 39. 3, 9, 10.</p>",
+      "citations": [
+        {
+          "book": "ISA",
+          "chapter": 2,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Isaiah 2:4"
+        },
+        {
+          "book": "ISA",
+          "chapter": 11,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Isaiah 11:9"
+        },
+        {
+          "book": "ISA",
+          "chapter": 25,
+          "verses": [
+            [
+              4,
+              4
+            ],
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Isaiah 25:4, 5"
+        },
+        {
+          "book": "ISA",
+          "chapter": 60,
+          "verses": [
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Isaiah 60:18"
+        },
+        {
+          "book": "ISA",
+          "chapter": 9,
+          "verses": [
+            [
+              5,
+              5
+            ],
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Isaiah 9:5, 7"
+        },
+        {
+          "book": "MIC",
+          "chapter": 4,
+          "verses": [
+            [
+              3,
+              3
+            ],
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Micah 4:3, 4"
+        },
+        {
+          "book": "MIC",
+          "chapter": 5,
+          "verses": [
+            [
+              9,
+              9
+            ],
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Micah 5:9, 10"
+        },
+        {
+          "book": "PSA",
+          "chapter": 76,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Psalms 76:3"
+        },
+        {
+          "book": "EZK",
+          "chapter": 39,
+          "verses": [
+            [
+              3,
+              3
+            ],
+            [
+              9,
+              9
+            ],
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Ezekiel 39:3, 9, 10"
+        }
+      ]
+    },
+    "psa46-n16": {
+      "marker": "o",
+      "kind": "ref",
+      "anchor": "Be",
+      "html": "<p class=\"note-refs\">Zec. 2. 13. Is. 5. 16; 33. 10. Ps. 58. 11; 57. 5, 11. Eze. 38. 23. Re. 15. 3, 4.</p>",
+      "citations": [
+        {
+          "book": "ZEC",
+          "chapter": 2,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "Zechariah 2:13"
+        },
+        {
+          "book": "ISA",
+          "chapter": 5,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Isaiah 5:16"
+        },
+        {
+          "book": "ISA",
+          "chapter": 33,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Isaiah 33:10"
+        },
+        {
+          "book": "PSA",
+          "chapter": 58,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Psalms 58:11"
+        },
+        {
+          "book": "PSA",
+          "chapter": 57,
+          "verses": [
+            [
+              5,
+              5
+            ],
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Psalms 57:5, 11"
+        },
+        {
+          "book": "EZK",
+          "chapter": 38,
+          "verses": [
+            [
+              23,
+              23
+            ]
+          ],
+          "label": "Ezekiel 38:23"
+        },
+        {
+          "book": "REV",
+          "chapter": 15,
+          "verses": [
+            [
+              3,
+              3
+            ],
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Revelation 15:3, 4"
+        }
+      ]
+    },
+    "psa46-n17": {
+      "marker": "7",
+      "kind": "note",
+      "anchor": "still",
+      "html": "<p><i>Be still</i>. Cease, ye nations, from opposing Christ — be silent ye winds, and calm ye waves of trouble, and hear while your Lord speaks. See Mat. 8. 26.—C.</p>",
+      "citations": [
+        {
+          "book": "MAT",
+          "chapter": 8,
+          "verses": [
+            [
+              26,
+              26
+            ]
+          ],
+          "label": "Matthew 8:26"
+        }
+      ]
+    },
+    "psa46-n18": {
+      "marker": "p",
+      "kind": "ref",
+      "anchor": "I",
+      "html": "<p class=\"note-refs\">Is. 2. 11, 17.</p>",
+      "citations": [
+        {
+          "book": "ISA",
+          "chapter": 2,
+          "verses": [
+            [
+              11,
+              11
+            ],
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Isaiah 2:11, 17"
+        }
+      ]
+    },
+    "psa46-n19": {
+      "marker": "q",
+      "kind": "ref",
+      "anchor": "The",
+      "html": "<p class=\"note-refs\">ver. 1, 7.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 46,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Psalms 46:1, 7"
+        }
+      ]
+    }
+  },
+  "verseCommentary": {
+    "title": "PSALM XLVI.",
+    "items": [
+      {
+        "heading": "Ver. 1.",
+        "paragraphs": [
+          "This has been called Luther’s psalm. ‘It was that he was accustomed to sing in trouble. When the times were dark—when the enemies of truth appeared to triumph—when disaster seemed to come over the cause in which he was engaged, and the friends of the Reformation were dispirited and sad—he was accustomed to say to his fellow-labourers, Come, let us sing the 46th psalm.’ No other passage in the whole Word of God is more adapted for rousing the drooping faith of the church. The thoughts are noble and the words sublime. God omnipotent—God ever present—God infinite in mercy—God the king, defender, and sustainer of his church, is the grand theme of the psalmist. P. ——God is our refuge. The assembled church here exemplifies the fulfilment of the gracious promise of the foregoing psalm, ver. 17, the highest praise being that which is due for deliverance from trouble and strength for duty. C."
+        ]
+      },
+      {
+        "heading": "Ver. 4.",
+        "paragraphs": [
+          "‘The holy place of the tabernacles of the Most High is a stream, the branches whereof gladden the city of God’ (Mudge). The stream is the truth in Jesus; the branches, reading, hearing, holy converse, prayer, exhortation, reproof, correction, instruction in righteousness, furnishing the man of God to all good works. C."
+        ]
+      }
+    ]
+  },
+  "reflections": {
+    "title": "Chapter XLVI. Reflections.",
+    "paragraphs": [
+      "When dangers appear greatest our faith in God’s promise and perfections should be strongest. If we can triumph in God as our own God we may triumph over every trouble and danger. The revolutions on earth can little affect them whose hearts are duly fixed on things above. They need never fear, and they can never fail, who take God for their refuge and their strength. Notwithstanding all her enemies, his church shall in him obtain joy, establishment, and deliverance. If by his word, his Spirit, and his blood, we enjoy communications of grace and comfort, we are amply repaid for all the storms that can be raised by the world that lieth in wickedness. But in what a tremendous and awful manner he from age to age revenges the injuries done to his church, the ruin of the nations around Canaan, and of the Assyrians, Chaldeans, Persians, Syro-Grecians, Romans, Antichristians, Mahometans, and others, have or shall manifest. And it is highly proper to contemplate his infinite perfections, displayed in all his conquests of judgment or grace; that in every age, in every case, we may have faith in him as our Protector, Deliverer, and Strength."
+    ],
+    "continues": false
+  },
+  "prev": 45,
+  "next": 47,
+  "source": {
+    "pages": "1015, 1017"
+  }
+}

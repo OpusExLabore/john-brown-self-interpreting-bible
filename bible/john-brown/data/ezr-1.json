@@ -1,0 +1,839 @@
+{
+  "book": "Ezra",
+  "bookCode": "EZR",
+  "chapter": 1,
+  "chapterLabel": "I",
+  "title": "Ezra 1",
+  "bookIntroduction": {
+    "title": "THE BOOK OF EZRA",
+    "paragraphs": [
+      "Was probably written by himself. It contains a history of eighty years; and exhibits the divine fulfilment of all those predictions of Moses, Isaiah, Jeremiah, Ezekiel, Micah, or others, which respected the deliverance from Babylon. It particularly informs us, (1) Upon what encouragement, and what numbers returned, i. ii. (2) How the temple was rebuilt and dedicated, notwithstanding repeated stops from their heathen neighbours, iii.–vi. (3) How Ezra, as Artaxerxes’ deputy, came to Jerusalem, mourned over, and dissolved the marriages with heathen women, vii.–x. [The book of Ezra may be divided into two sections:—(1) Ch. i.–vi., containing an account of the return of the exiles from Babylon under the leadership of Zerubbabel and Joshua, with the erection of the temple and the re-establishment of the Jewish worship. (2) Ch. vii.–x., detailing the journey of a second caravan of exiles under the leadership of Ezra himself. P.]"
+    ]
+  },
+  "summary": "<b>1</b> The proclamation of Cyrus for the building of the temple. <b>5</b> The people provide for their return. <b>7</b> Cyrus restoreth the vessels of the temple to Sheshbazzar.",
+  "verses": [
+    {
+      "n": 1,
+      "html": "Now in the first year of Cyrus king of Persia,[[ezr1-n01]] (that the word of the LORD by the mouth of Jeremiah might be fulfilled,) the LORD [[ezr1-n02]]stirred up the spirit of Cyrus king of Persia, that he [[ezr1-n03]]made a proclamation throughout all his kingdom, and <em class=\"supplied\">put it</em> also in writing, saying,"
+    },
+    {
+      "n": 2,
+      "html": "Thus saith Cyrus king of Persia, The LORD God of heaven hath given me all the kingdoms of the earth;[[ezr1-n04]] and he hath charged me to build him an house at Jerusalem, which <em class=\"supplied\">is</em> in Judah."
+    },
+    {
+      "n": 3,
+      "html": "Who <em class=\"supplied\">is there</em> among you of all his people? his God be with him, and let him go up[[ezr1-n05]] to Jerusalem, which <em class=\"supplied\">is</em> in Judah, and build the house of the LORD God of Israel, (he <em class=\"supplied\">is</em> the God,) which <em class=\"supplied\">is</em> in Jerusalem."
+    },
+    {
+      "n": 4,
+      "html": "And whosoever remaineth in any place where he sojourneth, let the men of his place help[[ezr1-n06]] him with silver, and with gold, and with goods, and with beasts, beside the freewill offering for the house of God that <em class=\"supplied\">is</em> in Jerusalem."
+    },
+    {
+      "n": 5,
+      "html": "Then rose up the chief of the fathers of Judah and Benjamin, and the priests, and the Levites, with all <em class=\"supplied\">them</em> whose spirit [[ezr1-n07]]God had raised,[[ezr1-n08]] to go up to build the house of the LORD which <em class=\"supplied\">is</em> in Jerusalem."
+    },
+    {
+      "n": 6,
+      "html": "And all they that <em class=\"supplied\">were</em> about them strengthened[[ezr1-n09]] their hands with vessels of silver, with gold, with goods, and with beasts, and with precious things, beside all <em class=\"supplied\">that</em> was [[ezr1-n10]]willingly offered."
+    },
+    {
+      "n": 7,
+      "html": "Also Cyrus the king brought forth the vessels of the house of the LORD, [[ezr1-n11]]which Nebuchadnezzar had brought forth out of Jerusalem, and had put them in the house of his gods;"
+    },
+    {
+      "n": 8,
+      "html": "Even those did Cyrus king of Persia bring forth by the hand of Mithredath the treasurer, and numbered them unto [[ezr1-n12]]Sheshbazzar, the prince of Judah."
+    },
+    {
+      "n": 9,
+      "html": "And this <em class=\"supplied\">is</em> the number of them: thirty chargers of gold, a thousand [[ezr1-n13]]chargers of silver, nine and twenty knives,"
+    },
+    {
+      "n": 10,
+      "html": "Thirty basons of gold, silver basons of a second <em class=\"supplied\">sort</em> four hundred and ten, <em class=\"supplied\">and</em> other vessels a thousand."
+    },
+    {
+      "n": 11,
+      "html": "All[[ezr1-n14]] the vessels of gold and of silver <em class=\"supplied\">were</em> five thousand and four hundred.[[ezr1-n15]] All <em class=\"supplied\">these</em> did Sheshbazzar bring up with <em class=\"supplied\">them of</em> [[ezr1-n16]]the captivity, that were brought up from Babylon unto Jerusalem."
+    }
+  ],
+  "notes": {
+    "ezr1-n01": {
+      "marker": "1",
+      "kind": "note",
+      "anchor": "Persia",
+      "html": "<p>Cyrus, the son of a king of Persia by a daughter of the king of Media, united these two kingdoms, and conquered Babylon. He was born 600 years before Christ, and reigned 30 years. His name and conquests were prophetically announced by Isaiah 200 years before his birth, and Josephus (<i>Antiq.</i> l. ii. c. 2) attributes his partiality for the Jews to his reading these prophecies under the instruction of Daniel.—C.</p>",
+      "citations": [
+        {
+          "book": "HEB",
+          "chapter": 1,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Hebrews 1:2"
+        }
+      ]
+    },
+    "ezr1-n02": {
+      "marker": "a",
+      "kind": "ref",
+      "anchor": "stirred",
+      "html": "<p class=\"note-refs\">Ps. 106. 46. Pr. 16. 7. ch. 6. 22. Le. 26. 42. De. 4. 30, 31; 30. 3; 32. 36, 43.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 106,
+          "verses": [
+            [
+              46,
+              46
+            ]
+          ],
+          "label": "Psalms 106:46"
+        },
+        {
+          "book": "PRO",
+          "chapter": 16,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Proverbs 16:7"
+        },
+        {
+          "book": "EZR",
+          "chapter": 6,
+          "verses": [
+            [
+              22,
+              22
+            ]
+          ],
+          "label": "Ezra 6:22"
+        },
+        {
+          "book": "LEV",
+          "chapter": 26,
+          "verses": [
+            [
+              42,
+              42
+            ]
+          ],
+          "label": "Leviticus 26:42"
+        },
+        {
+          "book": "DEU",
+          "chapter": 4,
+          "verses": [
+            [
+              30,
+              30
+            ],
+            [
+              31,
+              31
+            ]
+          ],
+          "label": "Deuteronomy 4:30, 31"
+        },
+        {
+          "book": "DEU",
+          "chapter": 30,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Deuteronomy 30:3"
+        },
+        {
+          "book": "DEU",
+          "chapter": 32,
+          "verses": [
+            [
+              36,
+              36
+            ],
+            [
+              43,
+              43
+            ]
+          ],
+          "label": "Deuteronomy 32:36, 43"
+        }
+      ]
+    },
+    "ezr1-n03": {
+      "marker": "b",
+      "kind": "reading",
+      "anchor": "made",
+      "html": "<p>Heb. <i>caused a voice to pass</i>, 2 Ch. 36. 22.</p>",
+      "citations": [
+        {
+          "book": "2CH",
+          "chapter": 36,
+          "verses": [
+            [
+              22,
+              22
+            ]
+          ],
+          "label": "2 Chronicles 36:22"
+        }
+      ]
+    },
+    "ezr1-n04": {
+      "marker": "2",
+      "kind": "note",
+      "anchor": "earth",
+      "html": "<p>According to the best authorities, Cyrus at this time reigned over the Persians, Medes, Hyrcanians, Bactrians Indians, Assyrians, Syrians, and all the countries called Lesser Asia; still these were far from being ‘all the kingdoms of the earth.’ The words are not, however, to be considered a mere eastern hyperbole, for they contain a literal statement, when the word <i>earth</i> is interpreted of its known or civilized countries.—C.</p>",
+      "citations": []
+    },
+    "ezr1-n05": {
+      "marker": "3",
+      "kind": "note",
+      "anchor": "up",
+      "html": "<p>So far these verses are a repetition of the closing section of 2 Ch. Ezra is manifestly a continuation of the history given in Chronicles.—P.</p>",
+      "citations": []
+    },
+    "ezr1-n06": {
+      "marker": "c",
+      "kind": "reading",
+      "anchor": "help",
+      "html": "<p>Heb. <i>lift him up</i>, Ga. 6. 2. Ro. 15. 1. Ex. 3. 22. Ps. 105. 37. Is. 49. 22; 60. 4.</p>",
+      "citations": [
+        {
+          "book": "GAL",
+          "chapter": 6,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Galatians 6:2"
+        },
+        {
+          "book": "ROM",
+          "chapter": 15,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Romans 15:1"
+        },
+        {
+          "book": "EXO",
+          "chapter": 3,
+          "verses": [
+            [
+              22,
+              22
+            ]
+          ],
+          "label": "Exodus 3:22"
+        },
+        {
+          "book": "PSA",
+          "chapter": 105,
+          "verses": [
+            [
+              37,
+              37
+            ]
+          ],
+          "label": "Psalms 105:37"
+        },
+        {
+          "book": "ISA",
+          "chapter": 49,
+          "verses": [
+            [
+              22,
+              22
+            ]
+          ],
+          "label": "Isaiah 49:22"
+        },
+        {
+          "book": "ISA",
+          "chapter": 60,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Isaiah 60:4"
+        }
+      ]
+    },
+    "ezr1-n07": {
+      "marker": "d",
+      "kind": "ref",
+      "anchor": "God",
+      "html": "<p class=\"note-refs\">Ne. 2. 12. Pr. 16. 1. Ze. 10. 12. Ex. 35. 5, 21. 1 Ch. 29. 2–9.</p>",
+      "citations": [
+        {
+          "book": "NEH",
+          "chapter": 2,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Nehemiah 2:12"
+        },
+        {
+          "book": "PRO",
+          "chapter": 16,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Proverbs 16:1"
+        },
+        {
+          "book": "ZEC",
+          "chapter": 10,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Zechariah 10:12"
+        },
+        {
+          "book": "EXO",
+          "chapter": 35,
+          "verses": [
+            [
+              5,
+              5
+            ],
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "Exodus 35:5, 21"
+        },
+        {
+          "book": "1CH",
+          "chapter": 29,
+          "verses": [
+            [
+              2,
+              9
+            ]
+          ],
+          "label": "1 Chronicles 29:2–9"
+        }
+      ]
+    },
+    "ezr1-n08": {
+      "marker": "4",
+      "kind": "note",
+      "anchor": "raised",
+      "html": "<p>The Scriptures see God in everything. Cyrus was, no doubt, kind to the Jews, but the Lord ‘stirred him up,’ ver. 1. The Jews loved their country, but God ‘raised up their spirit.’—C.</p>",
+      "citations": [
+        {
+          "book": "EZR",
+          "chapter": 1,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Ezra 1:1"
+        }
+      ]
+    },
+    "ezr1-n09": {
+      "marker": "e",
+      "kind": "reading",
+      "anchor": "strengthened",
+      "html": "<p>That is, <i>helped them</i>, ver. 4. Ex. 2. 17; Re. 12. 16.</p>",
+      "citations": [
+        {
+          "book": "EZR",
+          "chapter": 1,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Ezra 1:4"
+        },
+        {
+          "book": "EXO",
+          "chapter": 2,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Exodus 2:17"
+        },
+        {
+          "book": "REV",
+          "chapter": 12,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Revelation 12:16"
+        }
+      ]
+    },
+    "ezr1-n10": {
+      "marker": "f",
+      "kind": "ref",
+      "anchor": "willingly",
+      "html": "<p class=\"note-refs\">ver. 4. Ex. 25. 2; 35. 5, 21. 1 Ch. 22. 14–16; 28. 14–18; 29. 2–9. Ps. 110. 3. 2 Co. 9. 7.</p>",
+      "citations": [
+        {
+          "book": "EZR",
+          "chapter": 1,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Ezra 1:4"
+        },
+        {
+          "book": "EXO",
+          "chapter": 25,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Exodus 25:2"
+        },
+        {
+          "book": "EXO",
+          "chapter": 35,
+          "verses": [
+            [
+              5,
+              5
+            ],
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "Exodus 35:5, 21"
+        },
+        {
+          "book": "1CH",
+          "chapter": 22,
+          "verses": [
+            [
+              14,
+              16
+            ]
+          ],
+          "label": "1 Chronicles 22:14–16"
+        },
+        {
+          "book": "1CH",
+          "chapter": 28,
+          "verses": [
+            [
+              14,
+              18
+            ]
+          ],
+          "label": "1 Chronicles 28:14–18"
+        },
+        {
+          "book": "1CH",
+          "chapter": 29,
+          "verses": [
+            [
+              2,
+              9
+            ]
+          ],
+          "label": "1 Chronicles 29:2–9"
+        },
+        {
+          "book": "PSA",
+          "chapter": 110,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Psalms 110:3"
+        },
+        {
+          "book": "2CO",
+          "chapter": 9,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "2 Corinthians 9:7"
+        }
+      ]
+    },
+    "ezr1-n11": {
+      "marker": "g",
+      "kind": "ref",
+      "anchor": "which",
+      "html": "<p class=\"note-refs\">2 Ki. 24. 13; 25. 16. 2 Ch. 36. 7, 18. Je. 27. 21, 22. Da. 1. 2; 5. 3, 23.</p>",
+      "citations": [
+        {
+          "book": "2KI",
+          "chapter": 24,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "2 Kings 24:13"
+        },
+        {
+          "book": "2KI",
+          "chapter": 25,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "2 Kings 25:16"
+        },
+        {
+          "book": "2CH",
+          "chapter": 36,
+          "verses": [
+            [
+              7,
+              7
+            ],
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "2 Chronicles 36:7, 18"
+        },
+        {
+          "book": "JER",
+          "chapter": 27,
+          "verses": [
+            [
+              21,
+              21
+            ],
+            [
+              22,
+              22
+            ]
+          ],
+          "label": "Jeremiah 27:21, 22"
+        },
+        {
+          "book": "DAN",
+          "chapter": 1,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Daniel 1:2"
+        },
+        {
+          "book": "DAN",
+          "chapter": 5,
+          "verses": [
+            [
+              3,
+              3
+            ],
+            [
+              23,
+              23
+            ]
+          ],
+          "label": "Daniel 5:3, 23"
+        }
+      ]
+    },
+    "ezr1-n12": {
+      "marker": "h",
+      "kind": "note",
+      "anchor": "Sheshbazzar",
+      "html": "<p>Zerubbabel. Sheshbazzar was his Babylonish name, ch. 2. 2; 3. 8; 5. 14, 16. Hag. 1. 1.</p>",
+      "citations": [
+        {
+          "book": "EZR",
+          "chapter": 2,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Ezra 2:2"
+        },
+        {
+          "book": "EZR",
+          "chapter": 3,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Ezra 3:8"
+        },
+        {
+          "book": "EZR",
+          "chapter": 5,
+          "verses": [
+            [
+              14,
+              14
+            ],
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Ezra 5:14, 16"
+        },
+        {
+          "book": "HAG",
+          "chapter": 1,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Haggai 1:1"
+        }
+      ]
+    },
+    "ezr1-n13": {
+      "marker": "i",
+      "kind": "ref",
+      "anchor": "chargers",
+      "html": "<p class=\"note-refs\">Nu. 7. 13, 19, 25, 31, 37, 43, 49, 55, 61, 67, 73, 79.</p>",
+      "citations": [
+        {
+          "book": "NUM",
+          "chapter": 7,
+          "verses": [
+            [
+              13,
+              13
+            ],
+            [
+              19,
+              19
+            ],
+            [
+              25,
+              25
+            ],
+            [
+              31,
+              31
+            ],
+            [
+              37,
+              37
+            ],
+            [
+              43,
+              43
+            ],
+            [
+              49,
+              49
+            ],
+            [
+              55,
+              55
+            ],
+            [
+              61,
+              61
+            ],
+            [
+              67,
+              67
+            ],
+            [
+              73,
+              73
+            ],
+            [
+              79,
+              79
+            ]
+          ],
+          "label": "Numbers 7:13, 19, 25, 31, 37, 43, 49, 55, 61, 67, 73, 79"
+        }
+      ]
+    },
+    "ezr1-n14": {
+      "marker": "k",
+      "kind": "ref",
+      "anchor": "All",
+      "html": "<p class=\"note-refs\">Ro. 9. 23. 2 Ti. 2. 19, 20.</p>",
+      "citations": [
+        {
+          "book": "ROM",
+          "chapter": 9,
+          "verses": [
+            [
+              23,
+              23
+            ]
+          ],
+          "label": "Romans 9:23"
+        },
+        {
+          "book": "2TI",
+          "chapter": 2,
+          "verses": [
+            [
+              19,
+              19
+            ],
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "2 Timothy 2:19, 20"
+        }
+      ]
+    },
+    "ezr1-n15": {
+      "marker": "5",
+      "kind": "note",
+      "anchor": "hundred",
+      "html": "<p>This verse, like so many others, has been charged with the error of a transcriber, because all the vessels in ver. 9, 10 amount but to 2499. But there is no ground for the charge. All the vessels restored by Cyrus amounted but to 2499; but all the vessels brought up to Jerusalem were 5400, including all the people had bestowed. See ver. 6.—C.</p>",
+      "citations": [
+        {
+          "book": "EZR",
+          "chapter": 1,
+          "verses": [
+            [
+              9,
+              9
+            ],
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Ezra 1:9, 10"
+        },
+        {
+          "book": "EZR",
+          "chapter": 1,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Ezra 1:6"
+        }
+      ]
+    },
+    "ezr1-n16": {
+      "marker": "l",
+      "kind": "reading",
+      "anchor": "the",
+      "html": "<p>Heb. <i>the transportation</i>, Mat. 1. 11, 12. ch. ii.</p>",
+      "citations": [
+        {
+          "book": "MAT",
+          "chapter": 1,
+          "verses": [
+            [
+              11,
+              11
+            ],
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Matthew 1:11, 12"
+        },
+        {
+          "book": "EZR",
+          "chapter": 2,
+          "verses": [
+            [
+              1,
+              70
+            ]
+          ],
+          "whole": true,
+          "label": "Ezra 2"
+        }
+      ]
+    }
+  },
+  "verseCommentary": {
+    "title": "CHAPTER I.",
+    "items": [
+      {
+        "heading": "Ver. 7.",
+        "paragraphs": [
+          "[We read in 2 Ki. 24. 13 that when in the reign of Jehoiachin Nebuchadnezzar captured Jerusalem, ‘he carried out all the treasures of the house of the Lord, and the treasures of the king’s house, and cut in pieces all the vessels of gold which Solomon king of Israel had made in the temple of the Lord;’ yet Ezra says in this place that Cyrus returned the vessels. There is no contradiction. Nebuchadnezzar captured Jerusalem twice, once in the reign of Jehoiakim, and once in the reign of Jehoiachin. On the former occasion he took the golden vessels of the temple and placed them in the temple of his god at Babylon, 2 Ch. 36. 7; Da. 1. 2. These vessels Cyrus delivered up again to the Jews when returning from exile. On the second capture of Jerusalem Nebuchadnezzar appears to have stripped the gold plating from the larger vessels and furniture of the temple—from the altar of incense, the table of show-bread, the ark of the covenant, &c., he cut it in pieces and carried it away. P.]"
+        ]
+      }
+    ]
+  },
+  "reflections": {
+    "title": "Chapter I. Reflections.",
+    "paragraphs": [
+      "Behold how God rules over the kingdoms of the earth, and always seeks to turn the hearts of princes and others for the good of his church! God is here exactly fulfilling the predictions of his word concerning the name of the deliverer; and the occasion, time, and manner of the deliverance. It is honourable for princes and men in authority to begin the exercise of their power in the service of God, as an acknowledgment of his bounty to them; and to overlook secular interests and customs of countries in order to put honour on Christ and his people. But in every good word and work the Lord must work in us to will and to do of his good pleasure. And he can procure from such as know him not the greatest kindness to his interests and people. What care he took to preserve the furniture of his temple, and maintain the princely dignity of Judah, even in Babylon! But much greater is his care of whatever pertains to Jesus and his people. And it is honourable when princes and ministers are peculiarly forward to rebuild God’s temple and reform his church."
+    ],
+    "continues": false
+  },
+  "prev": null,
+  "next": 2,
+  "source": {
+    "pages": "892-893"
+  }
+}

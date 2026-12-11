@@ -1,0 +1,1209 @@
+{
+  "book": "Job",
+  "bookCode": "JOB",
+  "chapter": 26,
+  "chapterLabel": "XXVI",
+  "title": "Job 26",
+  "summary": "<b>1</b> Job, reproving the uncharitable spirit of Bildad, <b>5</b> acknowledgeth the power of God to be infinite and unsearchable.",
+  "verses": [
+    {
+      "n": 1,
+      "html": "But Job answered and said,"
+    },
+    {
+      "n": 2,
+      "html": "How hast thou [[job26-n01]]helped <em class=\"supplied\">him that is</em> without power?[[job26-n02]] <em class=\"supplied\">how</em> savest thou the arm <em class=\"supplied\">that hath</em> no strength?"
+    },
+    {
+      "n": 3,
+      "html": "How hast thou [[job26-n03]]counselled <em class=\"supplied\">him that hath</em> no wisdom? and [[job26-n04]]<em class=\"supplied\">how</em> hast thou plentifully declared the thing as it is?"
+    },
+    {
+      "n": 4,
+      "html": "To[[job26-n05]] whom hast thou uttered words? and [[job26-n06]]whose spirit[[job26-n07]] came from thee?"
+    },
+    {
+      "n": 5,
+      "html": "Dead[[job26-n08]] <em class=\"supplied\">things</em> are formed from under the waters, [[job26-n09]]and the inhabitants thereof."
+    },
+    {
+      "n": 6,
+      "html": "[[job26-n10]]Hell[[job26-n11]] <em class=\"supplied\">is</em> naked before him, and destruction hath no covering."
+    },
+    {
+      "n": 7,
+      "html": "He [[job26-n12]]stretcheth out the north[[job26-n13]] over the empty place, <em class=\"supplied\">and</em> hangeth the earth upon nothing."
+    },
+    {
+      "n": 8,
+      "html": "He [[job26-n14]]bindeth up the waters in [[job26-n15]]his thick clouds; and the cloud is not rent under them."
+    },
+    {
+      "n": 9,
+      "html": "He [[job26-n16]]holdeth back the face of his throne,[[job26-n17]] <em class=\"supplied\">and</em> spreadeth his cloud upon it."
+    },
+    {
+      "n": 10,
+      "html": "He [[job26-n18]]hath compassed the waters with bounds,[[job26-n19]] until the day and night come to an end.[[job26-n20]]"
+    },
+    {
+      "n": 11,
+      "html": "The [[job26-n21]]pillars[[job26-n22]] of heaven tremble, and are astonished at his reproof."
+    },
+    {
+      "n": 12,
+      "html": "He [[job26-n23]]divideth the sea[[job26-n24]] with his power, and by his understanding he smiteth through the [[job26-n25]]proud.[[job26-n26]]"
+    },
+    {
+      "n": 13,
+      "html": "By [[job26-n27]]his Spirit he hath garnished the heavens; his hand hath formed [[job26-n28]]the crooked serpent."
+    },
+    {
+      "n": 14,
+      "html": "Lo, these <em class=\"supplied\">are</em> parts of his ways: but how[[job26-n29]] little a portion is heard of him? but the thunder of his power who can understand?[[job26-n30]]"
+    }
+  ],
+  "notes": {
+    "job26-n01": {
+      "marker": "a",
+      "kind": "ref",
+      "anchor": "helped",
+      "html": "<p class=\"note-refs\">Pr. 25. 11. Ec. 12. 10, 11. ch. 4. 3, 4. Is. 40. 14.</p>",
+      "citations": [
+        {
+          "book": "PRO",
+          "chapter": 25,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Proverbs 25:11"
+        },
+        {
+          "book": "ECC",
+          "chapter": 12,
+          "verses": [
+            [
+              10,
+              10
+            ],
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Ecclesiastes 12:10, 11"
+        },
+        {
+          "book": "JOB",
+          "chapter": 4,
+          "verses": [
+            [
+              3,
+              3
+            ],
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Job 4:3, 4"
+        },
+        {
+          "book": "ISA",
+          "chapter": 40,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Isaiah 40:14"
+        }
+      ]
+    },
+    "job26-n02": {
+      "marker": "1",
+      "kind": "note",
+      "anchor": "power",
+      "html": "<p>This is no irony, but a solemn question—a question that strongly denies the thing after which it inquires.—C.</p>",
+      "citations": []
+    },
+    "job26-n03": {
+      "marker": "b",
+      "kind": "ref",
+      "anchor": "thou",
+      "html": "<p class=\"note-refs\">ch. 11. 2, 3; 13. 2, 4; 16. 2, 3.</p>",
+      "citations": [
+        {
+          "book": "JOB",
+          "chapter": 11,
+          "verses": [
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Job 11:2, 3"
+        },
+        {
+          "book": "JOB",
+          "chapter": 13,
+          "verses": [
+            [
+              2,
+              2
+            ],
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Job 13:2, 4"
+        },
+        {
+          "book": "JOB",
+          "chapter": 16,
+          "verses": [
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Job 16:2, 3"
+        }
+      ]
+    },
+    "job26-n04": {
+      "marker": "c",
+      "kind": "ref",
+      "anchor": "how",
+      "html": "<p class=\"note-refs\">Ac. 20. 20. 1 Co. 2. 4. 2 Ti. 3. 15–17.</p>",
+      "citations": [
+        {
+          "book": "ACT",
+          "chapter": 20,
+          "verses": [
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Acts 20:20"
+        },
+        {
+          "book": "1CO",
+          "chapter": 2,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "1 Corinthians 2:4"
+        },
+        {
+          "book": "2TI",
+          "chapter": 3,
+          "verses": [
+            [
+              15,
+              17
+            ]
+          ],
+          "label": "2 Timothy 3:15–17"
+        }
+      ]
+    },
+    "job26-n05": {
+      "marker": "d",
+      "kind": "ref",
+      "anchor": "To",
+      "html": "<p class=\"note-refs\">ch. 12. 3, 4. Eze. 13. 19.</p>",
+      "citations": [
+        {
+          "book": "JOB",
+          "chapter": 12,
+          "verses": [
+            [
+              3,
+              3
+            ],
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Job 12:3, 4"
+        },
+        {
+          "book": "EZK",
+          "chapter": 13,
+          "verses": [
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Ezekiel 13:19"
+        }
+      ]
+    },
+    "job26-n06": {
+      "marker": "e",
+      "kind": "ref",
+      "anchor": "whose",
+      "html": "<p class=\"note-refs\">Ec. 12. 7.</p>",
+      "citations": [
+        {
+          "book": "ECC",
+          "chapter": 12,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Ecclesiastes 12:7"
+        }
+      ]
+    },
+    "job26-n07": {
+      "marker": "2",
+      "kind": "note",
+      "anchor": "spirit",
+      "html": "<p>That of God or man? affirming it, by the question, to be the spirit, not of God, but of man, by which they had spoken.—C.</p>",
+      "citations": []
+    },
+    "job26-n08": {
+      "marker": "f",
+      "kind": "ref",
+      "anchor": "Dead",
+      "html": "<p class=\"note-refs\">Ps. 88. 10. Is. 14. 9; 26. 14, 19, with Re. 20. 13.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 88,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Psalms 88:10"
+        },
+        {
+          "book": "ISA",
+          "chapter": 14,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Isaiah 14:9"
+        },
+        {
+          "book": "ISA",
+          "chapter": 26,
+          "verses": [
+            [
+              14,
+              14
+            ],
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Isaiah 26:14, 19"
+        },
+        {
+          "book": "REV",
+          "chapter": 20,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "Revelation 20:13"
+        }
+      ]
+    },
+    "job26-n09": {
+      "marker": "g",
+      "kind": "reading",
+      "anchor": "and",
+      "html": "<p>Or, <i>with the inhabitants</i>, Ps. 104. 25.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 104,
+          "verses": [
+            [
+              25,
+              25
+            ]
+          ],
+          "label": "Psalms 104:25"
+        }
+      ]
+    },
+    "job26-n10": {
+      "marker": "h",
+      "kind": "ref",
+      "anchor": "Hell",
+      "html": "<p class=\"note-refs\">Pr. 15. 11. Ps. 139. 8, 11. He. 4. 13.</p>",
+      "citations": [
+        {
+          "book": "PRO",
+          "chapter": 15,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Proverbs 15:11"
+        },
+        {
+          "book": "PSA",
+          "chapter": 139,
+          "verses": [
+            [
+              8,
+              8
+            ],
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Psalms 139:8, 11"
+        },
+        {
+          "book": "HEB",
+          "chapter": 4,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "Hebrews 4:13"
+        }
+      ]
+    },
+    "job26-n11": {
+      "marker": "3",
+      "kind": "note",
+      "anchor": "Hell",
+      "html": "<p><i>Sheol</i>, the invisible world of the dead, covered from our eyes, is naked before him.—C.</p>",
+      "citations": []
+    },
+    "job26-n12": {
+      "marker": "i",
+      "kind": "ref",
+      "anchor": "stretcheth",
+      "html": "<p class=\"note-refs\">ch. 9. 8. Ps. 24. 2; 104. 2.</p>",
+      "citations": [
+        {
+          "book": "JOB",
+          "chapter": 9,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Job 9:8"
+        },
+        {
+          "book": "PSA",
+          "chapter": 24,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Psalms 24:2"
+        },
+        {
+          "book": "PSA",
+          "chapter": 104,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Psalms 104:2"
+        }
+      ]
+    },
+    "job26-n13": {
+      "marker": "4",
+      "kind": "note",
+      "anchor": "north",
+      "html": "<p>The northern hemisphere, in which Job resided; and if the one hemisphere was so supported, so was the whole earth.—C.</p>",
+      "citations": []
+    },
+    "job26-n14": {
+      "marker": "j",
+      "kind": "ref",
+      "anchor": "bindeth",
+      "html": "<p class=\"note-refs\">Pr. 30. 4. Je. 10. 13. ch. 36. 27–29; 37. 11, 16; 38. 37. Ge. 1. 6, 7. Pr. 30. 4.</p>",
+      "citations": [
+        {
+          "book": "PRO",
+          "chapter": 30,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Proverbs 30:4"
+        },
+        {
+          "book": "JER",
+          "chapter": 10,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "Jeremiah 10:13"
+        },
+        {
+          "book": "JOB",
+          "chapter": 36,
+          "verses": [
+            [
+              27,
+              29
+            ]
+          ],
+          "label": "Job 36:27–29"
+        },
+        {
+          "book": "JOB",
+          "chapter": 37,
+          "verses": [
+            [
+              11,
+              11
+            ],
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Job 37:11, 16"
+        },
+        {
+          "book": "JOB",
+          "chapter": 38,
+          "verses": [
+            [
+              37,
+              37
+            ]
+          ],
+          "label": "Job 38:37"
+        },
+        {
+          "book": "GEN",
+          "chapter": 1,
+          "verses": [
+            [
+              6,
+              6
+            ],
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Genesis 1:6, 7"
+        }
+      ]
+    },
+    "job26-n15": {
+      "marker": "k",
+      "kind": "ref",
+      "anchor": "his",
+      "html": "<p class=\"note-refs\">Ps. 18. 11; 97. 2. De. 33. 26. Is. 19. 1.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 18,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Psalms 18:11"
+        },
+        {
+          "book": "PSA",
+          "chapter": 97,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Psalms 97:2"
+        },
+        {
+          "book": "DEU",
+          "chapter": 33,
+          "verses": [
+            [
+              26,
+              26
+            ]
+          ],
+          "label": "Deuteronomy 33:26"
+        },
+        {
+          "book": "ISA",
+          "chapter": 19,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Isaiah 19:1"
+        }
+      ]
+    },
+    "job26-n16": {
+      "marker": "l",
+      "kind": "ref",
+      "anchor": "holdeth",
+      "html": "<p class=\"note-refs\">Is. 66. 1. Ps. 18. 11; 97. 2.</p>",
+      "citations": [
+        {
+          "book": "ISA",
+          "chapter": 66,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Isaiah 66:1"
+        },
+        {
+          "book": "PSA",
+          "chapter": 18,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Psalms 18:11"
+        },
+        {
+          "book": "PSA",
+          "chapter": 97,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Psalms 97:2"
+        }
+      ]
+    },
+    "job26-n17": {
+      "marker": "5",
+      "kind": "note",
+      "anchor": "throne",
+      "html": "<p>Heaven is his throne (Is. 66. 1), and this he covers with the veil of clouds.—C.</p>",
+      "citations": [
+        {
+          "book": "ISA",
+          "chapter": 66,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Isaiah 66:1"
+        }
+      ]
+    },
+    "job26-n18": {
+      "marker": "m",
+      "kind": "ref",
+      "anchor": "hath",
+      "html": "<p class=\"note-refs\">ch. 38. 8–11. Ps. 33. 7; 104. 9. Pr. 8. 29. Je. 5. 22.</p>",
+      "citations": [
+        {
+          "book": "JOB",
+          "chapter": 38,
+          "verses": [
+            [
+              8,
+              11
+            ]
+          ],
+          "label": "Job 38:8–11"
+        },
+        {
+          "book": "PSA",
+          "chapter": 33,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Psalms 33:7"
+        },
+        {
+          "book": "PSA",
+          "chapter": 104,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Psalms 104:9"
+        },
+        {
+          "book": "PRO",
+          "chapter": 8,
+          "verses": [
+            [
+              29,
+              29
+            ]
+          ],
+          "label": "Proverbs 8:29"
+        },
+        {
+          "book": "JER",
+          "chapter": 5,
+          "verses": [
+            [
+              22,
+              22
+            ]
+          ],
+          "label": "Jeremiah 5:22"
+        }
+      ]
+    },
+    "job26-n19": {
+      "marker": "6",
+      "kind": "note",
+      "anchor": "bounds",
+      "html": "<p>He hath set a <i>bow</i> upon the face of the waters—that is, the waters in the clouds—the ever-renewed sign of the gracious covenant with Noah, Ge. 8. 21; 9. 12–17.—C.</p>",
+      "citations": [
+        {
+          "book": "GEN",
+          "chapter": 8,
+          "verses": [
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "Genesis 8:21"
+        },
+        {
+          "book": "GEN",
+          "chapter": 9,
+          "verses": [
+            [
+              12,
+              17
+            ]
+          ],
+          "label": "Genesis 9:12–17"
+        }
+      ]
+    },
+    "job26-n20": {
+      "marker": "7",
+      "kind": "reading",
+      "anchor": "end",
+      "html": "<p>Heb. <i>until the end of light with darkness</i>.</p>",
+      "citations": []
+    },
+    "job26-n21": {
+      "marker": "n",
+      "kind": "ref",
+      "anchor": "pillars",
+      "html": "<p class=\"note-refs\">2 Sa. 22. 8. Ps. 68. 8; 114. 4, 6, 7; 104. 7. 2 Pe. 3. 10. He. 12. 26.</p>",
+      "citations": [
+        {
+          "book": "2SA",
+          "chapter": 22,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "2 Samuel 22:8"
+        },
+        {
+          "book": "PSA",
+          "chapter": 68,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Psalms 68:8"
+        },
+        {
+          "book": "PSA",
+          "chapter": 114,
+          "verses": [
+            [
+              4,
+              4
+            ],
+            [
+              6,
+              6
+            ],
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Psalms 114:4, 6, 7"
+        },
+        {
+          "book": "PSA",
+          "chapter": 104,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Psalms 104:7"
+        },
+        {
+          "book": "2PE",
+          "chapter": 3,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "2 Peter 3:10"
+        },
+        {
+          "book": "HEB",
+          "chapter": 12,
+          "verses": [
+            [
+              26,
+              26
+            ]
+          ],
+          "label": "Hebrews 12:26"
+        }
+      ]
+    },
+    "job26-n22": {
+      "marker": "8",
+      "kind": "note",
+      "anchor": "pillars",
+      "html": "<p>The lofty mountains which, penetrating the clouds, seem to support the heavens, and are therefore so called.—C.</p>",
+      "citations": []
+    },
+    "job26-n23": {
+      "marker": "o",
+      "kind": "ref",
+      "anchor": "divideth",
+      "html": "<p class=\"note-refs\">Is. 51. 15; 63. 11–13. Je. 31. 35. Ps. 29. 10; 93. 3, 4; 65. 7.</p>",
+      "citations": [
+        {
+          "book": "ISA",
+          "chapter": 51,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Isaiah 51:15"
+        },
+        {
+          "book": "ISA",
+          "chapter": 63,
+          "verses": [
+            [
+              11,
+              13
+            ]
+          ],
+          "label": "Isaiah 63:11–13"
+        },
+        {
+          "book": "JER",
+          "chapter": 31,
+          "verses": [
+            [
+              35,
+              35
+            ]
+          ],
+          "label": "Jeremiah 31:35"
+        },
+        {
+          "book": "PSA",
+          "chapter": 29,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Psalms 29:10"
+        },
+        {
+          "book": "PSA",
+          "chapter": 93,
+          "verses": [
+            [
+              3,
+              3
+            ],
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Psalms 93:3, 4"
+        },
+        {
+          "book": "PSA",
+          "chapter": 65,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Psalms 65:7"
+        }
+      ]
+    },
+    "job26-n24": {
+      "marker": "9",
+      "kind": "note",
+      "anchor": "sea",
+      "html": "<p>The Red Sea, Ex. 14. 21; 15. 7.—C.</p>",
+      "citations": [
+        {
+          "book": "EXO",
+          "chapter": 14,
+          "verses": [
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "Exodus 14:21"
+        },
+        {
+          "book": "EXO",
+          "chapter": 15,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Exodus 15:7"
+        }
+      ]
+    },
+    "job26-n25": {
+      "marker": "p",
+      "kind": "reading",
+      "anchor": "proud",
+      "html": "<p>Heb. <i>pride</i>, or <i>Rahab</i>, Is. 51. 9. Ps. 89. 9, 10; 74. 13–15. Da. 4. 37.</p>",
+      "citations": [
+        {
+          "book": "ISA",
+          "chapter": 51,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Isaiah 51:9"
+        },
+        {
+          "book": "PSA",
+          "chapter": 89,
+          "verses": [
+            [
+              9,
+              9
+            ],
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Psalms 89:9, 10"
+        },
+        {
+          "book": "PSA",
+          "chapter": 74,
+          "verses": [
+            [
+              13,
+              15
+            ]
+          ],
+          "label": "Psalms 74:13–15"
+        },
+        {
+          "book": "DAN",
+          "chapter": 4,
+          "verses": [
+            [
+              37,
+              37
+            ]
+          ],
+          "label": "Daniel 4:37"
+        }
+      ]
+    },
+    "job26-n26": {
+      "marker": "1",
+      "kind": "note",
+      "anchor": "proud",
+      "html": "<p>The proud Egyptians, that violate their promise and seek again to enslave God’s people.—C.</p>",
+      "citations": []
+    },
+    "job26-n27": {
+      "marker": "q",
+      "kind": "ref",
+      "anchor": "his",
+      "html": "<p class=\"note-refs\">Ge. 1. 2. Ps. 33. 6; 104. 30.</p>",
+      "citations": [
+        {
+          "book": "GEN",
+          "chapter": 1,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Genesis 1:2"
+        },
+        {
+          "book": "PSA",
+          "chapter": 33,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Psalms 33:6"
+        },
+        {
+          "book": "PSA",
+          "chapter": 104,
+          "verses": [
+            [
+              30,
+              30
+            ]
+          ],
+          "label": "Psalms 104:30"
+        }
+      ]
+    },
+    "job26-n28": {
+      "marker": "r",
+      "kind": "ref",
+      "anchor": "the",
+      "html": "<p class=\"note-refs\">Is. 27. 1. Ps. 74. 13, 14.</p>",
+      "citations": [
+        {
+          "book": "ISA",
+          "chapter": 27,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Isaiah 27:1"
+        },
+        {
+          "book": "PSA",
+          "chapter": 74,
+          "verses": [
+            [
+              13,
+              13
+            ],
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Psalms 74:13, 14"
+        }
+      ]
+    },
+    "job26-n29": {
+      "marker": "s",
+      "kind": "ref",
+      "anchor": "how",
+      "html": "<p class=\"note-refs\">1 Co. 13. 9–12; 2. 9. ch. 11. 7; 40. 9. Jn. 16. 12. Ps. 29. 3–9.</p>",
+      "citations": [
+        {
+          "book": "1CO",
+          "chapter": 13,
+          "verses": [
+            [
+              9,
+              12
+            ]
+          ],
+          "label": "1 Corinthians 13:9–12"
+        },
+        {
+          "book": "1CO",
+          "chapter": 2,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "1 Corinthians 2:9"
+        },
+        {
+          "book": "JOB",
+          "chapter": 11,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Job 11:7"
+        },
+        {
+          "book": "JOB",
+          "chapter": 40,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Job 40:9"
+        },
+        {
+          "book": "JHN",
+          "chapter": 16,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "John 16:12"
+        },
+        {
+          "book": "PSA",
+          "chapter": 29,
+          "verses": [
+            [
+              3,
+              9
+            ]
+          ],
+          "label": "Psalms 29:3–9"
+        }
+      ]
+    },
+    "job26-n30": {
+      "marker": "2",
+      "kind": "note",
+      "anchor": "understand",
+      "html": "<p>‘M. Good renders it. ‘And the mere whisper we can hear of him! but the <i>thunder</i>’ (the full heavenly voice) ‘of his power who can understand?’—C.</p>",
+      "citations": []
+    }
+  },
+  "verseCommentary": {
+    "title": "CHAPTER XXVI.",
+    "items": [
+      {
+        "heading": "Ver. 1–14.",
+        "paragraphs": [
+          "To this Job, in a derisive manner, answered, 2, 3. To what purpose serve these hints, either to support the cause of the Almighty, or to direct him in his government of the world, or to comfort a dispirited and instruct an ignorant soul? Who can be a whit bettered by aught you have so confidently uttered, that is quite foreign to the point in hand? 4. Do you imagine that I need to be instructed in these points? or that you, as one inspired of God, can by such hints revive and refresh my spirit? 5. I myself can discourse to far better purpose concerning God. While terrible monsters, minerals, pearl, coral, and the like, are formed in the bottom of the sea or heart of the earth, and fishes and animals on the surface of it, the departed ghosts tremble and travail in pain in the deep and dark regions of misery. 6. The whole state of the dead, whether of soul or body, is perfectly obvious to God’s all-seeing eye; and all the depths and miseries of hell are perpetually visible to him. 7. He spreads the heavens over the apparently empty regions of air; and so balances the earth by his power, that it hangs like a ball in the air supported by nothing. 8. He binds up large collections of water in the clouds (by which he covers his glory, and on which he rides in majesty) as in firm bags, till he please to make them distil in dew, rain, snow, or hail. 9. He conceals his own glorious abodes; he firmly fixes the visible heavens, and spreads his veiling collection of clouds over them, to conceal his glory and restrain the scorching beams of the sun. 10. Everywhere, while the revolutions of day and night continue, he has fixed the shores and boundaries of the sea, that, rage as it will, it cannot exceed them. 11. The lofty mountains, which seem the supporting pillars of heaven, tremble and shake when he corrects men by earthquakes, thunders, or tempests. 12. By his power he tosses the sea into a terrible fury, and as it were divides it into ridges and mountainous billows; and by his wise government he again calms it at pleasure, and mortally wounds the crocodiles and other proud monsters which inhabit it. 13. By the influence of his Holy Spirit he at first adorned the heavens by his power; he formed the Milky Way and all their winding constellations. By his wind he clears up the sky; and his almighty power strikes prostrate the most direful and destructive monsters of sea or land. 14. Nay, behold, these are but the outlines and a very small parcel of his works. It is but very little that we either hear or know concerning him; but the thunder-like declarations of his prevailing, his infinite excellency, who can comprehend?"
+        ]
+      },
+      {
+        "heading": "Ver. 5.",
+        "paragraphs": [
+          "[The mighty dead (the giants of the antediluvian world, Ge. 6. 4) are laid open from below, and the (living) inhabitants thereof ‘are naked before God.’ C.—Job’s object in this sublime speech is to show that his view of the power, wisdom, and goodness of God is far more comprehensive than that of Bildad. God’s dominion is not confined to the heavens, it extends to the grave, to the world of spirits:—in universal nature, in fact, Jehovah reigns supreme. P.]"
+        ]
+      },
+      {
+        "heading": "Ver. 13.",
+        "paragraphs": [
+          "[‘By his Spirit (his creative, omnipotent Spirit) the heavens are beautiful;’ i.e. it was the Spirit’s work which made them so. P.—The crooked serpent. The zodiac, whose constellations mark the apparent annual place of the sun in the heavens. C.—Others think reference is made either to the constellation of the Dragon, which lies between the Greater and Lesser Bears, and winds round a great part of the Polar Circle; others, again, suppose the Milky Way is meant. P.]"
+        ]
+      }
+    ]
+  },
+  "reflections": {
+    "title": "Chapter XXVI. Reflections.",
+    "paragraphs": [
+      "Sometimes self-conceited persons may be ridiculed out of their notions when reasoning is not effectual: and in disputes much is ordinarily said that is not to the present purpose; and not the edification of their neighbour, but victory over him, is the great aim of the disputants. Little is it remembered, that not the displays of God’s highness, but of his grace in Christ, can give ease to a wounded spirit. But it is happy when disputes end in men’s glorifying God with one mind and one mouth. The perfections of the Deity are plainly marked in all his works of nature and grace; and all things must be well done where God himself is the sole or principal agent. Let me therefore in all behold his hand, his face. If he conceal the glories of his throne from this lower world, let me walk by faith, not by sight. If he has garnished the heavens, let me set my affections on things above and not on things of the earth. If his perfections are unsearchable, let me always admire and adore him."
+    ],
+    "continues": false
+  },
+  "prev": 25,
+  "next": 27,
+  "source": {
+    "pages": "967-968"
+  }
+}

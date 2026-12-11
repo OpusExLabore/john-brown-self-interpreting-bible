@@ -1,0 +1,729 @@
+{
+  "book": "Psalms",
+  "bookCode": "PSA",
+  "chapter": 82,
+  "chapterLabel": "LXXXII",
+  "title": "Psalms 82",
+  "summary": "<b>1</b> The psalmist, having exhorted the judges, <b>5</b> and reproved their misconduct, <b>8</b> prayeth God to judge.",
+  "verses": [
+    {
+      "n": 1,
+      "html": "God standeth[[psa82-n01]] in the [[psa82-n02]]congregation of the mighty; he judgeth among the gods."
+    },
+    {
+      "n": 2,
+      "html": "How long will ye [[psa82-n03]]judge unjustly, and accept the persons of the wicked? Selah.[[psa82-n04]]"
+    },
+    {
+      "n": 3,
+      "html": "Defend[[psa82-n05]] the poor and fatherless: do justice to the afflicted and needy."
+    },
+    {
+      "n": 4,
+      "html": "[[psa82-n06]]Deliver the poor and needy: rid <em class=\"supplied\">them</em> out of the hand of the wicked."
+    },
+    {
+      "n": 5,
+      "html": "[[psa82-n07]]They know not, neither will they understand; they walk on in darkness: [[psa82-n08]]all the foundations of the earth are out of course.[[psa82-n09]]"
+    },
+    {
+      "n": 6,
+      "html": "[[psa82-n10]]I have said, Ye <em class=\"supplied\">are</em> gods; and all of you <em class=\"supplied\">are</em> children of the most High:[[psa82-n11]]"
+    },
+    {
+      "n": 7,
+      "html": "[[psa82-n12]]But ye shall die like men, and fall like one of the princes.[[psa82-n13]]"
+    },
+    {
+      "n": 8,
+      "html": "Arise,[[psa82-n14]] O God, judge the earth: for [[psa82-n15]]thou shalt inherit all nations."
+    }
+  ],
+  "notes": {
+    "psa82-n01": {
+      "marker": "2",
+      "kind": "note",
+      "anchor": "standeth",
+      "html": "<p><i>God standeth.</i>—That is, he stands not merely supreme, while all <i>bow down</i>; but he stands justified in all his government, whether of providence or grace. Comp. Ps. v. with Ro. 3.26.—C.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 5,
+          "verses": [
+            [
+              1,
+              12
+            ]
+          ],
+          "whole": true,
+          "label": "Psalms 5"
+        },
+        {
+          "book": "ROM",
+          "chapter": 3,
+          "verses": [
+            [
+              26,
+              26
+            ]
+          ],
+          "label": "Romans 3:26"
+        }
+      ]
+    },
+    "psa82-n02": {
+      "marker": "a",
+      "kind": "ref",
+      "anchor": "congregation",
+      "html": "<p class=\"note-refs\">ver. 6. 2 Ch. 19. 6. Ex. 12.12; 22.28. Ac. 23. 5. Ec. 5.8. Pr. 8. 15, 16.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 82,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Psalms 82:6"
+        },
+        {
+          "book": "2CH",
+          "chapter": 19,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "2 Chronicles 19:6"
+        },
+        {
+          "book": "EXO",
+          "chapter": 12,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Exodus 12:12"
+        },
+        {
+          "book": "EXO",
+          "chapter": 22,
+          "verses": [
+            [
+              28,
+              28
+            ]
+          ],
+          "label": "Exodus 22:28"
+        },
+        {
+          "book": "ACT",
+          "chapter": 23,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Acts 23:5"
+        },
+        {
+          "book": "ECC",
+          "chapter": 5,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Ecclesiastes 5:8"
+        },
+        {
+          "book": "PRO",
+          "chapter": 8,
+          "verses": [
+            [
+              15,
+              15
+            ],
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Proverbs 8:15, 16"
+        }
+      ]
+    },
+    "psa82-n03": {
+      "marker": "b",
+      "kind": "ref",
+      "anchor": "judge",
+      "html": "<p class=\"note-refs\">Ps. 58. 2. De. 1.17; 16.19. 2 Ch. 19.6, 7. Le. 19.15.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 58,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Psalms 58:2"
+        },
+        {
+          "book": "DEU",
+          "chapter": 1,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Deuteronomy 1:17"
+        },
+        {
+          "book": "DEU",
+          "chapter": 16,
+          "verses": [
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Deuteronomy 16:19"
+        },
+        {
+          "book": "2CH",
+          "chapter": 19,
+          "verses": [
+            [
+              6,
+              6
+            ],
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "2 Chronicles 19:6, 7"
+        },
+        {
+          "book": "LEV",
+          "chapter": 19,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Leviticus 19:15"
+        }
+      ]
+    },
+    "psa82-n04": {
+      "marker": "3",
+      "kind": "note",
+      "anchor": "Selah",
+      "html": "<p>See note on Ps. 3. 2.—C.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 3,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Psalms 3:2"
+        }
+      ]
+    },
+    "psa82-n05": {
+      "marker": "4",
+      "kind": "reading",
+      "anchor": "Defend",
+      "html": "<p>Heb. <i>judge</i>, De. 10.18. Is. 1.17. Je. 22.3, 16. Ex. 23.6.</p>",
+      "citations": [
+        {
+          "book": "DEU",
+          "chapter": 10,
+          "verses": [
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Deuteronomy 10:18"
+        },
+        {
+          "book": "ISA",
+          "chapter": 1,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Isaiah 1:17"
+        },
+        {
+          "book": "JER",
+          "chapter": 22,
+          "verses": [
+            [
+              3,
+              3
+            ],
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Jeremiah 22:3, 16"
+        },
+        {
+          "book": "EXO",
+          "chapter": 23,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Exodus 23:6"
+        }
+      ]
+    },
+    "psa82-n06": {
+      "marker": "c",
+      "kind": "ref",
+      "anchor": "Deliver",
+      "html": "<p class=\"note-refs\">Pr. 24.10, 11. Job 29.12. Ps. 72.12–14.</p>",
+      "citations": [
+        {
+          "book": "PRO",
+          "chapter": 24,
+          "verses": [
+            [
+              10,
+              10
+            ],
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Proverbs 24:10, 11"
+        },
+        {
+          "book": "JOB",
+          "chapter": 29,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Job 29:12"
+        },
+        {
+          "book": "PSA",
+          "chapter": 72,
+          "verses": [
+            [
+              12,
+              14
+            ]
+          ],
+          "label": "Psalms 72:12–14"
+        }
+      ]
+    },
+    "psa82-n07": {
+      "marker": "d",
+      "kind": "ref",
+      "anchor": "They",
+      "html": "<p class=\"note-refs\">Mi. 3.1, 6. Ps. 58.1–3. Is. 42.19, 20. Jn. 12.35.</p>",
+      "citations": [
+        {
+          "book": "MIC",
+          "chapter": 3,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Micah 3:1, 6"
+        },
+        {
+          "book": "PSA",
+          "chapter": 58,
+          "verses": [
+            [
+              1,
+              3
+            ]
+          ],
+          "label": "Psalms 58:1–3"
+        },
+        {
+          "book": "ISA",
+          "chapter": 42,
+          "verses": [
+            [
+              19,
+              19
+            ],
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Isaiah 42:19, 20"
+        },
+        {
+          "book": "JHN",
+          "chapter": 12,
+          "verses": [
+            [
+              35,
+              35
+            ]
+          ],
+          "label": "John 12:35"
+        }
+      ]
+    },
+    "psa82-n08": {
+      "marker": "e",
+      "kind": "ref",
+      "anchor": "all",
+      "html": "<p class=\"note-refs\">Ps. 11.3; 75.3. Ec. 3.16. Is. 5.7. 2 Ti. 2.19.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 11,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Psalms 11:3"
+        },
+        {
+          "book": "PSA",
+          "chapter": 75,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Psalms 75:3"
+        },
+        {
+          "book": "ECC",
+          "chapter": 3,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Ecclesiastes 3:16"
+        },
+        {
+          "book": "ISA",
+          "chapter": 5,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Isaiah 5:7"
+        },
+        {
+          "book": "2TI",
+          "chapter": 2,
+          "verses": [
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "2 Timothy 2:19"
+        }
+      ]
+    },
+    "psa82-n09": {
+      "marker": "5",
+      "kind": "reading",
+      "anchor": "course",
+      "html": "<p>Heb. <i>moved</i>.</p>",
+      "citations": []
+    },
+    "psa82-n10": {
+      "marker": "g",
+      "kind": "ref",
+      "anchor": "I",
+      "html": "<p class=\"note-refs\">Jn. 10.34, 35. Ex. 12.12; 22.28. Ac. 23.5. Ec. 5.8. Ro. 13.1–4.</p>",
+      "citations": [
+        {
+          "book": "JHN",
+          "chapter": 10,
+          "verses": [
+            [
+              34,
+              34
+            ],
+            [
+              35,
+              35
+            ]
+          ],
+          "label": "John 10:34, 35"
+        },
+        {
+          "book": "EXO",
+          "chapter": 12,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Exodus 12:12"
+        },
+        {
+          "book": "EXO",
+          "chapter": 22,
+          "verses": [
+            [
+              28,
+              28
+            ]
+          ],
+          "label": "Exodus 22:28"
+        },
+        {
+          "book": "ACT",
+          "chapter": 23,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Acts 23:5"
+        },
+        {
+          "book": "ECC",
+          "chapter": 5,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Ecclesiastes 5:8"
+        },
+        {
+          "book": "ROM",
+          "chapter": 13,
+          "verses": [
+            [
+              1,
+              4
+            ]
+          ],
+          "label": "Romans 13:1–4"
+        }
+      ]
+    },
+    "psa82-n11": {
+      "marker": "6",
+      "kind": "note",
+      "anchor": "High",
+      "html": "<p>The sense is, I have given you the highest title which can be bestowed upon mortals—a title indicative of power and rule. Ye are the representatives of God on earth, ruling for him over the beasts. Ye are by nature, as well as by office, children of the most High;—yet ye are still mortal, and like other men, low in rank and station, ye shall die.—P.</p>",
+      "citations": []
+    },
+    "psa82-n12": {
+      "marker": "h",
+      "kind": "ref",
+      "anchor": "But",
+      "html": "<p class=\"note-refs\">Ps. 49.12. Job 21.32. Eze. 31.14.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 49,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Psalms 49:12"
+        },
+        {
+          "book": "JOB",
+          "chapter": 21,
+          "verses": [
+            [
+              32,
+              32
+            ]
+          ],
+          "label": "Job 21:32"
+        },
+        {
+          "book": "EZK",
+          "chapter": 31,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Ezekiel 31:14"
+        }
+      ]
+    },
+    "psa82-n13": {
+      "marker": "7",
+      "kind": "reading",
+      "anchor": "princes",
+      "html": "<p>‘And fall as well as they, O ye princes.’—Boothroyd.</p>",
+      "citations": []
+    },
+    "psa82-n14": {
+      "marker": "i",
+      "kind": "ref",
+      "anchor": "Arise",
+      "html": "<p class=\"note-refs\">Ps. 7.6. Mi. 7.9, 17. Zep. 3.8.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 7,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Psalms 7:6"
+        },
+        {
+          "book": "MIC",
+          "chapter": 7,
+          "verses": [
+            [
+              9,
+              9
+            ],
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Micah 7:9, 17"
+        },
+        {
+          "book": "ZEP",
+          "chapter": 3,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Zephaniah 3:8"
+        }
+      ]
+    },
+    "psa82-n15": {
+      "marker": "j",
+      "kind": "ref",
+      "anchor": "thou",
+      "html": "<p class=\"note-refs\">Ps. 2. 8; 22. 27–31. Re. 11.15.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 2,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Psalms 2:8"
+        },
+        {
+          "book": "PSA",
+          "chapter": 22,
+          "verses": [
+            [
+              27,
+              31
+            ]
+          ],
+          "label": "Psalms 22:27–31"
+        },
+        {
+          "book": "REV",
+          "chapter": 11,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Revelation 11:15"
+        }
+      ]
+    }
+  },
+  "verseCommentary": {
+    "title": "PSALM LXXXII.",
+    "items": [
+      {
+        "heading": "Ver. 1.",
+        "paragraphs": [
+          "Among the gods. That is, among kings, judges, and magistrates, who are called gods, as bound by oath to execute justice; as God has bound himself by oath, for consolation of the ‘heirs of promise.’ He. 6. 17. C."
+        ]
+      },
+      {
+        "heading": "Ver. 5.",
+        "paragraphs": [
+          "Foundations. The principal foundations of society are truth, justice, and mercy; and that these are continually out of course, is manifest in this, that the greatest efforts of human wisdom and power, either are, or pretend to be, employed in preserving or restoring them. C."
+        ]
+      }
+    ]
+  },
+  "reflections": {
+    "title": "Chapter LXXXII. Reflections.",
+    "paragraphs": [
+      "Dignified is the office of magistrates, as the deputies of God. And with solemn awe and strict equity ought they to fix their decisions, as in God’s presence, and as accountable to him. Yet how commonly do they indulge themselves in injustice and partiality! For want of substance to procure right to themselves the poor are ordinarily trampled on; but God is their guardian; and, let magistrates do their worst, he will at last redress the grievances of his poor ones. The high station and mighty influence of magistrates shall not long protect them from death; nor, if wicked, from damnation. If our rulers then be wicked, let us give ourselves to prayer, that God may rectify matters, and subdue the world to the righteous government of his Son."
+    ],
+    "continues": false
+  },
+  "prev": 81,
+  "next": 83,
+  "source": {
+    "pages": "1041"
+  }
+}

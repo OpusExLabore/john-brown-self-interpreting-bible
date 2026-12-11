@@ -1,0 +1,1586 @@
+{
+  "book": "Psalms",
+  "bookCode": "PSA",
+  "chapter": 36,
+  "chapterLabel": "XXXVI",
+  "title": "Psalms 36",
+  "summary": "<b>1</b> The grievous state of the wicked. <b>5</b> The excellency of God’s mercy. <b>10</b> David prayeth for favour to God’s children.",
+  "verses": [
+    {
+      "n": 1,
+      "html": "The transgression of the wicked saith within my [[psa36-n01]]heart, [[psa36-n02]]<em class=\"supplied\">that there is</em> no fear of God before his eyes."
+    },
+    {
+      "n": 2,
+      "html": "For [[psa36-n03]]he flattereth himself in his own eyes, until his iniquity be found[[psa36-n04]] to be hateful.[[psa36-n05]]"
+    },
+    {
+      "n": 3,
+      "html": "The[[psa36-n06]] words of his mouth <em class=\"supplied\">are</em> iniquity and deceit: he [[psa36-n07]]hath left off to be wise, <em class=\"supplied\">and</em> to do good."
+    },
+    {
+      "n": 4,
+      "html": "He[[psa36-n08]] deviseth mischief[[psa36-n09]] upon his bed; he setteth himself [[psa36-n10]]in a way <em class=\"supplied\">that is</em> not good; [[psa36-n11]]he abhorreth not evil."
+    },
+    {
+      "n": 5,
+      "html": "Thy[[psa36-n12]] mercy, O LORD, <em class=\"supplied\">is</em> in the heavens; <em class=\"supplied\">and</em> thy faithfulness <em class=\"supplied\">reacheth</em> unto the clouds.[[psa36-n13]]"
+    },
+    {
+      "n": 6,
+      "html": "Thy[[psa36-n14]] righteousness <em class=\"supplied\">is</em> like the great mountains;[[psa36-n15]] thy [[psa36-n16]]judgments <em class=\"supplied\">are</em> a great deep: O LORD, thou [[psa36-n17]]preservest man and beast."
+    },
+    {
+      "n": 7,
+      "html": "How [[psa36-n18]]excellent <em class=\"supplied\">is</em> thy lovingkindness, O God! therefore the children of men [[psa36-n19]]put their trust under the shadow of thy wings.[[psa36-n20]]"
+    },
+    {
+      "n": 8,
+      "html": "They[[psa36-n21]] shall be abundantly satisfied[[psa36-n22]] with the fatness of thy house; and thou shalt make them drink of the river of thy pleasures."
+    },
+    {
+      "n": 9,
+      "html": "For[[psa36-n23]] with thee <em class=\"supplied\">is</em> the fountain of life: [[psa36-n24]]in thy light shall we see light."
+    },
+    {
+      "n": 10,
+      "html": "O continue[[psa36-n25]] thy lovingkindness unto them that know thee; and thy righteousness to the upright in heart."
+    },
+    {
+      "n": 11,
+      "html": "Let[[psa36-n26]] not the foot of pride come against me, and [[psa36-n27]]let not the hand of the wicked remove me.[[psa36-n28]]"
+    },
+    {
+      "n": 12,
+      "html": "There[[psa36-n29]] are [[psa36-n30]]the workers of iniquity fallen: they are cast down, and shall not be able to rise."
+    }
+  ],
+  "notes": {
+    "psa36-n01": {
+      "marker": "1",
+      "kind": "note",
+      "anchor": "heart",
+      "html": "<p>‘The devil saith to the wicked within his heart, No fear. God is not before his eyes.’—<i>Horsley</i>. ‘The oracle of transgression to the wicked is within, even his own heart; there is no fear of God before his eyes.’—<i>Boothroyd</i>.</p>",
+      "citations": []
+    },
+    "psa36-n02": {
+      "marker": "a",
+      "kind": "ref",
+      "anchor": "that",
+      "html": "<p class=\"note-refs\">Ge. 20. 11. Ro. 3. 18. Pr. 8. 13. Ec. 12. 13.</p>",
+      "citations": [
+        {
+          "book": "GEN",
+          "chapter": 20,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Genesis 20:11"
+        },
+        {
+          "book": "ROM",
+          "chapter": 3,
+          "verses": [
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Romans 3:18"
+        },
+        {
+          "book": "PRO",
+          "chapter": 8,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "Proverbs 8:13"
+        },
+        {
+          "book": "ECC",
+          "chapter": 12,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "Ecclesiastes 12:13"
+        }
+      ]
+    },
+    "psa36-n03": {
+      "marker": "b",
+      "kind": "ref",
+      "anchor": "he",
+      "html": "<p class=\"note-refs\">De. 29. 19. Je. 2. 35. Is. 47. 7, 8. Ps. 10. 11–16; 52. 1–7.</p>",
+      "citations": [
+        {
+          "book": "DEU",
+          "chapter": 29,
+          "verses": [
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Deuteronomy 29:19"
+        },
+        {
+          "book": "JER",
+          "chapter": 2,
+          "verses": [
+            [
+              35,
+              35
+            ]
+          ],
+          "label": "Jeremiah 2:35"
+        },
+        {
+          "book": "ISA",
+          "chapter": 47,
+          "verses": [
+            [
+              7,
+              7
+            ],
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Isaiah 47:7, 8"
+        },
+        {
+          "book": "PSA",
+          "chapter": 10,
+          "verses": [
+            [
+              11,
+              16
+            ]
+          ],
+          "label": "Psalms 10:11–16"
+        },
+        {
+          "book": "PSA",
+          "chapter": 52,
+          "verses": [
+            [
+              1,
+              7
+            ]
+          ],
+          "label": "Psalms 52:1–7"
+        }
+      ]
+    },
+    "psa36-n04": {
+      "marker": "2",
+      "kind": "reading",
+      "anchor": "found",
+      "html": "<p>Heb. <i>to find his iniquity to hate</i>.</p>",
+      "citations": []
+    },
+    "psa36-n05": {
+      "marker": "3",
+      "kind": "note",
+      "anchor": "hateful",
+      "html": "<p>‘Yea, in his own eyes he flattereth himself, instead of finding out his iniquity to detest it.’—<i>Boothroyd</i>.</p>",
+      "citations": []
+    },
+    "psa36-n06": {
+      "marker": "c",
+      "kind": "ref",
+      "anchor": "The",
+      "html": "<p class=\"note-refs\">Ps. 5. 9; 12. 2, 3; 10. 7; 55. 21; 58. 3; 64. 3–5; 83. 2–4; 109. 2, 3; 140. 3.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 5,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Psalms 5:9"
+        },
+        {
+          "book": "PSA",
+          "chapter": 12,
+          "verses": [
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Psalms 12:2, 3"
+        },
+        {
+          "book": "PSA",
+          "chapter": 10,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Psalms 10:7"
+        },
+        {
+          "book": "PSA",
+          "chapter": 55,
+          "verses": [
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "Psalms 55:21"
+        },
+        {
+          "book": "PSA",
+          "chapter": 58,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Psalms 58:3"
+        },
+        {
+          "book": "PSA",
+          "chapter": 64,
+          "verses": [
+            [
+              3,
+              5
+            ]
+          ],
+          "label": "Psalms 64:3–5"
+        },
+        {
+          "book": "PSA",
+          "chapter": 83,
+          "verses": [
+            [
+              2,
+              4
+            ]
+          ],
+          "label": "Psalms 83:2–4"
+        },
+        {
+          "book": "PSA",
+          "chapter": 109,
+          "verses": [
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Psalms 109:2, 3"
+        },
+        {
+          "book": "PSA",
+          "chapter": 140,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Psalms 140:3"
+        }
+      ]
+    },
+    "psa36-n07": {
+      "marker": "d",
+      "kind": "ref",
+      "anchor": "hath",
+      "html": "<p class=\"note-refs\">Ps. 14. 1–5; 53. 1–5. Ro. 3. 10–19. Je. 4. 22; 13. 23.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 14,
+          "verses": [
+            [
+              1,
+              5
+            ]
+          ],
+          "label": "Psalms 14:1–5"
+        },
+        {
+          "book": "PSA",
+          "chapter": 53,
+          "verses": [
+            [
+              1,
+              5
+            ]
+          ],
+          "label": "Psalms 53:1–5"
+        },
+        {
+          "book": "ROM",
+          "chapter": 3,
+          "verses": [
+            [
+              10,
+              19
+            ]
+          ],
+          "label": "Romans 3:10–19"
+        },
+        {
+          "book": "JER",
+          "chapter": 4,
+          "verses": [
+            [
+              22,
+              22
+            ]
+          ],
+          "label": "Jeremiah 4:22"
+        },
+        {
+          "book": "JER",
+          "chapter": 13,
+          "verses": [
+            [
+              23,
+              23
+            ]
+          ],
+          "label": "Jeremiah 13:23"
+        }
+      ]
+    },
+    "psa36-n08": {
+      "marker": "e",
+      "kind": "ref",
+      "anchor": "He",
+      "html": "<p class=\"note-refs\">Ps. 10. 2; 21. 11; 38. 12; 64. 6; 140. 2–4. Mi. 2. 1. Pr. 4. 16.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 10,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Psalms 10:2"
+        },
+        {
+          "book": "PSA",
+          "chapter": 21,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Psalms 21:11"
+        },
+        {
+          "book": "PSA",
+          "chapter": 38,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Psalms 38:12"
+        },
+        {
+          "book": "PSA",
+          "chapter": 64,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Psalms 64:6"
+        },
+        {
+          "book": "PSA",
+          "chapter": 140,
+          "verses": [
+            [
+              2,
+              4
+            ]
+          ],
+          "label": "Psalms 140:2–4"
+        },
+        {
+          "book": "MIC",
+          "chapter": 2,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Micah 2:1"
+        },
+        {
+          "book": "PRO",
+          "chapter": 4,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Proverbs 4:16"
+        }
+      ]
+    },
+    "psa36-n09": {
+      "marker": "4",
+      "kind": "reading",
+      "anchor": "mischief",
+      "html": "<p>Or, <i>vanity</i>.</p>",
+      "citations": []
+    },
+    "psa36-n10": {
+      "marker": "g",
+      "kind": "ref",
+      "anchor": "in",
+      "html": "<p class=\"note-refs\">Is. 65. 2. Pr. 20. 23; 24. 23.</p>",
+      "citations": [
+        {
+          "book": "ISA",
+          "chapter": 65,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Isaiah 65:2"
+        },
+        {
+          "book": "PRO",
+          "chapter": 20,
+          "verses": [
+            [
+              23,
+              23
+            ]
+          ],
+          "label": "Proverbs 20:23"
+        },
+        {
+          "book": "PRO",
+          "chapter": 24,
+          "verses": [
+            [
+              23,
+              23
+            ]
+          ],
+          "label": "Proverbs 24:23"
+        }
+      ]
+    },
+    "psa36-n11": {
+      "marker": "h",
+      "kind": "ref",
+      "anchor": "he",
+      "html": "<p class=\"note-refs\">Ps. 97. 10. Job 15. 16. Pr. 4. 16. Ro. 1. 28–32. Ep. 4. 18, 19. Tit. 3. 3. 2 Pe. 2. 13–15.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 97,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Psalms 97:10"
+        },
+        {
+          "book": "JOB",
+          "chapter": 15,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Job 15:16"
+        },
+        {
+          "book": "PRO",
+          "chapter": 4,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Proverbs 4:16"
+        },
+        {
+          "book": "ROM",
+          "chapter": 1,
+          "verses": [
+            [
+              28,
+              32
+            ]
+          ],
+          "label": "Romans 1:28–32"
+        },
+        {
+          "book": "EPH",
+          "chapter": 4,
+          "verses": [
+            [
+              18,
+              18
+            ],
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Ephesians 4:18, 19"
+        },
+        {
+          "book": "TIT",
+          "chapter": 3,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Titus 3:3"
+        },
+        {
+          "book": "2PE",
+          "chapter": 2,
+          "verses": [
+            [
+              13,
+              15
+            ]
+          ],
+          "label": "2 Peter 2:13–15"
+        }
+      ]
+    },
+    "psa36-n12": {
+      "marker": "i",
+      "kind": "ref",
+      "anchor": "Thy",
+      "html": "<p class=\"note-refs\">Ps. 57. 10; 108. 4; 103. 11; 89. 1, 2.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 57,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Psalms 57:10"
+        },
+        {
+          "book": "PSA",
+          "chapter": 108,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Psalms 108:4"
+        },
+        {
+          "book": "PSA",
+          "chapter": 103,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Psalms 103:11"
+        },
+        {
+          "book": "PSA",
+          "chapter": 89,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Psalms 89:1, 2"
+        }
+      ]
+    },
+    "psa36-n13": {
+      "marker": "5",
+      "kind": "note",
+      "anchor": "clouds",
+      "html": "<p>The suddenness of the transition from the delineation of the grossest form of human wickedness to the celebration of the infinite mercy, faithfulness, and purity of God, is striking and startling. The contrast is strong; but its very strength makes it all the more powerful to awaken and sanctify. Fear and gratitude are alike roused to action, and the thoughtful is constrained to contemplate the folly and danger of sin.—P.</p>",
+      "citations": []
+    },
+    "psa36-n14": {
+      "marker": "j",
+      "kind": "ref",
+      "anchor": "Thy",
+      "html": "<p class=\"note-refs\">Ge. 18. 25. Ex. 34. 7. De. 32. 4. Je. 12. 1. Ps. 145. 17.</p>",
+      "citations": [
+        {
+          "book": "GEN",
+          "chapter": 18,
+          "verses": [
+            [
+              25,
+              25
+            ]
+          ],
+          "label": "Genesis 18:25"
+        },
+        {
+          "book": "EXO",
+          "chapter": 34,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Exodus 34:7"
+        },
+        {
+          "book": "DEU",
+          "chapter": 32,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Deuteronomy 32:4"
+        },
+        {
+          "book": "JER",
+          "chapter": 12,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Jeremiah 12:1"
+        },
+        {
+          "book": "PSA",
+          "chapter": 145,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Psalms 145:17"
+        }
+      ]
+    },
+    "psa36-n15": {
+      "marker": "6",
+      "kind": "reading",
+      "anchor": "mountains",
+      "html": "<p>Heb. <i>the mountains of God</i>.</p>",
+      "citations": []
+    },
+    "psa36-n16": {
+      "marker": "k",
+      "kind": "ref",
+      "anchor": "judgments",
+      "html": "<p class=\"note-refs\">Ro. 11. 33. Job 11. 7–9. Ps. 77. 19.</p>",
+      "citations": [
+        {
+          "book": "ROM",
+          "chapter": 11,
+          "verses": [
+            [
+              33,
+              33
+            ]
+          ],
+          "label": "Romans 11:33"
+        },
+        {
+          "book": "JOB",
+          "chapter": 11,
+          "verses": [
+            [
+              7,
+              9
+            ]
+          ],
+          "label": "Job 11:7–9"
+        },
+        {
+          "book": "PSA",
+          "chapter": 77,
+          "verses": [
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Psalms 77:19"
+        }
+      ]
+    },
+    "psa36-n17": {
+      "marker": "l",
+      "kind": "ref",
+      "anchor": "preservest",
+      "html": "<p class=\"note-refs\">Job 7. 20. Ac. 17. 28. Ro. 11. 36.</p>",
+      "citations": [
+        {
+          "book": "JOB",
+          "chapter": 7,
+          "verses": [
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Job 7:20"
+        },
+        {
+          "book": "ACT",
+          "chapter": 17,
+          "verses": [
+            [
+              28,
+              28
+            ]
+          ],
+          "label": "Acts 17:28"
+        },
+        {
+          "book": "ROM",
+          "chapter": 11,
+          "verses": [
+            [
+              36,
+              36
+            ]
+          ],
+          "label": "Romans 11:36"
+        }
+      ]
+    },
+    "psa36-n18": {
+      "marker": "n",
+      "kind": "reading",
+      "anchor": "excellent",
+      "html": "<p>Heb. <i>precious</i>, 1 Pe. 2. 7. Jn. 3. 16.</p>",
+      "citations": [
+        {
+          "book": "1PE",
+          "chapter": 2,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "1 Peter 2:7"
+        },
+        {
+          "book": "JHN",
+          "chapter": 3,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "John 3:16"
+        }
+      ]
+    },
+    "psa36-n19": {
+      "marker": "o",
+      "kind": "ref",
+      "anchor": "put",
+      "html": "<p class=\"note-refs\">Ru. 2. 12. Ps. 17. 8; 91. 2, 4, 9; 31. 19. 1 Jn. 3. 1; 4. 9, 10. Is. 63. 7. Zec. 9. 17.</p>",
+      "citations": [
+        {
+          "book": "RUT",
+          "chapter": 2,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Ruth 2:12"
+        },
+        {
+          "book": "PSA",
+          "chapter": 17,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Psalms 17:8"
+        },
+        {
+          "book": "PSA",
+          "chapter": 91,
+          "verses": [
+            [
+              2,
+              2
+            ],
+            [
+              4,
+              4
+            ],
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Psalms 91:2, 4, 9"
+        },
+        {
+          "book": "PSA",
+          "chapter": 31,
+          "verses": [
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Psalms 31:19"
+        },
+        {
+          "book": "1JN",
+          "chapter": 3,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "1 John 3:1"
+        },
+        {
+          "book": "1JN",
+          "chapter": 4,
+          "verses": [
+            [
+              9,
+              9
+            ],
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "1 John 4:9, 10"
+        },
+        {
+          "book": "ISA",
+          "chapter": 63,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Isaiah 63:7"
+        },
+        {
+          "book": "ZEC",
+          "chapter": 9,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Zechariah 9:17"
+        }
+      ]
+    },
+    "psa36-n20": {
+      "marker": "7",
+      "kind": "note",
+      "anchor": "wings",
+      "html": "<p>The wings of the cherubim shadowing the mercy-seat, He. 9. 5.—C.</p>",
+      "citations": [
+        {
+          "book": "HEB",
+          "chapter": 9,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Hebrews 9:5"
+        }
+      ]
+    },
+    "psa36-n21": {
+      "marker": "p",
+      "kind": "ref",
+      "anchor": "They",
+      "html": "<p class=\"note-refs\">Is. 25. 6. Ps. 65. 4; 17. 15; 46. 4; 16. 11. Re. 22. 1, 17.</p>",
+      "citations": [
+        {
+          "book": "ISA",
+          "chapter": 25,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Isaiah 25:6"
+        },
+        {
+          "book": "PSA",
+          "chapter": 65,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Psalms 65:4"
+        },
+        {
+          "book": "PSA",
+          "chapter": 17,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Psalms 17:15"
+        },
+        {
+          "book": "PSA",
+          "chapter": 46,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Psalms 46:4"
+        },
+        {
+          "book": "PSA",
+          "chapter": 16,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Psalms 16:11"
+        },
+        {
+          "book": "REV",
+          "chapter": 22,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Revelation 22:1, 17"
+        }
+      ]
+    },
+    "psa36-n22": {
+      "marker": "8",
+      "kind": "reading",
+      "anchor": "satisfied",
+      "html": "<p>Heb. <i>watered</i>, Is. 44. 3.</p>",
+      "citations": [
+        {
+          "book": "ISA",
+          "chapter": 44,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Isaiah 44:3"
+        }
+      ]
+    },
+    "psa36-n23": {
+      "marker": "q",
+      "kind": "ref",
+      "anchor": "For",
+      "html": "<p class=\"note-refs\">Je. 2. 13. Zec. 13. 1. Ca. 4. 15. Jn. 4. 10, 14. Re. 22. 1, 17.</p>",
+      "citations": [
+        {
+          "book": "JER",
+          "chapter": 2,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "Jeremiah 2:13"
+        },
+        {
+          "book": "ZEC",
+          "chapter": 13,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Zechariah 13:1"
+        },
+        {
+          "book": "SNG",
+          "chapter": 4,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Song of Solomon 4:15"
+        },
+        {
+          "book": "JHN",
+          "chapter": 4,
+          "verses": [
+            [
+              10,
+              10
+            ],
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "John 4:10, 14"
+        },
+        {
+          "book": "REV",
+          "chapter": 22,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Revelation 22:1, 17"
+        }
+      ]
+    },
+    "psa36-n24": {
+      "marker": "r",
+      "kind": "ref",
+      "anchor": "in",
+      "html": "<p class=\"note-refs\">2 Co. 4. 6. Jn. 8. 12; 1. 4, 9. Mat. 16. 17. Ja. 1. 17. Ps. 4. 6, 7. Is. 60. 19. Re. 21. 23.</p>",
+      "citations": [
+        {
+          "book": "2CO",
+          "chapter": 4,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "2 Corinthians 4:6"
+        },
+        {
+          "book": "JHN",
+          "chapter": 8,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "John 8:12"
+        },
+        {
+          "book": "JHN",
+          "chapter": 1,
+          "verses": [
+            [
+              4,
+              4
+            ],
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "John 1:4, 9"
+        },
+        {
+          "book": "MAT",
+          "chapter": 16,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Matthew 16:17"
+        },
+        {
+          "book": "JAS",
+          "chapter": 1,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "James 1:17"
+        },
+        {
+          "book": "PSA",
+          "chapter": 4,
+          "verses": [
+            [
+              6,
+              6
+            ],
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Psalms 4:6, 7"
+        },
+        {
+          "book": "ISA",
+          "chapter": 60,
+          "verses": [
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Isaiah 60:19"
+        },
+        {
+          "book": "REV",
+          "chapter": 21,
+          "verses": [
+            [
+              23,
+              23
+            ]
+          ],
+          "label": "Revelation 21:23"
+        }
+      ]
+    },
+    "psa36-n25": {
+      "marker": "9",
+      "kind": "reading",
+      "anchor": "continue",
+      "html": "<p>Heb. <i>draw out at length</i>, Ps. 103. 17. Je. 31. 3. Is. 51. 6, 8. 2 Ti. 4. 7, 8.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 103,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Psalms 103:17"
+        },
+        {
+          "book": "JER",
+          "chapter": 31,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Jeremiah 31:3"
+        },
+        {
+          "book": "ISA",
+          "chapter": 51,
+          "verses": [
+            [
+              6,
+              6
+            ],
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Isaiah 51:6, 8"
+        },
+        {
+          "book": "2TI",
+          "chapter": 4,
+          "verses": [
+            [
+              7,
+              7
+            ],
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "2 Timothy 4:7, 8"
+        }
+      ]
+    },
+    "psa36-n26": {
+      "marker": "s",
+      "kind": "ref",
+      "anchor": "Let",
+      "html": "<p class=\"note-refs\">Da. 4. 37. Eze. 30. 6. Ps. 119. 21, 51, 69, 78, 85, 122.</p>",
+      "citations": [
+        {
+          "book": "DAN",
+          "chapter": 4,
+          "verses": [
+            [
+              37,
+              37
+            ]
+          ],
+          "label": "Daniel 4:37"
+        },
+        {
+          "book": "EZK",
+          "chapter": 30,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Ezekiel 30:6"
+        },
+        {
+          "book": "PSA",
+          "chapter": 119,
+          "verses": [
+            [
+              21,
+              21
+            ],
+            [
+              51,
+              51
+            ],
+            [
+              69,
+              69
+            ],
+            [
+              78,
+              78
+            ],
+            [
+              85,
+              85
+            ],
+            [
+              122,
+              122
+            ]
+          ],
+          "label": "Psalms 119:21, 51, 69, 78, 85, 122"
+        }
+      ]
+    },
+    "psa36-n27": {
+      "marker": "t",
+      "kind": "ref",
+      "anchor": "let",
+      "html": "<p class=\"note-refs\">Ps. 17. 8–14; 16. 1.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 17,
+          "verses": [
+            [
+              8,
+              14
+            ]
+          ],
+          "label": "Psalms 17:8–14"
+        },
+        {
+          "book": "PSA",
+          "chapter": 16,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Psalms 16:1"
+        }
+      ]
+    },
+    "psa36-n28": {
+      "marker": "1",
+      "kind": "note",
+      "anchor": "me",
+      "html": "<p>Thus Christ, for his church’s sake, prays for an unchanging priesthood.—C.</p>",
+      "citations": []
+    },
+    "psa36-n29": {
+      "marker": "2",
+      "kind": "note",
+      "anchor": "There",
+      "html": "<p><i>There</i>. In what place? Even wheresoever the wicked plotted and warred against the Lord and his Christ, Ps. 2. 2, 9, 12.—C.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 2,
+          "verses": [
+            [
+              2,
+              2
+            ],
+            [
+              9,
+              9
+            ],
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Psalms 2:2, 9, 12"
+        }
+      ]
+    },
+    "psa36-n30": {
+      "marker": "u",
+      "kind": "ref",
+      "anchor": "the",
+      "html": "<p class=\"note-refs\">Ps. 7. 15, 16; 9. 15, 16; 55. 15, 23; 56. 7; 58. 6–9; 59. 12; 64. 7, 8. 2 Th. 1. 8, 9.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 7,
+          "verses": [
+            [
+              15,
+              15
+            ],
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Psalms 7:15, 16"
+        },
+        {
+          "book": "PSA",
+          "chapter": 9,
+          "verses": [
+            [
+              15,
+              15
+            ],
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Psalms 9:15, 16"
+        },
+        {
+          "book": "PSA",
+          "chapter": 55,
+          "verses": [
+            [
+              15,
+              15
+            ],
+            [
+              23,
+              23
+            ]
+          ],
+          "label": "Psalms 55:15, 23"
+        },
+        {
+          "book": "PSA",
+          "chapter": 56,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Psalms 56:7"
+        },
+        {
+          "book": "PSA",
+          "chapter": 58,
+          "verses": [
+            [
+              6,
+              9
+            ]
+          ],
+          "label": "Psalms 58:6–9"
+        },
+        {
+          "book": "PSA",
+          "chapter": 59,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Psalms 59:12"
+        },
+        {
+          "book": "PSA",
+          "chapter": 64,
+          "verses": [
+            [
+              7,
+              7
+            ],
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Psalms 64:7, 8"
+        },
+        {
+          "book": "2TH",
+          "chapter": 1,
+          "verses": [
+            [
+              8,
+              8
+            ],
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "2 Thessalonians 1:8, 9"
+        }
+      ]
+    }
+  },
+  "verseCommentary": {
+    "title": "PSALM XXXVI.",
+    "items": [
+      {
+        "heading": "Ver. 1.",
+        "paragraphs": [
+          "The form of this sentence is involved. It is dramatic, and may be explained in this way:—The writer introduces himself as scrutinizing the character and conduct of the wicked. His heart pronounces judgment upon them; and the substance of his judgment is, that they are not influenced by the fear of God. Pleasure, passion, and worldly aggrandizement are the great mainsprings of their actions. P."
+        ]
+      },
+      {
+        "heading": "Ver. 4.",
+        "paragraphs": [
+          "The whole description well applies to Judas, into whom Satan entered, and taught to betray his Lord, Lu. 22. 3. C."
+        ]
+      },
+      {
+        "heading": "Ver. 6.",
+        "paragraphs": [
+          "Great mountains. Conspicuous from afar, elevated above the clouds, the battlements of kingdoms, the storehouses of inexhaustible wealth, the immovable monuments of almighty power. C."
+        ]
+      },
+      {
+        "heading": "Ver. 9.",
+        "paragraphs": [
+          "In thy light, &c. God dwells in light, 1 Ti. 6. 16. God is light, 1 Jn. 1. 5. In Christ was light, Jn. 1. 9. In Christ, therefore, God’s light, the believer sees light—the light of doctrine in ignorance, 2 Pe. 1. 19, and of immortality in death, 2 Ti. 1. 10. C."
+        ]
+      }
+    ]
+  },
+  "reflections": {
+    "title": "Chapter XXXVI. Reflections.",
+    "paragraphs": [
+      "Living in open sin is a certain mark of an unregenerate heart. And how deceitful above all things, and desperately wicked, are the hearts of men by nature! What self-flattery—what abominable thoughts and devices—what false and mischievous words—what horrid deeds proceed from them! Night and day they perpetrate crimes. And none are worse than apostate professors: their deliberate wickedness shows the power of the devil uncontrolled within them! And they who, when awake on their beds, have their thoughts unoccupied in God’s words, will find the devil at hand to suggest evil to them. But how high—how fixed—how unsearchable are the excellencies of God! Unbounded is his mercy—unchangeable his veracity—conspicuous his justice—unsearchable his words—and awful his works! Benevolent and extensive is his providential care. Precious and engaging his love. And powerfully considerate and delightful are the provision, the comfort, the life, the light, the love, the righteousness, which he bestows upon all people. But inevitable is the ruin and intolerable the everlasting misery of all who reject them."
+    ],
+    "continues": false
+  },
+  "prev": 35,
+  "next": 37,
+  "source": {
+    "pages": "1008-1009"
+  }
+}

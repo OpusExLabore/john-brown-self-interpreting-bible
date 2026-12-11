@@ -1,0 +1,479 @@
+{
+  "book": "Psalms",
+  "bookCode": "PSA",
+  "chapter": 123,
+  "chapterLabel": "CXXIII",
+  "title": "Psalms 123",
+  "summary": "<b>1</b> The godly profess their confidence in God, <b>3</b> and pray to be delivered from contempt.",
+  "verses": [
+    {
+      "n": 1,
+      "html": "Unto thee[[psa123-n01]] lift I up mine eyes,[[psa123-n02]] O thou that dwellest in the heavens."
+    },
+    {
+      "n": 2,
+      "html": "Behold, [[psa123-n03]]as the eyes of servants <em class=\"supplied\">look</em> unto the hand of their masters, <em class=\"supplied\">and</em> as the eyes of a maiden unto the hand of her mistress; [[psa123-n04]]so our eyes <em class=\"supplied\">wait</em> upon the LORD our God, until that he have mercy upon us."
+    },
+    {
+      "n": 3,
+      "html": "Have[[psa123-n05]] mercy upon us, O LORD, have mercy upon us: for we are exceedingly filled with contempt.[[psa123-n06]]"
+    },
+    {
+      "n": 4,
+      "html": "Our[[psa123-n07]] soul is exceedingly filled with the scorning of those that are at ease, <em class=\"supplied\">and</em> with the contempt of the proud."
+    }
+  ],
+  "notes": {
+    "psa123-n01": {
+      "marker": "b",
+      "kind": "ref",
+      "anchor": "thee",
+      "html": "<p class=\"note-refs\">Ps. 121. 1; 25. 15; 115. 3. Is. 66. 1. Mat. 14. 19; 6. 9. Jn. 11. 41; 17. 1. Ec. 5. 2.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 121,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Psalms 121:1"
+        },
+        {
+          "book": "PSA",
+          "chapter": 25,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Psalms 25:15"
+        },
+        {
+          "book": "PSA",
+          "chapter": 115,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Psalms 115:3"
+        },
+        {
+          "book": "ISA",
+          "chapter": 66,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Isaiah 66:1"
+        },
+        {
+          "book": "MAT",
+          "chapter": 14,
+          "verses": [
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Matthew 14:19"
+        },
+        {
+          "book": "MAT",
+          "chapter": 6,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Matthew 6:9"
+        },
+        {
+          "book": "JHN",
+          "chapter": 11,
+          "verses": [
+            [
+              41,
+              41
+            ]
+          ],
+          "label": "John 11:41"
+        },
+        {
+          "book": "JHN",
+          "chapter": 17,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "John 17:1"
+        },
+        {
+          "book": "ECC",
+          "chapter": 5,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Ecclesiastes 5:2"
+        }
+      ]
+    },
+    "psa123-n02": {
+      "marker": "1",
+      "kind": "note",
+      "anchor": "eyes",
+      "html": "<p>The speaker is the same as in the former psalm—the Lord interceding for his church. Compare. with Ps. cxxi.—C.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 121,
+          "verses": [
+            [
+              1,
+              8
+            ]
+          ],
+          "whole": true,
+          "label": "Psalms 121"
+        }
+      ]
+    },
+    "psa123-n03": {
+      "marker": "c",
+      "kind": "ref",
+      "anchor": "as",
+      "html": "<p class=\"note-refs\">Pr. 31. 15. Job 7. 2.</p>",
+      "citations": [
+        {
+          "book": "PRO",
+          "chapter": 31,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Proverbs 31:15"
+        },
+        {
+          "book": "JOB",
+          "chapter": 7,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Job 7:2"
+        }
+      ]
+    },
+    "psa123-n04": {
+      "marker": "d",
+      "kind": "ref",
+      "anchor": "so",
+      "html": "<p class=\"note-refs\">Ge. 49. 18; 32. 26. Ps. 119. 81; 71. 14; 62. 1, 5. Lu. 18. 1, 7.</p>",
+      "citations": [
+        {
+          "book": "GEN",
+          "chapter": 49,
+          "verses": [
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Genesis 49:18"
+        },
+        {
+          "book": "GEN",
+          "chapter": 32,
+          "verses": [
+            [
+              26,
+              26
+            ]
+          ],
+          "label": "Genesis 32:26"
+        },
+        {
+          "book": "PSA",
+          "chapter": 119,
+          "verses": [
+            [
+              81,
+              81
+            ]
+          ],
+          "label": "Psalms 119:81"
+        },
+        {
+          "book": "PSA",
+          "chapter": 71,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Psalms 71:14"
+        },
+        {
+          "book": "PSA",
+          "chapter": 62,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Psalms 62:1, 5"
+        },
+        {
+          "book": "LUK",
+          "chapter": 18,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Luke 18:1, 7"
+        }
+      ]
+    },
+    "psa123-n05": {
+      "marker": "e",
+      "kind": "ref",
+      "anchor": "Have",
+      "html": "<p class=\"note-refs\">Ps. 56. 1; 57. 1; 69. 13, 16; 88. 3; 89. 50, 51; 79. 4, Ps. 44. 13, 14.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 56,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Psalms 56:1"
+        },
+        {
+          "book": "PSA",
+          "chapter": 57,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Psalms 57:1"
+        },
+        {
+          "book": "PSA",
+          "chapter": 69,
+          "verses": [
+            [
+              13,
+              13
+            ],
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Psalms 69:13, 16"
+        },
+        {
+          "book": "PSA",
+          "chapter": 88,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Psalms 88:3"
+        },
+        {
+          "book": "PSA",
+          "chapter": 89,
+          "verses": [
+            [
+              50,
+              50
+            ],
+            [
+              51,
+              51
+            ]
+          ],
+          "label": "Psalms 89:50, 51"
+        },
+        {
+          "book": "PSA",
+          "chapter": 79,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Psalms 79:4"
+        },
+        {
+          "book": "PSA",
+          "chapter": 44,
+          "verses": [
+            [
+              13,
+              13
+            ],
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Psalms 44:13, 14"
+        }
+      ]
+    },
+    "psa123-n06": {
+      "marker": "2",
+      "kind": "note",
+      "anchor": "contempt",
+      "html": "<p>‘We have been scorned—men have treated us with contempt, because of our devotion to thee, and our attachment to thy worship.’—P.</p>",
+      "citations": []
+    },
+    "psa123-n07": {
+      "marker": "g",
+      "kind": "ref",
+      "anchor": "Our",
+      "html": "<p class=\"note-refs\">2 Sa. 6. 20. Ne. 4. 2. Lu. 16. 14. Ps. 119. 21; 10. 2. Job 12. 5. Pr. 21. 24.</p>",
+      "citations": [
+        {
+          "book": "2SA",
+          "chapter": 6,
+          "verses": [
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "2 Samuel 6:20"
+        },
+        {
+          "book": "NEH",
+          "chapter": 4,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Nehemiah 4:2"
+        },
+        {
+          "book": "LUK",
+          "chapter": 16,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Luke 16:14"
+        },
+        {
+          "book": "PSA",
+          "chapter": 119,
+          "verses": [
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "Psalms 119:21"
+        },
+        {
+          "book": "PSA",
+          "chapter": 10,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Psalms 10:2"
+        },
+        {
+          "book": "JOB",
+          "chapter": 12,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Job 12:5"
+        },
+        {
+          "book": "PRO",
+          "chapter": 21,
+          "verses": [
+            [
+              24,
+              24
+            ]
+          ],
+          "label": "Proverbs 21:24"
+        }
+      ]
+    }
+  },
+  "verseCommentary": {
+    "title": "PSALM CXXIII.",
+    "items": [
+      {
+        "heading": "Ver. 2.",
+        "paragraphs": [
+          "In several eastern countries, masters and mistresses call their servants by clapping the hands; and direct them in their work by signs, often imperceptible to strangers. Some interpreters think the verse refers to servants condemned to punishment, and watching for a sign of mitigation or forgiveness. C."
+        ]
+      }
+    ]
+  },
+  "reflections": {
+    "title": "Chapter CXXIII. Reflections.",
+    "paragraphs": [
+      "In what a humble, resigned, and obedient temper, and with what earnestness, ought we to look up to God for help and deliverance. While his great mercy encourages us, our great contempt and trouble should drive us to his throne of grace, and oblige us to wait upon him till he grant our requests."
+    ],
+    "continues": false
+  },
+  "prev": 122,
+  "next": 124,
+  "source": {
+    "pages": "1069"
+  }
+}

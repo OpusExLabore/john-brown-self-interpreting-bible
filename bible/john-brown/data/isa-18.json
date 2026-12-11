@@ -1,0 +1,961 @@
+{
+  "book": "Isaiah",
+  "bookCode": "ISA",
+  "chapter": 18,
+  "chapterLabel": "XVIII",
+  "title": "Isaiah 18",
+  "summary": "<b>1</b> God, in care of his people, threateneth to destroy the Ethiopians. <b>7</b> An access will thence be made to the church.",
+  "verses": [
+    {
+      "n": 1,
+      "html": "Woe to the [[isa18-n01]]land shadowing[[isa18-n02]] with wings,[[isa18-n03]] which <em class=\"supplied\">is</em> [[isa18-n04]]beyond[[isa18-n05]] the rivers of Ethiopia:[[isa18-n06]]"
+    },
+    {
+      "n": 2,
+      "html": "That sendeth [[isa18-n07]]ambassadors by the sea, even in vessels of bulrushes upon the waters,[[isa18-n08]] <em class=\"supplied\">saying</em>, Go, ye swift messengers, to a nation scattered and peeled,[[isa18-n09]] to a people [[isa18-n10]]terrible from their beginning hitherto; [[isa18-n11]]a nation [[isa18-n12]]meted out and trodden down,[[isa18-n13]] whose land the rivers have spoiled![[isa18-n14]]"
+    },
+    {
+      "n": 3,
+      "html": "All[[isa18-n15]] ye inhabitants of the world, and dwellers on the earth, see ye, when [[isa18-n16]]he lifteth up an ensign on the mountains; and when he bloweth a trumpet, hear ye."
+    },
+    {
+      "n": 4,
+      "html": "For so the LORD said unto me, I will take my rest, and I will consider in my dwelling place[[isa18-n17]] like[[isa18-n18]] a clear heat upon herbs,[[isa18-n19]] <em class=\"supplied\">and</em> like a cloud of dew in the heat of harvest."
+    },
+    {
+      "n": 5,
+      "html": "For [[isa18-n20]]afore the harvest, when the bud is perfect, and the sour grape is ripening in the flower, he shall both cut off the sprigs with pruning hooks, and take away <em class=\"supplied\">and</em> cut down the branches."
+    },
+    {
+      "n": 6,
+      "html": "They[[isa18-n21]] shall be left together unto the fowls of the mountains, and to the beasts of the earth: and the fowls shall summer upon them, and all the beasts of the earth shall winter upon them."
+    },
+    {
+      "n": 7,
+      "html": "In[[isa18-n22]] that time shall the present be brought unto the LORD of hosts of a people scattered and peeled,[[isa18-n23]] and from a people terrible from their beginning hitherto; a nation meted out and trodden under foot, whose land the rivers have spoiled, to [[isa18-n24]]the place of the name of the LORD of hosts, the mount Zion."
+    }
+  ],
+  "notes": {
+    "isa18-n01": {
+      "marker": "a",
+      "kind": "ref",
+      "anchor": "land",
+      "html": "<p class=\"note-refs\">ch. 20. 3–5; 37. 9. Eze. 30. 4–9, or ch. 8. 8. Zep. 2. 12; 3. 10.</p>",
+      "citations": [
+        {
+          "book": "ISA",
+          "chapter": 20,
+          "verses": [
+            [
+              3,
+              5
+            ]
+          ],
+          "label": "Isaiah 20:3–5"
+        },
+        {
+          "book": "ISA",
+          "chapter": 37,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Isaiah 37:9"
+        },
+        {
+          "book": "EZK",
+          "chapter": 30,
+          "verses": [
+            [
+              4,
+              9
+            ]
+          ],
+          "label": "Ezekiel 30:4–9"
+        },
+        {
+          "book": "ISA",
+          "chapter": 8,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Isaiah 8:8"
+        },
+        {
+          "book": "ZEP",
+          "chapter": 2,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Zephaniah 2:12"
+        },
+        {
+          "book": "ZEP",
+          "chapter": 3,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Zephaniah 3:10"
+        }
+      ]
+    },
+    "isa18-n02": {
+      "marker": "1",
+      "kind": "reading",
+      "anchor": "shadowing",
+      "html": "<p>Of the winged cymbal, or shaded by two mountains.</p>",
+      "citations": []
+    },
+    "isa18-n03": {
+      "marker": "2",
+      "kind": "note",
+      "anchor": "wings",
+      "html": "<p>This phrase Vitringa interprets of the mountains that inclose Egypt; Scott, of the protection that Israel foolishly expected from Egypt. Is it not rather to be interpreted of the <i>wings</i> of an invading army, as the word <i>wings</i> is used ch. 8. 8?—C.</p>",
+      "citations": [
+        {
+          "book": "ISA",
+          "chapter": 8,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Isaiah 8:8"
+        }
+      ]
+    },
+    "isa18-n04": {
+      "marker": "3",
+      "kind": "reading",
+      "anchor": "beyond",
+      "html": "<p>Borders on.</p>",
+      "citations": []
+    },
+    "isa18-n05": {
+      "marker": "4",
+      "kind": "reading",
+      "anchor": "beyond",
+      "html": "<p><i>Beyond</i>. ‘On this side.’—Vitringa.</p>",
+      "citations": []
+    },
+    "isa18-n06": {
+      "marker": "5",
+      "kind": "reading",
+      "anchor": "Ethiopia",
+      "html": "<p>Or, <i>Cush</i>, Ge. 10. 6.</p>",
+      "citations": [
+        {
+          "book": "GEN",
+          "chapter": 10,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Genesis 10:6"
+        }
+      ]
+    },
+    "isa18-n07": {
+      "marker": "b",
+      "kind": "ref",
+      "anchor": "ambassadors",
+      "html": "<p class=\"note-refs\">Eze. 30. 9. ver. 7.</p>",
+      "citations": [
+        {
+          "book": "EZK",
+          "chapter": 30,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Ezekiel 30:9"
+        },
+        {
+          "book": "ISA",
+          "chapter": 18,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Isaiah 18:7"
+        }
+      ]
+    },
+    "isa18-n08": {
+      "marker": "6",
+      "kind": "note",
+      "anchor": "waters",
+      "html": "<p>See note * below.</p><p>* ‘Woe to the country of rustling wings (the sense of the remarkable expression is not clear), which borders upon the rivers of Cush (the two great branches of the Nile); which sends ambassadors by the sea (the river Nile is so called), and in vessels of papyrus upon the surface of the water.’ Light boats made of papyrus were commonly used in Egypt. They were propelled with great swiftness upon the mighty Nile.—P.</p>",
+      "citations": []
+    },
+    "isa18-n09": {
+      "marker": "7",
+      "kind": "reading",
+      "anchor": "peeled",
+      "html": "<p>Stretched out and smoothed.</p>",
+      "citations": []
+    },
+    "isa18-n10": {
+      "marker": "c",
+      "kind": "ref",
+      "anchor": "terrible",
+      "html": "<p class=\"note-refs\">2 Ch. 12. 3; 14. 9; 16. 8, with Ge. 10. 8, 9. De. 28. 50.</p>",
+      "citations": [
+        {
+          "book": "2CH",
+          "chapter": 12,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "2 Chronicles 12:3"
+        },
+        {
+          "book": "2CH",
+          "chapter": 14,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "2 Chronicles 14:9"
+        },
+        {
+          "book": "2CH",
+          "chapter": 16,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "2 Chronicles 16:8"
+        },
+        {
+          "book": "GEN",
+          "chapter": 10,
+          "verses": [
+            [
+              8,
+              8
+            ],
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Genesis 10:8, 9"
+        },
+        {
+          "book": "DEU",
+          "chapter": 28,
+          "verses": [
+            [
+              50,
+              50
+            ]
+          ],
+          "label": "Deuteronomy 28:50"
+        }
+      ]
+    },
+    "isa18-n11": {
+      "marker": "8",
+      "kind": "reading",
+      "anchor": "a",
+      "html": "<p>Or, <i>a nation that meteth out and treadeth down</i>.</p>",
+      "citations": []
+    },
+    "isa18-n12": {
+      "marker": "d",
+      "kind": "ref",
+      "anchor": "meted",
+      "html": "<p class=\"note-refs\">ch. 20. 4; 17. 12; 8. 7, 8; 28. 2, 3, 17.</p>",
+      "citations": [
+        {
+          "book": "ISA",
+          "chapter": 20,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Isaiah 20:4"
+        },
+        {
+          "book": "ISA",
+          "chapter": 17,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Isaiah 17:12"
+        },
+        {
+          "book": "ISA",
+          "chapter": 8,
+          "verses": [
+            [
+              7,
+              7
+            ],
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Isaiah 8:7, 8"
+        },
+        {
+          "book": "ISA",
+          "chapter": 28,
+          "verses": [
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Isaiah 28:2, 3, 17"
+        }
+      ]
+    },
+    "isa18-n13": {
+      "marker": "9",
+      "kind": "reading",
+      "anchor": "down",
+      "html": "<p>Heb. <i>a nation of line, line, and treading under foot</i>.</p>",
+      "citations": []
+    },
+    "isa18-n14": {
+      "marker": "1",
+      "kind": "reading",
+      "anchor": "spoiled",
+      "html": "<p>Or, <i>despised or nourished</i>.</p>",
+      "citations": []
+    },
+    "isa18-n15": {
+      "marker": "e",
+      "kind": "ref",
+      "anchor": "All",
+      "html": "<p class=\"note-refs\">ch. 1. 2. Je. 22. 29. Ps. 49. 1, 2. Mi. 6. 2.</p>",
+      "citations": [
+        {
+          "book": "ISA",
+          "chapter": 1,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Isaiah 1:2"
+        },
+        {
+          "book": "JER",
+          "chapter": 22,
+          "verses": [
+            [
+              29,
+              29
+            ]
+          ],
+          "label": "Jeremiah 22:29"
+        },
+        {
+          "book": "PSA",
+          "chapter": 49,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Psalms 49:1, 2"
+        },
+        {
+          "book": "MIC",
+          "chapter": 6,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Micah 6:2"
+        }
+      ]
+    },
+    "isa18-n16": {
+      "marker": "g",
+      "kind": "ref",
+      "anchor": "he",
+      "html": "<p class=\"note-refs\">ch. 5. 26; 7. 18; 13. 2, 4; 10. 32. Je. 50. 2; 51. 27.</p>",
+      "citations": [
+        {
+          "book": "ISA",
+          "chapter": 5,
+          "verses": [
+            [
+              26,
+              26
+            ]
+          ],
+          "label": "Isaiah 5:26"
+        },
+        {
+          "book": "ISA",
+          "chapter": 7,
+          "verses": [
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Isaiah 7:18"
+        },
+        {
+          "book": "ISA",
+          "chapter": 13,
+          "verses": [
+            [
+              2,
+              2
+            ],
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Isaiah 13:2, 4"
+        },
+        {
+          "book": "ISA",
+          "chapter": 10,
+          "verses": [
+            [
+              32,
+              32
+            ]
+          ],
+          "label": "Isaiah 10:32"
+        },
+        {
+          "book": "JER",
+          "chapter": 50,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Jeremiah 50:2"
+        },
+        {
+          "book": "JER",
+          "chapter": 51,
+          "verses": [
+            [
+              27,
+              27
+            ]
+          ],
+          "label": "Jeremiah 51:27"
+        }
+      ]
+    },
+    "isa18-n17": {
+      "marker": "2",
+      "kind": "reading",
+      "anchor": "place",
+      "html": "<p>Or, <i>regard my set dwelling</i>, Zec. 2. 13. Ps. 68. 5.</p>",
+      "citations": [
+        {
+          "book": "ZEC",
+          "chapter": 2,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "Zechariah 2:13"
+        },
+        {
+          "book": "PSA",
+          "chapter": 68,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Psalms 68:5"
+        }
+      ]
+    },
+    "isa18-n18": {
+      "marker": "h",
+      "kind": "ref",
+      "anchor": "like",
+      "html": "<p class=\"note-refs\">2 Sa. 23. 4. Ps. 72. 6.</p>",
+      "citations": [
+        {
+          "book": "2SA",
+          "chapter": 23,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "2 Samuel 23:4"
+        },
+        {
+          "book": "PSA",
+          "chapter": 72,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Psalms 72:6"
+        }
+      ]
+    },
+    "isa18-n19": {
+      "marker": "3",
+      "kind": "reading",
+      "anchor": "herbs",
+      "html": "<p>Or, <i>after rain</i>.</p>",
+      "citations": []
+    },
+    "isa18-n20": {
+      "marker": "i",
+      "kind": "ref",
+      "anchor": "afore",
+      "html": "<p class=\"note-refs\">1 Th. 5. 3. Job 15. 33. ch. 30. 13, 14. 2 Ki. xix. Je. 46. 3–10. ch. xxxvii.; 9. 14.</p>",
+      "citations": [
+        {
+          "book": "1TH",
+          "chapter": 5,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "1 Thessalonians 5:3"
+        },
+        {
+          "book": "JOB",
+          "chapter": 15,
+          "verses": [
+            [
+              33,
+              33
+            ]
+          ],
+          "label": "Job 15:33"
+        },
+        {
+          "book": "ISA",
+          "chapter": 30,
+          "verses": [
+            [
+              13,
+              13
+            ],
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Isaiah 30:13, 14"
+        },
+        {
+          "book": "2KI",
+          "chapter": 19,
+          "verses": [
+            [
+              1,
+              37
+            ]
+          ],
+          "whole": true,
+          "label": "2 Kings 19"
+        },
+        {
+          "book": "JER",
+          "chapter": 46,
+          "verses": [
+            [
+              3,
+              10
+            ]
+          ],
+          "label": "Jeremiah 46:3–10"
+        },
+        {
+          "book": "ISA",
+          "chapter": 37,
+          "verses": [
+            [
+              1,
+              38
+            ]
+          ],
+          "whole": true,
+          "label": "Isaiah 37"
+        },
+        {
+          "book": "ISA",
+          "chapter": 9,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Isaiah 9:14"
+        }
+      ]
+    },
+    "isa18-n21": {
+      "marker": "j",
+      "kind": "ref",
+      "anchor": "They",
+      "html": "<p class=\"note-refs\">Eze. 30. 5; 39. 17–20. Re. 19. 17, 18. ch. 14. 19. Je. 7. 33; 15. 3; 17. 7.</p>",
+      "citations": [
+        {
+          "book": "EZK",
+          "chapter": 30,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Ezekiel 30:5"
+        },
+        {
+          "book": "EZK",
+          "chapter": 39,
+          "verses": [
+            [
+              17,
+              20
+            ]
+          ],
+          "label": "Ezekiel 39:17–20"
+        },
+        {
+          "book": "REV",
+          "chapter": 19,
+          "verses": [
+            [
+              17,
+              17
+            ],
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Revelation 19:17, 18"
+        },
+        {
+          "book": "ISA",
+          "chapter": 14,
+          "verses": [
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Isaiah 14:19"
+        },
+        {
+          "book": "JER",
+          "chapter": 7,
+          "verses": [
+            [
+              33,
+              33
+            ]
+          ],
+          "label": "Jeremiah 7:33"
+        },
+        {
+          "book": "JER",
+          "chapter": 15,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Jeremiah 15:3"
+        },
+        {
+          "book": "JER",
+          "chapter": 17,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Jeremiah 17:7"
+        }
+      ]
+    },
+    "isa18-n22": {
+      "marker": "k",
+      "kind": "ref",
+      "anchor": "In",
+      "html": "<p class=\"note-refs\">2 Ch. 32. 23. Ps. 72. 10; 68. 31; 87. 4. Zep. 3. 10. ch. 16. 1; 45. 14. Ac. 8. 27–29. See ch. 19. 18–21.</p>",
+      "citations": [
+        {
+          "book": "2CH",
+          "chapter": 32,
+          "verses": [
+            [
+              23,
+              23
+            ]
+          ],
+          "label": "2 Chronicles 32:23"
+        },
+        {
+          "book": "PSA",
+          "chapter": 72,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Psalms 72:10"
+        },
+        {
+          "book": "PSA",
+          "chapter": 68,
+          "verses": [
+            [
+              31,
+              31
+            ]
+          ],
+          "label": "Psalms 68:31"
+        },
+        {
+          "book": "PSA",
+          "chapter": 87,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Psalms 87:4"
+        },
+        {
+          "book": "ZEP",
+          "chapter": 3,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Zephaniah 3:10"
+        },
+        {
+          "book": "ISA",
+          "chapter": 16,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Isaiah 16:1"
+        },
+        {
+          "book": "ISA",
+          "chapter": 45,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Isaiah 45:14"
+        },
+        {
+          "book": "ACT",
+          "chapter": 8,
+          "verses": [
+            [
+              27,
+              29
+            ]
+          ],
+          "label": "Acts 8:27–29"
+        },
+        {
+          "book": "ISA",
+          "chapter": 19,
+          "verses": [
+            [
+              18,
+              21
+            ]
+          ],
+          "label": "Isaiah 19:18–21"
+        }
+      ]
+    },
+    "isa18-n23": {
+      "marker": "4",
+      "kind": "reading",
+      "anchor": "peeled",
+      "html": "<p>Or, <i>outspread and polished</i>, or <i>stretched long and smoothed</i>, ver. 2.</p>",
+      "citations": [
+        {
+          "book": "ISA",
+          "chapter": 18,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Isaiah 18:2"
+        }
+      ]
+    },
+    "isa18-n24": {
+      "marker": "l",
+      "kind": "ref",
+      "anchor": "the",
+      "html": "<p class=\"note-refs\">Ps. 68. 29. ch. 60. 6, 9. Mi. 4. 13. Zec. 14. 16–18.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 68,
+          "verses": [
+            [
+              29,
+              29
+            ]
+          ],
+          "label": "Psalms 68:29"
+        },
+        {
+          "book": "ISA",
+          "chapter": 60,
+          "verses": [
+            [
+              6,
+              6
+            ],
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Isaiah 60:6, 9"
+        },
+        {
+          "book": "MIC",
+          "chapter": 4,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "Micah 4:13"
+        },
+        {
+          "book": "ZEC",
+          "chapter": 14,
+          "verses": [
+            [
+              16,
+              18
+            ]
+          ],
+          "label": "Zechariah 14:16–18"
+        }
+      ]
+    }
+  },
+  "verseCommentary": {
+    "title": "CHAPTER XVIII.",
+    "items": [
+      {
+        "heading": "Ver. 4–6.",
+        "paragraphs": [
+          "Ver. 4. God’s being like a clear heat, or a cloud of dew, may either be understood of his afflicting or of his comforting them. 5, 6. Before they can ripen their designs, they will bring to themselves destruction, and by their wickedness bring eternal woe to their souls."
+        ]
+      },
+      {
+        "heading": "Ver. 2.",
+        "paragraphs": [
+          "Vessels of bulrushes. That the Egyptians employed vessels of bulrushes, coated with bitumen, is evident from Ex. 2. 3, as well as from general history. And it appears their Ethiopian neighbours employed them likewise. C.—Go, ye swift messengers, to a nation ‘stretched out and levelled,’ to a people terrible from their beginning hitherto (the dread of neighbouring nations), a nation ‘that measureth out’ (its fields after each inundation) and then ‘treadeth down’ its seed with the foot of the husbandman, whose land the rivers have ‘nourished.’ C."
+        ]
+      }
+    ]
+  },
+  "reflections": {
+    "title": "Chapter XVIII. Reflections.",
+    "paragraphs": [
+      "No place can protect sinners from a just God. No furious rage, which may render them a terror to their neighbours around, can hinder him from finding them. His providential interpositions ought carefully to be remarked: and when dangers are most alarming, he is often nearest to defend and save us. No rage of his enemies can ever disturb his repose. Often he seems to have forgotten his people when he is just ready to work their deliverance. And while he is all-sufficient for the protection, quickening, and comfort of the people, he will not save them unless they repent and accept Christ."
+    ],
+    "continues": false
+  },
+  "prev": 17,
+  "next": 19,
+  "source": {
+    "pages": "1167, 1169"
+  }
+}

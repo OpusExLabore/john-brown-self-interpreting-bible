@@ -1,0 +1,712 @@
+{
+  "book": "Psalms",
+  "bookCode": "PSA",
+  "chapter": 124,
+  "chapterLabel": "CXXIV",
+  "title": "Psalms 124",
+  "summary": "The church blesseth God for a miraculous deliverance.",
+  "verses": [
+    {
+      "n": 1,
+      "html": "If <em class=\"supplied\">it[[psa124-n01]] had not been</em> the LORD who was [[psa124-n02]]on our side, now[[psa124-n03]] may Israel say;"
+    },
+    {
+      "n": 2,
+      "html": "If <em class=\"supplied\">it had not been</em> the LORD who was on our side, when [[psa124-n04]]men rose up against us:"
+    },
+    {
+      "n": 3,
+      "html": "Then[[psa124-n05]] they had swallowed us up quick, when their wrath was kindled against us:"
+    },
+    {
+      "n": 4,
+      "html": "Then[[psa124-n06]] the waters had overwhelmed us, the stream had gone over our soul:"
+    },
+    {
+      "n": 5,
+      "html": "Then the proud waters had gone over our soul."
+    },
+    {
+      "n": 6,
+      "html": "Blessed[[psa124-n07]] <em class=\"supplied\">be</em> the LORD, who hath not given us <em class=\"supplied\">as</em> a prey to their teeth."
+    },
+    {
+      "n": 7,
+      "html": "Our[[psa124-n08]] soul is escaped as a bird out of the snare[[psa124-n09]] of the fowlers: the snare is broken, and we are escaped."
+    },
+    {
+      "n": 8,
+      "html": "Our[[psa124-n10]] help <em class=\"supplied\">is</em> in the name of the LORD, who made heaven and earth."
+    }
+  ],
+  "notes": {
+    "psa124-n01": {
+      "marker": "b",
+      "kind": "ref",
+      "anchor": "it",
+      "html": "<p class=\"note-refs\">Ex. 15. 1, &amp;c.</p>",
+      "citations": [
+        {
+          "book": "EXO",
+          "chapter": 15,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Exodus 15:1"
+        }
+      ]
+    },
+    "psa124-n02": {
+      "marker": "c",
+      "kind": "ref",
+      "anchor": "on",
+      "html": "<p class=\"note-refs\">Ps. 54. 4; 118. 6. He. 13. 5. Ro. 8. 31.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 54,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Psalms 54:4"
+        },
+        {
+          "book": "PSA",
+          "chapter": 118,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Psalms 118:6"
+        },
+        {
+          "book": "HEB",
+          "chapter": 13,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Hebrews 13:5"
+        },
+        {
+          "book": "ROM",
+          "chapter": 8,
+          "verses": [
+            [
+              31,
+              31
+            ]
+          ],
+          "label": "Romans 8:31"
+        }
+      ]
+    },
+    "psa124-n03": {
+      "marker": "1",
+      "kind": "note",
+      "anchor": "now",
+      "html": "<p>This <i>now</i> is applicable in every period of the church; for there never was a time since the days of Cain when the sons of men did not rise up to destroy the children of God.—C.</p>",
+      "citations": []
+    },
+    "psa124-n04": {
+      "marker": "d",
+      "kind": "ref",
+      "anchor": "men",
+      "html": "<p class=\"note-refs\">Ge. 3. 15. Ps. 37. 32; 2. 1, 2; 3. 1; 10. 18.</p>",
+      "citations": [
+        {
+          "book": "GEN",
+          "chapter": 3,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Genesis 3:15"
+        },
+        {
+          "book": "PSA",
+          "chapter": 37,
+          "verses": [
+            [
+              32,
+              32
+            ]
+          ],
+          "label": "Psalms 37:32"
+        },
+        {
+          "book": "PSA",
+          "chapter": 2,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Psalms 2:1, 2"
+        },
+        {
+          "book": "PSA",
+          "chapter": 3,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Psalms 3:1"
+        },
+        {
+          "book": "PSA",
+          "chapter": 10,
+          "verses": [
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Psalms 10:18"
+        }
+      ]
+    },
+    "psa124-n05": {
+      "marker": "e",
+      "kind": "ref",
+      "anchor": "Then",
+      "html": "<p class=\"note-refs\">Ps. 22. 12, 13, 16. Pr. 1. 12. Je. 51. 34. Jonah 1. 17. Nu. 16. 32.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 22,
+          "verses": [
+            [
+              12,
+              12
+            ],
+            [
+              13,
+              13
+            ],
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Psalms 22:12, 13, 16"
+        },
+        {
+          "book": "PRO",
+          "chapter": 1,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Proverbs 1:12"
+        },
+        {
+          "book": "JER",
+          "chapter": 51,
+          "verses": [
+            [
+              34,
+              34
+            ]
+          ],
+          "label": "Jeremiah 51:34"
+        },
+        {
+          "book": "JON",
+          "chapter": 1,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Jonah 1:17"
+        },
+        {
+          "book": "NUM",
+          "chapter": 16,
+          "verses": [
+            [
+              32,
+              32
+            ]
+          ],
+          "label": "Numbers 16:32"
+        }
+      ]
+    },
+    "psa124-n06": {
+      "marker": "g",
+      "kind": "ref",
+      "anchor": "Then",
+      "html": "<p class=\"note-refs\">Job 38. 11. Ps. 18. 4; 69. 1, 2. Is. 8. 7, 8; 43. 2; 59. 19. Je. 46. 7, 8. Da. 9. 26; 11. 22, 40. 2 Ch. 20. 12. Re. 12. 16.</p>",
+      "citations": [
+        {
+          "book": "JOB",
+          "chapter": 38,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Job 38:11"
+        },
+        {
+          "book": "PSA",
+          "chapter": 18,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Psalms 18:4"
+        },
+        {
+          "book": "PSA",
+          "chapter": 69,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Psalms 69:1, 2"
+        },
+        {
+          "book": "ISA",
+          "chapter": 8,
+          "verses": [
+            [
+              7,
+              7
+            ],
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Isaiah 8:7, 8"
+        },
+        {
+          "book": "ISA",
+          "chapter": 43,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Isaiah 43:2"
+        },
+        {
+          "book": "ISA",
+          "chapter": 59,
+          "verses": [
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Isaiah 59:19"
+        },
+        {
+          "book": "JER",
+          "chapter": 46,
+          "verses": [
+            [
+              7,
+              7
+            ],
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Jeremiah 46:7, 8"
+        },
+        {
+          "book": "DAN",
+          "chapter": 9,
+          "verses": [
+            [
+              26,
+              26
+            ]
+          ],
+          "label": "Daniel 9:26"
+        },
+        {
+          "book": "DAN",
+          "chapter": 11,
+          "verses": [
+            [
+              22,
+              22
+            ],
+            [
+              40,
+              40
+            ]
+          ],
+          "label": "Daniel 11:22, 40"
+        },
+        {
+          "book": "2CH",
+          "chapter": 20,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "2 Chronicles 20:12"
+        },
+        {
+          "book": "REV",
+          "chapter": 12,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Revelation 12:16"
+        }
+      ]
+    },
+    "psa124-n07": {
+      "marker": "h",
+      "kind": "ref",
+      "anchor": "Blessed",
+      "html": "<p class=\"note-refs\">Ps. 9. 2, 3; 18. 49, 50; 48. 3–11; 46. 6–11; 72. 18. 1 Sa. 17. 34, 35. Pr. 30. 14.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 9,
+          "verses": [
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Psalms 9:2, 3"
+        },
+        {
+          "book": "PSA",
+          "chapter": 18,
+          "verses": [
+            [
+              49,
+              49
+            ],
+            [
+              50,
+              50
+            ]
+          ],
+          "label": "Psalms 18:49, 50"
+        },
+        {
+          "book": "PSA",
+          "chapter": 48,
+          "verses": [
+            [
+              3,
+              11
+            ]
+          ],
+          "label": "Psalms 48:3–11"
+        },
+        {
+          "book": "PSA",
+          "chapter": 46,
+          "verses": [
+            [
+              6,
+              11
+            ]
+          ],
+          "label": "Psalms 46:6–11"
+        },
+        {
+          "book": "PSA",
+          "chapter": 72,
+          "verses": [
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Psalms 72:18"
+        },
+        {
+          "book": "1SA",
+          "chapter": 17,
+          "verses": [
+            [
+              34,
+              34
+            ],
+            [
+              35,
+              35
+            ]
+          ],
+          "label": "1 Samuel 17:34, 35"
+        },
+        {
+          "book": "PRO",
+          "chapter": 30,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Proverbs 30:14"
+        }
+      ]
+    },
+    "psa124-n08": {
+      "marker": "i",
+      "kind": "ref",
+      "anchor": "Our",
+      "html": "<p class=\"note-refs\">Ps. 91. 3; 25. 15, 17; 119. 110. Pr. 6. 5. 2 Ti. 2. 26.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 91,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Psalms 91:3"
+        },
+        {
+          "book": "PSA",
+          "chapter": 25,
+          "verses": [
+            [
+              15,
+              15
+            ],
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Psalms 25:15, 17"
+        },
+        {
+          "book": "PSA",
+          "chapter": 119,
+          "verses": [
+            [
+              110,
+              110
+            ]
+          ],
+          "label": "Psalms 119:110"
+        },
+        {
+          "book": "PRO",
+          "chapter": 6,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Proverbs 6:5"
+        },
+        {
+          "book": "2TI",
+          "chapter": 2,
+          "verses": [
+            [
+              26,
+              26
+            ]
+          ],
+          "label": "2 Timothy 2:26"
+        }
+      ]
+    },
+    "psa124-n09": {
+      "marker": "2",
+      "kind": "note",
+      "anchor": "snare",
+      "html": "<p>The snare of appetite, the snare of false doctrine, and the snare of covetousness, which Satan prepared for our Lord, Mat. 4. 3, 6, 9. The world also prepares the snare of smiles and frowns, but out of them all the Lord delivers his servants.—C.</p>",
+      "citations": [
+        {
+          "book": "MAT",
+          "chapter": 4,
+          "verses": [
+            [
+              3,
+              3
+            ],
+            [
+              6,
+              6
+            ],
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Matthew 4:3, 6, 9"
+        }
+      ]
+    },
+    "psa124-n10": {
+      "marker": "j",
+      "kind": "ref",
+      "anchor": "Our",
+      "html": "<p class=\"note-refs\">Ps. 121. 2; 20. 5, 7; 60. 12; 89. 19. Pr. 18. 10. Ho. 13. 9. 1 Pe. 4. 19. 2 Co. 1. 10.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 121,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Psalms 121:2"
+        },
+        {
+          "book": "PSA",
+          "chapter": 20,
+          "verses": [
+            [
+              5,
+              5
+            ],
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Psalms 20:5, 7"
+        },
+        {
+          "book": "PSA",
+          "chapter": 60,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Psalms 60:12"
+        },
+        {
+          "book": "PSA",
+          "chapter": 89,
+          "verses": [
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Psalms 89:19"
+        },
+        {
+          "book": "PRO",
+          "chapter": 18,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Proverbs 18:10"
+        },
+        {
+          "book": "HOS",
+          "chapter": 13,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Hosea 13:9"
+        },
+        {
+          "book": "1PE",
+          "chapter": 4,
+          "verses": [
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "1 Peter 4:19"
+        },
+        {
+          "book": "2CO",
+          "chapter": 1,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "2 Corinthians 1:10"
+        }
+      ]
+    }
+  },
+  "verseCommentary": {
+    "title": "PSALM CXXIV.",
+    "items": []
+  },
+  "reflections": {
+    "title": "Chapter CXXIV. Reflections.",
+    "paragraphs": [
+      "How furiously the enemies of the church rage against her, and threaten to carry all before them! But power and policy in vain unite to destroy the souls faithful to our God. And when we are in appearance nearest to be overcome and perish, we then may be made more eminently to experience the salvation of God."
+    ],
+    "continues": false
+  },
+  "prev": 123,
+  "next": 125,
+  "source": {
+    "pages": "1069"
+  }
+}

@@ -1,0 +1,353 @@
+{
+  "book": "Psalms",
+  "bookCode": "PSA",
+  "chapter": 133,
+  "chapterLabel": "CXXXIII",
+  "title": "Psalms 133",
+  "summary": "The blessedness of unity among brethren.",
+  "verses": [
+    {
+      "n": 1,
+      "html": "Behold, how[[psa133-n01]] good and how pleasant <em class=\"supplied\">it is</em> for brethren to dwell together in unity![[psa133-n02]]"
+    },
+    {
+      "n": 2,
+      "html": "<em class=\"supplied\">It is</em> like the [[psa133-n03]]precious ointment[[psa133-n04]] upon the head, that ran down upon the beard, <em class=\"supplied\">even</em> Aaron’s beard; that went down to the [[psa133-n05]]skirts of his garments;"
+    },
+    {
+      "n": 3,
+      "html": "As the dew of [[psa133-n06]]Hermon, <em class=\"supplied\">and as the dew</em> that descended upon the mountains of [[psa133-n07]]Zion: for [[psa133-n08]]there the LORD commanded the blessing, <em class=\"supplied\">even</em> life for evermore."
+    }
+  ],
+  "notes": {
+    "psa133-n01": {
+      "marker": "b",
+      "kind": "ref",
+      "anchor": "how",
+      "html": "<p class=\"note-refs\">Ge. 13. 8. He. 13. 1. 1 Co. 1. 10. Ep. 4. 3, 6. 1 Pe. 2. 17; 3. 8.</p>",
+      "citations": [
+        {
+          "book": "GEN",
+          "chapter": 13,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Genesis 13:8"
+        },
+        {
+          "book": "HEB",
+          "chapter": 13,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Hebrews 13:1"
+        },
+        {
+          "book": "1CO",
+          "chapter": 1,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "1 Corinthians 1:10"
+        },
+        {
+          "book": "EPH",
+          "chapter": 4,
+          "verses": [
+            [
+              3,
+              3
+            ],
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Ephesians 4:3, 6"
+        },
+        {
+          "book": "1PE",
+          "chapter": 2,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "1 Peter 2:17"
+        },
+        {
+          "book": "1PE",
+          "chapter": 3,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "1 Peter 3:8"
+        }
+      ]
+    },
+    "psa133-n02": {
+      "marker": "1",
+      "kind": "reading",
+      "anchor": "unity",
+      "html": "<p>Heb. <i>even together</i>.</p>",
+      "citations": []
+    },
+    "psa133-n03": {
+      "marker": "c",
+      "kind": "ref",
+      "anchor": "precious",
+      "html": "<p class=\"note-refs\">Ex. 30. 25, 30. Ps. 141. 5. Pr. 27. 9.</p>",
+      "citations": [
+        {
+          "book": "EXO",
+          "chapter": 30,
+          "verses": [
+            [
+              25,
+              25
+            ],
+            [
+              30,
+              30
+            ]
+          ],
+          "label": "Exodus 30:25, 30"
+        },
+        {
+          "book": "PSA",
+          "chapter": 141,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Psalms 141:5"
+        },
+        {
+          "book": "PRO",
+          "chapter": 27,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Proverbs 27:9"
+        }
+      ]
+    },
+    "psa133-n04": {
+      "marker": "2",
+      "kind": "note",
+      "anchor": "ointment",
+      "html": "<p>(1) Because most precious in the sight of God is a meek and quiet spirit, 1 Pe. 3. 4. (2) Because the Mosaic oil anointed to the office of priesthood, while the spiritual anoints the brethren kings, and priests to God.—C.</p>",
+      "citations": [
+        {
+          "book": "1PE",
+          "chapter": 3,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "1 Peter 3:4"
+        },
+        {
+          "book": "1PE",
+          "chapter": 3,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "1 Peter 3:2"
+        }
+      ]
+    },
+    "psa133-n05": {
+      "marker": "3",
+      "kind": "reading",
+      "anchor": "skirts",
+      "html": "<p>Heb. <i>mouth</i>, <i>hole</i>, or <i>collar</i>, Ex. 28. 32; 39. 23. Job 30. 18.</p>",
+      "citations": [
+        {
+          "book": "EXO",
+          "chapter": 28,
+          "verses": [
+            [
+              32,
+              32
+            ]
+          ],
+          "label": "Exodus 28:32"
+        },
+        {
+          "book": "EXO",
+          "chapter": 39,
+          "verses": [
+            [
+              23,
+              23
+            ]
+          ],
+          "label": "Exodus 39:23"
+        },
+        {
+          "book": "JOB",
+          "chapter": 30,
+          "verses": [
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Job 30:18"
+        }
+      ]
+    },
+    "psa133-n06": {
+      "marker": "d",
+      "kind": "ref",
+      "anchor": "Hermon",
+      "html": "<p class=\"note-refs\">De. 4. 48; 3. 9.</p>",
+      "citations": [
+        {
+          "book": "DEU",
+          "chapter": 4,
+          "verses": [
+            [
+              48,
+              48
+            ]
+          ],
+          "label": "Deuteronomy 4:48"
+        },
+        {
+          "book": "DEU",
+          "chapter": 3,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Deuteronomy 3:9"
+        }
+      ]
+    },
+    "psa133-n07": {
+      "marker": "4",
+      "kind": "note",
+      "anchor": "Zion",
+      "html": "<p>A mountain in the north of Judea, not Zion, but Sion; another name of Hermon (De. 4. 48), still remarkable for abundant dews.—C.</p>",
+      "citations": [
+        {
+          "book": "DEU",
+          "chapter": 4,
+          "verses": [
+            [
+              48,
+              48
+            ]
+          ],
+          "label": "Deuteronomy 4:48"
+        }
+      ]
+    },
+    "psa133-n08": {
+      "marker": "e",
+      "kind": "ref",
+      "anchor": "there",
+      "html": "<p class=\"note-refs\">De. 28. 8. Ps. 42. 8; 44. 4; 105. 8. Ro. 5. 21.</p>",
+      "citations": [
+        {
+          "book": "DEU",
+          "chapter": 28,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Deuteronomy 28:8"
+        },
+        {
+          "book": "PSA",
+          "chapter": 42,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Psalms 42:8"
+        },
+        {
+          "book": "PSA",
+          "chapter": 44,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Psalms 44:4"
+        },
+        {
+          "book": "PSA",
+          "chapter": 105,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Psalms 105:8"
+        },
+        {
+          "book": "ROM",
+          "chapter": 5,
+          "verses": [
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "Romans 5:21"
+        }
+      ]
+    }
+  },
+  "verseCommentary": {
+    "title": "PSALM CXXXIII.",
+    "items": []
+  },
+  "reflections": {
+    "title": "Chapter CXXXIII. Reflections.",
+    "paragraphs": [
+      "Scarcely anything more ruinous hath befallen the church of God than the manifold divisions, disputes, and animosities of her members. Since God’s children have one Father, one Lord, one faith, one baptism, they ought to have one heart and mind; to be united in the same worship, and affectionate in their regards to bearing with, forbearing, and forgiving one another; and only jealous who shall show the most abundant meekness, charity, and kindness to each other: this would mark them as anointed by the Spirit of Christ; would be refreshing and fructifying to their hearts and lives; and prepare them for the eternal life and blessedness above."
+    ],
+    "continues": false
+  },
+  "prev": 132,
+  "next": 134,
+  "source": {
+    "pages": "1072"
+  }
+}

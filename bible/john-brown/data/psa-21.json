@@ -1,0 +1,1434 @@
+{
+  "book": "Psalms",
+  "bookCode": "PSA",
+  "chapter": 21,
+  "chapterLabel": "XXI",
+  "title": "Psalms 21",
+  "summary": "<b>1</b> A thanksgiving for victory. <b>7</b> Confidence of further success.",
+  "verses": [
+    {
+      "n": 1,
+      "html": "The king[[psa21-n01]] shall joy in thy strength,[[psa21-n02]] O LORD; and [[psa21-n03]]in thy salvation how greatly shall he rejoice![[psa21-n04]]"
+    },
+    {
+      "n": 2,
+      "html": "Thou[[psa21-n05]] hast given him his heart’s desire, and hast not withholden the request of his lips. Selah.[[psa21-n06]]"
+    },
+    {
+      "n": 3,
+      "html": "For[[psa21-n07]] thou preventest him with the blessings of goodness: thou settest a crown of pure gold on his head.[[psa21-n08]]"
+    },
+    {
+      "n": 4,
+      "html": "He[[psa21-n09]] asked life of thee, <em class=\"supplied\">and</em> thou gavest <em class=\"supplied\">it</em> him, <em class=\"supplied\">even</em> length of days for ever and ever.[[psa21-n10]]"
+    },
+    {
+      "n": 5,
+      "html": "His[[psa21-n11]] glory <em class=\"supplied\">is</em> great in thy salvation: honour and majesty hast thou laid upon him."
+    },
+    {
+      "n": 6,
+      "html": "For[[psa21-n12]] thou hast made him most blessed[[psa21-n13]] for ever: thou hast [[psa21-n14]]made him exceeding glad with thy countenance."
+    },
+    {
+      "n": 7,
+      "html": "For[[psa21-n15]] the king trusteth in the LORD, and through the mercy of the most High he shall not be moved."
+    },
+    {
+      "n": 8,
+      "html": "Thine[[psa21-n16]] hand shall find out all thine enemies: thy right hand shall find out those that hate thee."
+    },
+    {
+      "n": 9,
+      "html": "Thou[[psa21-n17]] shalt make them as a fiery oven in the time of thine anger: the LORD shall swallow them up in his wrath, and the fire shall devour them."
+    },
+    {
+      "n": 10,
+      "html": "Their[[psa21-n18]] fruit shalt thou destroy from the earth, and their seed from among the children of men."
+    },
+    {
+      "n": 11,
+      "html": "For they intended evil against thee: they imagined a mischievous device, [[psa21-n19]]<em class=\"supplied\">which</em> they are not able <em class=\"supplied\">to perform</em>."
+    },
+    {
+      "n": 12,
+      "html": "Therefore[[psa21-n20]] shalt thou make them turn their back,[[psa21-n21]] <em class=\"supplied\">when</em> thou [[psa21-n22]]shalt make ready <em class=\"supplied\">thine arrows</em> upon thy strings against the face of them."
+    },
+    {
+      "n": 13,
+      "html": "Be[[psa21-n23]] thou exalted, LORD, in thine own strength: <em class=\"supplied\">so</em> will we sing and [[psa21-n24]]praise thy power."
+    }
+  ],
+  "notes": {
+    "psa21-n01": {
+      "marker": "a",
+      "kind": "ref",
+      "anchor": "king",
+      "html": "<p class=\"note-refs\">Ps. 72. 1; 20. 6; 28. 7; 99. 4, 7, 8. Is. 50. 7, 9.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 72,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Psalms 72:1"
+        },
+        {
+          "book": "PSA",
+          "chapter": 20,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Psalms 20:6"
+        },
+        {
+          "book": "PSA",
+          "chapter": 28,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Psalms 28:7"
+        },
+        {
+          "book": "PSA",
+          "chapter": 99,
+          "verses": [
+            [
+              4,
+              4
+            ],
+            [
+              7,
+              7
+            ],
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Psalms 99:4, 7, 8"
+        },
+        {
+          "book": "ISA",
+          "chapter": 50,
+          "verses": [
+            [
+              7,
+              7
+            ],
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Isaiah 50:7, 9"
+        }
+      ]
+    },
+    "psa21-n02": {
+      "marker": "1",
+      "kind": "note",
+      "anchor": "strength",
+      "html": "<p>This was fulfilled, when he that was crucified in <i>weakness</i> was raised in <i>power</i>, Ep. 1. 19, 20. 2 Co. 13. 4.—C.</p>",
+      "citations": [
+        {
+          "book": "EPH",
+          "chapter": 1,
+          "verses": [
+            [
+              19,
+              19
+            ],
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Ephesians 1:19, 20"
+        },
+        {
+          "book": "2CO",
+          "chapter": 13,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "2 Corinthians 13:4"
+        }
+      ]
+    },
+    "psa21-n03": {
+      "marker": "b",
+      "kind": "ref",
+      "anchor": "in",
+      "html": "<p class=\"note-refs\">Ps. 13. 5, 6; 118. 14. He. 12. 2. Is. 53. 10–12.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 13,
+          "verses": [
+            [
+              5,
+              5
+            ],
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Psalms 13:5, 6"
+        },
+        {
+          "book": "PSA",
+          "chapter": 118,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Psalms 118:14"
+        },
+        {
+          "book": "HEB",
+          "chapter": 12,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Hebrews 12:2"
+        },
+        {
+          "book": "ISA",
+          "chapter": 53,
+          "verses": [
+            [
+              10,
+              12
+            ]
+          ],
+          "label": "Isaiah 53:10–12"
+        }
+      ]
+    },
+    "psa21-n04": {
+      "marker": "2",
+      "kind": "note",
+      "anchor": "rejoice",
+      "html": "<p>Ps. xx. was intended to be sung by a devoted and faithful people before battle; this psalm was designed to give expression to their feelings of gratitude and joy for victory achieved. The Lord had heard the prayers offered up; he had overthrown their foes; and now they unite in a song of thanksgiving.—P.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 20,
+          "verses": [
+            [
+              1,
+              9
+            ]
+          ],
+          "whole": true,
+          "label": "Psalms 20"
+        }
+      ]
+    },
+    "psa21-n05": {
+      "marker": "c",
+      "kind": "ref",
+      "anchor": "Thou",
+      "html": "<p class=\"note-refs\">Ps. 20. 4, 5; 66. 19, 20. Jn. 11. 42. He. 7. 25.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 20,
+          "verses": [
+            [
+              4,
+              4
+            ],
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Psalms 20:4, 5"
+        },
+        {
+          "book": "PSA",
+          "chapter": 66,
+          "verses": [
+            [
+              19,
+              19
+            ],
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Psalms 66:19, 20"
+        },
+        {
+          "book": "JHN",
+          "chapter": 11,
+          "verses": [
+            [
+              42,
+              42
+            ]
+          ],
+          "label": "John 11:42"
+        },
+        {
+          "book": "HEB",
+          "chapter": 7,
+          "verses": [
+            [
+              25,
+              25
+            ]
+          ],
+          "label": "Hebrews 7:25"
+        }
+      ]
+    },
+    "psa21-n06": {
+      "marker": "3",
+      "kind": "note",
+      "anchor": "Selah",
+      "html": "<p>See note on Ps. 3. 2.—C.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 3,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Psalms 3:2"
+        }
+      ]
+    },
+    "psa21-n07": {
+      "marker": "d",
+      "kind": "ref",
+      "anchor": "For",
+      "html": "<p class=\"note-refs\">1 Sa. 16. 13. 2 Sa. 2. 4; 5. 3. Ps. 45. 3. Ac. 2. 28. He. 2. 9. Ca. 3. 11.</p>",
+      "citations": [
+        {
+          "book": "1SA",
+          "chapter": 16,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "1 Samuel 16:13"
+        },
+        {
+          "book": "2SA",
+          "chapter": 2,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "2 Samuel 2:4"
+        },
+        {
+          "book": "2SA",
+          "chapter": 5,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "2 Samuel 5:3"
+        },
+        {
+          "book": "PSA",
+          "chapter": 45,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Psalms 45:3"
+        },
+        {
+          "book": "ACT",
+          "chapter": 2,
+          "verses": [
+            [
+              28,
+              28
+            ]
+          ],
+          "label": "Acts 2:28"
+        },
+        {
+          "book": "HEB",
+          "chapter": 2,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Hebrews 2:9"
+        },
+        {
+          "book": "SNG",
+          "chapter": 3,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Song of Solomon 3:11"
+        }
+      ]
+    },
+    "psa21-n08": {
+      "marker": "4",
+      "kind": "note",
+      "anchor": "head",
+      "html": "<p>This may be intended to set forth figuratively the victory obtained by the monarch; he was crowned with triumph; or it may have originally indicated some such real event as is recorded in 2 Sa. 12. 30, when David, having conquered Rabbah, ‘took their king’s crown from off his head, and it was set on David’s head.’—P.</p>",
+      "citations": [
+        {
+          "book": "2SA",
+          "chapter": 12,
+          "verses": [
+            [
+              30,
+              30
+            ]
+          ],
+          "label": "2 Samuel 12:30"
+        }
+      ]
+    },
+    "psa21-n09": {
+      "marker": "e",
+      "kind": "ref",
+      "anchor": "He",
+      "html": "<p class=\"note-refs\">2 Sa. 7. 19. Ps. 91. 16; 61. 6; 16. 10, 11; 72. 15. He. 7. 25. Re. 1. 18.</p>",
+      "citations": [
+        {
+          "book": "2SA",
+          "chapter": 7,
+          "verses": [
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "2 Samuel 7:19"
+        },
+        {
+          "book": "PSA",
+          "chapter": 91,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Psalms 91:16"
+        },
+        {
+          "book": "PSA",
+          "chapter": 61,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Psalms 61:6"
+        },
+        {
+          "book": "PSA",
+          "chapter": 16,
+          "verses": [
+            [
+              10,
+              10
+            ],
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Psalms 16:10, 11"
+        },
+        {
+          "book": "PSA",
+          "chapter": 72,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Psalms 72:15"
+        },
+        {
+          "book": "HEB",
+          "chapter": 7,
+          "verses": [
+            [
+              25,
+              25
+            ]
+          ],
+          "label": "Hebrews 7:25"
+        },
+        {
+          "book": "REV",
+          "chapter": 1,
+          "verses": [
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Revelation 1:18"
+        }
+      ]
+    },
+    "psa21-n10": {
+      "marker": "f",
+      "kind": "note",
+      "anchor": "ever",
+      "html": "<p>No one can read these words and then apply the psalm to any but Christ and his church.—C.</p>",
+      "citations": []
+    },
+    "psa21-n11": {
+      "marker": "g",
+      "kind": "ref",
+      "anchor": "His",
+      "html": "<p class=\"note-refs\">2 Sa. 7. 8, 9, 16. Phi. 2. 7–11. Ep. 1. 20–22. 1 Pe. 3. 22. Mat. 28. 18. Ps. 110. 1.</p>",
+      "citations": [
+        {
+          "book": "2SA",
+          "chapter": 7,
+          "verses": [
+            [
+              8,
+              8
+            ],
+            [
+              9,
+              9
+            ],
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "2 Samuel 7:8, 9, 16"
+        },
+        {
+          "book": "PHP",
+          "chapter": 2,
+          "verses": [
+            [
+              7,
+              11
+            ]
+          ],
+          "label": "Philippians 2:7–11"
+        },
+        {
+          "book": "EPH",
+          "chapter": 1,
+          "verses": [
+            [
+              20,
+              22
+            ]
+          ],
+          "label": "Ephesians 1:20–22"
+        },
+        {
+          "book": "1PE",
+          "chapter": 3,
+          "verses": [
+            [
+              22,
+              22
+            ]
+          ],
+          "label": "1 Peter 3:22"
+        },
+        {
+          "book": "MAT",
+          "chapter": 28,
+          "verses": [
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Matthew 28:18"
+        },
+        {
+          "book": "PSA",
+          "chapter": 110,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Psalms 110:1"
+        }
+      ]
+    },
+    "psa21-n12": {
+      "marker": "h",
+      "kind": "ref",
+      "anchor": "For",
+      "html": "<p class=\"note-refs\">Ps. 32. 1; 119. 1; 45. 7; 72. 17. Ac. 2. 28; 3. 26.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 32,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Psalms 32:1"
+        },
+        {
+          "book": "PSA",
+          "chapter": 119,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Psalms 119:1"
+        },
+        {
+          "book": "PSA",
+          "chapter": 45,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Psalms 45:7"
+        },
+        {
+          "book": "PSA",
+          "chapter": 72,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Psalms 72:17"
+        },
+        {
+          "book": "ACT",
+          "chapter": 2,
+          "verses": [
+            [
+              28,
+              28
+            ]
+          ],
+          "label": "Acts 2:28"
+        },
+        {
+          "book": "ACT",
+          "chapter": 3,
+          "verses": [
+            [
+              26,
+              26
+            ]
+          ],
+          "label": "Acts 3:26"
+        }
+      ]
+    },
+    "psa21-n13": {
+      "marker": "i",
+      "kind": "reading",
+      "anchor": "blessed",
+      "html": "<p>Heb. <i>set him to be blessings</i>, Ge. 12. 2.</p>",
+      "citations": [
+        {
+          "book": "GEN",
+          "chapter": 12,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Genesis 12:2"
+        }
+      ]
+    },
+    "psa21-n14": {
+      "marker": "j",
+      "kind": "reading",
+      "anchor": "made",
+      "html": "<p>Heb. <i>gladdened him with joy</i>, Ac. 2. 28. Ps. 4. 6, 7; 16. 11.</p>",
+      "citations": [
+        {
+          "book": "ACT",
+          "chapter": 2,
+          "verses": [
+            [
+              28,
+              28
+            ]
+          ],
+          "label": "Acts 2:28"
+        },
+        {
+          "book": "PSA",
+          "chapter": 4,
+          "verses": [
+            [
+              6,
+              6
+            ],
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Psalms 4:6, 7"
+        },
+        {
+          "book": "PSA",
+          "chapter": 16,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Psalms 16:11"
+        }
+      ]
+    },
+    "psa21-n15": {
+      "marker": "k",
+      "kind": "ref",
+      "anchor": "For",
+      "html": "<p class=\"note-refs\">1 Sa. 30. 6. Ps. 26. 1; 31. 14; 91. 2; 62. 1–8; 50. 7, 9; 89. 21–36; 110. 1.</p>",
+      "citations": [
+        {
+          "book": "1SA",
+          "chapter": 30,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "1 Samuel 30:6"
+        },
+        {
+          "book": "PSA",
+          "chapter": 26,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Psalms 26:1"
+        },
+        {
+          "book": "PSA",
+          "chapter": 31,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Psalms 31:14"
+        },
+        {
+          "book": "PSA",
+          "chapter": 91,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Psalms 91:2"
+        },
+        {
+          "book": "PSA",
+          "chapter": 62,
+          "verses": [
+            [
+              1,
+              8
+            ]
+          ],
+          "label": "Psalms 62:1–8"
+        },
+        {
+          "book": "PSA",
+          "chapter": 50,
+          "verses": [
+            [
+              7,
+              7
+            ],
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Psalms 50:7, 9"
+        },
+        {
+          "book": "PSA",
+          "chapter": 89,
+          "verses": [
+            [
+              21,
+              36
+            ]
+          ],
+          "label": "Psalms 89:21–36"
+        },
+        {
+          "book": "PSA",
+          "chapter": 110,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Psalms 110:1"
+        }
+      ]
+    },
+    "psa21-n16": {
+      "marker": "l",
+      "kind": "ref",
+      "anchor": "Thine",
+      "html": "<p class=\"note-refs\">Am. 9. 2, 3. 2 Sa. 3. 1; v. viii. x. xviii. xx. xxi. Ps. 89. 23; 72. 9; 110. 5, 6; 2. 9.</p>",
+      "citations": [
+        {
+          "book": "AMO",
+          "chapter": 9,
+          "verses": [
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Amos 9:2, 3"
+        },
+        {
+          "book": "2SA",
+          "chapter": 3,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "2 Samuel 3:1"
+        },
+        {
+          "book": "PSA",
+          "chapter": 89,
+          "verses": [
+            [
+              23,
+              23
+            ]
+          ],
+          "label": "Psalms 89:23"
+        },
+        {
+          "book": "PSA",
+          "chapter": 72,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Psalms 72:9"
+        },
+        {
+          "book": "PSA",
+          "chapter": 110,
+          "verses": [
+            [
+              5,
+              5
+            ],
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Psalms 110:5, 6"
+        },
+        {
+          "book": "PSA",
+          "chapter": 2,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Psalms 2:9"
+        }
+      ]
+    },
+    "psa21-n17": {
+      "marker": "m",
+      "kind": "ref",
+      "anchor": "Thou",
+      "html": "<p class=\"note-refs\">De. 32. 22. Mal. 4. 1. Mat. 21. 41, 44; 22. 7; 23. 33–39; 24. 2–51; 25. 30, 41, 46. Lu. 19. 27, 42–44; 21. 6–26; 23. 28–30. 1 Th. 2. 16. Re. vi. viii. ix. xiv. xvi.–xx. 2 Th. 2. 8, 9. Ps. 2. 1–5, 9. Pr. 1. 25–29. Job xviii. xx. xxii. Is. 3. 11; 26. 11.</p>",
+      "citations": [
+        {
+          "book": "DEU",
+          "chapter": 32,
+          "verses": [
+            [
+              22,
+              22
+            ]
+          ],
+          "label": "Deuteronomy 32:22"
+        },
+        {
+          "book": "MAL",
+          "chapter": 4,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Malachi 4:1"
+        },
+        {
+          "book": "MAT",
+          "chapter": 21,
+          "verses": [
+            [
+              41,
+              41
+            ],
+            [
+              44,
+              44
+            ]
+          ],
+          "label": "Matthew 21:41, 44"
+        },
+        {
+          "book": "MAT",
+          "chapter": 22,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Matthew 22:7"
+        },
+        {
+          "book": "MAT",
+          "chapter": 23,
+          "verses": [
+            [
+              33,
+              39
+            ]
+          ],
+          "label": "Matthew 23:33–39"
+        },
+        {
+          "book": "MAT",
+          "chapter": 24,
+          "verses": [
+            [
+              2,
+              51
+            ]
+          ],
+          "label": "Matthew 24:2–51"
+        },
+        {
+          "book": "MAT",
+          "chapter": 25,
+          "verses": [
+            [
+              30,
+              30
+            ],
+            [
+              41,
+              41
+            ],
+            [
+              46,
+              46
+            ]
+          ],
+          "label": "Matthew 25:30, 41, 46"
+        },
+        {
+          "book": "LUK",
+          "chapter": 19,
+          "verses": [
+            [
+              27,
+              27
+            ],
+            [
+              42,
+              44
+            ]
+          ],
+          "label": "Luke 19:27, 42–44"
+        },
+        {
+          "book": "LUK",
+          "chapter": 21,
+          "verses": [
+            [
+              6,
+              26
+            ]
+          ],
+          "label": "Luke 21:6–26"
+        },
+        {
+          "book": "LUK",
+          "chapter": 23,
+          "verses": [
+            [
+              28,
+              30
+            ]
+          ],
+          "label": "Luke 23:28–30"
+        },
+        {
+          "book": "1TH",
+          "chapter": 2,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "1 Thessalonians 2:16"
+        },
+        {
+          "book": "REV",
+          "chapter": 6,
+          "verses": [
+            [
+              1,
+              17
+            ]
+          ],
+          "whole": true,
+          "label": "Revelation 6"
+        },
+        {
+          "book": "2TH",
+          "chapter": 2,
+          "verses": [
+            [
+              8,
+              8
+            ],
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "2 Thessalonians 2:8, 9"
+        },
+        {
+          "book": "PSA",
+          "chapter": 2,
+          "verses": [
+            [
+              1,
+              5
+            ],
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Psalms 2:1–5, 9"
+        },
+        {
+          "book": "PRO",
+          "chapter": 1,
+          "verses": [
+            [
+              25,
+              29
+            ]
+          ],
+          "label": "Proverbs 1:25–29"
+        },
+        {
+          "book": "ISA",
+          "chapter": 3,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Isaiah 3:11"
+        },
+        {
+          "book": "ISA",
+          "chapter": 26,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Isaiah 26:11"
+        }
+      ]
+    },
+    "psa21-n18": {
+      "marker": "n",
+      "kind": "ref",
+      "anchor": "Their",
+      "html": "<p class=\"note-refs\">Ps. 37. 28.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 37,
+          "verses": [
+            [
+              28,
+              28
+            ]
+          ],
+          "label": "Psalms 37:28"
+        }
+      ]
+    },
+    "psa21-n19": {
+      "marker": "o",
+      "kind": "ref",
+      "anchor": "which",
+      "html": "<p class=\"note-refs\">Ps. 2. 1, 4.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 2,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Psalms 2:1, 4"
+        }
+      ]
+    },
+    "psa21-n20": {
+      "marker": "5",
+      "kind": "reading",
+      "anchor": "Therefore",
+      "html": "<p>Or, <i>thou shalt set them as a butt</i>, Job 7. 20; 16. 12. La. 3. 12.</p>",
+      "citations": [
+        {
+          "book": "JOB",
+          "chapter": 7,
+          "verses": [
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Job 7:20"
+        },
+        {
+          "book": "JOB",
+          "chapter": 16,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Job 16:12"
+        },
+        {
+          "book": "LAM",
+          "chapter": 3,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Lamentations 3:12"
+        }
+      ]
+    },
+    "psa21-n21": {
+      "marker": "6",
+      "kind": "reading",
+      "anchor": "back",
+      "html": "<p>Heb. <i>shoulder</i>.</p>",
+      "citations": []
+    },
+    "psa21-n22": {
+      "marker": "p",
+      "kind": "ref",
+      "anchor": "shalt",
+      "html": "<p class=\"note-refs\">Ps. 7. 11–16; 64. 6–10.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 7,
+          "verses": [
+            [
+              11,
+              16
+            ]
+          ],
+          "label": "Psalms 7:11–16"
+        },
+        {
+          "book": "PSA",
+          "chapter": 64,
+          "verses": [
+            [
+              6,
+              10
+            ]
+          ],
+          "label": "Psalms 64:6–10"
+        }
+      ]
+    },
+    "psa21-n23": {
+      "marker": "q",
+      "kind": "ref",
+      "anchor": "Be",
+      "html": "<p class=\"note-refs\">Job 9. 19. Ps. 57. 11; 72. 19.</p>",
+      "citations": [
+        {
+          "book": "JOB",
+          "chapter": 9,
+          "verses": [
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Job 9:19"
+        },
+        {
+          "book": "PSA",
+          "chapter": 57,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Psalms 57:11"
+        },
+        {
+          "book": "PSA",
+          "chapter": 72,
+          "verses": [
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Psalms 72:19"
+        }
+      ]
+    },
+    "psa21-n24": {
+      "marker": "r",
+      "kind": "ref",
+      "anchor": "praise",
+      "html": "<p class=\"note-refs\">Re. 11. 15–17; 19. 1–6; 18. 20; 16. 5–7. Ps. 58. 10, 11; 48. 11.</p>",
+      "citations": [
+        {
+          "book": "REV",
+          "chapter": 11,
+          "verses": [
+            [
+              15,
+              17
+            ]
+          ],
+          "label": "Revelation 11:15–17"
+        },
+        {
+          "book": "REV",
+          "chapter": 19,
+          "verses": [
+            [
+              1,
+              6
+            ]
+          ],
+          "label": "Revelation 19:1–6"
+        },
+        {
+          "book": "REV",
+          "chapter": 18,
+          "verses": [
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Revelation 18:20"
+        },
+        {
+          "book": "REV",
+          "chapter": 16,
+          "verses": [
+            [
+              5,
+              7
+            ]
+          ],
+          "label": "Revelation 16:5–7"
+        },
+        {
+          "book": "PSA",
+          "chapter": 58,
+          "verses": [
+            [
+              10,
+              10
+            ],
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Psalms 58:10, 11"
+        },
+        {
+          "book": "PSA",
+          "chapter": 48,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Psalms 48:11"
+        }
+      ]
+    }
+  },
+  "plates": [
+    {
+      "sourcePdf": "vol2",
+      "pdfPage": 443,
+      "orientation": "cw",
+      "caption": "STONE CARVED WORK IN THE SYNAGOGUE, CAPERNAUM—WHERE CHRIST HEALED PETER’S MOTHER-IN-LAW AND MANY OTHERS. [PSALMS, xxi:1.]—“The king shall joy in thy strength, O Lord; and in thy salvation how greatly shall he rejoice!” This first verse of the twenty-first Psalm is accepted as a prophecy relating to the mission of Christ. We give to illustrate this portion of Scripture a piece of stone work in the synagogue at Capernaum. This view was photographed on Wednesday, May 9, 1894. It was with difficulty that we reached the site of this synagogue that originally stood in Capernaum, because of the deep tangled mass of weeds and thorn bushes. The relic we see is supposed to have formed part of the synagogue which was found in Capernaum at the time of our Savior, and in which he delivered many of his discourses. Christ performed more miracles in Capernaum than in any other place. We are, as we stand in the presence of this stone, at least upon ground made sacred by the words and deeds of our Lord.",
+      "ref": "Psalms 21:1",
+      "image": "plates/vol2-p443.jpg"
+    }
+  ],
+  "verseCommentary": {
+    "title": "PSALM XXI.",
+    "items": [
+      {
+        "heading": "Ver. 3.",
+        "paragraphs": [
+          "Pure gold, the emblem of kingly power over the world, and in the church, that ‘crown of righteousness’ which Jesus won, and which through his grace believers receive, 2 Ti. 4. 8. C."
+        ]
+      },
+      {
+        "heading": "Ver. 8.",
+        "paragraphs": [
+          "At this point the address of the church is generally represented as turning directly to Messiah the Son of God. But there appears no good reason for this supposed change, which neither the grammar of the passage nor parallel scriptures require. Does it not rather appear an address to the Father who has seated, at his right hand, his beloved Son until he shall have put all things under his feet, and destroyed even the last of his enemies? 1 Co. 15. 24–28. C."
+        ]
+      },
+      {
+        "heading": "Ver. 11.",
+        "paragraphs": [
+          "Mischievous device. The mischievous devices both of Jews and Gentiles against the ‘mystery of God, and of the Father, and of Christ,’ Col. 2. 2. C."
+        ]
+      }
+    ]
+  },
+  "reflections": {
+    "title": "Chapter XXI. Reflections.",
+    "paragraphs": [
+      "Chiefly, my soul, behold here the everlasting honours, joys, happiness, and blissful influences of thy Redeemer! Behold how fixed is his kingdom and dignity in the infinite, everlasting, and unchangeable wisdom, power, mercy, equity, goodness, and truth of the Most High! Behold the inexpressible judgment which kindles upon and destroys his Jewish—his heathen—his antichristian—and other incorrigible enemies! But rejoice, my soul, in this God thy Saviour. Rejoice at the glory with which he is crowned—at the life granted to and lodged in him; and in his being made blessings for evermore to MEN—blessings for evermore to ME! And let the ruinous overthrow of his Jewish or other enemies, make me to stand in awe of provoking him, by presumptuous refusals of him, or by rebellion against him. Rich is that salvation secured by him—honourable and lasting in its benefits! God gives exceedingly above what we can ask or think! Crowns, and all other enjoyments, are God’s gifts to men! All affliction or destruction of persons or nations is generally, as history proves, the reward of their sin. And the ruin of the wicked, or those who reject Jesus Christ, is but the reward of their own sin."
+    ],
+    "continues": false
+  },
+  "prev": 20,
+  "next": 22,
+  "source": {
+    "pages": "997-998, 1000"
+  }
+}

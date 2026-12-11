@@ -1,0 +1,850 @@
+{
+  "book": "Psalms",
+  "bookCode": "PSA",
+  "chapter": 61,
+  "chapterLabel": "LXI",
+  "title": "Psalms 61",
+  "summary": "<b>1</b> David fleeth to God in prayer upon his former experience. <b>4</b> He voweth perpetual service unto him, because of past, and in prospect of future mercies.",
+  "verses": [
+    {
+      "n": 1,
+      "html": "Hear my[[psa61-n01]] cry, O God; attend unto my prayer."
+    },
+    {
+      "n": 2,
+      "html": "From[[psa61-n02]] the end of the earth[[psa61-n03]] will I cry unto thee, when [[psa61-n04]]my heart is overwhelmed: lead me to [[psa61-n05]]the rock <em class=\"supplied\">that</em> is higher than I."
+    },
+    {
+      "n": 3,
+      "html": "For[[psa61-n06]] thou hast been a shelter for me, <em class=\"supplied\">and</em> a strong tower from the enemy."
+    },
+    {
+      "n": 4,
+      "html": "I[[psa61-n07]] will abide in thy tabernacle for ever: I will trust[[psa61-n08]] in the covert of thy wings.[[psa61-n09]] Selah.[[psa61-n10]]"
+    },
+    {
+      "n": 5,
+      "html": "For thou, O God, [[psa61-n11]]hast heard my vows: thou hast given <em class=\"supplied\">me</em> [[psa61-n12]]the heritage of those that fear thy name."
+    },
+    {
+      "n": 6,
+      "html": "Thou wilt prolong the king’s life:[[psa61-n13]] <em class=\"supplied\">and</em> his years as many generations.[[psa61-n14]]"
+    },
+    {
+      "n": 7,
+      "html": "He shall abide [[psa61-n15]]before God for ever: O prepare [[psa61-n16]]mercy and truth, <em class=\"supplied\">which</em> may preserve him."
+    },
+    {
+      "n": 8,
+      "html": "So[[psa61-n17]] will I sing praise unto thy name for ever, that I may daily perform my vows."
+    }
+  ],
+  "notes": {
+    "psa61-n01": {
+      "marker": "b",
+      "kind": "ref",
+      "anchor": "my",
+      "html": "<p class=\"note-refs\">Ps. 4. 1; 5. 1, 2; 64. 1; 80. 1; 130. 2. Phi. 4. 6, 19.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 4,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Psalms 4:1"
+        },
+        {
+          "book": "PSA",
+          "chapter": 5,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Psalms 5:1, 2"
+        },
+        {
+          "book": "PSA",
+          "chapter": 64,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Psalms 64:1"
+        },
+        {
+          "book": "PSA",
+          "chapter": 80,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Psalms 80:1"
+        },
+        {
+          "book": "PSA",
+          "chapter": 130,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Psalms 130:2"
+        },
+        {
+          "book": "PHP",
+          "chapter": 4,
+          "verses": [
+            [
+              6,
+              6
+            ],
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Philippians 4:6, 19"
+        }
+      ]
+    },
+    "psa61-n02": {
+      "marker": "c",
+      "kind": "ref",
+      "anchor": "From",
+      "html": "<p class=\"note-refs\">Ps. 42. 6. 1 Ti. 2. 8.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 42,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Psalms 42:6"
+        },
+        {
+          "book": "1TI",
+          "chapter": 2,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "1 Timothy 2:8"
+        }
+      ]
+    },
+    "psa61-n03": {
+      "marker": "1",
+      "kind": "note",
+      "anchor": "earth",
+      "html": "<p><i>End of the earth</i>.—From the ‘sorrows of death,’ the <i>end</i> of all that dwell on the earth, Ps. 116. 3, 4, 8.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 116,
+          "verses": [
+            [
+              3,
+              3
+            ],
+            [
+              4,
+              4
+            ],
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Psalms 116:3, 4, 8"
+        }
+      ]
+    },
+    "psa61-n04": {
+      "marker": "d",
+      "kind": "ref",
+      "anchor": "my",
+      "html": "<p class=\"note-refs\">La. 3. 65. Ps. iii.–v. xlii. xliii.; 54. 11; lv. cii. cxliii.</p>",
+      "citations": [
+        {
+          "book": "LAM",
+          "chapter": 3,
+          "verses": [
+            [
+              65,
+              65
+            ]
+          ],
+          "label": "Lamentations 3:65"
+        },
+        {
+          "book": "PSA",
+          "chapter": 3,
+          "verses": [
+            [
+              1,
+              8
+            ]
+          ],
+          "whole": true,
+          "label": "Psalms 3"
+        }
+      ]
+    },
+    "psa61-n05": {
+      "marker": "e",
+      "kind": "ref",
+      "anchor": "the",
+      "html": "<p class=\"note-refs\">Pr. 18. 10. Ps. 18. 46; 91. 1–16; 92. 15; 46. 1, 11; ver. 3.</p>",
+      "citations": [
+        {
+          "book": "PRO",
+          "chapter": 18,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Proverbs 18:10"
+        },
+        {
+          "book": "PSA",
+          "chapter": 18,
+          "verses": [
+            [
+              46,
+              46
+            ]
+          ],
+          "label": "Psalms 18:46"
+        },
+        {
+          "book": "PSA",
+          "chapter": 91,
+          "verses": [
+            [
+              1,
+              16
+            ]
+          ],
+          "label": "Psalms 91:1–16"
+        },
+        {
+          "book": "PSA",
+          "chapter": 92,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Psalms 92:15"
+        },
+        {
+          "book": "PSA",
+          "chapter": 46,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Psalms 46:1, 11"
+        },
+        {
+          "book": "PSA",
+          "chapter": 61,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Psalms 61:3"
+        }
+      ]
+    },
+    "psa61-n06": {
+      "marker": "g",
+      "kind": "ref",
+      "anchor": "For",
+      "html": "<p class=\"note-refs\">2 Co. 1. 10. Is. 46. 3, 4. Pr. 18. 10.</p>",
+      "citations": [
+        {
+          "book": "2CO",
+          "chapter": 1,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "2 Corinthians 1:10"
+        },
+        {
+          "book": "ISA",
+          "chapter": 46,
+          "verses": [
+            [
+              3,
+              3
+            ],
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Isaiah 46:3, 4"
+        },
+        {
+          "book": "PRO",
+          "chapter": 18,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Proverbs 18:10"
+        }
+      ]
+    },
+    "psa61-n07": {
+      "marker": "h",
+      "kind": "ref",
+      "anchor": "I",
+      "html": "<p class=\"note-refs\">Ps. 27. 4; 42. 2, 8, 11; 91. 2, 4; 57. 1; 63. 7.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 27,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Psalms 27:4"
+        },
+        {
+          "book": "PSA",
+          "chapter": 42,
+          "verses": [
+            [
+              2,
+              2
+            ],
+            [
+              8,
+              8
+            ],
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Psalms 42:2, 8, 11"
+        },
+        {
+          "book": "PSA",
+          "chapter": 91,
+          "verses": [
+            [
+              2,
+              2
+            ],
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Psalms 91:2, 4"
+        },
+        {
+          "book": "PSA",
+          "chapter": 57,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Psalms 57:1"
+        },
+        {
+          "book": "PSA",
+          "chapter": 63,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Psalms 63:7"
+        }
+      ]
+    },
+    "psa61-n08": {
+      "marker": "2",
+      "kind": "reading",
+      "anchor": "trust",
+      "html": "<p>Or, <i>make my refuge</i>.</p>",
+      "citations": []
+    },
+    "psa61-n09": {
+      "marker": "3",
+      "kind": "note",
+      "anchor": "wings",
+      "html": "<p>The wings of the cherubim overshadowing the mercy-seat, Ex. 37. 9. He. 9. 5.—C.</p>",
+      "citations": [
+        {
+          "book": "EXO",
+          "chapter": 37,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Exodus 37:9"
+        },
+        {
+          "book": "HEB",
+          "chapter": 9,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Hebrews 9:5"
+        }
+      ]
+    },
+    "psa61-n10": {
+      "marker": "4",
+      "kind": "note",
+      "anchor": "Selah",
+      "html": "<p>See note on Ps. 3. 2.—C.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 3,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Psalms 3:2"
+        }
+      ]
+    },
+    "psa61-n11": {
+      "marker": "i",
+      "kind": "ref",
+      "anchor": "hast",
+      "html": "<p class=\"note-refs\">Ps. 21. 4; 66. 13, 14; 56. 12; 116. 14; 6. 9.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 21,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Psalms 21:4"
+        },
+        {
+          "book": "PSA",
+          "chapter": 66,
+          "verses": [
+            [
+              13,
+              13
+            ],
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Psalms 66:13, 14"
+        },
+        {
+          "book": "PSA",
+          "chapter": 56,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Psalms 56:12"
+        },
+        {
+          "book": "PSA",
+          "chapter": 116,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Psalms 116:14"
+        },
+        {
+          "book": "PSA",
+          "chapter": 6,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Psalms 6:9"
+        }
+      ]
+    },
+    "psa61-n12": {
+      "marker": "j",
+      "kind": "ref",
+      "anchor": "the",
+      "html": "<p class=\"note-refs\">Ps. 16. 5–7. 1 Co. 3. 22.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 16,
+          "verses": [
+            [
+              5,
+              7
+            ]
+          ],
+          "label": "Psalms 16:5–7"
+        },
+        {
+          "book": "1CO",
+          "chapter": 3,
+          "verses": [
+            [
+              22,
+              22
+            ]
+          ],
+          "label": "1 Corinthians 3:22"
+        }
+      ]
+    },
+    "psa61-n13": {
+      "marker": "5",
+      "kind": "reading",
+      "anchor": "life",
+      "html": "<p>Heb. <i>Thou shalt add days to the days of the king</i>, Ps. 71. 9, 18; 21. 5–7.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 71,
+          "verses": [
+            [
+              9,
+              9
+            ],
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Psalms 71:9, 18"
+        },
+        {
+          "book": "PSA",
+          "chapter": 21,
+          "verses": [
+            [
+              5,
+              7
+            ]
+          ],
+          "label": "Psalms 21:5–7"
+        }
+      ]
+    },
+    "psa61-n14": {
+      "marker": "6",
+      "kind": "reading",
+      "anchor": "generations",
+      "html": "<p>Heb. <i>as generation and generation</i></p>",
+      "citations": []
+    },
+    "psa61-n15": {
+      "marker": "k",
+      "kind": "ref",
+      "anchor": "before",
+      "html": "<p class=\"note-refs\">Ps. 56. 13; 68. 3; 27. 4; 41. 12. Lu. 1. 32.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 56,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "Psalms 56:13"
+        },
+        {
+          "book": "PSA",
+          "chapter": 68,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Psalms 68:3"
+        },
+        {
+          "book": "PSA",
+          "chapter": 27,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Psalms 27:4"
+        },
+        {
+          "book": "PSA",
+          "chapter": 41,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Psalms 41:12"
+        },
+        {
+          "book": "LUK",
+          "chapter": 1,
+          "verses": [
+            [
+              32,
+              32
+            ]
+          ],
+          "label": "Luke 1:32"
+        }
+      ]
+    },
+    "psa61-n16": {
+      "marker": "l",
+      "kind": "ref",
+      "anchor": "mercy",
+      "html": "<p class=\"note-refs\">Ge. 24. 27; 32. 10. Mi. 7. 20. Ps. 40. 11; 43. 3; 57. 3. Pr. 20. 28.</p>",
+      "citations": [
+        {
+          "book": "GEN",
+          "chapter": 24,
+          "verses": [
+            [
+              27,
+              27
+            ]
+          ],
+          "label": "Genesis 24:27"
+        },
+        {
+          "book": "GEN",
+          "chapter": 32,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Genesis 32:10"
+        },
+        {
+          "book": "MIC",
+          "chapter": 7,
+          "verses": [
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Micah 7:20"
+        },
+        {
+          "book": "PSA",
+          "chapter": 40,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Psalms 40:11"
+        },
+        {
+          "book": "PSA",
+          "chapter": 43,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Psalms 43:3"
+        },
+        {
+          "book": "PSA",
+          "chapter": 57,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Psalms 57:3"
+        },
+        {
+          "book": "PRO",
+          "chapter": 20,
+          "verses": [
+            [
+              28,
+              28
+            ]
+          ],
+          "label": "Proverbs 20:28"
+        }
+      ]
+    },
+    "psa61-n17": {
+      "marker": "n",
+      "kind": "ref",
+      "anchor": "So",
+      "html": "<p class=\"note-refs\">Ps. 59. 16, 17; 56. 12; 66. 12–15; 116. 14–19; 119. 106.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 59,
+          "verses": [
+            [
+              16,
+              16
+            ],
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Psalms 59:16, 17"
+        },
+        {
+          "book": "PSA",
+          "chapter": 56,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Psalms 56:12"
+        },
+        {
+          "book": "PSA",
+          "chapter": 66,
+          "verses": [
+            [
+              12,
+              15
+            ]
+          ],
+          "label": "Psalms 66:12–15"
+        },
+        {
+          "book": "PSA",
+          "chapter": 116,
+          "verses": [
+            [
+              14,
+              19
+            ]
+          ],
+          "label": "Psalms 116:14–19"
+        },
+        {
+          "book": "PSA",
+          "chapter": 119,
+          "verses": [
+            [
+              106,
+              106
+            ]
+          ],
+          "label": "Psalms 119:106"
+        }
+      ]
+    }
+  },
+  "verseCommentary": {
+    "title": "PSALM LXI.",
+    "items": [
+      {
+        "heading": "Ver. 1.",
+        "paragraphs": [
+          "That this is a prophetic prayer of the Messiah cannot be doubted, when the description of his immortal person and reign, ver. 6, 7, are considered. Of no other can they be spoken—of him they are literally true, therefore to him they infallibly belong. C."
+        ]
+      },
+      {
+        "heading": "Ver. 2.",
+        "paragraphs": [
+          "This is the prayer of an exile, far from home, and far from God’s sanctuary. If written by David, as is probable, it must have been during Absalom’s rebellion. Even then, when in trouble and in imminent danger, his faith in God does not desert him. Sustained by it he rises above temporary calamities and predicts his triumphant return to his home, and concludes with the noble declaration, ‘So will I sing praise unto thy name for ever; that I may daily perform my vows.’ P.—Higher than I. He that was ‘in the form of God,’ and who ‘counted it not robbery to be equal with God,’ having taken ‘the form of a servant, and humbled himself,’ uses these words, sustained by ‘the joy set before him,’ Phi. 2. 6–11; He. 12. 2. C."
+        ]
+      }
+    ]
+  },
+  "reflections": {
+    "title": "Chapter LXI. Reflections.",
+    "paragraphs": [
+      "Often are the saints overwhelmed with their sense of sin, their troubles, temptations, and fears. But whatever we be, and in whatever condition, a throne of grace and a prayer-hearing God are at hand to apply to. Jesus, the establishing and protecting Rock, is near; and his Word and Spirit are ready to lead us to him. And every former experience of protection or deliverance ought to encourage our flight to his refuge. Our trusting to his promises, perfections, and providences, and our cordial worship of him here, will issue in our being for ever with him in his mansions of glory above.—God hears our prayers, regards our vows, and will provide for us everything good. We are heirs of God and joint-heirs with Christ. Since King Jesus for ever lives, for ever sits enthroned amidst mercy and truth, we may confidently expect to live and reign with him in everlasting felicity and praise. Let then the vows which we have made be conscientiously performed; and let praising of God and paying of our vows be our daily employment."
+    ],
+    "continues": false
+  },
+  "prev": 60,
+  "next": 62,
+  "source": {
+    "pages": "1025-1026"
+  }
+}

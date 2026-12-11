@@ -1,0 +1,3665 @@
+{
+  "book": "Mark",
+  "bookCode": "MRK",
+  "chapter": 1,
+  "chapterLabel": "I",
+  "title": "Mark 1",
+  "bookIntroduction": {
+    "title": "THE GOSPEL ACCORDING TO SAINT MARK.",
+    "paragraphs": [
+      "Mark, the writer of the following Gospel, is generally supposed to be the person called John, surnamed Mark, who was nephew to Barnabas, Col. 4. 10, and the son of that Mary at whose house many were assembled praying when Peter was delivered from prison, Ac. 12. 12. Peter calls him ‘Marcus my son,’ 1 Pe. 5. 13, most probably as Paul calls Timothy ‘my son in the gospel,’ both being spiritual children of their respective fathers in Christ. He accompanied Paul in his travels, Ac. 12. 25; 13. 5–13; 15. 36–41; 2 Ti. 4. 11; Phile. 24; and he is said to have been amanuensis to Peter, and to have prepared his gospel narrative under Peter’s inspection, and chiefly for the use of the Gentile converts. The internal evidence of this Gospel seems to favour this statement, for many things particularly honourable to Peter are omitted, while his weaknesses and faults are minutely detailed; given, as it were, con amore, not with the vain ostentation of a proud humility, but with the inward desire to humble the sinner and exalt the Saviour. Some learned commentators have represented it as an abridgment of the larger narrative of Matthew. But though there is doubtless a considerable agreement, yet Mark omits many important particulars mentioned by Matthew, and adds others, dilating upon some things only cursorily noticed by Matthew, and differs from him considerably in the order of time. So that, these things considered, there can appear no reason for supposing one Gospel an abridgment of the other, but that each is an independent narrative of the same events, derived from the same sources, and varying only as it pleased the Holy Spirit that the one should form a supplement or exposition to the other. That the Gospel of Mark was originally written in Greek, is the uniform voice of antiquity; though some, on the ground of a few Latin words, have supposed it originally written in Latin. But the use of a few Latin words in a Greek discourse may be easily accounted for by the residence of Mark at Rome, and the fact of his writing for a people who generally spoke Latin, yet as generally read and understood Greek, and considered it the most efficient vehicle for public instruction. Mark, as writing more immediately for the Gentiles, omits the genealogy of our Lord, so specially recorded by Matthew and Luke; but though omitting his record as ‘Son of man,’ he opens his history with asserting him to have been ‘the Son of God.’ C.",
+      "One or two other characteristics of Mark’s Gospel are worthy of note:—(1) It contains fewer quotations from the Old Testament than the other Gospels. The reason is obvious; such quotations would not have been received as authoritative by those to whom the Gospel was immediately addressed. (2) It contains explanations of Jewish rites. (3) It gives interpretations of Aramaic words. (4) Passages abound in which hopes are held out to the heathen of admission to the kingdom of heaven even without the Jews, ch. 12. 9, and in which the religion of the heart is placed far above mere formality, ch. 2. 18; 3. 1–5; 7. 5–23. (5) It describes with greater minuteness and graphic power some of the events of our Lord’s life than the other Gospels. It dwells more on the acts and history of Christ than on his sayings:—His displays of divine power; his war with and victory over Satan; his universal benevolence; his defence and development of all that is noble, good, and pure. In a word, Mark exhibits Jesus as the founder of a religion divine in its origin, pure in its principles, and ennobling in its results. P."
+    ]
+  },
+  "summary": "<b>1</b> The office of John the Baptist. <b>9</b> Jesus is baptized, <b>12</b> tempted of the devil, <b>14</b> he preacheth: <b>16</b> calleth Peter, Andrew, James, and John: <b>23</b> healeth one that had a devil, <b>29</b> Peter’s mother-in-law, <b>32</b> many diseased persons, <b>40</b> and cleanseth the leper.",
+  "verses": [
+    {
+      "n": 1,
+      "html": "The [[mrk1-n01]]beginning[[mrk1-n02]] of the gospel of Jesus Christ, [[mrk1-n03]]the Son of God;[[mrk1-n04]]"
+    },
+    {
+      "n": 2,
+      "html": "As it is [[mrk1-n05]]written in the [[mrk1-n06]]prophets, [[mrk1-n07]]Behold, I send my messenger before thy face, which shall prepare thy way before thee."
+    },
+    {
+      "n": 3,
+      "html": "The[[mrk1-n08]] voice of one crying in the wilderness, Prepare ye the way of the Lord, make his paths straight."
+    },
+    {
+      "n": 4,
+      "html": "John[[mrk1-n09]] did baptize in the wilderness, and preach the baptism of repentance for[[mrk1-n10]] the remission of sins."
+    },
+    {
+      "n": 5,
+      "html": "And[[mrk1-n11]] there went out unto him all the land of Judæa, and they of Jerusalem, and were all baptized of him in the river of Jordan, [[mrk1-n12]]confessing their sins."
+    },
+    {
+      "n": 6,
+      "html": "And John was [[mrk1-n13]]clothed with camel’s hair, and with a girdle of a skin about his loins; and he did eat locusts and wild honey;"
+    },
+    {
+      "n": 7,
+      "html": "And preached, saying, [[mrk1-n14]]There cometh one mightier than I after me, the latchet of whose shoes I am not worthy to stoop down and unloose."
+    },
+    {
+      "n": 8,
+      "html": "I[[mrk1-n15]] indeed have baptized you with water: but he shall baptize you with the Holy Ghost."
+    },
+    {
+      "n": 9,
+      "html": "And[[mrk1-n16]] it came to pass in those days, that Jesus came from Nazareth of Galilee, and was baptized of John in Jordan."
+    },
+    {
+      "n": 10,
+      "html": "And straightway coming up out of the water, he saw the heavens opened,[[mrk1-n17]] and the Spirit[[mrk1-n18]] like a dove descending upon him:"
+    },
+    {
+      "n": 11,
+      "html": "And [[mrk1-n19]]there came a voice from heaven, <em class=\"supplied\">saying</em>, Thou art my beloved Son, in whom I am well pleased.[[mrk1-n20]]"
+    },
+    {
+      "n": 12,
+      "html": "And[[mrk1-n21]] immediately the Spirit driveth him[[mrk1-n22]] into the wilderness."
+    },
+    {
+      "n": 13,
+      "html": "And he was there in the wilderness forty days, tempted of Satan; and was [[mrk1-n23]]with the wild beasts; and the angels [[mrk1-n24]]ministered unto him.[[mrk1-n25]]"
+    },
+    {
+      "n": 14,
+      "html": "Now after that [[mrk1-n26]]John was put in prison, Jesus came into Galilee, preaching [[mrk1-n27]]the gospel of the kingdom of God,"
+    },
+    {
+      "n": 15,
+      "html": "And saying, [[mrk1-n28]]The time is fulfilled, [[mrk1-n29]]and the kingdom of God is at hand: [[mrk1-n30]]repent ye, and believe the gospel."
+    },
+    {
+      "n": 16,
+      "html": "Now[[mrk1-n31]] as he walked by the sea of Galilee, he saw Simon and Andrew his brother casting a net into the sea: for they were fishers."
+    },
+    {
+      "n": 17,
+      "html": "And Jesus said unto them, Come ye after me, and I will make you to become [[mrk1-n32]]fishers of men."
+    },
+    {
+      "n": 18,
+      "html": "And straightway they forsook their nets, and followed him."
+    },
+    {
+      "n": 19,
+      "html": "And when he had gone a little further thence, he saw James the <em class=\"supplied\">son</em> of Zebedee, and John his brother, who also were in the ship mending their nets."
+    },
+    {
+      "n": 20,
+      "html": "And straightway he called them: and they [[mrk1-n33]]left their father Zebedee in the ship with the hired servants, and went after him."
+    },
+    {
+      "n": 21,
+      "html": "And[[mrk1-n34]] they went into Capernaum; and straightway on the sabbath day he entered into the synagogue, and taught."
+    },
+    {
+      "n": 22,
+      "html": "And[[mrk1-n35]] they were astonished at his doctrine: for he taught them as one that had authority, and not as the scribes."
+    },
+    {
+      "n": 23,
+      "html": "And[[mrk1-n36]] there was in their synagogue a man with an unclean spirit; and he cried out,"
+    },
+    {
+      "n": 24,
+      "html": "Saying, [[mrk1-n37]]Let <em class=\"supplied\">us</em> alone; what have we to do with thee, thou Jesus of Nazareth? art thou come to destroy us? I know thee who thou art, [[mrk1-n38]]the Holy One of God.[[mrk1-n39]]"
+    },
+    {
+      "n": 25,
+      "html": "And Jesus [[mrk1-n40]]rebuked him, saying, Hold thy peace, and come out of him."
+    },
+    {
+      "n": 26,
+      "html": "And[[mrk1-n41]] when the unclean spirit had torn [[mrk1-n42]]him, and cried with a loud voice, he came out of him."
+    },
+    {
+      "n": 27,
+      "html": "And[[mrk1-n43]] they were all amazed, insomuch that they questioned among themselves, saying, What thing is this? what new doctrine <em class=\"supplied\">is</em> this? for with authority commandeth he even the unclean spirits, and they do obey him."
+    },
+    {
+      "n": 28,
+      "html": "And[[mrk1-n44]] immediately his fame spread abroad throughout all the region round about Galilee."
+    },
+    {
+      "n": 29,
+      "html": "And[[mrk1-n45]] forthwith, when they were come out of the synagogue, they entered into the house of Simon and Andrew, with James and John."
+    },
+    {
+      "n": 30,
+      "html": "But Simon’s wife’s mother lay sick of a fever, and anon they tell him of her."
+    },
+    {
+      "n": 31,
+      "html": "And he came and took her by the hand, and lifted her up; [[mrk1-n46]]and immediately the fever left her, and she [[mrk1-n47]]ministered unto them."
+    },
+    {
+      "n": 32,
+      "html": "And [[mrk1-n48]]at even, when the sun did set,[[mrk1-n49]] they brought unto him all that were diseased, and them that were possessed with devils."
+    },
+    {
+      "n": 33,
+      "html": "And all the city was gathered together at the door."
+    },
+    {
+      "n": 34,
+      "html": "And he healed many that were sick of divers diseases,[[mrk1-n50]] and cast out many devils; [[mrk1-n51]]and suffered not the devils [[mrk1-n52]]to speak, because they knew him.[[mrk1-n53]]"
+    },
+    {
+      "n": 35,
+      "html": "And [[mrk1-n54]]in the morning, rising up a great while before day, he went out, and departed into a solitary place, and there prayed.[[mrk1-n55]]"
+    },
+    {
+      "n": 36,
+      "html": "And Simon and they that were with him followed after him."
+    },
+    {
+      "n": 37,
+      "html": "And when they had found him, they said unto him, [[mrk1-n56]]All <em class=\"supplied\">men</em> seek for thee."
+    },
+    {
+      "n": 38,
+      "html": "And he said unto them, [[mrk1-n57]]Let us go into the next towns, that I may preach there also: for therefore came I forth."
+    },
+    {
+      "n": 39,
+      "html": "And he preached in their synagogues throughout all Galilee, and [[mrk1-n58]]cast out devils."
+    },
+    {
+      "n": 40,
+      "html": "And[[mrk1-n59]] there came a leper to him, beseeching him, and kneeling down to him, and saying unto him, [[mrk1-n60]]If thou wilt, thou canst make me clean."
+    },
+    {
+      "n": 41,
+      "html": "And Jesus, [[mrk1-n61]]moved with compassion, put forth <em class=\"supplied\">his</em> hand, and touched him, and saith unto him, I will; be thou clean."
+    },
+    {
+      "n": 42,
+      "html": "And as soon as he had spoken, [[mrk1-n62]]immediately the leprosy departed from him, and he was cleansed."
+    },
+    {
+      "n": 43,
+      "html": "And he straitly charged him, and forthwith sent him away;"
+    },
+    {
+      "n": 44,
+      "html": "And saith unto him, [[mrk1-n63]]See thou say nothing to any man: but go thy way, shew thyself to the priest, and offer for thy cleansing those things which Moses commanded, [[mrk1-n64]]for a testimony unto them."
+    },
+    {
+      "n": 45,
+      "html": "But[[mrk1-n65]] he went out, and began to publish <em class=\"supplied\">it</em> much, and to blaze abroad the matter, insomuch that Jesus could no more openly enter into the city, but was without in desert places: and they came to him from every quarter."
+    }
+  ],
+  "notes": {
+    "mrk1-n01": {
+      "marker": "a",
+      "kind": "ref",
+      "anchor": "beginning",
+      "html": "<p class=\"note-refs\">Mat. 11. 12. Lu. 2. 10, 11. Is. 40. 1–11. Mat. 3. 2; 17. 11.</p>",
+      "citations": [
+        {
+          "book": "MAT",
+          "chapter": 11,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Matthew 11:12"
+        },
+        {
+          "book": "LUK",
+          "chapter": 2,
+          "verses": [
+            [
+              10,
+              10
+            ],
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Luke 2:10, 11"
+        },
+        {
+          "book": "ISA",
+          "chapter": 40,
+          "verses": [
+            [
+              1,
+              11
+            ]
+          ],
+          "label": "Isaiah 40:1–11"
+        },
+        {
+          "book": "MAT",
+          "chapter": 3,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Matthew 3:2"
+        },
+        {
+          "book": "MAT",
+          "chapter": 17,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Matthew 17:11"
+        }
+      ]
+    },
+    "mrk1-n02": {
+      "marker": "1",
+      "kind": "note",
+      "anchor": "beginning",
+      "html": "<p><i>The beginning of the gospel of Jesus Christ</i> was the preaching of John the Baptist, calling upon men to prepare the way of JEHOVAH.—C.</p>",
+      "citations": []
+    },
+    "mrk1-n03": {
+      "marker": "b",
+      "kind": "ref",
+      "anchor": "the",
+      "html": "<p class=\"note-refs\">He. 1. 1, 2. Ps. 2. 7. Mat. 3. 17; 16. 16; 17. 5; 26. 63, 64. Jn. 1. 49; 6. 69; 10. 30, 35; 3. 16; 1. 14. Ro. 8. 3.</p>",
+      "citations": [
+        {
+          "book": "HEB",
+          "chapter": 1,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Hebrews 1:1, 2"
+        },
+        {
+          "book": "PSA",
+          "chapter": 2,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Psalms 2:7"
+        },
+        {
+          "book": "MAT",
+          "chapter": 3,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Matthew 3:17"
+        },
+        {
+          "book": "MAT",
+          "chapter": 16,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Matthew 16:16"
+        },
+        {
+          "book": "MAT",
+          "chapter": 17,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Matthew 17:5"
+        },
+        {
+          "book": "MAT",
+          "chapter": 26,
+          "verses": [
+            [
+              63,
+              63
+            ],
+            [
+              64,
+              64
+            ]
+          ],
+          "label": "Matthew 26:63, 64"
+        },
+        {
+          "book": "JHN",
+          "chapter": 1,
+          "verses": [
+            [
+              49,
+              49
+            ]
+          ],
+          "label": "John 1:49"
+        },
+        {
+          "book": "JHN",
+          "chapter": 6,
+          "verses": [
+            [
+              69,
+              69
+            ]
+          ],
+          "label": "John 6:69"
+        },
+        {
+          "book": "JHN",
+          "chapter": 10,
+          "verses": [
+            [
+              30,
+              30
+            ],
+            [
+              35,
+              35
+            ]
+          ],
+          "label": "John 10:30, 35"
+        },
+        {
+          "book": "JHN",
+          "chapter": 3,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "John 3:16"
+        },
+        {
+          "book": "JHN",
+          "chapter": 1,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "John 1:14"
+        },
+        {
+          "book": "ROM",
+          "chapter": 8,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Romans 8:3"
+        }
+      ]
+    },
+    "mrk1-n04": {
+      "marker": "2",
+      "kind": "note",
+      "anchor": "God",
+      "html": "<p>Mark’s object being to develop the system of religion established by our Lord, and not to write a mere biography, he passes over Christ’s early life, and begins with the preaching of John, which was the introduction to our Lord’s mission; and with his baptism, which was his solemn consecration to office.—P.</p>",
+      "citations": []
+    },
+    "mrk1-n05": {
+      "marker": "c",
+      "kind": "ref",
+      "anchor": "written",
+      "html": "<p class=\"note-refs\">Ps. 40. 7. Mat. 2. 5.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 40,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Psalms 40:7"
+        },
+        {
+          "book": "MAT",
+          "chapter": 2,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Matthew 2:5"
+        }
+      ]
+    },
+    "mrk1-n06": {
+      "marker": "3",
+      "kind": "reading",
+      "anchor": "prophets",
+      "html": "<p>Instead of <i>prophets</i>, several MSS., and most of the ancient versions, read, ‘the prophet Isaiah.’—C.</p>",
+      "citations": []
+    },
+    "mrk1-n07": {
+      "marker": "d",
+      "kind": "ref",
+      "anchor": "Behold",
+      "html": "<p class=\"note-refs\">Mal. 3. 1. Mat. 11. 10. Lu. 7. 27.</p>",
+      "citations": [
+        {
+          "book": "MAL",
+          "chapter": 3,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Malachi 3:1"
+        },
+        {
+          "book": "MAT",
+          "chapter": 11,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Matthew 11:10"
+        },
+        {
+          "book": "LUK",
+          "chapter": 7,
+          "verses": [
+            [
+              27,
+              27
+            ]
+          ],
+          "label": "Luke 7:27"
+        }
+      ]
+    },
+    "mrk1-n08": {
+      "marker": "e",
+      "kind": "ref",
+      "anchor": "The",
+      "html": "<p class=\"note-refs\">Is. 40. 3. Lu. 3. 4; 1. 76. Jn. 1. 15, 23. Mat. 3. 3.</p>",
+      "citations": [
+        {
+          "book": "ISA",
+          "chapter": 40,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Isaiah 40:3"
+        },
+        {
+          "book": "LUK",
+          "chapter": 3,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Luke 3:4"
+        },
+        {
+          "book": "LUK",
+          "chapter": 1,
+          "verses": [
+            [
+              76,
+              76
+            ]
+          ],
+          "label": "Luke 1:76"
+        },
+        {
+          "book": "JHN",
+          "chapter": 1,
+          "verses": [
+            [
+              15,
+              15
+            ],
+            [
+              23,
+              23
+            ]
+          ],
+          "label": "John 1:15, 23"
+        },
+        {
+          "book": "MAT",
+          "chapter": 3,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Matthew 3:3"
+        }
+      ]
+    },
+    "mrk1-n09": {
+      "marker": "g",
+      "kind": "ref",
+      "anchor": "John",
+      "html": "<p class=\"note-refs\">Mat. 3. 1, 2; 11. 10. Lu. 3. 3. Jn. 1. 31; 3. 23. Mal. 4. 5. Ac. 19. 4; 2. 38; 22. 16.</p>",
+      "citations": [
+        {
+          "book": "MAT",
+          "chapter": 3,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Matthew 3:1, 2"
+        },
+        {
+          "book": "MAT",
+          "chapter": 11,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Matthew 11:10"
+        },
+        {
+          "book": "LUK",
+          "chapter": 3,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Luke 3:3"
+        },
+        {
+          "book": "JHN",
+          "chapter": 1,
+          "verses": [
+            [
+              31,
+              31
+            ]
+          ],
+          "label": "John 1:31"
+        },
+        {
+          "book": "JHN",
+          "chapter": 3,
+          "verses": [
+            [
+              23,
+              23
+            ]
+          ],
+          "label": "John 3:23"
+        },
+        {
+          "book": "MAL",
+          "chapter": 4,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Malachi 4:5"
+        },
+        {
+          "book": "ACT",
+          "chapter": 19,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Acts 19:4"
+        },
+        {
+          "book": "ACT",
+          "chapter": 2,
+          "verses": [
+            [
+              38,
+              38
+            ]
+          ],
+          "label": "Acts 2:38"
+        },
+        {
+          "book": "ACT",
+          "chapter": 22,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Acts 22:16"
+        }
+      ]
+    },
+    "mrk1-n10": {
+      "marker": "4",
+      "kind": "reading",
+      "anchor": "for",
+      "html": "<p>Or, <i>unto</i>.</p>",
+      "citations": []
+    },
+    "mrk1-n11": {
+      "marker": "h",
+      "kind": "ref",
+      "anchor": "And",
+      "html": "<p class=\"note-refs\">Mat. 3. 5. Lu. 1. 17, 76. Jn. 3. 22; 5. 35. Ac. 2. 38; 19. 18. Je. 3. 13.</p>",
+      "citations": [
+        {
+          "book": "MAT",
+          "chapter": 3,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Matthew 3:5"
+        },
+        {
+          "book": "LUK",
+          "chapter": 1,
+          "verses": [
+            [
+              17,
+              17
+            ],
+            [
+              76,
+              76
+            ]
+          ],
+          "label": "Luke 1:17, 76"
+        },
+        {
+          "book": "JHN",
+          "chapter": 3,
+          "verses": [
+            [
+              22,
+              22
+            ]
+          ],
+          "label": "John 3:22"
+        },
+        {
+          "book": "JHN",
+          "chapter": 5,
+          "verses": [
+            [
+              35,
+              35
+            ]
+          ],
+          "label": "John 5:35"
+        },
+        {
+          "book": "ACT",
+          "chapter": 2,
+          "verses": [
+            [
+              38,
+              38
+            ]
+          ],
+          "label": "Acts 2:38"
+        },
+        {
+          "book": "ACT",
+          "chapter": 19,
+          "verses": [
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Acts 19:18"
+        },
+        {
+          "book": "JER",
+          "chapter": 3,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "Jeremiah 3:13"
+        }
+      ]
+    },
+    "mrk1-n12": {
+      "marker": "i",
+      "kind": "ref",
+      "anchor": "confessing",
+      "html": "<p class=\"note-refs\">Le. 26. 40–42. Ps. 32. 5. Pr. 28. 13. 1 Jn. 1. 8–10.</p>",
+      "citations": [
+        {
+          "book": "LEV",
+          "chapter": 26,
+          "verses": [
+            [
+              40,
+              42
+            ]
+          ],
+          "label": "Leviticus 26:40–42"
+        },
+        {
+          "book": "PSA",
+          "chapter": 32,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Psalms 32:5"
+        },
+        {
+          "book": "PRO",
+          "chapter": 28,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "Proverbs 28:13"
+        },
+        {
+          "book": "1JN",
+          "chapter": 1,
+          "verses": [
+            [
+              8,
+              10
+            ]
+          ],
+          "label": "1 John 1:8–10"
+        }
+      ]
+    },
+    "mrk1-n13": {
+      "marker": "j",
+      "kind": "ref",
+      "anchor": "clothed",
+      "html": "<p class=\"note-refs\">Mat. 3. 4. 2 Ki. 1. 8. Zec. 13. 4. Le. 11. 22.</p>",
+      "citations": [
+        {
+          "book": "MAT",
+          "chapter": 3,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Matthew 3:4"
+        },
+        {
+          "book": "2KI",
+          "chapter": 1,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "2 Kings 1:8"
+        },
+        {
+          "book": "ZEC",
+          "chapter": 13,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Zechariah 13:4"
+        },
+        {
+          "book": "LEV",
+          "chapter": 11,
+          "verses": [
+            [
+              22,
+              22
+            ]
+          ],
+          "label": "Leviticus 11:22"
+        }
+      ]
+    },
+    "mrk1-n14": {
+      "marker": "k",
+      "kind": "ref",
+      "anchor": "There",
+      "html": "<p class=\"note-refs\">Mat. 3. 11. Lu. 3. 16. Jn. 1. 17, 27; 3. 28–31. Mat. 3. 14. Ac. 13. 25.</p>",
+      "citations": [
+        {
+          "book": "MAT",
+          "chapter": 3,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Matthew 3:11"
+        },
+        {
+          "book": "LUK",
+          "chapter": 3,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Luke 3:16"
+        },
+        {
+          "book": "JHN",
+          "chapter": 1,
+          "verses": [
+            [
+              17,
+              17
+            ],
+            [
+              27,
+              27
+            ]
+          ],
+          "label": "John 1:17, 27"
+        },
+        {
+          "book": "JHN",
+          "chapter": 3,
+          "verses": [
+            [
+              28,
+              31
+            ]
+          ],
+          "label": "John 3:28–31"
+        },
+        {
+          "book": "MAT",
+          "chapter": 3,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Matthew 3:14"
+        },
+        {
+          "book": "ACT",
+          "chapter": 13,
+          "verses": [
+            [
+              25,
+              25
+            ]
+          ],
+          "label": "Acts 13:25"
+        }
+      ]
+    },
+    "mrk1-n15": {
+      "marker": "l",
+      "kind": "ref",
+      "anchor": "I",
+      "html": "<p class=\"note-refs\">Mat. 3. 11. Lu. 3. 16, with Is. 44. 3, 4. Joel 2. 28. Ac. 1. 5; 2. 4, 17; 10. 45; 11. 15, 16; 19. 4. 1 Co. 12. 13.</p>",
+      "citations": [
+        {
+          "book": "MAT",
+          "chapter": 3,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Matthew 3:11"
+        },
+        {
+          "book": "LUK",
+          "chapter": 3,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Luke 3:16"
+        },
+        {
+          "book": "ISA",
+          "chapter": 44,
+          "verses": [
+            [
+              3,
+              3
+            ],
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Isaiah 44:3, 4"
+        },
+        {
+          "book": "JOL",
+          "chapter": 2,
+          "verses": [
+            [
+              28,
+              28
+            ]
+          ],
+          "label": "Joel 2:28"
+        },
+        {
+          "book": "ACT",
+          "chapter": 1,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Acts 1:5"
+        },
+        {
+          "book": "ACT",
+          "chapter": 2,
+          "verses": [
+            [
+              4,
+              4
+            ],
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Acts 2:4, 17"
+        },
+        {
+          "book": "ACT",
+          "chapter": 10,
+          "verses": [
+            [
+              45,
+              45
+            ]
+          ],
+          "label": "Acts 10:45"
+        },
+        {
+          "book": "ACT",
+          "chapter": 11,
+          "verses": [
+            [
+              15,
+              15
+            ],
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Acts 11:15, 16"
+        },
+        {
+          "book": "ACT",
+          "chapter": 19,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Acts 19:4"
+        },
+        {
+          "book": "1CO",
+          "chapter": 12,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "1 Corinthians 12:13"
+        }
+      ]
+    },
+    "mrk1-n16": {
+      "marker": "n",
+      "kind": "ref",
+      "anchor": "And",
+      "html": "<p class=\"note-refs\">Mat. 3. 13–17. Lu. 3. 21–23. Jn. 1. 32, 33.</p>",
+      "citations": [
+        {
+          "book": "MAT",
+          "chapter": 3,
+          "verses": [
+            [
+              13,
+              17
+            ]
+          ],
+          "label": "Matthew 3:13–17"
+        },
+        {
+          "book": "LUK",
+          "chapter": 3,
+          "verses": [
+            [
+              21,
+              23
+            ]
+          ],
+          "label": "Luke 3:21–23"
+        },
+        {
+          "book": "JHN",
+          "chapter": 1,
+          "verses": [
+            [
+              32,
+              32
+            ],
+            [
+              33,
+              33
+            ]
+          ],
+          "label": "John 1:32, 33"
+        }
+      ]
+    },
+    "mrk1-n17": {
+      "marker": "5",
+      "kind": "reading",
+      "anchor": "opened",
+      "html": "<p>Or, <i>cloven</i> or <i>rent</i>.</p>",
+      "citations": []
+    },
+    "mrk1-n18": {
+      "marker": "o",
+      "kind": "ref",
+      "anchor": "Spirit",
+      "html": "<p class=\"note-refs\">Is. 42. 1.</p>",
+      "citations": [
+        {
+          "book": "ISA",
+          "chapter": 42,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Isaiah 42:1"
+        }
+      ]
+    },
+    "mrk1-n19": {
+      "marker": "p",
+      "kind": "ref",
+      "anchor": "there",
+      "html": "<p class=\"note-refs\">Ps. 2. 7. Is. 42. 1, 21; 49. 3. Mat. 3. 17; 17. 5. ch. 9. 7. Col. 1. 13. Jn. 10. 17. 2 Pe. 1. 17.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 2,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Psalms 2:7"
+        },
+        {
+          "book": "ISA",
+          "chapter": 42,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "Isaiah 42:1, 21"
+        },
+        {
+          "book": "ISA",
+          "chapter": 49,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Isaiah 49:3"
+        },
+        {
+          "book": "MAT",
+          "chapter": 3,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Matthew 3:17"
+        },
+        {
+          "book": "MAT",
+          "chapter": 17,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Matthew 17:5"
+        },
+        {
+          "book": "MRK",
+          "chapter": 9,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Mark 9:7"
+        },
+        {
+          "book": "COL",
+          "chapter": 1,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "Colossians 1:13"
+        },
+        {
+          "book": "JHN",
+          "chapter": 10,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "John 10:17"
+        },
+        {
+          "book": "2PE",
+          "chapter": 1,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "2 Peter 1:17"
+        }
+      ]
+    },
+    "mrk1-n20": {
+      "marker": "6",
+      "kind": "note",
+      "anchor": "pleased",
+      "html": "<p>See note * in second column.</p><p>* We have three independent accounts of the baptism. In the English version the words of the ‘voice from heaven’ are different in all three. In Matthew they are as follows:—‘<i>This is</i> my beloved Son, <i>in whom</i> I am well pleased;’ in Mark: ‘<i>Thou art</i> my beloved Son, <i>in whom</i> I am well pleased;’ in Luke: ‘<i>Thou art</i> my beloved Son, <i>in thee</i> I am well pleased.’ In the Greek Mark differs from Luke only in one word; the former has ᾧ (‘whom’), the latter σοι (‘thee’). The best MSS. have σοι in both, and this is the true reading; so that Mark and Luke exactly agree. In them ‘the voice’ <i>speaks to Jesus</i>. In Matthew the voice <i>speaks to the people</i>: ‘<i>This is</i>,’ &amp;c. Is it not probable, is it not natural, to conclude that both utterances were given?—P.</p>",
+      "citations": []
+    },
+    "mrk1-n21": {
+      "marker": "q",
+      "kind": "ref",
+      "anchor": "And",
+      "html": "<p class=\"note-refs\">Mat. 4. 1–11. Lu. 4. 1–13. He. 2. 17, 18; 4. 15, with De. 9. 18, 25. 1 Ki. 19. 8.</p>",
+      "citations": [
+        {
+          "book": "MAT",
+          "chapter": 4,
+          "verses": [
+            [
+              1,
+              11
+            ]
+          ],
+          "label": "Matthew 4:1–11"
+        },
+        {
+          "book": "LUK",
+          "chapter": 4,
+          "verses": [
+            [
+              1,
+              13
+            ]
+          ],
+          "label": "Luke 4:1–13"
+        },
+        {
+          "book": "HEB",
+          "chapter": 2,
+          "verses": [
+            [
+              17,
+              17
+            ],
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Hebrews 2:17, 18"
+        },
+        {
+          "book": "HEB",
+          "chapter": 4,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Hebrews 4:15"
+        },
+        {
+          "book": "DEU",
+          "chapter": 9,
+          "verses": [
+            [
+              18,
+              18
+            ],
+            [
+              25,
+              25
+            ]
+          ],
+          "label": "Deuteronomy 9:18, 25"
+        },
+        {
+          "book": "1KI",
+          "chapter": 19,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "1 Kings 19:8"
+        }
+      ]
+    },
+    "mrk1-n22": {
+      "marker": "7",
+      "kind": "note",
+      "anchor": "him",
+      "html": "<p><i>Driveth him.</i> Not by force, but by spiritual impulse.—C.</p>",
+      "citations": []
+    },
+    "mrk1-n23": {
+      "marker": "r",
+      "kind": "ref",
+      "anchor": "with",
+      "html": "<p class=\"note-refs\">Ps. 22. 6; 102. 6. Job 30. 29. Mat. 8. 20.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 22,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Psalms 22:6"
+        },
+        {
+          "book": "PSA",
+          "chapter": 102,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Psalms 102:6"
+        },
+        {
+          "book": "JOB",
+          "chapter": 30,
+          "verses": [
+            [
+              29,
+              29
+            ]
+          ],
+          "label": "Job 30:29"
+        },
+        {
+          "book": "MAT",
+          "chapter": 8,
+          "verses": [
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Matthew 8:20"
+        }
+      ]
+    },
+    "mrk1-n24": {
+      "marker": "s",
+      "kind": "ref",
+      "anchor": "ministered",
+      "html": "<p class=\"note-refs\">1 Ki. 19. 7. Mat. 26. 53. 1 Ti. 3. 16.</p>",
+      "citations": [
+        {
+          "book": "1KI",
+          "chapter": 19,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "1 Kings 19:7"
+        },
+        {
+          "book": "MAT",
+          "chapter": 26,
+          "verses": [
+            [
+              53,
+              53
+            ]
+          ],
+          "label": "Matthew 26:53"
+        },
+        {
+          "book": "1TI",
+          "chapter": 3,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "1 Timothy 3:16"
+        }
+      ]
+    },
+    "mrk1-n25": {
+      "marker": "8",
+      "kind": "note",
+      "anchor": "him",
+      "html": "<p><i>The angels ministered unto him.</i> Forget not this, O tempted and troubled believer! thy Lord was one hour with ‘the wild beasts,’ the next hour ‘the angels’ were with him! Battles, like Paul, thou mayest have with beasts at Ephesus; but glory, like the Lord, thou shalt have in heaven!—C.</p>",
+      "citations": []
+    },
+    "mrk1-n26": {
+      "marker": "t",
+      "kind": "ref",
+      "anchor": "John",
+      "html": "<p class=\"note-refs\">Mat. 4. 12; 11. 2; 14. 3. Lu. 3. 19. Jn. 3. 30.</p>",
+      "citations": [
+        {
+          "book": "MAT",
+          "chapter": 4,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Matthew 4:12"
+        },
+        {
+          "book": "MAT",
+          "chapter": 11,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Matthew 11:2"
+        },
+        {
+          "book": "MAT",
+          "chapter": 14,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Matthew 14:3"
+        },
+        {
+          "book": "LUK",
+          "chapter": 3,
+          "verses": [
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Luke 3:19"
+        },
+        {
+          "book": "JHN",
+          "chapter": 3,
+          "verses": [
+            [
+              30,
+              30
+            ]
+          ],
+          "label": "John 3:30"
+        }
+      ]
+    },
+    "mrk1-n27": {
+      "marker": "u",
+      "kind": "ref",
+      "anchor": "the",
+      "html": "<p class=\"note-refs\">Mat. 4. 17, 23. He. 2. 3. Lu. 4. 14 22, 45, 46. Ac. 10. 36–38. Is. 61. 1–3. Ep. 2. 17. Lu. 2. 10, 11; 8. 1.</p>",
+      "citations": [
+        {
+          "book": "MAT",
+          "chapter": 4,
+          "verses": [
+            [
+              17,
+              17
+            ],
+            [
+              23,
+              23
+            ]
+          ],
+          "label": "Matthew 4:17, 23"
+        },
+        {
+          "book": "HEB",
+          "chapter": 2,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Hebrews 2:3"
+        },
+        {
+          "book": "LUK",
+          "chapter": 4,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Luke 4:14"
+        },
+        {
+          "book": "ACT",
+          "chapter": 10,
+          "verses": [
+            [
+              36,
+              38
+            ]
+          ],
+          "label": "Acts 10:36–38"
+        },
+        {
+          "book": "ISA",
+          "chapter": 61,
+          "verses": [
+            [
+              1,
+              3
+            ]
+          ],
+          "label": "Isaiah 61:1–3"
+        },
+        {
+          "book": "EPH",
+          "chapter": 2,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Ephesians 2:17"
+        },
+        {
+          "book": "LUK",
+          "chapter": 2,
+          "verses": [
+            [
+              10,
+              10
+            ],
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Luke 2:10, 11"
+        },
+        {
+          "book": "LUK",
+          "chapter": 8,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Luke 8:1"
+        }
+      ]
+    },
+    "mrk1-n28": {
+      "marker": "v",
+      "kind": "ref",
+      "anchor": "The",
+      "html": "<p class=\"note-refs\">Ga. 4. 4. Ps. 110. 3. Da. 2. 44; 9. 25. Ep. 1. 10.</p>",
+      "citations": [
+        {
+          "book": "GAL",
+          "chapter": 4,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Galatians 4:4"
+        },
+        {
+          "book": "PSA",
+          "chapter": 110,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Psalms 110:3"
+        },
+        {
+          "book": "DAN",
+          "chapter": 2,
+          "verses": [
+            [
+              44,
+              44
+            ]
+          ],
+          "label": "Daniel 2:44"
+        },
+        {
+          "book": "DAN",
+          "chapter": 9,
+          "verses": [
+            [
+              25,
+              25
+            ]
+          ],
+          "label": "Daniel 9:25"
+        },
+        {
+          "book": "EPH",
+          "chapter": 1,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Ephesians 1:10"
+        }
+      ]
+    },
+    "mrk1-n29": {
+      "marker": "x",
+      "kind": "ref",
+      "anchor": "and",
+      "html": "<p class=\"note-refs\">See Mat. 4. 17; xiii.; 3. 2; 10. 7.</p>",
+      "citations": [
+        {
+          "book": "MAT",
+          "chapter": 4,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Matthew 4:17"
+        },
+        {
+          "book": "MAT",
+          "chapter": 3,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Matthew 3:2"
+        },
+        {
+          "book": "MAT",
+          "chapter": 10,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Matthew 10:7"
+        }
+      ]
+    },
+    "mrk1-n30": {
+      "marker": "y",
+      "kind": "ref",
+      "anchor": "repent",
+      "html": "<p class=\"note-refs\">Is. 55. 1–7. Ac. 2. 38, 39; 20. 21. Ro. 16. 26.</p>",
+      "citations": [
+        {
+          "book": "ISA",
+          "chapter": 55,
+          "verses": [
+            [
+              1,
+              7
+            ]
+          ],
+          "label": "Isaiah 55:1–7"
+        },
+        {
+          "book": "ACT",
+          "chapter": 2,
+          "verses": [
+            [
+              38,
+              38
+            ],
+            [
+              39,
+              39
+            ]
+          ],
+          "label": "Acts 2:38, 39"
+        },
+        {
+          "book": "ACT",
+          "chapter": 20,
+          "verses": [
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "Acts 20:21"
+        },
+        {
+          "book": "ROM",
+          "chapter": 16,
+          "verses": [
+            [
+              26,
+              26
+            ]
+          ],
+          "label": "Romans 16:26"
+        }
+      ]
+    },
+    "mrk1-n31": {
+      "marker": "z",
+      "kind": "ref",
+      "anchor": "Now",
+      "html": "<p class=\"note-refs\">Mat. 4. 18–22. Lu. 5. 1–11. Jn. 1. 35–44.</p>",
+      "citations": [
+        {
+          "book": "MAT",
+          "chapter": 4,
+          "verses": [
+            [
+              18,
+              22
+            ]
+          ],
+          "label": "Matthew 4:18–22"
+        },
+        {
+          "book": "LUK",
+          "chapter": 5,
+          "verses": [
+            [
+              1,
+              11
+            ]
+          ],
+          "label": "Luke 5:1–11"
+        },
+        {
+          "book": "JHN",
+          "chapter": 1,
+          "verses": [
+            [
+              35,
+              44
+            ]
+          ],
+          "label": "John 1:35–44"
+        }
+      ]
+    },
+    "mrk1-n32": {
+      "marker": "a",
+      "kind": "ref",
+      "anchor": "fishers",
+      "html": "<p class=\"note-refs\">Mat. 4. 18, 19. Lu. 5. 4, 10. He. 2. 3. Ep. 2. 20. Ac. 2. 4–42; 4. 4, &amp;c.</p>",
+      "citations": [
+        {
+          "book": "MAT",
+          "chapter": 4,
+          "verses": [
+            [
+              18,
+              18
+            ],
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Matthew 4:18, 19"
+        },
+        {
+          "book": "LUK",
+          "chapter": 5,
+          "verses": [
+            [
+              4,
+              4
+            ],
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Luke 5:4, 10"
+        },
+        {
+          "book": "HEB",
+          "chapter": 2,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Hebrews 2:3"
+        },
+        {
+          "book": "EPH",
+          "chapter": 2,
+          "verses": [
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Ephesians 2:20"
+        },
+        {
+          "book": "ACT",
+          "chapter": 2,
+          "verses": [
+            [
+              4,
+              42
+            ]
+          ],
+          "label": "Acts 2:4–42"
+        },
+        {
+          "book": "ACT",
+          "chapter": 4,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Acts 4:4"
+        }
+      ]
+    },
+    "mrk1-n33": {
+      "marker": "b",
+      "kind": "ref",
+      "anchor": "left",
+      "html": "<p class=\"note-refs\">Mat. 10. 37. ch. 10. 28.</p>",
+      "citations": [
+        {
+          "book": "MAT",
+          "chapter": 10,
+          "verses": [
+            [
+              37,
+              37
+            ]
+          ],
+          "label": "Matthew 10:37"
+        },
+        {
+          "book": "MRK",
+          "chapter": 10,
+          "verses": [
+            [
+              28,
+              28
+            ]
+          ],
+          "label": "Mark 10:28"
+        }
+      ]
+    },
+    "mrk1-n34": {
+      "marker": "c",
+      "kind": "ref",
+      "anchor": "And",
+      "html": "<p class=\"note-refs\">Mat. 4. 13, 23. Lu. 4. 16, 31; 13. 10. Ac. 13. 14, 27, 44; 15. 21; 17. 2; 18. 4.</p>",
+      "citations": [
+        {
+          "book": "MAT",
+          "chapter": 4,
+          "verses": [
+            [
+              13,
+              13
+            ],
+            [
+              23,
+              23
+            ]
+          ],
+          "label": "Matthew 4:13, 23"
+        },
+        {
+          "book": "LUK",
+          "chapter": 4,
+          "verses": [
+            [
+              16,
+              16
+            ],
+            [
+              31,
+              31
+            ]
+          ],
+          "label": "Luke 4:16, 31"
+        },
+        {
+          "book": "LUK",
+          "chapter": 13,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Luke 13:10"
+        },
+        {
+          "book": "ACT",
+          "chapter": 13,
+          "verses": [
+            [
+              14,
+              14
+            ],
+            [
+              27,
+              27
+            ],
+            [
+              44,
+              44
+            ]
+          ],
+          "label": "Acts 13:14, 27, 44"
+        },
+        {
+          "book": "ACT",
+          "chapter": 15,
+          "verses": [
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "Acts 15:21"
+        },
+        {
+          "book": "ACT",
+          "chapter": 17,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Acts 17:2"
+        },
+        {
+          "book": "ACT",
+          "chapter": 18,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Acts 18:4"
+        }
+      ]
+    },
+    "mrk1-n35": {
+      "marker": "d",
+      "kind": "ref",
+      "anchor": "And",
+      "html": "<p class=\"note-refs\">Mat. 7. 28, 29; 13. 54; 21. 23. ch. 11. 28. Lu. 4. 32; 7. 16; 20. 2.</p>",
+      "citations": [
+        {
+          "book": "MAT",
+          "chapter": 7,
+          "verses": [
+            [
+              28,
+              28
+            ],
+            [
+              29,
+              29
+            ]
+          ],
+          "label": "Matthew 7:28, 29"
+        },
+        {
+          "book": "MAT",
+          "chapter": 13,
+          "verses": [
+            [
+              54,
+              54
+            ]
+          ],
+          "label": "Matthew 13:54"
+        },
+        {
+          "book": "MAT",
+          "chapter": 21,
+          "verses": [
+            [
+              23,
+              23
+            ]
+          ],
+          "label": "Matthew 21:23"
+        },
+        {
+          "book": "MRK",
+          "chapter": 11,
+          "verses": [
+            [
+              28,
+              28
+            ]
+          ],
+          "label": "Mark 11:28"
+        },
+        {
+          "book": "LUK",
+          "chapter": 4,
+          "verses": [
+            [
+              32,
+              32
+            ]
+          ],
+          "label": "Luke 4:32"
+        },
+        {
+          "book": "LUK",
+          "chapter": 7,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Luke 7:16"
+        },
+        {
+          "book": "LUK",
+          "chapter": 20,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Luke 20:2"
+        }
+      ]
+    },
+    "mrk1-n36": {
+      "marker": "e",
+      "kind": "ref",
+      "anchor": "And",
+      "html": "<p class=\"note-refs\">Lu. 4. 33–37. 1 Jn. 5. 19.</p>",
+      "citations": [
+        {
+          "book": "LUK",
+          "chapter": 4,
+          "verses": [
+            [
+              33,
+              37
+            ]
+          ],
+          "label": "Luke 4:33–37"
+        },
+        {
+          "book": "1JN",
+          "chapter": 5,
+          "verses": [
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "1 John 5:19"
+        }
+      ]
+    },
+    "mrk1-n37": {
+      "marker": "g",
+      "kind": "ref",
+      "anchor": "Let",
+      "html": "<p class=\"note-refs\">Lu. 4. 41. Mat. 8. 29. ver. 34; ch. 5. 7.</p>",
+      "citations": [
+        {
+          "book": "LUK",
+          "chapter": 4,
+          "verses": [
+            [
+              41,
+              41
+            ]
+          ],
+          "label": "Luke 4:41"
+        },
+        {
+          "book": "MAT",
+          "chapter": 8,
+          "verses": [
+            [
+              29,
+              29
+            ]
+          ],
+          "label": "Matthew 8:29"
+        },
+        {
+          "book": "MRK",
+          "chapter": 1,
+          "verses": [
+            [
+              34,
+              34
+            ]
+          ],
+          "label": "Mark 1:34"
+        },
+        {
+          "book": "MRK",
+          "chapter": 5,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Mark 5:7"
+        }
+      ]
+    },
+    "mrk1-n38": {
+      "marker": "h",
+      "kind": "ref",
+      "anchor": "the",
+      "html": "<p class=\"note-refs\">Ps. 16. 10. Ac. 2. 31; 4. 27. Da. 9. 24. Lu. 1. 35.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 16,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Psalms 16:10"
+        },
+        {
+          "book": "ACT",
+          "chapter": 2,
+          "verses": [
+            [
+              31,
+              31
+            ]
+          ],
+          "label": "Acts 2:31"
+        },
+        {
+          "book": "ACT",
+          "chapter": 4,
+          "verses": [
+            [
+              27,
+              27
+            ]
+          ],
+          "label": "Acts 4:27"
+        },
+        {
+          "book": "DAN",
+          "chapter": 9,
+          "verses": [
+            [
+              24,
+              24
+            ]
+          ],
+          "label": "Daniel 9:24"
+        },
+        {
+          "book": "LUK",
+          "chapter": 1,
+          "verses": [
+            [
+              35,
+              35
+            ]
+          ],
+          "label": "Luke 1:35"
+        }
+      ]
+    },
+    "mrk1-n39": {
+      "marker": "9",
+      "kind": "note",
+      "anchor": "God",
+      "html": "<p>By this title and acknowledgment the unclean spirit sought to discredit our Lord, as if he and that spirit were acquaintances. Our Lord casts him out, to show his mercy to the sufferer, and his power over the tormentor.—C.</p>",
+      "citations": []
+    },
+    "mrk1-n40": {
+      "marker": "i",
+      "kind": "ref",
+      "anchor": "rebuked",
+      "html": "<p class=\"note-refs\">ver. 34. Lu. 4. 41. ch. 3. 11, 12. Ps. 50. 16.</p>",
+      "citations": [
+        {
+          "book": "MRK",
+          "chapter": 1,
+          "verses": [
+            [
+              34,
+              34
+            ]
+          ],
+          "label": "Mark 1:34"
+        },
+        {
+          "book": "LUK",
+          "chapter": 4,
+          "verses": [
+            [
+              41,
+              41
+            ]
+          ],
+          "label": "Luke 4:41"
+        },
+        {
+          "book": "MRK",
+          "chapter": 3,
+          "verses": [
+            [
+              11,
+              11
+            ],
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Mark 3:11, 12"
+        },
+        {
+          "book": "PSA",
+          "chapter": 50,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Psalms 50:16"
+        }
+      ]
+    },
+    "mrk1-n41": {
+      "marker": "j",
+      "kind": "ref",
+      "anchor": "And",
+      "html": "<p class=\"note-refs\">ch. 9. 20, 26. Lu. 9. 39, 42; 11. 22.</p>",
+      "citations": [
+        {
+          "book": "MRK",
+          "chapter": 9,
+          "verses": [
+            [
+              20,
+              20
+            ],
+            [
+              26,
+              26
+            ]
+          ],
+          "label": "Mark 9:20, 26"
+        },
+        {
+          "book": "LUK",
+          "chapter": 9,
+          "verses": [
+            [
+              39,
+              39
+            ],
+            [
+              42,
+              42
+            ]
+          ],
+          "label": "Luke 9:39, 42"
+        },
+        {
+          "book": "LUK",
+          "chapter": 11,
+          "verses": [
+            [
+              22,
+              22
+            ]
+          ],
+          "label": "Luke 11:22"
+        }
+      ]
+    },
+    "mrk1-n42": {
+      "marker": "1",
+      "kind": "reading",
+      "anchor": "him",
+      "html": "<p><i>Torn him.</i> Rather, ‘convulsed him.’—C.</p>",
+      "citations": []
+    },
+    "mrk1-n43": {
+      "marker": "k",
+      "kind": "ref",
+      "anchor": "And",
+      "html": "<p class=\"note-refs\">Mat. 12. 23; 9. 33. ch. 7. 37; 9. 25.</p>",
+      "citations": [
+        {
+          "book": "MAT",
+          "chapter": 12,
+          "verses": [
+            [
+              23,
+              23
+            ]
+          ],
+          "label": "Matthew 12:23"
+        },
+        {
+          "book": "MAT",
+          "chapter": 9,
+          "verses": [
+            [
+              33,
+              33
+            ]
+          ],
+          "label": "Matthew 9:33"
+        },
+        {
+          "book": "MRK",
+          "chapter": 7,
+          "verses": [
+            [
+              37,
+              37
+            ]
+          ],
+          "label": "Mark 7:37"
+        },
+        {
+          "book": "MRK",
+          "chapter": 9,
+          "verses": [
+            [
+              25,
+              25
+            ]
+          ],
+          "label": "Mark 9:25"
+        }
+      ]
+    },
+    "mrk1-n44": {
+      "marker": "l",
+      "kind": "ref",
+      "anchor": "And",
+      "html": "<p class=\"note-refs\">Mi. 5. 4. Is. 52. 13. Ca. 1. 3. Mat. 4. 23; 9. 31. Lu. 4. 15, 37.</p>",
+      "citations": [
+        {
+          "book": "MIC",
+          "chapter": 5,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Micah 5:4"
+        },
+        {
+          "book": "ISA",
+          "chapter": 52,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "Isaiah 52:13"
+        },
+        {
+          "book": "SNG",
+          "chapter": 1,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Song of Solomon 1:3"
+        },
+        {
+          "book": "MAT",
+          "chapter": 4,
+          "verses": [
+            [
+              23,
+              23
+            ]
+          ],
+          "label": "Matthew 4:23"
+        },
+        {
+          "book": "MAT",
+          "chapter": 9,
+          "verses": [
+            [
+              31,
+              31
+            ]
+          ],
+          "label": "Matthew 9:31"
+        },
+        {
+          "book": "LUK",
+          "chapter": 4,
+          "verses": [
+            [
+              15,
+              15
+            ],
+            [
+              37,
+              37
+            ]
+          ],
+          "label": "Luke 4:15, 37"
+        }
+      ]
+    },
+    "mrk1-n45": {
+      "marker": "n",
+      "kind": "ref",
+      "anchor": "And",
+      "html": "<p class=\"note-refs\">Mat. 8. 14, 15. Lu. 4. 38, 39.</p>",
+      "citations": [
+        {
+          "book": "MAT",
+          "chapter": 8,
+          "verses": [
+            [
+              14,
+              14
+            ],
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Matthew 8:14, 15"
+        },
+        {
+          "book": "LUK",
+          "chapter": 4,
+          "verses": [
+            [
+              38,
+              38
+            ],
+            [
+              39,
+              39
+            ]
+          ],
+          "label": "Luke 4:38, 39"
+        }
+      ]
+    },
+    "mrk1-n46": {
+      "marker": "o",
+      "kind": "ref",
+      "anchor": "and",
+      "html": "<p class=\"note-refs\">Ex. 15. 26. Re. 16. 9. Ps. 103. 3; 147. 3.</p>",
+      "citations": [
+        {
+          "book": "EXO",
+          "chapter": 15,
+          "verses": [
+            [
+              26,
+              26
+            ]
+          ],
+          "label": "Exodus 15:26"
+        },
+        {
+          "book": "REV",
+          "chapter": 16,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Revelation 16:9"
+        },
+        {
+          "book": "PSA",
+          "chapter": 103,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Psalms 103:3"
+        },
+        {
+          "book": "PSA",
+          "chapter": 147,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Psalms 147:3"
+        }
+      ]
+    },
+    "mrk1-n47": {
+      "marker": "p",
+      "kind": "ref",
+      "anchor": "ministered",
+      "html": "<p class=\"note-refs\">Ps. 103. 1, 2; 116. 12. 2 Co. 5. 14. Lu. 8. 3.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 103,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Psalms 103:1, 2"
+        },
+        {
+          "book": "PSA",
+          "chapter": 116,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Psalms 116:12"
+        },
+        {
+          "book": "2CO",
+          "chapter": 5,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "2 Corinthians 5:14"
+        },
+        {
+          "book": "LUK",
+          "chapter": 8,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Luke 8:3"
+        }
+      ]
+    },
+    "mrk1-n48": {
+      "marker": "q",
+      "kind": "ref",
+      "anchor": "at",
+      "html": "<p class=\"note-refs\">ver. 21; ch. 3. 2; 14. 1. Mat. 8. 16, 17. Lu. 4. 40, 41. Ge. 49. 10. Is. 53. 4, 5.</p>",
+      "citations": [
+        {
+          "book": "MRK",
+          "chapter": 1,
+          "verses": [
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "Mark 1:21"
+        },
+        {
+          "book": "MRK",
+          "chapter": 3,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Mark 3:2"
+        },
+        {
+          "book": "MRK",
+          "chapter": 14,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Mark 14:1"
+        },
+        {
+          "book": "MAT",
+          "chapter": 8,
+          "verses": [
+            [
+              16,
+              16
+            ],
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Matthew 8:16, 17"
+        },
+        {
+          "book": "LUK",
+          "chapter": 4,
+          "verses": [
+            [
+              40,
+              40
+            ],
+            [
+              41,
+              41
+            ]
+          ],
+          "label": "Luke 4:40, 41"
+        },
+        {
+          "book": "GEN",
+          "chapter": 49,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Genesis 49:10"
+        },
+        {
+          "book": "ISA",
+          "chapter": 53,
+          "verses": [
+            [
+              4,
+              4
+            ],
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Isaiah 53:4, 5"
+        }
+      ]
+    },
+    "mrk1-n49": {
+      "marker": "2",
+      "kind": "note",
+      "anchor": "set",
+      "html": "<p>We learn from ver. 21 that the day on which Christ healed the man with an unclean spirit was the Sabbath. Our Lord performed on that day acts of mercy; but the Jews considered it wrong to bring to him their sick to be healed. When even was come, however, and the Sabbath concluded, they brought the sick to our Lord.—P.</p>",
+      "citations": [
+        {
+          "book": "MRK",
+          "chapter": 1,
+          "verses": [
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "Mark 1:21"
+        }
+      ]
+    },
+    "mrk1-n50": {
+      "marker": "3",
+      "kind": "note",
+      "anchor": "diseases",
+      "html": "<p>This verse affords the most decided evidence of the evangelical distinction between ordinary sickness and demoniacal possession.—C.</p>",
+      "citations": []
+    },
+    "mrk1-n51": {
+      "marker": "r",
+      "kind": "ref",
+      "anchor": "and",
+      "html": "<p class=\"note-refs\">ch. 3. 12; ver. 25. Ps. 50. 16. Ac. 16. 17, 18.</p>",
+      "citations": [
+        {
+          "book": "MRK",
+          "chapter": 3,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Mark 3:12"
+        },
+        {
+          "book": "MRK",
+          "chapter": 1,
+          "verses": [
+            [
+              25,
+              25
+            ]
+          ],
+          "label": "Mark 1:25"
+        },
+        {
+          "book": "PSA",
+          "chapter": 50,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Psalms 50:16"
+        },
+        {
+          "book": "ACT",
+          "chapter": 16,
+          "verses": [
+            [
+              17,
+              17
+            ],
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Acts 16:17, 18"
+        }
+      ]
+    },
+    "mrk1-n52": {
+      "marker": "4",
+      "kind": "reading",
+      "anchor": "to",
+      "html": "<p>Or, <i>to say that they knew him</i>.</p>",
+      "citations": []
+    },
+    "mrk1-n53": {
+      "marker": "5",
+      "kind": "note",
+      "anchor": "him",
+      "html": "<p><i>Because they knew him</i>, and would therefore address him as Messiah, ‘the Holy One of God;’ a title whereby prejudice would be excited (see Lu. 4. 41) before he had time to establish his claims to that character, and an evidence from which a charge would arise accusing him of a league with demons, because he received their testimony.—<i>Note</i>, While Christians should never court persecution, or an ill name, from unbelievers, nor reject either kindness or a good name, if unbelievers are inclined to give them; yet let them beware lest the desire of popularity, or the fear of censure, should lead them into any sacrifice of principle; and rather let them reject a good name, than defile a pure conscience.—C.</p>",
+      "citations": [
+        {
+          "book": "LUK",
+          "chapter": 4,
+          "verses": [
+            [
+              41,
+              41
+            ]
+          ],
+          "label": "Luke 4:41"
+        }
+      ]
+    },
+    "mrk1-n54": {
+      "marker": "s",
+      "kind": "ref",
+      "anchor": "in",
+      "html": "<p class=\"note-refs\">Lu. 4. 42–44. Ec. 9. 10. Jn. 4. 34. He. 5. 7. Ps. 109. 4.</p>",
+      "citations": [
+        {
+          "book": "LUK",
+          "chapter": 4,
+          "verses": [
+            [
+              42,
+              44
+            ]
+          ],
+          "label": "Luke 4:42–44"
+        },
+        {
+          "book": "ECC",
+          "chapter": 9,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Ecclesiastes 9:10"
+        },
+        {
+          "book": "JHN",
+          "chapter": 4,
+          "verses": [
+            [
+              34,
+              34
+            ]
+          ],
+          "label": "John 4:34"
+        },
+        {
+          "book": "HEB",
+          "chapter": 5,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Hebrews 5:7"
+        },
+        {
+          "book": "PSA",
+          "chapter": 109,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Psalms 109:4"
+        }
+      ]
+    },
+    "mrk1-n55": {
+      "marker": "6",
+      "kind": "note",
+      "anchor": "prayed",
+      "html": "<p>See note * below.</p><p>* What a lesson does this teach the Christian! Jesus was overwhelmed with work; his whole time was absorbed by the labours of his great office. Business, however, did not prevent him from the exercise of prayer. When neither time nor opportunity could be secured for it by day, or in the city, he rose before dawn, and selecting a retired spot, there prayed. So should it be with us. When ordinary occupations, or pressing business, break in upon stated times of devotion, we should take the time from the rest of the night. No earthly object, in fact, ought to be permitted to abridge our times of prayer.—P.</p>",
+      "citations": []
+    },
+    "mrk1-n56": {
+      "marker": "t",
+      "kind": "ref",
+      "anchor": "All",
+      "html": "<p class=\"note-refs\">ver. 5. Jn. 3. 26; 12. 19. Mat. 4. 25. Zec. 11. 11.</p>",
+      "citations": [
+        {
+          "book": "MRK",
+          "chapter": 1,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Mark 1:5"
+        },
+        {
+          "book": "JHN",
+          "chapter": 3,
+          "verses": [
+            [
+              26,
+              26
+            ]
+          ],
+          "label": "John 3:26"
+        },
+        {
+          "book": "JHN",
+          "chapter": 12,
+          "verses": [
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "John 12:19"
+        },
+        {
+          "book": "MAT",
+          "chapter": 4,
+          "verses": [
+            [
+              25,
+              25
+            ]
+          ],
+          "label": "Matthew 4:25"
+        },
+        {
+          "book": "ZEC",
+          "chapter": 11,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Zechariah 11:11"
+        }
+      ]
+    },
+    "mrk1-n57": {
+      "marker": "u",
+      "kind": "ref",
+      "anchor": "Let",
+      "html": "<p class=\"note-refs\">Lu. 4. 43. Jn. 16. 28; 17. 8. Is. 61. 1–3; 42. 1–7; 49. 1–6; 50. 4.</p>",
+      "citations": [
+        {
+          "book": "LUK",
+          "chapter": 4,
+          "verses": [
+            [
+              43,
+              43
+            ]
+          ],
+          "label": "Luke 4:43"
+        },
+        {
+          "book": "JHN",
+          "chapter": 16,
+          "verses": [
+            [
+              28,
+              28
+            ]
+          ],
+          "label": "John 16:28"
+        },
+        {
+          "book": "JHN",
+          "chapter": 17,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "John 17:8"
+        },
+        {
+          "book": "ISA",
+          "chapter": 61,
+          "verses": [
+            [
+              1,
+              3
+            ]
+          ],
+          "label": "Isaiah 61:1–3"
+        },
+        {
+          "book": "ISA",
+          "chapter": 42,
+          "verses": [
+            [
+              1,
+              7
+            ]
+          ],
+          "label": "Isaiah 42:1–7"
+        },
+        {
+          "book": "ISA",
+          "chapter": 49,
+          "verses": [
+            [
+              1,
+              6
+            ]
+          ],
+          "label": "Isaiah 49:1–6"
+        },
+        {
+          "book": "ISA",
+          "chapter": 50,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Isaiah 50:4"
+        }
+      ]
+    },
+    "mrk1-n58": {
+      "marker": "v",
+      "kind": "ref",
+      "anchor": "cast",
+      "html": "<p class=\"note-refs\">1 Jn. 3. 8. Ge. 3. 15. ver. 26; ch. 5. 9; 7. 30.</p>",
+      "citations": [
+        {
+          "book": "1JN",
+          "chapter": 3,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "1 John 3:8"
+        },
+        {
+          "book": "GEN",
+          "chapter": 3,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Genesis 3:15"
+        },
+        {
+          "book": "MRK",
+          "chapter": 1,
+          "verses": [
+            [
+              26,
+              26
+            ]
+          ],
+          "label": "Mark 1:26"
+        },
+        {
+          "book": "MRK",
+          "chapter": 5,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Mark 5:9"
+        },
+        {
+          "book": "MRK",
+          "chapter": 7,
+          "verses": [
+            [
+              30,
+              30
+            ]
+          ],
+          "label": "Mark 7:30"
+        }
+      ]
+    },
+    "mrk1-n59": {
+      "marker": "x",
+      "kind": "ref",
+      "anchor": "And",
+      "html": "<p class=\"note-refs\">Mat. 8. 1–4. Lu. 5. 12–15. Mat. 11. 5; 7. 7. Lu. 18. 1–13.</p>",
+      "citations": [
+        {
+          "book": "MAT",
+          "chapter": 8,
+          "verses": [
+            [
+              1,
+              4
+            ]
+          ],
+          "label": "Matthew 8:1–4"
+        },
+        {
+          "book": "LUK",
+          "chapter": 5,
+          "verses": [
+            [
+              12,
+              15
+            ]
+          ],
+          "label": "Luke 5:12–15"
+        },
+        {
+          "book": "MAT",
+          "chapter": 11,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Matthew 11:5"
+        },
+        {
+          "book": "MAT",
+          "chapter": 7,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Matthew 7:7"
+        },
+        {
+          "book": "LUK",
+          "chapter": 18,
+          "verses": [
+            [
+              1,
+              13
+            ]
+          ],
+          "label": "Luke 18:1–13"
+        }
+      ]
+    },
+    "mrk1-n60": {
+      "marker": "y",
+      "kind": "ref",
+      "anchor": "If",
+      "html": "<p class=\"note-refs\">Ge. 18. 14. Je. 32. 17. Is. 63. 1. Le. 13. 46.</p>",
+      "citations": [
+        {
+          "book": "GEN",
+          "chapter": 18,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Genesis 18:14"
+        },
+        {
+          "book": "JER",
+          "chapter": 32,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Jeremiah 32:17"
+        },
+        {
+          "book": "ISA",
+          "chapter": 63,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Isaiah 63:1"
+        },
+        {
+          "book": "LEV",
+          "chapter": 13,
+          "verses": [
+            [
+              46,
+              46
+            ]
+          ],
+          "label": "Leviticus 13:46"
+        }
+      ]
+    },
+    "mrk1-n61": {
+      "marker": "z",
+      "kind": "ref",
+      "anchor": "moved",
+      "html": "<p class=\"note-refs\">Mat. 9. 36. He. 4. 15; 2. 17. Ho. 11. 8. Je. 31. 18–20.</p>",
+      "citations": [
+        {
+          "book": "MAT",
+          "chapter": 9,
+          "verses": [
+            [
+              36,
+              36
+            ]
+          ],
+          "label": "Matthew 9:36"
+        },
+        {
+          "book": "HEB",
+          "chapter": 4,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Hebrews 4:15"
+        },
+        {
+          "book": "HEB",
+          "chapter": 2,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Hebrews 2:17"
+        },
+        {
+          "book": "HOS",
+          "chapter": 11,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Hosea 11:8"
+        },
+        {
+          "book": "JER",
+          "chapter": 31,
+          "verses": [
+            [
+              18,
+              20
+            ]
+          ],
+          "label": "Jeremiah 31:18–20"
+        }
+      ]
+    },
+    "mrk1-n62": {
+      "marker": "a",
+      "kind": "ref",
+      "anchor": "immediately",
+      "html": "<p class=\"note-refs\">ver. 31; ch. 5. 29. Ps. 33. 9. Mat. 15. 28. Jn. 4. 50, 53; 15. 3. Lu. 17. 12–14.</p>",
+      "citations": [
+        {
+          "book": "MRK",
+          "chapter": 1,
+          "verses": [
+            [
+              31,
+              31
+            ]
+          ],
+          "label": "Mark 1:31"
+        },
+        {
+          "book": "MRK",
+          "chapter": 5,
+          "verses": [
+            [
+              29,
+              29
+            ]
+          ],
+          "label": "Mark 5:29"
+        },
+        {
+          "book": "PSA",
+          "chapter": 33,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Psalms 33:9"
+        },
+        {
+          "book": "MAT",
+          "chapter": 15,
+          "verses": [
+            [
+              28,
+              28
+            ]
+          ],
+          "label": "Matthew 15:28"
+        },
+        {
+          "book": "JHN",
+          "chapter": 4,
+          "verses": [
+            [
+              50,
+              50
+            ],
+            [
+              53,
+              53
+            ]
+          ],
+          "label": "John 4:50, 53"
+        },
+        {
+          "book": "JHN",
+          "chapter": 15,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "John 15:3"
+        },
+        {
+          "book": "LUK",
+          "chapter": 17,
+          "verses": [
+            [
+              12,
+              14
+            ]
+          ],
+          "label": "Luke 17:12–14"
+        }
+      ]
+    },
+    "mrk1-n63": {
+      "marker": "b",
+      "kind": "ref",
+      "anchor": "See",
+      "html": "<p class=\"note-refs\">Mat. 8. 4. Le. xiii. xiv., with ch. 5. 43. Mat. 17. 9. Lu. 17. 14.</p>",
+      "citations": [
+        {
+          "book": "MAT",
+          "chapter": 8,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Matthew 8:4"
+        },
+        {
+          "book": "LEV",
+          "chapter": 13,
+          "verses": [
+            [
+              1,
+              59
+            ]
+          ],
+          "whole": true,
+          "label": "Leviticus 13"
+        },
+        {
+          "book": "MRK",
+          "chapter": 5,
+          "verses": [
+            [
+              43,
+              43
+            ]
+          ],
+          "label": "Mark 5:43"
+        },
+        {
+          "book": "MAT",
+          "chapter": 17,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Matthew 17:9"
+        },
+        {
+          "book": "LUK",
+          "chapter": 17,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Luke 17:14"
+        }
+      ]
+    },
+    "mrk1-n64": {
+      "marker": "c",
+      "kind": "ref",
+      "anchor": "for",
+      "html": "<p class=\"note-refs\">Ro. 15. 4. 1 Co. 10. 11.</p>",
+      "citations": [
+        {
+          "book": "ROM",
+          "chapter": 15,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Romans 15:4"
+        },
+        {
+          "book": "1CO",
+          "chapter": 10,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "1 Corinthians 10:11"
+        }
+      ]
+    },
+    "mrk1-n65": {
+      "marker": "d",
+      "kind": "ref",
+      "anchor": "But",
+      "html": "<p class=\"note-refs\">Lu. 5. 15. Mat. 4. 24; 9. 26; 14. 35; 17. 14. Ps. 77. 11, 12. Tit. 1. 10.</p>",
+      "citations": [
+        {
+          "book": "LUK",
+          "chapter": 5,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Luke 5:15"
+        },
+        {
+          "book": "MAT",
+          "chapter": 4,
+          "verses": [
+            [
+              24,
+              24
+            ]
+          ],
+          "label": "Matthew 4:24"
+        },
+        {
+          "book": "MAT",
+          "chapter": 9,
+          "verses": [
+            [
+              26,
+              26
+            ]
+          ],
+          "label": "Matthew 9:26"
+        },
+        {
+          "book": "MAT",
+          "chapter": 14,
+          "verses": [
+            [
+              35,
+              35
+            ]
+          ],
+          "label": "Matthew 14:35"
+        },
+        {
+          "book": "MAT",
+          "chapter": 17,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Matthew 17:14"
+        },
+        {
+          "book": "PSA",
+          "chapter": 77,
+          "verses": [
+            [
+              11,
+              11
+            ],
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Psalms 77:11, 12"
+        },
+        {
+          "book": "TIT",
+          "chapter": 1,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Titus 1:10"
+        }
+      ]
+    }
+  },
+  "plates": [
+    {
+      "sourcePdf": "vol4",
+      "pdfPage": 121,
+      "orientation": "cw",
+      "caption": "MONASTERY AT THE BROOK CHERITH—WHERE CHRIST FASTED FORTY DAYS AND FORTY NIGHTS. [MARK, i:13.]—One of the most sublime ravines in Palestine. The founders of the monastery on the mountain's side believed it to be the site, or near the site, of Elijah's hiding place during the miraculous drouth that occurred in Ahab's reign, and where he was fed by ravens while the famine raged in Palestine. In this region Christ wandered when He was driven by the spirit into the wilderness after the opening heavens, the descending dove and the Father's voice. Here He was with the wild beasts; here He fasted forty days and forty nights; here He resisted the temptations of the adversary by the sword of the Spirit, which is the Word of God. It is a most desolate place.",
+      "ref": "Mark 1:13",
+      "image": "plates/vol4-p121.jpg"
+    }
+  ],
+  "reflections": {
+    "title": "Chapter I. Reflections.",
+    "paragraphs": [
+      "John delightfully, but humbly, prepares the way that grace and truth may come through our incarnate God. But the greatest of ministers are but emptiness and nothing if compared with their divine Master. When multitudes attend their ministrations, all must issue in repentance towards God and faith towards our Lord Jesus Christ. And highly criminal is our unbelief of the gospel, which has been attested by concurrent reports of inspired evangelists, by the sermons of John and of Jesus, by victories over devils, the approbation of angels, by JEHOVAH’s testimony from heaven, by the Spirit’s descent, and by miracles unnumbered. O what do I owe to Christ! If I am accepted of God, it is in him:—if I receive the Spirit, it is through him:—if I am tempted as a Christian, it is in conformity to him:—if I resist the devil, and he flee from me, it is through his having been tempted, that he might succour them that are tempted:—if angels minister to me, it is at his command and for his sake:—if I am called or qualified as a Christian or minister, it is by him:—if I am delivered from diseases or devils, I owe all to him. Let me then never act the part of a devil in asking, What have I to do with him? And if I have experienced his grace, let me gratefully employ all that I have in his service and praise."
+    ],
+    "continues": false
+  },
+  "prev": null,
+  "next": 2,
+  "source": {
+    "pages": "112-113"
+  },
+  "verseCommentary": {
+    "title": "CHAPTER I.",
+    "items": [
+      {
+        "heading": "Ver. 4.",
+        "paragraphs": [
+          "The baptism of repentance—because his principal topic was calling ‘a generation of vipers’ to repent, and ‘flee from the wrath to come,’ see Mat. 1. 7, 8; and his chief argument to enforce attention and obedience was the doctrine of the grace of God, which proclaims to every believing penitent sinner remission of his sins through Jesus Christ. C."
+        ]
+      },
+      {
+        "heading": "Ver. 10.",
+        "paragraphs": [
+          "Straightway. That is, ‘And coming up out of the water, he (John) straightway (immediately after) saw the Spirit descending,’ &c. Bloomfield, in conjunction with some very high authorities, says it was JESUS, and not JOHN, who saw the Spirit descending; but a reference to Jn. 1. 32–34 seems to refer it unquestionably to John. C.—Like a dove. “The expression does not define the form of appearance (though we learn from Luke that it was in a bodily form), but the manner of its descent, namely, like the rapid gliding of a dove.’ Bloomfield."
+        ]
+      },
+      {
+        "heading": "Ver. 13.",
+        "paragraphs": [
+          "Wild beasts are not mentioned by Matthew, for he wrote for Jews who knew the wilderness; but they are mentioned by Mark, who wrote for Roman citizens, and to whom this circumstance would afford a striking feature in our Lord’s temptation. C."
+        ]
+      }
+    ]
+  }
+}

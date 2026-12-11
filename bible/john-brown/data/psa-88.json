@@ -1,0 +1,1537 @@
+{
+  "book": "Psalms",
+  "bookCode": "PSA",
+  "chapter": 88,
+  "chapterLabel": "LXXXVIII",
+  "title": "Psalms 88",
+  "summary": "A prayer containing a grievous complaint.",
+  "verses": [
+    {
+      "n": 1,
+      "html": "O LORD [[psa88-n01]]God of my salvation, [[psa88-n02]]I have cried day <em class=\"supplied\">and</em> night before thee:[[psa88-n03]]"
+    },
+    {
+      "n": 2,
+      "html": "Let[[psa88-n04]] my prayer come before thee: incline thine ear unto my cry;"
+    },
+    {
+      "n": 3,
+      "html": "For[[psa88-n05]] my soul is full of troubles: and my life draweth nigh unto the grave."
+    },
+    {
+      "n": 4,
+      "html": "I[[psa88-n06]] am counted with them that go down into the pit: I am as a man <em class=\"supplied\">that hath</em> no strength:[[psa88-n07]]"
+    },
+    {
+      "n": 5,
+      "html": "Free[[psa88-n08]] among the dead, like the slain that lie in the grave,[[psa88-n09]] whom thou rememberest no more: and they are cut off from thy hand.[[psa88-n10]]"
+    },
+    {
+      "n": 6,
+      "html": "Thou[[psa88-n11]] hast laid me in the lowest pit, in darkness, in the deeps."
+    },
+    {
+      "n": 7,
+      "html": "Thy[[psa88-n12]] wrath lieth hard upon me, and thou hast afflicted <em class=\"supplied\">me</em> with all thy waves. Selah.[[psa88-n13]]"
+    },
+    {
+      "n": 8,
+      "html": "Thou[[psa88-n14]] hast put away mine acquaintance far from me; thou hast made me an abomination[[psa88-n15]] unto them: <em class=\"supplied\">I</em> [[psa88-n16]]<em class=\"supplied\">am</em> shut up, and I cannot come forth."
+    },
+    {
+      "n": 9,
+      "html": "Mine[[psa88-n17]] eye mourneth by reason of affliction: LORD, I have called daily upon thee, [[psa88-n18]]I have stretched out my hands unto thee."
+    },
+    {
+      "n": 10,
+      "html": "Wilt[[psa88-n19]] thou shew wonders to the dead? shall the dead arise <em class=\"supplied\">and</em> praise thee? Selah."
+    },
+    {
+      "n": 11,
+      "html": "Shall thy lovingkindness be declared in the grave? <em class=\"supplied\">or</em> thy faithfulness in destruction?"
+    },
+    {
+      "n": 12,
+      "html": "Shall thy wonders be known in [[psa88-n20]]the dark? and thy righteousness in the [[psa88-n21]]land of forgetfulness?"
+    },
+    {
+      "n": 13,
+      "html": "But[[psa88-n22]] unto thee have I cried, O LORD; and in the morning[[psa88-n23]] shall my prayer prevent thee."
+    },
+    {
+      "n": 14,
+      "html": "LORD, [[psa88-n24]]why castest thou off my soul? <em class=\"supplied\">why</em> hidest thou thy face from me?[[psa88-n25]]"
+    },
+    {
+      "n": 15,
+      "html": "I[[psa88-n26]] <em class=\"supplied\">am</em> afflicted and ready to die from <em class=\"supplied\">my</em> youth up: <em class=\"supplied\">while</em> [[psa88-n27]]I suffer thy terrors I am distracted."
+    },
+    {
+      "n": 16,
+      "html": "Thy[[psa88-n28]] fierce wrath[[psa88-n29]] goeth over me; thy terrors have cut me off."
+    },
+    {
+      "n": 17,
+      "html": "They[[psa88-n30]] came round about me daily[[psa88-n31]] like water; they compassed me about together."
+    },
+    {
+      "n": 18,
+      "html": "Lover[[psa88-n32]] and friend hast thou put far from me, <em class=\"supplied\">and</em> mine acquaintance into darkness."
+    }
+  ],
+  "notes": {
+    "psa88-n01": {
+      "marker": "b",
+      "kind": "ref",
+      "anchor": "God",
+      "html": "<p class=\"note-refs\">Ps. 27. 1; 68. 19, 20. Lu. 1. 47. Tit. 2. 13, 14.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 27,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Psalms 27:1"
+        },
+        {
+          "book": "PSA",
+          "chapter": 68,
+          "verses": [
+            [
+              19,
+              19
+            ],
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Psalms 68:19, 20"
+        },
+        {
+          "book": "LUK",
+          "chapter": 1,
+          "verses": [
+            [
+              47,
+              47
+            ]
+          ],
+          "label": "Luke 1:47"
+        },
+        {
+          "book": "TIT",
+          "chapter": 2,
+          "verses": [
+            [
+              13,
+              13
+            ],
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Titus 2:13, 14"
+        }
+      ]
+    },
+    "psa88-n02": {
+      "marker": "c",
+      "kind": "ref",
+      "anchor": "I",
+      "html": "<p class=\"note-refs\">Ps. 22. 2; 77. 2; 86. 3. Lu. 18. 7. Ep. 6. 18.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 22,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Psalms 22:2"
+        },
+        {
+          "book": "PSA",
+          "chapter": 77,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Psalms 77:2"
+        },
+        {
+          "book": "PSA",
+          "chapter": 86,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Psalms 86:3"
+        },
+        {
+          "book": "LUK",
+          "chapter": 18,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Luke 18:7"
+        },
+        {
+          "book": "EPH",
+          "chapter": 6,
+          "verses": [
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Ephesians 6:18"
+        }
+      ]
+    },
+    "psa88-n03": {
+      "marker": "3",
+      "kind": "note",
+      "anchor": "thee",
+      "html": "<p>The whole psalm is prophetical — the lamentations of Messiah (<i>Horsley, Lightfoot</i>); and with him alone the assertion of ‘prayer without ceasing—day and night,’ appears possibly to correspond.—C.</p>",
+      "citations": []
+    },
+    "psa88-n04": {
+      "marker": "d",
+      "kind": "ref",
+      "anchor": "Let",
+      "html": "<p class=\"note-refs\">La. 3. 8. Da. 9. 18, 19. 1 Ki. 8. 52. Ps. 141. 1, 2.</p>",
+      "citations": [
+        {
+          "book": "LAM",
+          "chapter": 3,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Lamentations 3:8"
+        },
+        {
+          "book": "DAN",
+          "chapter": 9,
+          "verses": [
+            [
+              18,
+              18
+            ],
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Daniel 9:18, 19"
+        },
+        {
+          "book": "1KI",
+          "chapter": 8,
+          "verses": [
+            [
+              52,
+              52
+            ]
+          ],
+          "label": "1 Kings 8:52"
+        },
+        {
+          "book": "PSA",
+          "chapter": 141,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Psalms 141:1, 2"
+        }
+      ]
+    },
+    "psa88-n05": {
+      "marker": "e",
+      "kind": "ref",
+      "anchor": "For",
+      "html": "<p class=\"note-refs\">ver. 14–16. Ps. 77. 1–9; 22. 6–21; 107. 18; 143. 3, 7.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 88,
+          "verses": [
+            [
+              14,
+              16
+            ]
+          ],
+          "label": "Psalms 88:14–16"
+        },
+        {
+          "book": "PSA",
+          "chapter": 77,
+          "verses": [
+            [
+              1,
+              9
+            ]
+          ],
+          "label": "Psalms 77:1–9"
+        },
+        {
+          "book": "PSA",
+          "chapter": 22,
+          "verses": [
+            [
+              6,
+              21
+            ]
+          ],
+          "label": "Psalms 22:6–21"
+        },
+        {
+          "book": "PSA",
+          "chapter": 107,
+          "verses": [
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Psalms 107:18"
+        },
+        {
+          "book": "PSA",
+          "chapter": 143,
+          "verses": [
+            [
+              3,
+              3
+            ],
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Psalms 143:3, 7"
+        }
+      ]
+    },
+    "psa88-n06": {
+      "marker": "g",
+      "kind": "ref",
+      "anchor": "I",
+      "html": "<p class=\"note-refs\">Job 17. 1. Ps. 102. 2–11, 23; 109. 22–24. 2 Co. 1. 9.</p>",
+      "citations": [
+        {
+          "book": "JOB",
+          "chapter": 17,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Job 17:1"
+        },
+        {
+          "book": "PSA",
+          "chapter": 102,
+          "verses": [
+            [
+              2,
+              11
+            ],
+            [
+              23,
+              23
+            ]
+          ],
+          "label": "Psalms 102:2–11, 23"
+        },
+        {
+          "book": "PSA",
+          "chapter": 109,
+          "verses": [
+            [
+              22,
+              24
+            ]
+          ],
+          "label": "Psalms 109:22–24"
+        },
+        {
+          "book": "2CO",
+          "chapter": 1,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "2 Corinthians 1:9"
+        }
+      ]
+    },
+    "psa88-n07": {
+      "marker": "4",
+      "kind": "note",
+      "anchor": "strength",
+      "html": "<p>I am counted by my cruel enemies as one to be caught, like a wild beast, in a pitfall. Even so the Pharisees sought to ensnare and entangle our Lord, that they might have whereof to accuse and whereby to destroy him.—C.</p>",
+      "citations": []
+    },
+    "psa88-n08": {
+      "marker": "h",
+      "kind": "ref",
+      "anchor": "Free",
+      "html": "<p class=\"note-refs\">Is. 38. 1, 10–12. Ps. 31. 12; 119. 83. Eze. 37. 11. La. 3. 1–16.</p>",
+      "citations": [
+        {
+          "book": "ISA",
+          "chapter": 38,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              10,
+              12
+            ]
+          ],
+          "label": "Isaiah 38:1, 10–12"
+        },
+        {
+          "book": "PSA",
+          "chapter": 31,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Psalms 31:12"
+        },
+        {
+          "book": "PSA",
+          "chapter": 119,
+          "verses": [
+            [
+              83,
+              83
+            ]
+          ],
+          "label": "Psalms 119:83"
+        },
+        {
+          "book": "EZK",
+          "chapter": 37,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Ezekiel 37:11"
+        },
+        {
+          "book": "LAM",
+          "chapter": 3,
+          "verses": [
+            [
+              1,
+              16
+            ]
+          ],
+          "label": "Lamentations 3:1–16"
+        }
+      ]
+    },
+    "psa88-n09": {
+      "marker": "5",
+      "kind": "note",
+      "anchor": "grave",
+      "html": "<p>‘Cast out among the dead, like the wounded on the field of battle; like them that be in the grave.’—<i>Horsley</i>.</p>",
+      "citations": []
+    },
+    "psa88-n10": {
+      "marker": "6",
+      "kind": "reading",
+      "anchor": "hand",
+      "html": "<p>Or, <i>by thy hand</i>.</p>",
+      "citations": []
+    },
+    "psa88-n11": {
+      "marker": "i",
+      "kind": "ref",
+      "anchor": "Thou",
+      "html": "<p class=\"note-refs\">La. 3. 1–16. Ps. 143. 3; 69. 1, 2, with 40. 2; 18. 16. Is. 38. 17.</p>",
+      "citations": [
+        {
+          "book": "LAM",
+          "chapter": 3,
+          "verses": [
+            [
+              1,
+              16
+            ]
+          ],
+          "label": "Lamentations 3:1–16"
+        },
+        {
+          "book": "PSA",
+          "chapter": 143,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Psalms 143:3"
+        },
+        {
+          "book": "PSA",
+          "chapter": 69,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Psalms 69:1, 2"
+        },
+        {
+          "book": "PSA",
+          "chapter": 69,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Psalms 69:2"
+        },
+        {
+          "book": "PSA",
+          "chapter": 18,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Psalms 18:16"
+        },
+        {
+          "book": "ISA",
+          "chapter": 38,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Isaiah 38:17"
+        }
+      ]
+    },
+    "psa88-n12": {
+      "marker": "j",
+      "kind": "ref",
+      "anchor": "Thy",
+      "html": "<p class=\"note-refs\">1 Pe. 2. 24. Ps. 102. 10. Is. 38. 14. Job 6. 4; 10. 16; 9. 17. Ps. 42. 7, with Is. 43. 1, 2; 64. 12.</p>",
+      "citations": [
+        {
+          "book": "1PE",
+          "chapter": 2,
+          "verses": [
+            [
+              24,
+              24
+            ]
+          ],
+          "label": "1 Peter 2:24"
+        },
+        {
+          "book": "PSA",
+          "chapter": 102,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Psalms 102:10"
+        },
+        {
+          "book": "ISA",
+          "chapter": 38,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Isaiah 38:14"
+        },
+        {
+          "book": "JOB",
+          "chapter": 6,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Job 6:4"
+        },
+        {
+          "book": "JOB",
+          "chapter": 10,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Job 10:16"
+        },
+        {
+          "book": "JOB",
+          "chapter": 9,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Job 9:17"
+        },
+        {
+          "book": "PSA",
+          "chapter": 42,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Psalms 42:7"
+        },
+        {
+          "book": "ISA",
+          "chapter": 43,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Isaiah 43:1, 2"
+        },
+        {
+          "book": "ISA",
+          "chapter": 64,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Isaiah 64:12"
+        }
+      ]
+    },
+    "psa88-n13": {
+      "marker": "7",
+      "kind": "note",
+      "anchor": "Selah",
+      "html": "<p>See note on Ps. 3. 2.—C.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 3,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Psalms 3:2"
+        }
+      ]
+    },
+    "psa88-n14": {
+      "marker": "k",
+      "kind": "ref",
+      "anchor": "Thou",
+      "html": "<p class=\"note-refs\">ver. 18. Job 19. 13–19. Ps. 31. 11; 142. 4.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 88,
+          "verses": [
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Psalms 88:18"
+        },
+        {
+          "book": "JOB",
+          "chapter": 19,
+          "verses": [
+            [
+              13,
+              19
+            ]
+          ],
+          "label": "Job 19:13–19"
+        },
+        {
+          "book": "PSA",
+          "chapter": 31,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Psalms 31:11"
+        },
+        {
+          "book": "PSA",
+          "chapter": 142,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Psalms 142:4"
+        }
+      ]
+    },
+    "psa88-n15": {
+      "marker": "8",
+      "kind": "note",
+      "anchor": "abomination",
+      "html": "<p>Even so, until this day, the very name of Jesus is an <i>abomination</i> to the unbelieving Jew.—C.</p>",
+      "citations": []
+    },
+    "psa88-n16": {
+      "marker": "l",
+      "kind": "ref",
+      "anchor": "am",
+      "html": "<p class=\"note-refs\">Job 12. 14; 36. 8; 19. 8. La. 3. 3, 5, 7, 9. Ho. 2. 6.</p>",
+      "citations": [
+        {
+          "book": "JOB",
+          "chapter": 12,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Job 12:14"
+        },
+        {
+          "book": "JOB",
+          "chapter": 36,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Job 36:8"
+        },
+        {
+          "book": "JOB",
+          "chapter": 19,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Job 19:8"
+        },
+        {
+          "book": "LAM",
+          "chapter": 3,
+          "verses": [
+            [
+              3,
+              3
+            ],
+            [
+              5,
+              5
+            ],
+            [
+              7,
+              7
+            ],
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Lamentations 3:3, 5, 7, 9"
+        },
+        {
+          "book": "HOS",
+          "chapter": 2,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Hosea 2:6"
+        }
+      ]
+    },
+    "psa88-n17": {
+      "marker": "n",
+      "kind": "ref",
+      "anchor": "Mine",
+      "html": "<p class=\"note-refs\">Ps. 38. 10; 77. 1–4; 22. 1, 2; 42. 3; 102. 9.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 38,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Psalms 38:10"
+        },
+        {
+          "book": "PSA",
+          "chapter": 77,
+          "verses": [
+            [
+              1,
+              4
+            ]
+          ],
+          "label": "Psalms 77:1–4"
+        },
+        {
+          "book": "PSA",
+          "chapter": 22,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Psalms 22:1, 2"
+        },
+        {
+          "book": "PSA",
+          "chapter": 42,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Psalms 42:3"
+        },
+        {
+          "book": "PSA",
+          "chapter": 102,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Psalms 102:9"
+        }
+      ]
+    },
+    "psa88-n18": {
+      "marker": "o",
+      "kind": "ref",
+      "anchor": "I",
+      "html": "<p class=\"note-refs\">Job 11. 13. Ps. 143. 6; 68. 31.</p>",
+      "citations": [
+        {
+          "book": "JOB",
+          "chapter": 11,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "Job 11:13"
+        },
+        {
+          "book": "PSA",
+          "chapter": 143,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Psalms 143:6"
+        },
+        {
+          "book": "PSA",
+          "chapter": 68,
+          "verses": [
+            [
+              31,
+              31
+            ]
+          ],
+          "label": "Psalms 68:31"
+        }
+      ]
+    },
+    "psa88-n19": {
+      "marker": "p",
+      "kind": "ref",
+      "anchor": "Wilt",
+      "html": "<p class=\"note-refs\">Ps. 6. 5; 30. 9; 115. 17; 118. 17. Is. 38. 18, 19.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 6,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Psalms 6:5"
+        },
+        {
+          "book": "PSA",
+          "chapter": 30,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Psalms 30:9"
+        },
+        {
+          "book": "PSA",
+          "chapter": 115,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Psalms 115:17"
+        },
+        {
+          "book": "PSA",
+          "chapter": 118,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Psalms 118:17"
+        },
+        {
+          "book": "ISA",
+          "chapter": 38,
+          "verses": [
+            [
+              18,
+              18
+            ],
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Isaiah 38:18, 19"
+        }
+      ]
+    },
+    "psa88-n20": {
+      "marker": "q",
+      "kind": "ref",
+      "anchor": "the",
+      "html": "<p class=\"note-refs\">Job 10. 21, 22. Ps. 143. 3.</p>",
+      "citations": [
+        {
+          "book": "JOB",
+          "chapter": 10,
+          "verses": [
+            [
+              21,
+              21
+            ],
+            [
+              22,
+              22
+            ]
+          ],
+          "label": "Job 10:21, 22"
+        },
+        {
+          "book": "PSA",
+          "chapter": 143,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Psalms 143:3"
+        }
+      ]
+    },
+    "psa88-n21": {
+      "marker": "r",
+      "kind": "ref",
+      "anchor": "land",
+      "html": "<p class=\"note-refs\">Ec. 9. 5; 8. 10. Ps. 31. 12.</p>",
+      "citations": [
+        {
+          "book": "ECC",
+          "chapter": 9,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Ecclesiastes 9:5"
+        },
+        {
+          "book": "ECC",
+          "chapter": 8,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Ecclesiastes 8:10"
+        },
+        {
+          "book": "PSA",
+          "chapter": 31,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Psalms 31:12"
+        }
+      ]
+    },
+    "psa88-n22": {
+      "marker": "s",
+      "kind": "ref",
+      "anchor": "But",
+      "html": "<p class=\"note-refs\">Ps. 130. 1, 2; 77. 1; 5. 1–3.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 130,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Psalms 130:1, 2"
+        },
+        {
+          "book": "PSA",
+          "chapter": 77,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Psalms 77:1"
+        },
+        {
+          "book": "PSA",
+          "chapter": 5,
+          "verses": [
+            [
+              1,
+              3
+            ]
+          ],
+          "label": "Psalms 5:1–3"
+        }
+      ]
+    },
+    "psa88-n23": {
+      "marker": "9",
+      "kind": "note",
+      "anchor": "morning",
+      "html": "<p><i>In the morning.</i> In the morning of the resurrection from darkness and the land of forgetfulness, my prayer of intercession for the church shall come before thee, when I shall appear her prevailing advocate and risen head.—C.</p>",
+      "citations": []
+    },
+    "psa88-n24": {
+      "marker": "t",
+      "kind": "ref",
+      "anchor": "why",
+      "html": "<p class=\"note-refs\">Ps. 10. 1; 13. 1–3; 43. 2; 77. 5–9.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 10,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Psalms 10:1"
+        },
+        {
+          "book": "PSA",
+          "chapter": 13,
+          "verses": [
+            [
+              1,
+              3
+            ]
+          ],
+          "label": "Psalms 13:1–3"
+        },
+        {
+          "book": "PSA",
+          "chapter": 43,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Psalms 43:2"
+        },
+        {
+          "book": "PSA",
+          "chapter": 77,
+          "verses": [
+            [
+              5,
+              9
+            ]
+          ],
+          "label": "Psalms 77:5–9"
+        }
+      ]
+    },
+    "psa88-n25": {
+      "marker": "1",
+      "kind": "note",
+      "anchor": "me",
+      "html": "<p>These words were realized when our Lord cried, ‘My God, my God, why hast thou forsaken me?’—C.</p>",
+      "citations": []
+    },
+    "psa88-n26": {
+      "marker": "u",
+      "kind": "ref",
+      "anchor": "I",
+      "html": "<p class=\"note-refs\">Ps. 73. 14. Job 17. 1; 7. 15, 16.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 73,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Psalms 73:14"
+        },
+        {
+          "book": "JOB",
+          "chapter": 17,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Job 17:1"
+        },
+        {
+          "book": "JOB",
+          "chapter": 7,
+          "verses": [
+            [
+              15,
+              15
+            ],
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Job 7:15, 16"
+        }
+      ]
+    },
+    "psa88-n27": {
+      "marker": "v",
+      "kind": "ref",
+      "anchor": "I",
+      "html": "<p class=\"note-refs\">Job 6. 4; 7. 11, 14, 20. Ps. 18. 4, 5. Jn. 12. 27.</p>",
+      "citations": [
+        {
+          "book": "JOB",
+          "chapter": 6,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Job 6:4"
+        },
+        {
+          "book": "JOB",
+          "chapter": 7,
+          "verses": [
+            [
+              11,
+              11
+            ],
+            [
+              14,
+              14
+            ],
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Job 7:11, 14, 20"
+        },
+        {
+          "book": "PSA",
+          "chapter": 18,
+          "verses": [
+            [
+              4,
+              4
+            ],
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Psalms 18:4, 5"
+        },
+        {
+          "book": "JHN",
+          "chapter": 12,
+          "verses": [
+            [
+              27,
+              27
+            ]
+          ],
+          "label": "John 12:27"
+        }
+      ]
+    },
+    "psa88-n28": {
+      "marker": "x",
+      "kind": "ref",
+      "anchor": "Thy",
+      "html": "<p class=\"note-refs\">Re. 6. 17. Ps. 89. 38; 42. 7; 69. 1, 2.</p>",
+      "citations": [
+        {
+          "book": "REV",
+          "chapter": 6,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Revelation 6:17"
+        },
+        {
+          "book": "PSA",
+          "chapter": 89,
+          "verses": [
+            [
+              38,
+              38
+            ]
+          ],
+          "label": "Psalms 89:38"
+        },
+        {
+          "book": "PSA",
+          "chapter": 42,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Psalms 42:7"
+        },
+        {
+          "book": "PSA",
+          "chapter": 69,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Psalms 69:1, 2"
+        }
+      ]
+    },
+    "psa88-n29": {
+      "marker": "2",
+      "kind": "reading",
+      "anchor": "wrath",
+      "html": "<p>Heb. <i>burnings</i>.</p>",
+      "citations": []
+    },
+    "psa88-n30": {
+      "marker": "y",
+      "kind": "ref",
+      "anchor": "They",
+      "html": "<p class=\"note-refs\">Ps. 116. 3; 102. 10; 42. 7; 69. 1, 2, 14, 15; 18. 4, 5; 22. 12, 16. La. 3. 3, 7, 9.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 116,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Psalms 116:3"
+        },
+        {
+          "book": "PSA",
+          "chapter": 102,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Psalms 102:10"
+        },
+        {
+          "book": "PSA",
+          "chapter": 42,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Psalms 42:7"
+        },
+        {
+          "book": "PSA",
+          "chapter": 69,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              14,
+              14
+            ],
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Psalms 69:1, 2, 14, 15"
+        },
+        {
+          "book": "PSA",
+          "chapter": 18,
+          "verses": [
+            [
+              4,
+              4
+            ],
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Psalms 18:4, 5"
+        },
+        {
+          "book": "PSA",
+          "chapter": 22,
+          "verses": [
+            [
+              12,
+              12
+            ],
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Psalms 22:12, 16"
+        },
+        {
+          "book": "LAM",
+          "chapter": 3,
+          "verses": [
+            [
+              3,
+              3
+            ],
+            [
+              7,
+              7
+            ],
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Lamentations 3:3, 7, 9"
+        }
+      ]
+    },
+    "psa88-n31": {
+      "marker": "3",
+      "kind": "reading",
+      "anchor": "daily",
+      "html": "<p>Or, <i>all the day</i>.</p>",
+      "citations": []
+    },
+    "psa88-n32": {
+      "marker": "z",
+      "kind": "ref",
+      "anchor": "Lover",
+      "html": "<p class=\"note-refs\">See ver. 9. Job 10. 21, 22.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 88,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Psalms 88:9"
+        },
+        {
+          "book": "JOB",
+          "chapter": 10,
+          "verses": [
+            [
+              21,
+              21
+            ],
+            [
+              22,
+              22
+            ]
+          ],
+          "label": "Job 10:21, 22"
+        }
+      ]
+    }
+  },
+  "verseCommentary": {
+    "title": "PSALM LXXXVIII.",
+    "items": [
+      {
+        "heading": "Ver. 7.",
+        "paragraphs": [
+          "Thou hast afflicted me with all thy waves. Surely in the lips of any but Messiah, upon whom ‘the Lord laid the iniquities of us all,’ these words would be nothing but selfish exaggeration; while in the lips of Messiah they are literally true, and are therefore to be absolutely interpreted of him alone. C."
+        ]
+      }
+    ]
+  },
+  "reflections": {
+    "title": "Chapter LXXXVIII. Reflections.",
+    "paragraphs": [
+      "How inexpressibly grievous are the afflictions of some of God’s loving children! nay, of his Son! Their sorrows are enlarged. They are reduced to the very brink of despair; loaded with a sense of deep sorrow; deserted by friends; and, while their case is apparently remediless, their way lies along the road of pain. If I be cast into this depth, let me, though with a trembling heart, still claim the Lord as my God, my Saviour. Let me, with fervent cries and humble expostulations, pour out my complaints into his bosom. The more my afflictions press me, let my supplications be the more pressing and persevering. And if I wish to live longer on earth, let my great end be to serve God’s interests and to show forth his praise."
+    ],
+    "continues": false
+  },
+  "prev": 87,
+  "next": 89,
+  "source": {
+    "pages": "1043-1044"
+  }
+}

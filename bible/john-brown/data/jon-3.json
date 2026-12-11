@@ -1,0 +1,1097 @@
+{
+  "book": "Jonah",
+  "bookCode": "JON",
+  "chapter": 3,
+  "chapterLabel": "III",
+  "title": "Jonah 3",
+  "summary": "<b>1</b> Jonah, being sent again, preached the overthrow of Nineveh, <b>5</b> Upon their repentance, <b>10</b> God repenteth him of the evil.",
+  "verses": [
+    {
+      "n": 1,
+      "html": "And the word[[jon3-n01]] of the LORD came unto Jonah the [[jon3-n02]]second time, saying,"
+    },
+    {
+      "n": 2,
+      "html": "Arise, go unto [[jon3-n03]]Nineveh, that great city, and [[jon3-n04]]preach[[jon3-n05]] unto it the preaching that I bid thee."
+    },
+    {
+      "n": 3,
+      "html": "So [[jon3-n06]]Jonah arose, and went unto Nineveh, according to the word of the LORD. Now Nineveh was an exceeding [[jon3-n07]]great city[[jon3-n08]] of three days’ journey.[[jon3-n09]]"
+    },
+    {
+      "n": 4,
+      "html": "And Jonah began to enter into the city a day’s journey, and he cried, and said, [[jon3-n10]]Yet forty days, and Nineveh shall be overthrown.[[jon3-n11]]"
+    },
+    {
+      "n": 5,
+      "html": "So the people of Nineveh [[jon3-n12]]believed God, and [[jon3-n13]]proclaimed a fast, and put on sackcloth, from the greatest of them even to the least of them."
+    },
+    {
+      "n": 6,
+      "html": "For word came unto [[jon3-n14]]the king of Nineveh, and he arose from his throne, and he laid his robe from him, and covered <em class=\"supplied\">him</em> with sackcloth, and [[jon3-n15]]sat in ashes."
+    },
+    {
+      "n": 7,
+      "html": "And [[jon3-n16]]he caused <em class=\"supplied\">it</em> to be proclaimed and published[[jon3-n17]] through Nineveh, by the decree of the king and his nobles,[[jon3-n18]] saying, Let neither man nor beast, herd nor flock, taste any thing: let them not feed, nor drink water:"
+    },
+    {
+      "n": 8,
+      "html": "But let man and beast be covered with [[jon3-n19]]sackcloth, and [[jon3-n20]]cry mightily unto God: yea, [[jon3-n21]]let them turn every one from his evil way, and from the violence that <em class=\"supplied\">is</em> in their hands."
+    },
+    {
+      "n": 9,
+      "html": "Who[[jon3-n22]] can tell <em class=\"supplied\">if</em> God will turn and repent, and turn away from his fierce anger, that we perish not?"
+    },
+    {
+      "n": 10,
+      "html": "And[[jon3-n23]] God saw their works, that they turned from their evil way; and God [[jon3-n24]]repented of the evil, that he had said that he would do unto them; and he did <em class=\"supplied\">it</em> not."
+    }
+  ],
+  "notes": {
+    "jon3-n01": {
+      "marker": "1",
+      "kind": "note",
+      "anchor": "word",
+      "html": "<p>See ch. 1. 1.—C.</p>",
+      "citations": [
+        {
+          "book": "JON",
+          "chapter": 1,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Jonah 1:1"
+        }
+      ]
+    },
+    "jon3-n02": {
+      "marker": "a",
+      "kind": "ref",
+      "anchor": "second",
+      "html": "<p class=\"note-refs\">ch. 1. 2. Ex. 4. 8. Jn. 21. 15–17.</p>",
+      "citations": [
+        {
+          "book": "JON",
+          "chapter": 1,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Jonah 1:2"
+        },
+        {
+          "book": "EXO",
+          "chapter": 4,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Exodus 4:8"
+        },
+        {
+          "book": "JHN",
+          "chapter": 21,
+          "verses": [
+            [
+              15,
+              17
+            ]
+          ],
+          "label": "John 21:15–17"
+        }
+      ]
+    },
+    "jon3-n03": {
+      "marker": "b",
+      "kind": "ref",
+      "anchor": "Nineveh",
+      "html": "<p class=\"note-refs\">ch. 1. 2. Ge. 10. 11, 12. Zep. 2. 13, 15. Na. 2. 1, 8.</p>",
+      "citations": [
+        {
+          "book": "JON",
+          "chapter": 1,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Jonah 1:2"
+        },
+        {
+          "book": "GEN",
+          "chapter": 10,
+          "verses": [
+            [
+              11,
+              11
+            ],
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Genesis 10:11, 12"
+        },
+        {
+          "book": "ZEP",
+          "chapter": 2,
+          "verses": [
+            [
+              13,
+              13
+            ],
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Zephaniah 2:13, 15"
+        },
+        {
+          "book": "NAM",
+          "chapter": 2,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Nahum 2:1, 8"
+        }
+      ]
+    },
+    "jon3-n04": {
+      "marker": "c",
+      "kind": "ref",
+      "anchor": "preach",
+      "html": "<p class=\"note-refs\">Je. 1. 17. Eze. 2. 7; 3. 17. Ac. 20. 20, 27.</p>",
+      "citations": [
+        {
+          "book": "JER",
+          "chapter": 1,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Jeremiah 1:17"
+        },
+        {
+          "book": "EZK",
+          "chapter": 2,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Ezekiel 2:7"
+        },
+        {
+          "book": "EZK",
+          "chapter": 3,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Ezekiel 3:17"
+        },
+        {
+          "book": "ACT",
+          "chapter": 20,
+          "verses": [
+            [
+              20,
+              20
+            ],
+            [
+              27,
+              27
+            ]
+          ],
+          "label": "Acts 20:20, 27"
+        }
+      ]
+    },
+    "jon3-n05": {
+      "marker": "2",
+      "kind": "note",
+      "anchor": "preach",
+      "html": "<p><i>Preach.</i> ‘Cry unto it the cry.’—C.</p>",
+      "citations": []
+    },
+    "jon3-n06": {
+      "marker": "d",
+      "kind": "ref",
+      "anchor": "Jonah",
+      "html": "<p class=\"note-refs\">Ps. 119. 63. 67, 71. Ge. 22. 3. Ps. 119. 32. Ga. 1. 16.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 119,
+          "verses": [
+            [
+              63,
+              63
+            ]
+          ],
+          "label": "Psalms 119:63"
+        },
+        {
+          "book": "PSA",
+          "chapter": 119,
+          "verses": [
+            [
+              67,
+              67
+            ],
+            [
+              71,
+              71
+            ]
+          ],
+          "label": "Psalms 119:67, 71"
+        },
+        {
+          "book": "GEN",
+          "chapter": 22,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Genesis 22:3"
+        },
+        {
+          "book": "PSA",
+          "chapter": 119,
+          "verses": [
+            [
+              32,
+              32
+            ]
+          ],
+          "label": "Psalms 119:32"
+        },
+        {
+          "book": "GAL",
+          "chapter": 1,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Galatians 1:16"
+        }
+      ]
+    },
+    "jon3-n07": {
+      "marker": "e",
+      "kind": "ref",
+      "anchor": "great",
+      "html": "<p class=\"note-refs\">ver. 2; ch. 1. 2.</p>",
+      "citations": [
+        {
+          "book": "JON",
+          "chapter": 3,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Jonah 3:2"
+        },
+        {
+          "book": "JON",
+          "chapter": 1,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Jonah 1:2"
+        }
+      ]
+    },
+    "jon3-n08": {
+      "marker": "3",
+      "kind": "reading",
+      "anchor": "city",
+      "html": "<p>Heb. <i>a city great of God</i>, Ge. 30. 8. Ps. 30. 6; 80. 10.</p>",
+      "citations": [
+        {
+          "book": "GEN",
+          "chapter": 30,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Genesis 30:8"
+        },
+        {
+          "book": "PSA",
+          "chapter": 30,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Psalms 30:6"
+        },
+        {
+          "book": "PSA",
+          "chapter": 80,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Psalms 80:10"
+        }
+      ]
+    },
+    "jon3-n09": {
+      "marker": "4",
+      "kind": "note",
+      "anchor": "journey",
+      "html": "<p>The dimensions of Nineveh may be definitely ascertained alike from ancient and modern testimony. Diodorus writes: --‘It was well walled, of unequal lengths. Each of the longer sides was 150 furlongs, each of the shorter 90. The whole circuit being 480 furlongs,’ or about 60 miles. The site is now marked by great mounds of rubbish, four of the largest, Nimroud, Kouyunjik, Khorsabad, and Karamles, being disposed in the form of a parallelogram. ‘From the northern extremity of Kouyunjik to Nimrud,’ says Layard, ‘is about 18 miles, the distance from Nimrud to Karamles about 12, the opposite sides the same... The recent trigonometrical survey of the country by Captain Jones proves that the great ruins of Kouyunjik, Nimrud, Karamles, and Khorsabad form very nearly a perfect parallelogram.’—P.</p>",
+      "citations": []
+    },
+    "jon3-n10": {
+      "marker": "g",
+      "kind": "ref",
+      "anchor": "Yet",
+      "html": "<p class=\"note-refs\">2 Ki. 20. 1, 6. Je. 18. 7–10. ver. 10.</p>",
+      "citations": [
+        {
+          "book": "2KI",
+          "chapter": 20,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "2 Kings 20:1, 6"
+        },
+        {
+          "book": "JER",
+          "chapter": 18,
+          "verses": [
+            [
+              7,
+              10
+            ]
+          ],
+          "label": "Jeremiah 18:7–10"
+        },
+        {
+          "book": "JON",
+          "chapter": 3,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Jonah 3:10"
+        }
+      ]
+    },
+    "jon3-n11": {
+      "marker": "5",
+      "kind": "note",
+      "anchor": "overthrown",
+      "html": "<p>It is not to be supposed that these were the only words that Jonah uttered, but merely that this was the text, sum, or import of all his preaching.—C.</p>",
+      "citations": []
+    },
+    "jon3-n12": {
+      "marker": "h",
+      "kind": "ref",
+      "anchor": "believed",
+      "html": "<p class=\"note-refs\">Mat. 12. 41. Lu. 11. 32. 2 Co. 10. 4. Ex. 14. 31.</p>",
+      "citations": [
+        {
+          "book": "MAT",
+          "chapter": 12,
+          "verses": [
+            [
+              41,
+              41
+            ]
+          ],
+          "label": "Matthew 12:41"
+        },
+        {
+          "book": "LUK",
+          "chapter": 11,
+          "verses": [
+            [
+              32,
+              32
+            ]
+          ],
+          "label": "Luke 11:32"
+        },
+        {
+          "book": "2CO",
+          "chapter": 10,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "2 Corinthians 10:4"
+        },
+        {
+          "book": "EXO",
+          "chapter": 14,
+          "verses": [
+            [
+              31,
+              31
+            ]
+          ],
+          "label": "Exodus 14:31"
+        }
+      ]
+    },
+    "jon3-n13": {
+      "marker": "i",
+      "kind": "ref",
+      "anchor": "proclaimed",
+      "html": "<p class=\"note-refs\">1 Sa. 7. 6. 1 Ki. 21. 27. Joel 1. 14; 2. 15, 16. Ezr. 8. 21; ix. x. Ne. ix.</p>",
+      "citations": [
+        {
+          "book": "1SA",
+          "chapter": 7,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "1 Samuel 7:6"
+        },
+        {
+          "book": "1KI",
+          "chapter": 21,
+          "verses": [
+            [
+              27,
+              27
+            ]
+          ],
+          "label": "1 Kings 21:27"
+        },
+        {
+          "book": "JOL",
+          "chapter": 1,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Joel 1:14"
+        },
+        {
+          "book": "JOL",
+          "chapter": 2,
+          "verses": [
+            [
+              15,
+              15
+            ],
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Joel 2:15, 16"
+        },
+        {
+          "book": "EZR",
+          "chapter": 8,
+          "verses": [
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "Ezra 8:21"
+        },
+        {
+          "book": "NEH",
+          "chapter": 9,
+          "verses": [
+            [
+              1,
+              38
+            ]
+          ],
+          "whole": true,
+          "label": "Nehemiah 9"
+        }
+      ]
+    },
+    "jon3-n14": {
+      "marker": "j",
+      "kind": "ref",
+      "anchor": "the",
+      "html": "<p class=\"note-refs\">1 Ki. 21. 27. Je. 13. 18; 3. 13.</p>",
+      "citations": [
+        {
+          "book": "1KI",
+          "chapter": 21,
+          "verses": [
+            [
+              27,
+              27
+            ]
+          ],
+          "label": "1 Kings 21:27"
+        },
+        {
+          "book": "JER",
+          "chapter": 13,
+          "verses": [
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Jeremiah 13:18"
+        },
+        {
+          "book": "JER",
+          "chapter": 3,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "Jeremiah 3:13"
+        }
+      ]
+    },
+    "jon3-n15": {
+      "marker": "k",
+      "kind": "ref",
+      "anchor": "sat",
+      "html": "<p class=\"note-refs\">Job 2. 8; 42. 6. Mi. 1. 10. Je. 6. 26. La. 3. 29.</p>",
+      "citations": [
+        {
+          "book": "JOB",
+          "chapter": 2,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Job 2:8"
+        },
+        {
+          "book": "JOB",
+          "chapter": 42,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Job 42:6"
+        },
+        {
+          "book": "MIC",
+          "chapter": 1,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Micah 1:10"
+        },
+        {
+          "book": "JER",
+          "chapter": 6,
+          "verses": [
+            [
+              26,
+              26
+            ]
+          ],
+          "label": "Jeremiah 6:26"
+        },
+        {
+          "book": "LAM",
+          "chapter": 3,
+          "verses": [
+            [
+              29,
+              29
+            ]
+          ],
+          "label": "Lamentations 3:29"
+        }
+      ]
+    },
+    "jon3-n16": {
+      "marker": "l",
+      "kind": "ref",
+      "anchor": "he",
+      "html": "<p class=\"note-refs\">2 Ch. 20. 3. Ezr. 8. 21; x. Ne. ix.</p>",
+      "citations": [
+        {
+          "book": "2CH",
+          "chapter": 20,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "2 Chronicles 20:3"
+        },
+        {
+          "book": "EZR",
+          "chapter": 8,
+          "verses": [
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "Ezra 8:21"
+        },
+        {
+          "book": "NEH",
+          "chapter": 9,
+          "verses": [
+            [
+              1,
+              38
+            ]
+          ],
+          "whole": true,
+          "label": "Nehemiah 9"
+        }
+      ]
+    },
+    "jon3-n17": {
+      "marker": "6",
+      "kind": "reading",
+      "anchor": "published",
+      "html": "<p>Heb. <i>said</i>.</p>",
+      "citations": []
+    },
+    "jon3-n18": {
+      "marker": "7",
+      "kind": "reading",
+      "anchor": "nobles",
+      "html": "<p>Heb. <i>great men</i>.</p>",
+      "citations": []
+    },
+    "jon3-n19": {
+      "marker": "n",
+      "kind": "ref",
+      "anchor": "sackcloth",
+      "html": "<p class=\"note-refs\">Joel 2. 15, 16.</p>",
+      "citations": [
+        {
+          "book": "JOL",
+          "chapter": 2,
+          "verses": [
+            [
+              15,
+              15
+            ],
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Joel 2:15, 16"
+        }
+      ]
+    },
+    "jon3-n20": {
+      "marker": "o",
+      "kind": "ref",
+      "anchor": "cry",
+      "html": "<p class=\"note-refs\">ch. 1. 6, 14. Ps. 130. 1; 34. 6.</p>",
+      "citations": [
+        {
+          "book": "JON",
+          "chapter": 1,
+          "verses": [
+            [
+              6,
+              6
+            ],
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Jonah 1:6, 14"
+        },
+        {
+          "book": "PSA",
+          "chapter": 130,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Psalms 130:1"
+        },
+        {
+          "book": "PSA",
+          "chapter": 34,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Psalms 34:6"
+        }
+      ]
+    },
+    "jon3-n21": {
+      "marker": "p",
+      "kind": "ref",
+      "anchor": "let",
+      "html": "<p class=\"note-refs\">Eze. 33. 11. Is. 55. 6, 7; 1. 16–19. Da. 4. 27.</p>",
+      "citations": [
+        {
+          "book": "EZK",
+          "chapter": 33,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Ezekiel 33:11"
+        },
+        {
+          "book": "ISA",
+          "chapter": 55,
+          "verses": [
+            [
+              6,
+              6
+            ],
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Isaiah 55:6, 7"
+        },
+        {
+          "book": "ISA",
+          "chapter": 1,
+          "verses": [
+            [
+              16,
+              19
+            ]
+          ],
+          "label": "Isaiah 1:16–19"
+        },
+        {
+          "book": "DAN",
+          "chapter": 4,
+          "verses": [
+            [
+              27,
+              27
+            ]
+          ],
+          "label": "Daniel 4:27"
+        }
+      ]
+    },
+    "jon3-n22": {
+      "marker": "q",
+      "kind": "ref",
+      "anchor": "Who",
+      "html": "<p class=\"note-refs\">Joel 2. 13, 14. ch. 1. 6. Am. 5. 15. 2 Sa. 12. 22. Nu. 14. 8. Is. 55. 7. Ps. 106. 45.</p>",
+      "citations": [
+        {
+          "book": "JOL",
+          "chapter": 2,
+          "verses": [
+            [
+              13,
+              13
+            ],
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Joel 2:13, 14"
+        },
+        {
+          "book": "JON",
+          "chapter": 1,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Jonah 1:6"
+        },
+        {
+          "book": "AMO",
+          "chapter": 5,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Amos 5:15"
+        },
+        {
+          "book": "2SA",
+          "chapter": 12,
+          "verses": [
+            [
+              22,
+              22
+            ]
+          ],
+          "label": "2 Samuel 12:22"
+        },
+        {
+          "book": "NUM",
+          "chapter": 14,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Numbers 14:8"
+        },
+        {
+          "book": "ISA",
+          "chapter": 55,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Isaiah 55:7"
+        },
+        {
+          "book": "PSA",
+          "chapter": 106,
+          "verses": [
+            [
+              45,
+              45
+            ]
+          ],
+          "label": "Psalms 106:45"
+        }
+      ]
+    },
+    "jon3-n23": {
+      "marker": "r",
+      "kind": "ref",
+      "anchor": "And",
+      "html": "<p class=\"note-refs\">Lu. 11. 32. Je. 18. 8. Am. 7. 3, 6. 1 Ki. 21. 27, 29. ch. 4. 2.</p>",
+      "citations": [
+        {
+          "book": "LUK",
+          "chapter": 11,
+          "verses": [
+            [
+              32,
+              32
+            ]
+          ],
+          "label": "Luke 11:32"
+        },
+        {
+          "book": "JER",
+          "chapter": 18,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Jeremiah 18:8"
+        },
+        {
+          "book": "AMO",
+          "chapter": 7,
+          "verses": [
+            [
+              3,
+              3
+            ],
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Amos 7:3, 6"
+        },
+        {
+          "book": "1KI",
+          "chapter": 21,
+          "verses": [
+            [
+              27,
+              27
+            ],
+            [
+              29,
+              29
+            ]
+          ],
+          "label": "1 Kings 21:27, 29"
+        },
+        {
+          "book": "JON",
+          "chapter": 4,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Jonah 4:2"
+        }
+      ]
+    },
+    "jon3-n24": {
+      "marker": "8",
+      "kind": "note",
+      "anchor": "repented",
+      "html": "<p>See Joel 2. 14. Ex. 32. 14. Je. 18. 8.—C.</p>",
+      "citations": [
+        {
+          "book": "JOL",
+          "chapter": 2,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Joel 2:14"
+        },
+        {
+          "book": "EXO",
+          "chapter": 32,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Exodus 32:14"
+        },
+        {
+          "book": "JER",
+          "chapter": 18,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Jeremiah 18:8"
+        }
+      ]
+    }
+  },
+  "verseCommentary": {
+    "title": "CHAPTER III.",
+    "items": [
+      {
+        "heading": "Ver. 3.",
+        "paragraphs": [
+          "Three days’ journey in circumference—being upwards of sixty miles: twenty miles being an average day’s march for an army or journey for a traveller. C."
+        ]
+      },
+      {
+        "heading": "Ver. 4.",
+        "paragraphs": [
+          "He cried—that is, occasionally as he advanced through the whole length of the city—probably the principal street. C."
+        ]
+      },
+      {
+        "heading": "Ver. 5.",
+        "paragraphs": [
+          "The people of Nineveh believed God. Therefore they believed him to be such as he had proclaimed himself to Moses; and as Jonah knew him to be, ch. 4. 2, and should have declared him; that is, ‘The Lord, the Lord God, merciful and gracious, long suffering, and abundant in goodness and truth; keeping mercy for thousands, forgiving iniquity, and transgression, and sin, and that will by no means clear the guilty,’ Ex. 34. 6–9. And from this it unquestionably follows, that the predicted overthrow was subject to all the limitations of this ‘great name,’ of which God can never come short in any of his dealings with men. C."
+        ]
+      }
+    ]
+  },
+  "plates": [
+    {
+      "sourcePdf": "vol3",
+      "pdfPage": 324,
+      "orientation": "cw",
+      "caption": "NAPLES, FROM THE HEIGHTS NEAR PUTEOLI—WHERE ST. PAUL LANDED IN ITALY. [JONAH, iii : 2.]—“Arise, go unto Nineveh, that great city, and preach unto it the preaching that I bid thee.” That Jonah was commanded by the Lord to go and preach in Nineveh is an evidence of the fact that the great cities of the nations which surrounded Palestine were no less under the direction and care of Providence than the cities of Palestine itself. Wrong doing brought its penalty in heathen cities as completely as in Jerusalem. Above we give a picture of Naples from the heights. This city was in the immediate neighborhood of Pompeii, and was close to Baiæ and Puteoli, where the wealthy Romans were accustomed to resort for pleasure. Nero was often here, and Tiberias, who lived before Nero, died here. In no city of history have the awful consequences of sin been more apparent than in the cities around the Bay of Naples.",
+      "ref": "Jonah 3:2",
+      "image": "plates/vol3-p324.jpg"
+    }
+  ],
+  "reflections": {
+    "title": "Chapter III. Reflections.",
+    "paragraphs": [
+      "God often tries the sincerity of men’s repentance by assigning to them that very work which they had formerly evaded: and marks his favours to true penitents in honouring them with important trusts. And it is a mercy even to be scourged into cheerful obedience. What alarming messages of unexpected wrath must God’s ministers sometimes bear! And his Word must not be bent either to the humours of preachers or hearers.—It bears a promising appearance when kings obtain proper notice of God’s warnings, and seriously attend to them; when they and their subjects concur in repentance and reformation; and when believing fears of judgment, and hopes of mercy, jointly excite to it. While sinners are stirred up to prayer, there is hope in their end. God favourably regards even external reformation, that he may encourage to that which is truly evangelical."
+    ],
+    "continues": false
+  },
+  "prev": 2,
+  "next": 4,
+  "source": {
+    "pages": "1449, 1451"
+  }
+}

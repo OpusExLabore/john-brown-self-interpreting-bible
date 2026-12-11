@@ -1,0 +1,261 @@
+{
+  "book": "Psalms",
+  "bookCode": "PSA",
+  "chapter": 134,
+  "chapterLabel": "CXXXIV",
+  "title": "Psalms 134",
+  "summary": "An exhortation to God’s servants to bless God.",
+  "verses": [
+    {
+      "n": 1,
+      "html": "Behold, bless[[psa134-n01]] ye the LORD, all <em class=\"supplied\">ye</em> servants of the LORD, which by night[[psa134-n02]] stand in the house of the LORD."
+    },
+    {
+      "n": 2,
+      "html": "Lift[[psa134-n03]] up your hands <em class=\"supplied\">in</em> the sanctuary,[[psa134-n04]] and bless the LORD."
+    },
+    {
+      "n": 3,
+      "html": "The LORD, that made heaven and earth, bless[[psa134-n05]] thee out of Zion."
+    }
+  ],
+  "notes": {
+    "psa134-n01": {
+      "marker": "b",
+      "kind": "ref",
+      "anchor": "bless",
+      "html": "<p class=\"note-refs\">Ps. 135. 1, 2. Le. 8. 35. 1 Ch. 9. 33; 23. 30.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 135,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Psalms 135:1, 2"
+        },
+        {
+          "book": "LEV",
+          "chapter": 8,
+          "verses": [
+            [
+              35,
+              35
+            ]
+          ],
+          "label": "Leviticus 8:35"
+        },
+        {
+          "book": "1CH",
+          "chapter": 9,
+          "verses": [
+            [
+              33,
+              33
+            ]
+          ],
+          "label": "1 Chronicles 9:33"
+        },
+        {
+          "book": "1CH",
+          "chapter": 23,
+          "verses": [
+            [
+              30,
+              30
+            ]
+          ],
+          "label": "1 Chronicles 23:30"
+        }
+      ]
+    },
+    "psa134-n02": {
+      "marker": "1",
+      "kind": "note",
+      "anchor": "night",
+      "html": "<p>As the angels in heaven rest not day nor night in pouring out the ardent song of praise, Re. 4. 8; so, according to this heavenly pattern, the priests and Levites in their courses kept nightly as well as daily watch in the temple.—C.</p>",
+      "citations": [
+        {
+          "book": "REV",
+          "chapter": 4,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Revelation 4:8"
+        }
+      ]
+    },
+    "psa134-n03": {
+      "marker": "c",
+      "kind": "ref",
+      "anchor": "Lift",
+      "html": "<p class=\"note-refs\">1 Ti. 2. 8. Ps. 28. 2; 63. 4. 1 Ki. 8. 29, 30. La. 2. 19.</p>",
+      "citations": [
+        {
+          "book": "1TI",
+          "chapter": 2,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "1 Timothy 2:8"
+        },
+        {
+          "book": "PSA",
+          "chapter": 28,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Psalms 28:2"
+        },
+        {
+          "book": "PSA",
+          "chapter": 63,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Psalms 63:4"
+        },
+        {
+          "book": "1KI",
+          "chapter": 8,
+          "verses": [
+            [
+              29,
+              29
+            ],
+            [
+              30,
+              30
+            ]
+          ],
+          "label": "1 Kings 8:29, 30"
+        },
+        {
+          "book": "LAM",
+          "chapter": 2,
+          "verses": [
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Lamentations 2:19"
+        }
+      ]
+    },
+    "psa134-n04": {
+      "marker": "2",
+      "kind": "reading",
+      "anchor": "sanctuary",
+      "html": "<p>Or, <i>in holiness</i>, 1 Ch. 16. 29.</p>",
+      "citations": [
+        {
+          "book": "1CH",
+          "chapter": 16,
+          "verses": [
+            [
+              29,
+              29
+            ]
+          ],
+          "label": "1 Chronicles 16:29"
+        }
+      ]
+    },
+    "psa134-n05": {
+      "marker": "d",
+      "kind": "ref",
+      "anchor": "bless",
+      "html": "<p class=\"note-refs\">Ps. 128. 5; 28. 9; 30. 11; 67. 1, 6, 7.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 128,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Psalms 128:5"
+        },
+        {
+          "book": "PSA",
+          "chapter": 28,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Psalms 28:9"
+        },
+        {
+          "book": "PSA",
+          "chapter": 30,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Psalms 30:11"
+        },
+        {
+          "book": "PSA",
+          "chapter": 67,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              6,
+              6
+            ],
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Psalms 67:1, 6, 7"
+        }
+      ]
+    }
+  },
+  "verseCommentary": {
+    "title": "PSALM CXXXIV.",
+    "items": []
+  },
+  "reflections": {
+    "title": "Chapter CXXXIV. Reflections.",
+    "paragraphs": [
+      "How constant and active ought ministers to be in their service of Christ and his church! how remarkably given to prayer and praise! And the more men wait upon God, the more they shall find the blessedness of his service. But it is only as enthroned in Zion, in his temple, in Christ, and his church, that God bestows his salvation."
+    ],
+    "continues": false
+  },
+  "prev": 133,
+  "next": 135,
+  "source": {
+    "pages": "1072-1073"
+  }
+}

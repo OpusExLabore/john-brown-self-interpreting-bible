@@ -1,0 +1,230 @@
+{
+  "book": "Psalms",
+  "bookCode": "PSA",
+  "chapter": 117,
+  "chapterLabel": "CXVII",
+  "title": "Psalms 117",
+  "summary": "An exhortation to praise God for his mercy and truth.",
+  "verses": [
+    {
+      "n": 1,
+      "html": "O praise [[psa117-n01]]the LORD, all ye nations:[[psa117-n02]] praise him, all ye people."
+    },
+    {
+      "n": 2,
+      "html": "For[[psa117-n03]] his merciful kindness is great toward us: [[psa117-n04]]and the truth of the LORD <em class=\"supplied\">endureth</em> for ever. Praise ye the LORD."
+    }
+  ],
+  "notes": {
+    "psa117-n01": {
+      "marker": "a",
+      "kind": "ref",
+      "anchor": "the",
+      "html": "<p class=\"note-refs\">Ro. 15. 11. Ps. 47. 1; 66. 1, 4; 67. 4; 68. 32; xcv.–c.</p>",
+      "citations": [
+        {
+          "book": "ROM",
+          "chapter": 15,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Romans 15:11"
+        },
+        {
+          "book": "PSA",
+          "chapter": 47,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Psalms 47:1"
+        },
+        {
+          "book": "PSA",
+          "chapter": 66,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Psalms 66:1, 4"
+        },
+        {
+          "book": "PSA",
+          "chapter": 67,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Psalms 67:4"
+        },
+        {
+          "book": "PSA",
+          "chapter": 68,
+          "verses": [
+            [
+              32,
+              32
+            ]
+          ],
+          "label": "Psalms 68:32"
+        }
+      ]
+    },
+    "psa117-n02": {
+      "marker": "1",
+      "kind": "note",
+      "anchor": "nations",
+      "html": "<p>The quotation of this brief but emphatic psalm, Ro. 15. 11, clearly proves that it is uttered by Christ, as the Prophet of the church.—C.</p>",
+      "citations": [
+        {
+          "book": "ROM",
+          "chapter": 15,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Romans 15:11"
+        }
+      ]
+    },
+    "psa117-n03": {
+      "marker": "b",
+      "kind": "ref",
+      "anchor": "For",
+      "html": "<p class=\"note-refs\">Lu. 2. 10, 14. Is. 11. 9. Re. 11. 15. Mi. 7. 20. Ps. 85. 10.</p>",
+      "citations": [
+        {
+          "book": "LUK",
+          "chapter": 2,
+          "verses": [
+            [
+              10,
+              10
+            ],
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Luke 2:10, 14"
+        },
+        {
+          "book": "ISA",
+          "chapter": 11,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Isaiah 11:9"
+        },
+        {
+          "book": "REV",
+          "chapter": 11,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Revelation 11:15"
+        },
+        {
+          "book": "MIC",
+          "chapter": 7,
+          "verses": [
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Micah 7:20"
+        },
+        {
+          "book": "PSA",
+          "chapter": 85,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Psalms 85:10"
+        }
+      ]
+    },
+    "psa117-n04": {
+      "marker": "c",
+      "kind": "ref",
+      "anchor": "and",
+      "html": "<p class=\"note-refs\">Is. 25. 1. Jn. 14. 6. 1 Jn. 5. 6.</p>",
+      "citations": [
+        {
+          "book": "ISA",
+          "chapter": 25,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Isaiah 25:1"
+        },
+        {
+          "book": "JHN",
+          "chapter": 14,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "John 14:6"
+        },
+        {
+          "book": "1JN",
+          "chapter": 5,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "1 John 5:6"
+        }
+      ]
+    }
+  },
+  "verseCommentary": {
+    "title": "PSALM CXVII.",
+    "items": []
+  },
+  "reflections": {
+    "title": "Chapter CXVII. Reflections.",
+    "paragraphs": [
+      "Thrice happy is the Gentile world when blessed with the fulness of Christ! Behold mercy preached, offered, and given to us! mercy abounding to the chief of sinners; mercy extending to millions of lost souls, and securing to all who believe, purity, strength, comfort, and glory! Behold also the unchangeable faithfulness of God, confirmed by his oath and blood, and engaged to make good to us all the promises of his everlasting word!"
+    ],
+    "continues": false
+  },
+  "prev": 116,
+  "next": 118,
+  "source": {
+    "pages": "1062"
+  }
+}

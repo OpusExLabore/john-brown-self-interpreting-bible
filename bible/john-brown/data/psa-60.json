@@ -1,0 +1,1065 @@
+{
+  "book": "Psalms",
+  "bookCode": "PSA",
+  "chapter": 60,
+  "chapterLabel": "LX",
+  "title": "Psalms 60",
+  "summary": "<b>1</b> David, complaining to God of former judgments, <b>4</b> now, upon better hope, prayeth for deliverance. <b>6</b> Comforting himself in God’s promises, he craveth that help whereon he trusteth.",
+  "verses": [
+    {
+      "n": 1,
+      "html": "O God, [[psa60-n01]]thou hast cast us off, thou hast scattered[[psa60-n02]] us, thou hast been displeased; O[[psa60-n03]] turn thyself to us again."
+    },
+    {
+      "n": 2,
+      "html": "Thou[[psa60-n04]] hast made the earth to tremble; thou hast broken it: heal the breaches thereof; for it shaketh."
+    },
+    {
+      "n": 3,
+      "html": "Thou[[psa60-n05]] hast showed thy people hard things; thou hast made us to drink the wine of astonishment.[[psa60-n06]]"
+    },
+    {
+      "n": 4,
+      "html": "Thou[[psa60-n07]] hast given a banner to them that fear thee, that it may be displayed because of the truth. Selah.[[psa60-n08]]"
+    },
+    {
+      "n": 5,
+      "html": "That[[psa60-n09]] thy beloved may be delivered, save <em class=\"supplied\">with</em> thy right hand, and hear me."
+    },
+    {
+      "n": 6,
+      "html": "God[[psa60-n10]] hath spoken in his holiness; I will rejoice: I [[psa60-n11]]will divide Shechem, and mete out the valley of Succoth."
+    },
+    {
+      "n": 7,
+      "html": "Gilead <em class=\"supplied\">is</em> mine, and Manasseh <em class=\"supplied\">is</em> mine; Ephraim also <em class=\"supplied\">is</em> the [[psa60-n12]]strength of mine head; Judah <em class=\"supplied\">is</em> my [[psa60-n13]]lawgiver;"
+    },
+    {
+      "n": 8,
+      "html": "Moab <em class=\"supplied\">is</em> my [[psa60-n14]]washpot; over [[psa60-n15]]Edom will I cast out my shoe: Philistia, triumph thou because of [[psa60-n16]]me.[[psa60-n17]]"
+    },
+    {
+      "n": 9,
+      "html": "Who will bring me <em class=\"supplied\">into</em> the strong [[psa60-n18]]city? who will lead me into Edom?"
+    },
+    {
+      "n": 10,
+      "html": "<em class=\"supplied\">Wilt</em> not thou, O God, <em class=\"supplied\">which</em> [[psa60-n19]]hadst cast us off? and <em class=\"supplied\">thou</em>, O God, <em class=\"supplied\">which</em> didst not go out with our armies?"
+    },
+    {
+      "n": 11,
+      "html": "Give[[psa60-n20]] us help from trouble: for vain <em class=\"supplied\">is</em> the help[[psa60-n21]] of man."
+    },
+    {
+      "n": 12,
+      "html": "Through[[psa60-n22]] God we shall do valiantly: for he <em class=\"supplied\">it is that</em> shall tread down our enemies."
+    }
+  ],
+  "notes": {
+    "psa60-n01": {
+      "marker": "b",
+      "kind": "ref",
+      "anchor": "thou",
+      "html": "<p class=\"note-refs\">Ps. 44. 9; 80. 12.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 44,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Psalms 44:9"
+        },
+        {
+          "book": "PSA",
+          "chapter": 80,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Psalms 80:12"
+        }
+      ]
+    },
+    "psa60-n02": {
+      "marker": "3",
+      "kind": "reading",
+      "anchor": "scattered",
+      "html": "<p>Heb. <i>broken</i>.</p>",
+      "citations": []
+    },
+    "psa60-n03": {
+      "marker": "c",
+      "kind": "ref",
+      "anchor": "O",
+      "html": "<p class=\"note-refs\">La. 3. 31, 32. Zec. 10. 6. Ps. 80. 1–3, 7, 14, 19; 79. 8–11; 74. 3, 19, 21; 44. 23–26.</p>",
+      "citations": [
+        {
+          "book": "LAM",
+          "chapter": 3,
+          "verses": [
+            [
+              31,
+              31
+            ],
+            [
+              32,
+              32
+            ]
+          ],
+          "label": "Lamentations 3:31, 32"
+        },
+        {
+          "book": "ZEC",
+          "chapter": 10,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Zechariah 10:6"
+        },
+        {
+          "book": "PSA",
+          "chapter": 80,
+          "verses": [
+            [
+              1,
+              3
+            ],
+            [
+              7,
+              7
+            ],
+            [
+              14,
+              14
+            ],
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Psalms 80:1–3, 7, 14, 19"
+        },
+        {
+          "book": "PSA",
+          "chapter": 79,
+          "verses": [
+            [
+              8,
+              11
+            ]
+          ],
+          "label": "Psalms 79:8–11"
+        },
+        {
+          "book": "PSA",
+          "chapter": 74,
+          "verses": [
+            [
+              3,
+              3
+            ],
+            [
+              19,
+              19
+            ],
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "Psalms 74:3, 19, 21"
+        },
+        {
+          "book": "PSA",
+          "chapter": 44,
+          "verses": [
+            [
+              23,
+              26
+            ]
+          ],
+          "label": "Psalms 44:23–26"
+        }
+      ]
+    },
+    "psa60-n04": {
+      "marker": "d",
+      "kind": "ref",
+      "anchor": "Thou",
+      "html": "<p class=\"note-refs\">1 Sa. 14. 15. Hag. 2. 7. 2 Ch. 7. 14. Is. 30. 30. Je. 30. 17.</p>",
+      "citations": [
+        {
+          "book": "1SA",
+          "chapter": 14,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "1 Samuel 14:15"
+        },
+        {
+          "book": "HAG",
+          "chapter": 2,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Haggai 2:7"
+        },
+        {
+          "book": "2CH",
+          "chapter": 7,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "2 Chronicles 7:14"
+        },
+        {
+          "book": "ISA",
+          "chapter": 30,
+          "verses": [
+            [
+              30,
+              30
+            ]
+          ],
+          "label": "Isaiah 30:30"
+        },
+        {
+          "book": "JER",
+          "chapter": 30,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Jeremiah 30:17"
+        }
+      ]
+    },
+    "psa60-n05": {
+      "marker": "e",
+      "kind": "ref",
+      "anchor": "Thou",
+      "html": "<p class=\"note-refs\">Ps. 71. 20; 75. 8. Is. 51. 17, 22. Je. 25. 15. De. 28. 28. Ro. 11. 7, 8.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 71,
+          "verses": [
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Psalms 71:20"
+        },
+        {
+          "book": "PSA",
+          "chapter": 75,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Psalms 75:8"
+        },
+        {
+          "book": "ISA",
+          "chapter": 51,
+          "verses": [
+            [
+              17,
+              17
+            ],
+            [
+              22,
+              22
+            ]
+          ],
+          "label": "Isaiah 51:17, 22"
+        },
+        {
+          "book": "JER",
+          "chapter": 25,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Jeremiah 25:15"
+        },
+        {
+          "book": "DEU",
+          "chapter": 28,
+          "verses": [
+            [
+              28,
+              28
+            ]
+          ],
+          "label": "Deuteronomy 28:28"
+        },
+        {
+          "book": "ROM",
+          "chapter": 11,
+          "verses": [
+            [
+              7,
+              7
+            ],
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Romans 11:7, 8"
+        }
+      ]
+    },
+    "psa60-n06": {
+      "marker": "4",
+      "kind": "note",
+      "anchor": "astonishment",
+      "html": "<p>The legitimate use of wine is for revival of him who, through faintness and deep sorrow is ready to perish Pr. 31. 6, but no cordial is administered to the weary Jew, but what produces <i>astonishment</i> or rather <i>confusion</i> of vision and of spirit.—C.</p>",
+      "citations": [
+        {
+          "book": "PRO",
+          "chapter": 31,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Proverbs 31:6"
+        }
+      ]
+    },
+    "psa60-n07": {
+      "marker": "g",
+      "kind": "ref",
+      "anchor": "Thou",
+      "html": "<p class=\"note-refs\">Ca. 2. 4. Ps. 20. 5. Is. 11. 10, 12; 49. 22; Ps. 89. 20–29. Ro. 15. 8.</p>",
+      "citations": [
+        {
+          "book": "SNG",
+          "chapter": 2,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Song of Solomon 2:4"
+        },
+        {
+          "book": "PSA",
+          "chapter": 20,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Psalms 20:5"
+        },
+        {
+          "book": "ISA",
+          "chapter": 11,
+          "verses": [
+            [
+              10,
+              10
+            ],
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Isaiah 11:10, 12"
+        },
+        {
+          "book": "ISA",
+          "chapter": 49,
+          "verses": [
+            [
+              22,
+              22
+            ]
+          ],
+          "label": "Isaiah 49:22"
+        },
+        {
+          "book": "PSA",
+          "chapter": 89,
+          "verses": [
+            [
+              20,
+              29
+            ]
+          ],
+          "label": "Psalms 89:20–29"
+        },
+        {
+          "book": "ROM",
+          "chapter": 15,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Romans 15:8"
+        }
+      ]
+    },
+    "psa60-n08": {
+      "marker": "5",
+      "kind": "note",
+      "anchor": "Selah",
+      "html": "<p>See note on Ps. 3. 2.—C.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 3,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Psalms 3:2"
+        }
+      ]
+    },
+    "psa60-n09": {
+      "marker": "h",
+      "kind": "ref",
+      "anchor": "That",
+      "html": "<p class=\"note-refs\">Ps. 108. 6, 13; 20. 6. 2 Co. 1. 10. Is. 63. 1–5.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 108,
+          "verses": [
+            [
+              6,
+              6
+            ],
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "Psalms 108:6, 13"
+        },
+        {
+          "book": "PSA",
+          "chapter": 20,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Psalms 20:6"
+        },
+        {
+          "book": "2CO",
+          "chapter": 1,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "2 Corinthians 1:10"
+        },
+        {
+          "book": "ISA",
+          "chapter": 63,
+          "verses": [
+            [
+              1,
+              5
+            ]
+          ],
+          "label": "Isaiah 63:1–5"
+        }
+      ]
+    },
+    "psa60-n10": {
+      "marker": "i",
+      "kind": "ref",
+      "anchor": "God",
+      "html": "<p class=\"note-refs\">Ps. 89. 35. Je. 23. 9. Am. 4. 2.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 89,
+          "verses": [
+            [
+              35,
+              35
+            ]
+          ],
+          "label": "Psalms 89:35"
+        },
+        {
+          "book": "JER",
+          "chapter": 23,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Jeremiah 23:9"
+        },
+        {
+          "book": "AMO",
+          "chapter": 4,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Amos 4:2"
+        }
+      ]
+    },
+    "psa60-n11": {
+      "marker": "j",
+      "kind": "ref",
+      "anchor": "will",
+      "html": "<p class=\"note-refs\">2 Sa. 5. 1–3. 1 Ch. xii. with 2 Sa. 2. 8, 9.</p>",
+      "citations": [
+        {
+          "book": "2SA",
+          "chapter": 5,
+          "verses": [
+            [
+              1,
+              3
+            ]
+          ],
+          "label": "2 Samuel 5:1–3"
+        },
+        {
+          "book": "1CH",
+          "chapter": 12,
+          "verses": [
+            [
+              1,
+              40
+            ]
+          ],
+          "whole": true,
+          "label": "1 Chronicles 12"
+        },
+        {
+          "book": "2SA",
+          "chapter": 2,
+          "verses": [
+            [
+              8,
+              8
+            ],
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "2 Samuel 2:8, 9"
+        }
+      ]
+    },
+    "psa60-n12": {
+      "marker": "k",
+      "kind": "ref",
+      "anchor": "strength",
+      "html": "<p class=\"note-refs\">1 Sa. 28. 2. De. 33. 17.</p>",
+      "citations": [
+        {
+          "book": "1SA",
+          "chapter": 28,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "1 Samuel 28:2"
+        },
+        {
+          "book": "DEU",
+          "chapter": 33,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Deuteronomy 33:17"
+        }
+      ]
+    },
+    "psa60-n13": {
+      "marker": "l",
+      "kind": "ref",
+      "anchor": "lawgiver",
+      "html": "<p class=\"note-refs\">Ge. 49. 8–10. Ps. 122. 5.</p>",
+      "citations": [
+        {
+          "book": "GEN",
+          "chapter": 49,
+          "verses": [
+            [
+              8,
+              10
+            ]
+          ],
+          "label": "Genesis 49:8–10"
+        },
+        {
+          "book": "PSA",
+          "chapter": 122,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Psalms 122:5"
+        }
+      ]
+    },
+    "psa60-n14": {
+      "marker": "n",
+      "kind": "ref",
+      "anchor": "washpot",
+      "html": "<p class=\"note-refs\">2 Sa. 8. 2. 1 Ch. 18. 13.</p>",
+      "citations": [
+        {
+          "book": "2SA",
+          "chapter": 8,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "2 Samuel 8:2"
+        },
+        {
+          "book": "1CH",
+          "chapter": 18,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "1 Chronicles 18:13"
+        }
+      ]
+    },
+    "psa60-n15": {
+      "marker": "o",
+      "kind": "ref",
+      "anchor": "Edom",
+      "html": "<p class=\"note-refs\">Ru. 4. 7. 2 Sa. 8. 14. 1 Ch. 18. 13.</p>",
+      "citations": [
+        {
+          "book": "RUT",
+          "chapter": 4,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Ruth 4:7"
+        },
+        {
+          "book": "2SA",
+          "chapter": 8,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "2 Samuel 8:14"
+        },
+        {
+          "book": "1CH",
+          "chapter": 18,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "1 Chronicles 18:13"
+        }
+      ]
+    },
+    "psa60-n16": {
+      "marker": "6",
+      "kind": "reading",
+      "anchor": "me",
+      "html": "<p>Or, <i>triumph thou over me</i> (by an irony), Ps. 108. 9. 2 Sa. 5. 18–25; 8. 1; 21. 15–22. Is. 14. 29.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 108,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Psalms 108:9"
+        },
+        {
+          "book": "2SA",
+          "chapter": 5,
+          "verses": [
+            [
+              18,
+              25
+            ]
+          ],
+          "label": "2 Samuel 5:18–25"
+        },
+        {
+          "book": "2SA",
+          "chapter": 8,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "2 Samuel 8:1"
+        },
+        {
+          "book": "2SA",
+          "chapter": 21,
+          "verses": [
+            [
+              15,
+              22
+            ]
+          ],
+          "label": "2 Samuel 21:15–22"
+        },
+        {
+          "book": "ISA",
+          "chapter": 14,
+          "verses": [
+            [
+              29,
+              29
+            ]
+          ],
+          "label": "Isaiah 14:29"
+        }
+      ]
+    },
+    "psa60-n17": {
+      "marker": "7",
+      "kind": "note",
+      "anchor": "me",
+      "html": "<p>The meaning is in plain terms:—Moab is already subdued. I can do with it what I please. Edom is not yet conquered; but I shall soon march against it and bring it under my power. Philistia, too, my ancient foe, will in due time submit to me. Its triumphant shout, so often raised on the discomfiture of my forefathers, shall now be heard <i>for</i> me (in my favour) when I appear among them a victor.—P.</p>",
+      "citations": []
+    },
+    "psa60-n18": {
+      "marker": "8",
+      "kind": "reading",
+      "anchor": "city",
+      "html": "<p>Heb. <i>city of strength</i>.</p>",
+      "citations": []
+    },
+    "psa60-n19": {
+      "marker": "p",
+      "kind": "ref",
+      "anchor": "hadst",
+      "html": "<p class=\"note-refs\">Ps. 44. 9; 108. 11. Is. 12. 1; 49. 14.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 44,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Psalms 44:9"
+        },
+        {
+          "book": "PSA",
+          "chapter": 108,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Psalms 108:11"
+        },
+        {
+          "book": "ISA",
+          "chapter": 12,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Isaiah 12:1"
+        },
+        {
+          "book": "ISA",
+          "chapter": 49,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Isaiah 49:14"
+        }
+      ]
+    },
+    "psa60-n20": {
+      "marker": "q",
+      "kind": "ref",
+      "anchor": "Give",
+      "html": "<p class=\"note-refs\">Ps. 25. 22; 146. 3. Is. 31. 3.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 25,
+          "verses": [
+            [
+              22,
+              22
+            ]
+          ],
+          "label": "Psalms 25:22"
+        },
+        {
+          "book": "PSA",
+          "chapter": 146,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Psalms 146:3"
+        },
+        {
+          "book": "ISA",
+          "chapter": 31,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Isaiah 31:3"
+        }
+      ]
+    },
+    "psa60-n21": {
+      "marker": "9",
+      "kind": "reading",
+      "anchor": "help",
+      "html": "<p>Heb. <i>salvation</i>.</p>",
+      "citations": []
+    },
+    "psa60-n22": {
+      "marker": "r",
+      "kind": "ref",
+      "anchor": "Through",
+      "html": "<p class=\"note-refs\">Nu. 24. 18. 1 Ch. 19. 13. Ps. 27. 1–3; 118. 6–14; 18. 30–45. Is. 17. 13; 41. 14–16, 26; 63. 3. Mal. 4. 1–3.</p>",
+      "citations": [
+        {
+          "book": "NUM",
+          "chapter": 24,
+          "verses": [
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Numbers 24:18"
+        },
+        {
+          "book": "1CH",
+          "chapter": 19,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "1 Chronicles 19:13"
+        },
+        {
+          "book": "PSA",
+          "chapter": 27,
+          "verses": [
+            [
+              1,
+              3
+            ]
+          ],
+          "label": "Psalms 27:1–3"
+        },
+        {
+          "book": "PSA",
+          "chapter": 118,
+          "verses": [
+            [
+              6,
+              14
+            ]
+          ],
+          "label": "Psalms 118:6–14"
+        },
+        {
+          "book": "PSA",
+          "chapter": 18,
+          "verses": [
+            [
+              30,
+              45
+            ]
+          ],
+          "label": "Psalms 18:30–45"
+        },
+        {
+          "book": "ISA",
+          "chapter": 17,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "Isaiah 17:13"
+        },
+        {
+          "book": "ISA",
+          "chapter": 41,
+          "verses": [
+            [
+              14,
+              16
+            ],
+            [
+              26,
+              26
+            ]
+          ],
+          "label": "Isaiah 41:14–16, 26"
+        },
+        {
+          "book": "ISA",
+          "chapter": 63,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Isaiah 63:3"
+        },
+        {
+          "book": "MAL",
+          "chapter": 4,
+          "verses": [
+            [
+              1,
+              3
+            ]
+          ],
+          "label": "Malachi 4:1–3"
+        }
+      ]
+    }
+  },
+  "verseCommentary": {
+    "title": "PSALM LX.",
+    "items": [
+      {
+        "heading": "Ver. 1.",
+        "paragraphs": [
+          "Scattered. Though Israel and Judah were both led captive, they were never scattered among the nations (De. 28. 64) till after the crucifixion of our Lord. This psalm is therefore mainly a prophetic prayer prepared for the believing penitent Jews, when their heart shall turn to the Lord. C."
+        ]
+      },
+      {
+        "heading": "Ver. 5.",
+        "paragraphs": [
+          "Messiah, who is the ‘truth,’ ver. 4; Jn. 14. 6, here intercedes, because him ‘the Father heareth always,’ Jn. 11. 42, and prophesies the future allotment of the land to the children of the restoration, the emblem also of the spiritual endowment and temporal blessedness of the Gentile church. C."
+        ]
+      },
+      {
+        "heading": "Ver. 6.",
+        "paragraphs": [
+          "Shechem was the first place in Canaan where ground was purchased for the permanent erection of the altar El-elohe-Israel, Ge. 33. 19. It was also the place to which Joshua summoned the tribes, and where they ratified their covenant with God, Jos. 24. 1, 25. It was also a city of refuge, Jos. 20. 7. It literally signifies a portion. From which four particulars, the meaning of the promise may be fully gathered. C."
+        ]
+      },
+      {
+        "heading": "Ver. 8.",
+        "paragraphs": [
+          "Washpot, or basin; not a phrase of contempt, or sign of servility, but rather of tender friendship and hospitable entertainment, see Lu. 7. 44; Jn. 13. 14, 15.—Cast my shoe. This phrase some interpret of taking possession; others of servile subjugation: is it not rather a token of friendly visitation, and peaceful entering into all the dwellings of the land, according to the eastern custom of putting off the shoes at the entrance of a dwelling or chamber?—Philistia! land of hereditary enemies, triumph in my victory of love that has conquered thy enmity. C."
+        ]
+      },
+      {
+        "heading": "Ver. 11.",
+        "paragraphs": [
+          "Vain is the help of man. Hence we learn that the victory expected is not that which can be wrought by the power or wrath of man—and not a victory over the literal Moab, Edom, and Philistia, but a spiritual victory of truth and love over the enemies of Jesus, represented by those nations. C."
+        ]
+      }
+    ]
+  },
+  "reflections": {
+    "title": "Chapter LX. Reflections.",
+    "paragraphs": [
+      "What terrible rejection of God, what fearful convulsions and miseries in nations and churches, are occasioned by sin! But the deeper our distresses are, the more is the power and grace of our God magnified in our deliverance. Not David raised to a throne, according to promise, but Jesus exalted to his Father’s right hand, and manifested in the truth of the gospel, is our banner displayed,—our means of victory and deliverance: let us then look to him and be saved. If sin has made deadly breaches, the sovereign grace of God can repair them. If we turn to him in prayer we may expect his return in mercy to us. Having loved us freely his right hand can save us. Our deliverance may be delayed, but faith triumphs. While Jesus subdues his opposers in mercy, or destroys all opposition, let us gladly receive him, and every promised blessing of grace or glory will necessarily follow. It may often happen that our bitterest enemies become our friends. At his pleasure he can unite nations and churches. Whatever difficulties then stand in our way let faith overcome them. Though we seem cast off, let us cleave fast to the promise, and trust and wait for the salvation of God. The greater our danger, our cries and prayers ought to be the more earnest. Let us put no trust in human helps; but in God’s name and strength encounter our spiritual enemies; and so shall our victory be sure."
+    ],
+    "continues": false
+  },
+  "prev": 59,
+  "next": 61,
+  "source": {
+    "pages": "1025-1026"
+  }
+}

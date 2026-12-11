@@ -1,0 +1,718 @@
+{
+  "book": "Psalms",
+  "bookCode": "PSA",
+  "chapter": 113,
+  "chapterLabel": "CXIII",
+  "title": "Psalms 113",
+  "summary": "An exhortation to praise God for his merciful condescension to his creatures.",
+  "verses": [
+    {
+      "n": 1,
+      "html": "Praise ye the LORD.[[psa113-n01]] Praise, [[psa113-n02]]O ye servants of the LORD, praise the name[[psa113-n03]] of the LORD."
+    },
+    {
+      "n": 2,
+      "html": "Blessed[[psa113-n04]] be the name of the LORD from this time forth and for evermore."
+    },
+    {
+      "n": 3,
+      "html": "From[[psa113-n05]] the rising of the sun unto the going down[[psa113-n06]] of the same the LORD’s name <em class=\"supplied\">is</em> to be praised."
+    },
+    {
+      "n": 4,
+      "html": "The[[psa113-n07]] LORD <em class=\"supplied\">is</em> high above all nations, <em class=\"supplied\">and</em> his glory above the heavens."
+    },
+    {
+      "n": 5,
+      "html": "Who[[psa113-n08]] <em class=\"supplied\">is</em> like unto the LORD our God, who dwelleth on high,[[psa113-n09]]"
+    },
+    {
+      "n": 6,
+      "html": "Who[[psa113-n10]] humbleth <em class=\"supplied\">himself</em> to behold <em class=\"supplied\">the things that are</em> in heaven, and in the earth!"
+    },
+    {
+      "n": 7,
+      "html": "He[[psa113-n11]] raiseth up the poor out of the dust, <em class=\"supplied\">and</em> lifteth the needy out of the dunghill;"
+    },
+    {
+      "n": 8,
+      "html": "That[[psa113-n12]] he may set <em class=\"supplied\">him</em> with princes, <em class=\"supplied\">even</em> with the princes of his people."
+    },
+    {
+      "n": 9,
+      "html": "He[[psa113-n13]] maketh the barren woman [[psa113-n14]]to keep house,[[psa113-n15]] <em class=\"supplied\">and to be</em> a joyful mother of children. Praise ye the LORD."
+    }
+  ],
+  "notes": {
+    "psa113-n01": {
+      "marker": "1",
+      "kind": "reading",
+      "anchor": "LORD",
+      "html": "<p>Heb. <i>Hallelujah</i>, Ps. 104. 35; 111. 1.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 104,
+          "verses": [
+            [
+              35,
+              35
+            ]
+          ],
+          "label": "Psalms 104:35"
+        },
+        {
+          "book": "PSA",
+          "chapter": 111,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Psalms 111:1"
+        }
+      ]
+    },
+    "psa113-n02": {
+      "marker": "a",
+      "kind": "ref",
+      "anchor": "O",
+      "html": "<p class=\"note-refs\">Ps. 33. 1; 103. 21; 134. 1; 145. 10.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 33,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Psalms 33:1"
+        },
+        {
+          "book": "PSA",
+          "chapter": 103,
+          "verses": [
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "Psalms 103:21"
+        },
+        {
+          "book": "PSA",
+          "chapter": 134,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Psalms 134:1"
+        },
+        {
+          "book": "PSA",
+          "chapter": 145,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Psalms 145:10"
+        }
+      ]
+    },
+    "psa113-n03": {
+      "marker": "2",
+      "kind": "note",
+      "anchor": "name",
+      "html": "<p>See note on Ex. 34. 6.—C.</p>",
+      "citations": [
+        {
+          "book": "EXO",
+          "chapter": 34,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Exodus 34:6"
+        }
+      ]
+    },
+    "psa113-n04": {
+      "marker": "b",
+      "kind": "ref",
+      "anchor": "Blessed",
+      "html": "<p class=\"note-refs\">Da. 2. 20. Lu. 1. 68. Ps. 72. 17–19; 106. 48.</p>",
+      "citations": [
+        {
+          "book": "DAN",
+          "chapter": 2,
+          "verses": [
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Daniel 2:20"
+        },
+        {
+          "book": "LUK",
+          "chapter": 1,
+          "verses": [
+            [
+              68,
+              68
+            ]
+          ],
+          "label": "Luke 1:68"
+        },
+        {
+          "book": "PSA",
+          "chapter": 72,
+          "verses": [
+            [
+              17,
+              19
+            ]
+          ],
+          "label": "Psalms 72:17–19"
+        },
+        {
+          "book": "PSA",
+          "chapter": 106,
+          "verses": [
+            [
+              48,
+              48
+            ]
+          ],
+          "label": "Psalms 106:48"
+        }
+      ]
+    },
+    "psa113-n05": {
+      "marker": "c",
+      "kind": "ref",
+      "anchor": "From",
+      "html": "<p class=\"note-refs\">Mal. 1. 11. Is. 59. 19; 24. 15, 16; 42. 10–12; 49. 12. Ps. 22. 27–31; 72. 19.</p>",
+      "citations": [
+        {
+          "book": "MAL",
+          "chapter": 1,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Malachi 1:11"
+        },
+        {
+          "book": "ISA",
+          "chapter": 59,
+          "verses": [
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Isaiah 59:19"
+        },
+        {
+          "book": "ISA",
+          "chapter": 24,
+          "verses": [
+            [
+              15,
+              15
+            ],
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Isaiah 24:15, 16"
+        },
+        {
+          "book": "ISA",
+          "chapter": 42,
+          "verses": [
+            [
+              10,
+              12
+            ]
+          ],
+          "label": "Isaiah 42:10–12"
+        },
+        {
+          "book": "ISA",
+          "chapter": 49,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Isaiah 49:12"
+        },
+        {
+          "book": "PSA",
+          "chapter": 22,
+          "verses": [
+            [
+              27,
+              31
+            ]
+          ],
+          "label": "Psalms 22:27–31"
+        },
+        {
+          "book": "PSA",
+          "chapter": 72,
+          "verses": [
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Psalms 72:19"
+        }
+      ]
+    },
+    "psa113-n06": {
+      "marker": "3",
+      "kind": "note",
+      "anchor": "down",
+      "html": "<p>When the words <i>rising</i> and <i>going down</i> are applied to the sun, they do not merely signify from east to west, but also from north to south. For from east to west the sun has a daily rising, and from north to south an annual rising.—C.</p>",
+      "citations": []
+    },
+    "psa113-n07": {
+      "marker": "d",
+      "kind": "ref",
+      "anchor": "The",
+      "html": "<p class=\"note-refs\">Ps. 97. 9; 8. 1, 9; 57. 11. Is. 57. 15.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 97,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Psalms 97:9"
+        },
+        {
+          "book": "PSA",
+          "chapter": 8,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Psalms 8:1, 9"
+        },
+        {
+          "book": "PSA",
+          "chapter": 57,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Psalms 57:11"
+        },
+        {
+          "book": "ISA",
+          "chapter": 57,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Isaiah 57:15"
+        }
+      ]
+    },
+    "psa113-n08": {
+      "marker": "e",
+      "kind": "ref",
+      "anchor": "Who",
+      "html": "<p class=\"note-refs\">Ex. 15. 11. Ps. 35. 10; 89. 6, 8. De. 33. 26. Is. 40. 12–20; 45. 5. Je. 10. 6.</p>",
+      "citations": [
+        {
+          "book": "EXO",
+          "chapter": 15,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Exodus 15:11"
+        },
+        {
+          "book": "PSA",
+          "chapter": 35,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Psalms 35:10"
+        },
+        {
+          "book": "PSA",
+          "chapter": 89,
+          "verses": [
+            [
+              6,
+              6
+            ],
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Psalms 89:6, 8"
+        },
+        {
+          "book": "DEU",
+          "chapter": 33,
+          "verses": [
+            [
+              26,
+              26
+            ]
+          ],
+          "label": "Deuteronomy 33:26"
+        },
+        {
+          "book": "ISA",
+          "chapter": 40,
+          "verses": [
+            [
+              12,
+              20
+            ]
+          ],
+          "label": "Isaiah 40:12–20"
+        },
+        {
+          "book": "ISA",
+          "chapter": 45,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Isaiah 45:5"
+        },
+        {
+          "book": "JER",
+          "chapter": 10,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Jeremiah 10:6"
+        }
+      ]
+    },
+    "psa113-n09": {
+      "marker": "4",
+      "kind": "reading",
+      "anchor": "high",
+      "html": "<p>Heb. <i>exalteth himself to dwell</i>, Is. 57. 15; 66. 1.</p>",
+      "citations": [
+        {
+          "book": "ISA",
+          "chapter": 57,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Isaiah 57:15"
+        },
+        {
+          "book": "ISA",
+          "chapter": 66,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Isaiah 66:1"
+        }
+      ]
+    },
+    "psa113-n10": {
+      "marker": "g",
+      "kind": "ref",
+      "anchor": "Who",
+      "html": "<p class=\"note-refs\">Ps. 138. 6. Is. 57. 15, 16.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 138,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Psalms 138:6"
+        },
+        {
+          "book": "ISA",
+          "chapter": 57,
+          "verses": [
+            [
+              15,
+              15
+            ],
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Isaiah 57:15, 16"
+        }
+      ]
+    },
+    "psa113-n11": {
+      "marker": "h",
+      "kind": "ref",
+      "anchor": "He",
+      "html": "<p class=\"note-refs\">1 Sa. 2. 8. Ps. 107. 41; 72. 12–14; 75. 7. Eze. 17. 24.</p>",
+      "citations": [
+        {
+          "book": "1SA",
+          "chapter": 2,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "1 Samuel 2:8"
+        },
+        {
+          "book": "PSA",
+          "chapter": 107,
+          "verses": [
+            [
+              41,
+              41
+            ]
+          ],
+          "label": "Psalms 107:41"
+        },
+        {
+          "book": "PSA",
+          "chapter": 72,
+          "verses": [
+            [
+              12,
+              14
+            ]
+          ],
+          "label": "Psalms 72:12–14"
+        },
+        {
+          "book": "PSA",
+          "chapter": 75,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Psalms 75:7"
+        },
+        {
+          "book": "EZK",
+          "chapter": 17,
+          "verses": [
+            [
+              24,
+              24
+            ]
+          ],
+          "label": "Ezekiel 17:24"
+        }
+      ]
+    },
+    "psa113-n12": {
+      "marker": "i",
+      "kind": "ref",
+      "anchor": "That",
+      "html": "<p class=\"note-refs\">Ps. 45. 16. 2 Sa. 7. 8. Job 36. 6, 7. Eze. 17. 24; 21. 26.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 45,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Psalms 45:16"
+        },
+        {
+          "book": "2SA",
+          "chapter": 7,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "2 Samuel 7:8"
+        },
+        {
+          "book": "JOB",
+          "chapter": 36,
+          "verses": [
+            [
+              6,
+              6
+            ],
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Job 36:6, 7"
+        },
+        {
+          "book": "EZK",
+          "chapter": 17,
+          "verses": [
+            [
+              24,
+              24
+            ]
+          ],
+          "label": "Ezekiel 17:24"
+        },
+        {
+          "book": "EZK",
+          "chapter": 21,
+          "verses": [
+            [
+              26,
+              26
+            ]
+          ],
+          "label": "Ezekiel 21:26"
+        }
+      ]
+    },
+    "psa113-n13": {
+      "marker": "j",
+      "kind": "ref",
+      "anchor": "He",
+      "html": "<p class=\"note-refs\">1 Sa. 2. 5. Ps. 68. 6. Is. 54. 1; 49. 17–22.</p>",
+      "citations": [
+        {
+          "book": "1SA",
+          "chapter": 2,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "1 Samuel 2:5"
+        },
+        {
+          "book": "PSA",
+          "chapter": 68,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Psalms 68:6"
+        },
+        {
+          "book": "ISA",
+          "chapter": 54,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Isaiah 54:1"
+        },
+        {
+          "book": "ISA",
+          "chapter": 49,
+          "verses": [
+            [
+              17,
+              22
+            ]
+          ],
+          "label": "Isaiah 49:17–22"
+        }
+      ]
+    },
+    "psa113-n14": {
+      "marker": "5",
+      "kind": "reading",
+      "anchor": "to",
+      "html": "<p>Heb. <i>to dwell in an house</i>.</p>",
+      "citations": []
+    },
+    "psa113-n15": {
+      "marker": "6",
+      "kind": "note",
+      "anchor": "house",
+      "html": "<p>Literally in the case of Sarah, Rachel, and Hannah; and emblematically, in the case of the barren Gentiles, who, by thousands in a day, were born of water and of the Spirit.—C.</p>",
+      "citations": []
+    }
+  },
+  "verseCommentary": {
+    "title": "PSALM CXIII.",
+    "items": []
+  },
+  "reflections": {
+    "title": "Chapter CXIII. Reflections.",
+    "paragraphs": [
+      "O what an eternity it will require for the redeemed servants of the Lord sufficiently to praise their high, their unparalleled, their condescending Redeemer, who, by his own debasement, raises faithful believers from the pit of corruption to the loftiest thrones of bliss; and now makes the Gentile world, after long barrenness, to bring forth millions of true converts to himself in his gospel church!"
+    ],
+    "continues": false
+  },
+  "prev": 112,
+  "next": 114,
+  "source": {
+    "pages": "1060-1061"
+  }
+}

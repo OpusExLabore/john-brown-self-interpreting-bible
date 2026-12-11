@@ -1,0 +1,900 @@
+{
+  "book": "Psalms",
+  "bookCode": "PSA",
+  "chapter": 142,
+  "chapterLabel": "CXLII",
+  "title": "Psalms 142",
+  "summary": "David showeth that in his trouble all his comfort was in prayer unto God.",
+  "verses": [
+    {
+      "n": 1,
+      "html": "I cried unto[[psa142-n01]] the LORD with my voice; with my voice unto the LORD did I make my supplication."
+    },
+    {
+      "n": 2,
+      "html": "I[[psa142-n02]] poured out my complaint before him; I showed before him my trouble."
+    },
+    {
+      "n": 3,
+      "html": "When[[psa142-n03]] my spirit was overwhelmed within me, then thou knewest my path: in the way wherein I walked [[psa142-n04]]have they privily laid a snare for me."
+    },
+    {
+      "n": 4,
+      "html": "I looked on <em class=\"supplied\">my</em> right hand, and beheld,[[psa142-n05]] but[[psa142-n06]] <em class=\"supplied\">there was</em> no man that would know me: refuge failed me;[[psa142-n07]] no man cared for my soul.[[psa142-n08]]"
+    },
+    {
+      "n": 5,
+      "html": "I[[psa142-n09]] cried[[psa142-n10]] unto thee, O LORD: I said, Thou <em class=\"supplied\">art</em> my refuge <em class=\"supplied\">and</em> [[psa142-n11]]my portion in the land of the living."
+    },
+    {
+      "n": 6,
+      "html": "Attend unto my cry; for [[psa142-n12]]I am brought very low: [[psa142-n13]]deliver me from my persecutors; for they are stronger than I."
+    },
+    {
+      "n": 7,
+      "html": "Bring[[psa142-n14]] my soul out of prison, that I may praise thy name: [[psa142-n15]]the righteous shall compass me about; for thou shalt [[psa142-n16]]deal bountifully with me."
+    }
+  ],
+  "notes": {
+    "psa142-n01": {
+      "marker": "b",
+      "kind": "ref",
+      "anchor": "unto",
+      "html": "<p class=\"note-refs\">Ex. 14. 15. Ps. 55. 1, 2; 77. 1; 130. 1. He. 5. 7.</p>",
+      "citations": [
+        {
+          "book": "EXO",
+          "chapter": 14,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Exodus 14:15"
+        },
+        {
+          "book": "PSA",
+          "chapter": 55,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Psalms 55:1, 2"
+        },
+        {
+          "book": "PSA",
+          "chapter": 77,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Psalms 77:1"
+        },
+        {
+          "book": "PSA",
+          "chapter": 130,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Psalms 130:1"
+        },
+        {
+          "book": "HEB",
+          "chapter": 5,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Hebrews 5:7"
+        }
+      ]
+    },
+    "psa142-n02": {
+      "marker": "c",
+      "kind": "ref",
+      "anchor": "I",
+      "html": "<p class=\"note-refs\">Ps. 62. 8; 102. title–10; 6. 1–4; 88. 1–18. Is. 26. 16; 38. 14.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 62,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Psalms 62:8"
+        },
+        {
+          "book": "PSA",
+          "chapter": 102,
+          "verses": [
+            [
+              1,
+              28
+            ]
+          ],
+          "whole": true,
+          "label": "Psalms 102"
+        },
+        {
+          "book": "PSA",
+          "chapter": 6,
+          "verses": [
+            [
+              1,
+              4
+            ]
+          ],
+          "label": "Psalms 6:1–4"
+        },
+        {
+          "book": "PSA",
+          "chapter": 88,
+          "verses": [
+            [
+              1,
+              18
+            ]
+          ],
+          "label": "Psalms 88:1–18"
+        },
+        {
+          "book": "ISA",
+          "chapter": 26,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Isaiah 26:16"
+        },
+        {
+          "book": "ISA",
+          "chapter": 38,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Isaiah 38:14"
+        }
+      ]
+    },
+    "psa142-n03": {
+      "marker": "d",
+      "kind": "ref",
+      "anchor": "When",
+      "html": "<p class=\"note-refs\">Ps. 143. 1, 4; 61. 2; 22. 14; 102. 4; 1. 6; 17. 3.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 143,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Psalms 143:1, 4"
+        },
+        {
+          "book": "PSA",
+          "chapter": 61,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Psalms 61:2"
+        },
+        {
+          "book": "PSA",
+          "chapter": 22,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Psalms 22:14"
+        },
+        {
+          "book": "PSA",
+          "chapter": 102,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Psalms 102:4"
+        },
+        {
+          "book": "PSA",
+          "chapter": 1,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Psalms 1:6"
+        },
+        {
+          "book": "PSA",
+          "chapter": 17,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Psalms 17:3"
+        }
+      ]
+    },
+    "psa142-n04": {
+      "marker": "e",
+      "kind": "ref",
+      "anchor": "have",
+      "html": "<p class=\"note-refs\">Ps. 140. 5; 141. 9; 56. 6.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 140,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Psalms 140:5"
+        },
+        {
+          "book": "PSA",
+          "chapter": 141,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Psalms 141:9"
+        },
+        {
+          "book": "PSA",
+          "chapter": 56,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Psalms 56:6"
+        }
+      ]
+    },
+    "psa142-n05": {
+      "marker": "2",
+      "kind": "reading",
+      "anchor": "beheld",
+      "html": "<p>Or, <i>Look on the right hand and see</i>.</p>",
+      "citations": []
+    },
+    "psa142-n06": {
+      "marker": "g",
+      "kind": "ref",
+      "anchor": "but",
+      "html": "<p class=\"note-refs\">Ps. 69. 20; 31. 11; 88. 8, 18. 2 Ti. 4. 16.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 69,
+          "verses": [
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Psalms 69:20"
+        },
+        {
+          "book": "PSA",
+          "chapter": 31,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Psalms 31:11"
+        },
+        {
+          "book": "PSA",
+          "chapter": 88,
+          "verses": [
+            [
+              8,
+              8
+            ],
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Psalms 88:8, 18"
+        },
+        {
+          "book": "2TI",
+          "chapter": 4,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "2 Timothy 4:16"
+        }
+      ]
+    },
+    "psa142-n07": {
+      "marker": "3",
+      "kind": "reading",
+      "anchor": "me",
+      "html": "<p>Heb. <i>perished from me</i>.</p>",
+      "citations": []
+    },
+    "psa142-n08": {
+      "marker": "4",
+      "kind": "reading",
+      "anchor": "soul",
+      "html": "<p>Heb. <i>no man sought after my soul</i>.</p>",
+      "citations": []
+    },
+    "psa142-n09": {
+      "marker": "h",
+      "kind": "ref",
+      "anchor": "I",
+      "html": "<p class=\"note-refs\">Ps. 31. 14; 46. 1; 91. 2; 9. 4. 2 Ch. 20. 12.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 31,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Psalms 31:14"
+        },
+        {
+          "book": "PSA",
+          "chapter": 46,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Psalms 46:1"
+        },
+        {
+          "book": "PSA",
+          "chapter": 91,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Psalms 91:2"
+        },
+        {
+          "book": "PSA",
+          "chapter": 9,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Psalms 9:4"
+        },
+        {
+          "book": "2CH",
+          "chapter": 20,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "2 Chronicles 20:12"
+        }
+      ]
+    },
+    "psa142-n10": {
+      "marker": "5",
+      "kind": "note",
+      "anchor": "cried",
+      "html": "<p>Even so our Lord uttered his loud and solitary cry upon the cross, ‘Father, into thy hands I commit my spirit,’ Lu. 23. 46.—C.</p>",
+      "citations": [
+        {
+          "book": "LUK",
+          "chapter": 23,
+          "verses": [
+            [
+              46,
+              46
+            ]
+          ],
+          "label": "Luke 23:46"
+        }
+      ]
+    },
+    "psa142-n11": {
+      "marker": "i",
+      "kind": "ref",
+      "anchor": "my",
+      "html": "<p class=\"note-refs\">Ps. 16. 5; 73. 26; 119. 57; 27. 13; 56. 13. La. 3. 24.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 16,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Psalms 16:5"
+        },
+        {
+          "book": "PSA",
+          "chapter": 73,
+          "verses": [
+            [
+              26,
+              26
+            ]
+          ],
+          "label": "Psalms 73:26"
+        },
+        {
+          "book": "PSA",
+          "chapter": 119,
+          "verses": [
+            [
+              57,
+              57
+            ]
+          ],
+          "label": "Psalms 119:57"
+        },
+        {
+          "book": "PSA",
+          "chapter": 27,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "Psalms 27:13"
+        },
+        {
+          "book": "PSA",
+          "chapter": 56,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "Psalms 56:13"
+        },
+        {
+          "book": "LAM",
+          "chapter": 3,
+          "verses": [
+            [
+              24,
+              24
+            ]
+          ],
+          "label": "Lamentations 3:24"
+        }
+      ]
+    },
+    "psa142-n12": {
+      "marker": "j",
+      "kind": "ref",
+      "anchor": "I",
+      "html": "<p class=\"note-refs\">Ps. 116. 6; 130. 1; 143. 3, 7; 79. 8.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 116,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Psalms 116:6"
+        },
+        {
+          "book": "PSA",
+          "chapter": 130,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Psalms 130:1"
+        },
+        {
+          "book": "PSA",
+          "chapter": 143,
+          "verses": [
+            [
+              3,
+              3
+            ],
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Psalms 143:3, 7"
+        },
+        {
+          "book": "PSA",
+          "chapter": 79,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Psalms 79:8"
+        }
+      ]
+    },
+    "psa142-n13": {
+      "marker": "k",
+      "kind": "ref",
+      "anchor": "deliver",
+      "html": "<p class=\"note-refs\">Ps. 7. 1, 5; 38. 19; 31. 15; 119. 86; 18. 16. 1 Sa. xxii.–xxiv. Ro. 8. 33, 37.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 7,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Psalms 7:1, 5"
+        },
+        {
+          "book": "PSA",
+          "chapter": 38,
+          "verses": [
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Psalms 38:19"
+        },
+        {
+          "book": "PSA",
+          "chapter": 31,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Psalms 31:15"
+        },
+        {
+          "book": "PSA",
+          "chapter": 119,
+          "verses": [
+            [
+              86,
+              86
+            ]
+          ],
+          "label": "Psalms 119:86"
+        },
+        {
+          "book": "PSA",
+          "chapter": 18,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Psalms 18:16"
+        },
+        {
+          "book": "1SA",
+          "chapter": 22,
+          "verses": [
+            [
+              1,
+              23
+            ]
+          ],
+          "whole": true,
+          "label": "1 Samuel 22"
+        },
+        {
+          "book": "ROM",
+          "chapter": 8,
+          "verses": [
+            [
+              33,
+              33
+            ],
+            [
+              37,
+              37
+            ]
+          ],
+          "label": "Romans 8:33, 37"
+        }
+      ]
+    },
+    "psa142-n14": {
+      "marker": "l",
+      "kind": "note",
+      "anchor": "Bring",
+      "html": "<p>See title. Ps. 146. 7; 130. 1; 88. 4–7; 69. 1, 2; 143. 11. Is. 61. 1.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 146,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Psalms 146:7"
+        },
+        {
+          "book": "PSA",
+          "chapter": 130,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Psalms 130:1"
+        },
+        {
+          "book": "PSA",
+          "chapter": 88,
+          "verses": [
+            [
+              4,
+              7
+            ]
+          ],
+          "label": "Psalms 88:4–7"
+        },
+        {
+          "book": "PSA",
+          "chapter": 69,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Psalms 69:1, 2"
+        },
+        {
+          "book": "PSA",
+          "chapter": 143,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Psalms 143:11"
+        },
+        {
+          "book": "ISA",
+          "chapter": 61,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Isaiah 61:1"
+        }
+      ]
+    },
+    "psa142-n15": {
+      "marker": "n",
+      "kind": "ref",
+      "anchor": "the",
+      "html": "<p class=\"note-refs\">Ps. 34. 2; 119. 74; 107. 42; 35. 27; 7. 7.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 34,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Psalms 34:2"
+        },
+        {
+          "book": "PSA",
+          "chapter": 119,
+          "verses": [
+            [
+              74,
+              74
+            ]
+          ],
+          "label": "Psalms 119:74"
+        },
+        {
+          "book": "PSA",
+          "chapter": 107,
+          "verses": [
+            [
+              42,
+              42
+            ]
+          ],
+          "label": "Psalms 107:42"
+        },
+        {
+          "book": "PSA",
+          "chapter": 35,
+          "verses": [
+            [
+              27,
+              27
+            ]
+          ],
+          "label": "Psalms 35:27"
+        },
+        {
+          "book": "PSA",
+          "chapter": 7,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Psalms 7:7"
+        }
+      ]
+    },
+    "psa142-n16": {
+      "marker": "o",
+      "kind": "ref",
+      "anchor": "deal",
+      "html": "<p class=\"note-refs\">Ps. 13. 6; 119. 17; 116. 7; 103. 1–5.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 13,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Psalms 13:6"
+        },
+        {
+          "book": "PSA",
+          "chapter": 119,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Psalms 119:17"
+        },
+        {
+          "book": "PSA",
+          "chapter": 116,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Psalms 116:7"
+        },
+        {
+          "book": "PSA",
+          "chapter": 103,
+          "verses": [
+            [
+              1,
+              5
+            ]
+          ],
+          "label": "Psalms 103:1–5"
+        }
+      ]
+    }
+  },
+  "verseCommentary": {
+    "title": "PSALM CXLII.",
+    "items": [
+      {
+        "heading": "Ver. 1.",
+        "paragraphs": [
+          "This is a specimen of those ‘prayers and supplications, with strong crying and tears,’ which Christ offered up ‘in the days of his flesh’ to ‘Him that was able to save him, and was heard in that he feared,’ He. 5. 7. If any desire more evidence of Christ speaking in these words, let them examine Ps. xvi. xxxi. xxxiv. lxix., which various quotations in the New Testament have, by the Spirit, interpreted of him; and their parallelism with this psalm must equally assign it to Messiah. C."
+        ]
+      }
+    ]
+  },
+  "reflections": {
+    "title": "Chapter CXLII. Reflections.",
+    "paragraphs": [
+      "Sore troubles ought to produce fervent prayers. They who have the God of all grace to flee to, may safely leave in his hand all their troubles. And when our consciences condemn us not, then have we confidence before him. We can never be brought so low but God can help us. If men forsake or disregard us, God, as our refuge and portion, will more than balance our want. If we are even fettered in the bands of corruption, temptation, or trouble, he can deliver us. And the mercies which our brethren enjoy should excite our praises, as members of the same body."
+    ],
+    "continues": false
+  },
+  "prev": 141,
+  "next": 143,
+  "source": {
+    "pages": "1076"
+  }
+}

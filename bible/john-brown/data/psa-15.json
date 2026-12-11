@@ -1,0 +1,563 @@
+{
+  "book": "Psalms",
+  "bookCode": "PSA",
+  "chapter": 15,
+  "chapterLabel": "XV",
+  "title": "Psalms 15",
+  "summary": "The proper character of a citizen of Zion.",
+  "verses": [
+    {
+      "n": 1,
+      "html": "LORD, who[[psa15-n01]] shall abide[[psa15-n02]] in thy tabernacle? who shall dwell in thy holy hill?"
+    },
+    {
+      "n": 2,
+      "html": "He that [[psa15-n03]]walketh uprightly, and worketh righteousness, and speaketh the truth in his heart."
+    },
+    {
+      "n": 3,
+      "html": "<em class=\"supplied\">He that</em> [[psa15-n04]]backbiteth not with his tongue, nor doeth evil to his neighbour, nor taketh [[psa15-n05]]up a reproach against his neighbour."
+    },
+    {
+      "n": 4,
+      "html": "In whose eyes [[psa15-n06]]a vile person is contemned; but he honoureth them that fear the LORD. <em class=\"supplied\">He that</em> sweareth to <em class=\"supplied\">his own</em> hurt, and [[psa15-n07]]changeth not.[[psa15-n08]]"
+    },
+    {
+      "n": 5,
+      "html": "<em class=\"supplied\">He [[psa15-n09]]that</em> putteth not out his money to usury, nor [[psa15-n10]]taketh reward against the innocent. [[psa15-n11]]He that doeth these <em class=\"supplied\">things</em> shall never be moved."
+    }
+  ],
+  "notes": {
+    "psa15-n01": {
+      "marker": "a",
+      "kind": "ref",
+      "anchor": "who",
+      "html": "<p class=\"note-refs\">Ps. 24. 3, 4; 1. 5; 2. 6. Re. 14. 1, 4. Jn. 3. 3–5. 2 Co. 13. 5.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 24,
+          "verses": [
+            [
+              3,
+              3
+            ],
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Psalms 24:3, 4"
+        },
+        {
+          "book": "PSA",
+          "chapter": 1,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Psalms 1:5"
+        },
+        {
+          "book": "PSA",
+          "chapter": 2,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Psalms 2:6"
+        },
+        {
+          "book": "REV",
+          "chapter": 14,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Revelation 14:1, 4"
+        },
+        {
+          "book": "JHN",
+          "chapter": 3,
+          "verses": [
+            [
+              3,
+              5
+            ]
+          ],
+          "label": "John 3:3–5"
+        },
+        {
+          "book": "2CO",
+          "chapter": 13,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "2 Corinthians 13:5"
+        }
+      ]
+    },
+    "psa15-n02": {
+      "marker": "1",
+      "kind": "reading",
+      "anchor": "abide",
+      "html": "<p>Heb. <i>sojourn</i>.</p>",
+      "citations": []
+    },
+    "psa15-n03": {
+      "marker": "b",
+      "kind": "ref",
+      "anchor": "walketh",
+      "html": "<p class=\"note-refs\">Is. 33. 15, 16. Zec. 8. 16. 2 Co. 1. 12. Ac. 24. 16. Lu. 1. 6.</p>",
+      "citations": [
+        {
+          "book": "ISA",
+          "chapter": 33,
+          "verses": [
+            [
+              15,
+              15
+            ],
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Isaiah 33:15, 16"
+        },
+        {
+          "book": "ZEC",
+          "chapter": 8,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Zechariah 8:16"
+        },
+        {
+          "book": "2CO",
+          "chapter": 1,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "2 Corinthians 1:12"
+        },
+        {
+          "book": "ACT",
+          "chapter": 24,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Acts 24:16"
+        },
+        {
+          "book": "LUK",
+          "chapter": 1,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Luke 1:6"
+        }
+      ]
+    },
+    "psa15-n04": {
+      "marker": "c",
+      "kind": "ref",
+      "anchor": "backbiteth",
+      "html": "<p class=\"note-refs\">Le. 19. 16. Ps. 34. 13. Ex. 23. 1. Ja. 4. 11.</p>",
+      "citations": [
+        {
+          "book": "LEV",
+          "chapter": 19,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Leviticus 19:16"
+        },
+        {
+          "book": "PSA",
+          "chapter": 34,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "Psalms 34:13"
+        },
+        {
+          "book": "EXO",
+          "chapter": 23,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Exodus 23:1"
+        },
+        {
+          "book": "JAS",
+          "chapter": 4,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "James 4:11"
+        }
+      ]
+    },
+    "psa15-n05": {
+      "marker": "2",
+      "kind": "reading",
+      "anchor": "up",
+      "html": "<p>Or <i>receiveth</i>, or <i>endureth</i>.</p>",
+      "citations": []
+    },
+    "psa15-n06": {
+      "marker": "d",
+      "kind": "ref",
+      "anchor": "a",
+      "html": "<p class=\"note-refs\">2 Ki. 3. 14. Ps. 3. 2. Ps. 101. 4; 119. 63, 115, 163. Lu. 23. 9. Ro. 12. 11.</p>",
+      "citations": [
+        {
+          "book": "2KI",
+          "chapter": 3,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "2 Kings 3:14"
+        },
+        {
+          "book": "PSA",
+          "chapter": 3,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Psalms 3:2"
+        },
+        {
+          "book": "PSA",
+          "chapter": 101,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Psalms 101:4"
+        },
+        {
+          "book": "PSA",
+          "chapter": 119,
+          "verses": [
+            [
+              63,
+              63
+            ],
+            [
+              115,
+              115
+            ],
+            [
+              163,
+              163
+            ]
+          ],
+          "label": "Psalms 119:63, 115, 163"
+        },
+        {
+          "book": "LUK",
+          "chapter": 23,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Luke 23:9"
+        },
+        {
+          "book": "ROM",
+          "chapter": 12,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Romans 12:11"
+        }
+      ]
+    },
+    "psa15-n07": {
+      "marker": "e",
+      "kind": "ref",
+      "anchor": "changeth",
+      "html": "<p class=\"note-refs\">Ex. 20. 7. Mat. 5. 33.</p>",
+      "citations": [
+        {
+          "book": "EXO",
+          "chapter": 20,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Exodus 20:7"
+        },
+        {
+          "book": "MAT",
+          "chapter": 5,
+          "verses": [
+            [
+              33,
+              33
+            ]
+          ],
+          "label": "Matthew 5:33"
+        }
+      ]
+    },
+    "psa15-n08": {
+      "marker": "3",
+      "kind": "note",
+      "anchor": "not",
+      "html": "<p><i>He</i> who having made a promise, or entered into an engagement, which, through miscalculation or unforeseen circumstances, will entail upon him serious loss; and yet nobly resolves to fulfil his engagement and bear the loss.—P.</p>",
+      "citations": []
+    },
+    "psa15-n09": {
+      "marker": "g",
+      "kind": "ref",
+      "anchor": "that",
+      "html": "<p class=\"note-refs\">Ex. 22. 25. Le. 25. 36. De. 23. 19. Eze. 18. 8, 17; 22. 12.</p>",
+      "citations": [
+        {
+          "book": "EXO",
+          "chapter": 22,
+          "verses": [
+            [
+              25,
+              25
+            ]
+          ],
+          "label": "Exodus 22:25"
+        },
+        {
+          "book": "LEV",
+          "chapter": 25,
+          "verses": [
+            [
+              36,
+              36
+            ]
+          ],
+          "label": "Leviticus 25:36"
+        },
+        {
+          "book": "DEU",
+          "chapter": 23,
+          "verses": [
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Deuteronomy 23:19"
+        },
+        {
+          "book": "EZK",
+          "chapter": 18,
+          "verses": [
+            [
+              8,
+              8
+            ],
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Ezekiel 18:8, 17"
+        },
+        {
+          "book": "EZK",
+          "chapter": 22,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Ezekiel 22:12"
+        }
+      ]
+    },
+    "psa15-n10": {
+      "marker": "h",
+      "kind": "ref",
+      "anchor": "taketh",
+      "html": "<p class=\"note-refs\">Ex. 23. 8. De. 16. 19.</p>",
+      "citations": [
+        {
+          "book": "EXO",
+          "chapter": 23,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Exodus 23:8"
+        },
+        {
+          "book": "DEU",
+          "chapter": 16,
+          "verses": [
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Deuteronomy 16:19"
+        }
+      ]
+    },
+    "psa15-n11": {
+      "marker": "i",
+      "kind": "ref",
+      "anchor": "He",
+      "html": "<p class=\"note-refs\">2 Pe. 1. 4–11. Je. 32. 39, 40. Ps. 125. 1, 2. Mat. 7. 25. Pr. 10. 25.</p>",
+      "citations": [
+        {
+          "book": "2PE",
+          "chapter": 1,
+          "verses": [
+            [
+              4,
+              11
+            ]
+          ],
+          "label": "2 Peter 1:4–11"
+        },
+        {
+          "book": "JER",
+          "chapter": 32,
+          "verses": [
+            [
+              39,
+              39
+            ],
+            [
+              40,
+              40
+            ]
+          ],
+          "label": "Jeremiah 32:39, 40"
+        },
+        {
+          "book": "PSA",
+          "chapter": 125,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Psalms 125:1, 2"
+        },
+        {
+          "book": "MAT",
+          "chapter": 7,
+          "verses": [
+            [
+              25,
+              25
+            ]
+          ],
+          "label": "Matthew 7:25"
+        },
+        {
+          "book": "PRO",
+          "chapter": 10,
+          "verses": [
+            [
+              25,
+              25
+            ]
+          ],
+          "label": "Proverbs 10:25"
+        }
+      ]
+    }
+  },
+  "verseCommentary": {
+    "title": "PSALM XV.",
+    "items": [
+      {
+        "heading": "Ver. 2.",
+        "paragraphs": [
+          "Let him that would search the Scriptures, not to give them a meaning, but to find it, read Je. 17. 9; Ro. 3. 10, 11, 19, and compare them with the character described in this verse, and then say, Is not this certainly the Christ? C."
+        ]
+      },
+      {
+        "heading": "Ver. 4.",
+        "paragraphs": [
+          "He that sweareth to his own hurt, and changeth not. Beareth true testimony, even when he knows it will be turned to his hurt. This Christ did when adjured by the high-priest, and, on his own testimony, perverted by the high-priest and council, the righteous was condemned, Mat. 26. 63–66. C."
+        ]
+      }
+    ]
+  },
+  "reflections": {
+    "title": "Chapter XV. Reflections.",
+    "paragraphs": [
+      "Professors of religion have great need to examine themselves. Many have a place in God’s church below who will never be admitted into his holy heaven. And if we would know our true state, God’s word must be the sole standard, and his Spirit the great director and manager of our trial. It is not fair words, nor high pretences, but uniform obedience in heart and life to God’s law, that will prove the reality of our grace. We must exercise ourselves to keep a conscience void of offence towards God and man; to keep good company; and to have no fellowship with the unfruitful works of darkness, but rather to reprove them. Though our holiness and virtue be not the foundation of our unchangeable happiness, they are the marks of our being rooted and grounded in Christ, our infallible establisher."
+    ],
+    "continues": false
+  },
+  "prev": 14,
+  "next": 16,
+  "source": {
+    "pages": "994"
+  }
+}

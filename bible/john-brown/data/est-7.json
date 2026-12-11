@@ -1,0 +1,799 @@
+{
+  "book": "Esther",
+  "bookCode": "EST",
+  "chapter": 7,
+  "chapterLabel": "VII",
+  "title": "Esther 7",
+  "summary": "<b>1</b> Esther, entertaining the king and Haman, maketh suit for her own life and her people’s. <b>5</b> She accuseth Haman. <b>7</b> The king in his anger, being told of the gallows which Haman had made for Mordecai, causeth him to be hanged thereon.",
+  "verses": [
+    {
+      "n": 1,
+      "html": "So the king and Haman came to banquet[[est7-n01]] with Esther the queen."
+    },
+    {
+      "n": 2,
+      "html": "And the king said again unto Esther on the second day, at the banquet of wine, [[est7-n02]]What <em class=\"supplied\">is</em> thy petition, queen Esther? and it shall be granted thee: and what <em class=\"supplied\">is</em> thy request? and it shall be performed, <em class=\"supplied\">even</em> to the half of the kingdom."
+    },
+    {
+      "n": 3,
+      "html": "Then Esther the queen answered and said, If I have found favour in thy sight, O king, and if it please the king, [[est7-n03]]let my life be given me at my petition, and my people at my request:"
+    },
+    {
+      "n": 4,
+      "html": "For we are [[est7-n04]]sold, I and my people, to be destroyed, to be slain, and to perish:[[est7-n05]] but if we had been sold for [[est7-n06]]bondmen and bondwomen, I had held my tongue, although the enemy could not countervail the king’s [[est7-n07]]damage.[[est7-n08]]"
+    },
+    {
+      "n": 5,
+      "html": "Then the king Ahasuerus answered and said unto Esther the queen, Who is he, and where is he, that durst presume in his heart[[est7-n09]] to do so?"
+    },
+    {
+      "n": 6,
+      "html": "And Esther [[est7-n10]]said, The adversary[[est7-n11]] and enemy <em class=\"supplied\">is</em> this wicked Haman. Then Haman was [[est7-n12]]afraid before the king and the queen."
+    },
+    {
+      "n": 7,
+      "html": "And the king, arising from the banquet of wine in his [[est7-n13]]wrath, <em class=\"supplied\">went</em> into the palace garden: and Haman [[est7-n14]]stood up to make request for his life to Esther the queen; [[est7-n15]]for he saw that there was evil determined against him by the king.[[est7-n16]]"
+    },
+    {
+      "n": 8,
+      "html": "Then the king returned out of the palace garden into the place of the banquet of wine; and Haman was [[est7-n17]]fallen upon the bed whereon Esther <em class=\"supplied\">was</em>.[[est7-n18]] Then said the king, Will he force the queen also before me in the house? As the word went out of the king’s mouth, they [[est7-n19]]covered Haman’s face.[[est7-n20]]"
+    },
+    {
+      "n": 9,
+      "html": "And [[est7-n21]]Harbonah, one of the chamberlains, said before the king, Behold also, the gallows[[est7-n22]] fifty cubits high, which Haman had made for Mordecai, who [[est7-n23]]had spoken good for the king, standeth in the house of Haman. Then the king said, Hang him thereon."
+    },
+    {
+      "n": 10,
+      "html": "So they [[est7-n24]]hanged Haman on the gallows that he had prepared for Mordecai. Then was the king’s wrath [[est7-n25]]pacified."
+    }
+  ],
+  "notes": {
+    "est7-n01": {
+      "marker": "1",
+      "kind": "reading",
+      "anchor": "banquet",
+      "html": "<p>Heb. <i>to drink</i>.</p>",
+      "citations": []
+    },
+    "est7-n02": {
+      "marker": "a",
+      "kind": "ref",
+      "anchor": "What",
+      "html": "<p class=\"note-refs\">ch. 5. 6; 1. 12.</p>",
+      "citations": [
+        {
+          "book": "EST",
+          "chapter": 5,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Esther 5:6"
+        },
+        {
+          "book": "EST",
+          "chapter": 1,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Esther 1:12"
+        }
+      ]
+    },
+    "est7-n03": {
+      "marker": "b",
+      "kind": "ref",
+      "anchor": "let",
+      "html": "<p class=\"note-refs\">Job 2. 4. 2 Sa. 20. 19.</p>",
+      "citations": [
+        {
+          "book": "JOB",
+          "chapter": 2,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Job 2:4"
+        },
+        {
+          "book": "2SA",
+          "chapter": 20,
+          "verses": [
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "2 Samuel 20:19"
+        }
+      ]
+    },
+    "est7-n04": {
+      "marker": "c",
+      "kind": "ref",
+      "anchor": "sold",
+      "html": "<p class=\"note-refs\">ch. 3. 9–13; 4. 7, 8.</p>",
+      "citations": [
+        {
+          "book": "EST",
+          "chapter": 3,
+          "verses": [
+            [
+              9,
+              13
+            ]
+          ],
+          "label": "Esther 3:9–13"
+        },
+        {
+          "book": "EST",
+          "chapter": 4,
+          "verses": [
+            [
+              7,
+              7
+            ],
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Esther 4:7, 8"
+        }
+      ]
+    },
+    "est7-n05": {
+      "marker": "2",
+      "kind": "reading",
+      "anchor": "perish",
+      "html": "<p>Heb. <i>that they should destroy, and kill, and cause to perish</i>.</p>",
+      "citations": []
+    },
+    "est7-n06": {
+      "marker": "d",
+      "kind": "ref",
+      "anchor": "bondmen",
+      "html": "<p class=\"note-refs\">Jos. 9. 23. Ne. 5. 5.</p>",
+      "citations": [
+        {
+          "book": "JOS",
+          "chapter": 9,
+          "verses": [
+            [
+              23,
+              23
+            ]
+          ],
+          "label": "Joshua 9:23"
+        },
+        {
+          "book": "NEH",
+          "chapter": 5,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Nehemiah 5:5"
+        }
+      ]
+    },
+    "est7-n07": {
+      "marker": "e",
+      "kind": "ref",
+      "anchor": "damage",
+      "html": "<p class=\"note-refs\">ch. 3. 9. Ezr. 6. 16. Tit. 3. 8, 14. Is. 6. 13. Pr. 12. 26.</p>",
+      "citations": [
+        {
+          "book": "EST",
+          "chapter": 3,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Esther 3:9"
+        },
+        {
+          "book": "EZR",
+          "chapter": 6,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Ezra 6:16"
+        },
+        {
+          "book": "TIT",
+          "chapter": 3,
+          "verses": [
+            [
+              8,
+              8
+            ],
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Titus 3:8, 14"
+        },
+        {
+          "book": "ISA",
+          "chapter": 6,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "Isaiah 6:13"
+        },
+        {
+          "book": "PRO",
+          "chapter": 12,
+          "verses": [
+            [
+              26,
+              26
+            ]
+          ],
+          "label": "Proverbs 12:26"
+        }
+      ]
+    },
+    "est7-n08": {
+      "marker": "3",
+      "kind": "note",
+      "anchor": "damage",
+      "html": "<p>The damage arising from the loss of subjects, and of the revenue arising from their manufactures and commerce. The revocation of the edict of Nantes, by which so many thousands of French Protestants were destroyed or banished, affords a striking example of the commercial damage a nation may sustain by the loss of so many peaceable and industrious inhabitants.—C.</p>",
+      "citations": []
+    },
+    "est7-n09": {
+      "marker": "4",
+      "kind": "reading",
+      "anchor": "heart",
+      "html": "<p>Heb. <i>whose heart hath filled him</i>.</p>",
+      "citations": []
+    },
+    "est7-n10": {
+      "marker": "f",
+      "kind": "ref",
+      "anchor": "said",
+      "html": "<p class=\"note-refs\">Ec. 5. 8. Ps. 139. 21, 22.</p>",
+      "citations": [
+        {
+          "book": "ECC",
+          "chapter": 5,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Ecclesiastes 5:8"
+        },
+        {
+          "book": "PSA",
+          "chapter": 139,
+          "verses": [
+            [
+              21,
+              21
+            ],
+            [
+              22,
+              22
+            ]
+          ],
+          "label": "Psalms 139:21, 22"
+        }
+      ]
+    },
+    "est7-n11": {
+      "marker": "5",
+      "kind": "reading",
+      "anchor": "adversary",
+      "html": "<p>Heb. <i>the man adversary</i>.</p>",
+      "citations": []
+    },
+    "est7-n12": {
+      "marker": "g",
+      "kind": "ref",
+      "anchor": "afraid",
+      "html": "<p class=\"note-refs\">Job 29. 22; 15. 21, 22; 18. 5–12. Ps. 62. 9.</p>",
+      "citations": [
+        {
+          "book": "JOB",
+          "chapter": 29,
+          "verses": [
+            [
+              22,
+              22
+            ]
+          ],
+          "label": "Job 29:22"
+        },
+        {
+          "book": "JOB",
+          "chapter": 15,
+          "verses": [
+            [
+              21,
+              21
+            ],
+            [
+              22,
+              22
+            ]
+          ],
+          "label": "Job 15:21, 22"
+        },
+        {
+          "book": "JOB",
+          "chapter": 18,
+          "verses": [
+            [
+              5,
+              12
+            ]
+          ],
+          "label": "Job 18:5–12"
+        },
+        {
+          "book": "PSA",
+          "chapter": 62,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Psalms 62:9"
+        }
+      ]
+    },
+    "est7-n13": {
+      "marker": "h",
+      "kind": "ref",
+      "anchor": "wrath",
+      "html": "<p class=\"note-refs\">ch. 1. 12. Pr. 19. 12; 16. 14.</p>",
+      "citations": [
+        {
+          "book": "EST",
+          "chapter": 1,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Esther 1:12"
+        },
+        {
+          "book": "PRO",
+          "chapter": 19,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Proverbs 19:12"
+        },
+        {
+          "book": "PRO",
+          "chapter": 16,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Proverbs 16:14"
+        }
+      ]
+    },
+    "est7-n14": {
+      "marker": "i",
+      "kind": "ref",
+      "anchor": "stood",
+      "html": "<p class=\"note-refs\">Pr. 14. 19; 28. 17.</p>",
+      "citations": [
+        {
+          "book": "PRO",
+          "chapter": 14,
+          "verses": [
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Proverbs 14:19"
+        },
+        {
+          "book": "PRO",
+          "chapter": 28,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Proverbs 28:17"
+        }
+      ]
+    },
+    "est7-n15": {
+      "marker": "k",
+      "kind": "ref",
+      "anchor": "for",
+      "html": "<p class=\"note-refs\">Pr. 19. 12; 16. 14.</p>",
+      "citations": [
+        {
+          "book": "PRO",
+          "chapter": 19,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Proverbs 19:12"
+        },
+        {
+          "book": "PRO",
+          "chapter": 16,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Proverbs 16:14"
+        }
+      ]
+    },
+    "est7-n16": {
+      "marker": "6",
+      "kind": "note",
+      "anchor": "king",
+      "html": "<p>He had so thoroughly studied his sovereign’s temper and manner that he read in his countenance the fixed purpose of his heart. He had wickedly fostered the violence of his passions, and now, as he deserved, becomes their victim. It is said to be still the custom in Persia, that if the king rises abruptly and retires from a trial, it is immediately taken as a signal of death to the accused.—C.</p>",
+      "citations": []
+    },
+    "est7-n17": {
+      "marker": "l",
+      "kind": "ref",
+      "anchor": "fallen",
+      "html": "<p class=\"note-refs\">ch. 1. 6; 8. 3. Is. 40. 14; 49. 23.</p>",
+      "citations": [
+        {
+          "book": "EST",
+          "chapter": 1,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Esther 1:6"
+        },
+        {
+          "book": "EST",
+          "chapter": 8,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Esther 8:3"
+        },
+        {
+          "book": "ISA",
+          "chapter": 40,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Isaiah 40:14"
+        },
+        {
+          "book": "ISA",
+          "chapter": 49,
+          "verses": [
+            [
+              23,
+              23
+            ]
+          ],
+          "label": "Isaiah 49:23"
+        }
+      ]
+    },
+    "est7-n18": {
+      "marker": "7",
+      "kind": "note",
+      "anchor": "was",
+      "html": "<p>Some think he had fallen down on the couch where Esther sat, to beg for his life: it seems much more probable he had fallen in a fainting fit, through fear; for the cruel, who sport with the lives of others, are often the greatest cowards when their own are endangered.—C.</p>",
+      "citations": []
+    },
+    "est7-n19": {
+      "marker": "m",
+      "kind": "ref",
+      "anchor": "covered",
+      "html": "<p class=\"note-refs\">Job 9. 24. Is. 22. 17.</p>",
+      "citations": [
+        {
+          "book": "JOB",
+          "chapter": 9,
+          "verses": [
+            [
+              24,
+              24
+            ]
+          ],
+          "label": "Job 9:24"
+        },
+        {
+          "book": "ISA",
+          "chapter": 22,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Isaiah 22:17"
+        }
+      ]
+    },
+    "est7-n20": {
+      "marker": "8",
+      "kind": "note",
+      "anchor": "face",
+      "html": "<p>Quintus Curtius relates of Alexander, that when he pronounced sentence on Philotas, his face was immediately covered with a veil. And in several eastern countries criminals are still carried to judgment or execution with their faces covered. C.—A criminal was thought unworthy to behold the face of the king. This action was equivalent to placing him before the king as a malefactor to receive his doom. Many illustrative cases might be quoted from ancient historians; and the custom still prevails.—I.</p>",
+      "citations": []
+    },
+    "est7-n21": {
+      "marker": "n",
+      "kind": "ref",
+      "anchor": "Harbonah",
+      "html": "<p class=\"note-refs\">ch. 1. 10; 6. 14.</p>",
+      "citations": [
+        {
+          "book": "EST",
+          "chapter": 1,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Esther 1:10"
+        },
+        {
+          "book": "EST",
+          "chapter": 6,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Esther 6:14"
+        }
+      ]
+    },
+    "est7-n22": {
+      "marker": "9",
+      "kind": "reading",
+      "anchor": "gallows",
+      "html": "<p>Heb. <i>tree</i>.</p>",
+      "citations": []
+    },
+    "est7-n23": {
+      "marker": "o",
+      "kind": "ref",
+      "anchor": "had",
+      "html": "<p class=\"note-refs\">ch. 2. 21–23; 6. 2.</p>",
+      "citations": [
+        {
+          "book": "EST",
+          "chapter": 2,
+          "verses": [
+            [
+              21,
+              23
+            ]
+          ],
+          "label": "Esther 2:21–23"
+        },
+        {
+          "book": "EST",
+          "chapter": 6,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Esther 6:2"
+        }
+      ]
+    },
+    "est7-n24": {
+      "marker": "p",
+      "kind": "ref",
+      "anchor": "hanged",
+      "html": "<p class=\"note-refs\">ch. 9. 25. Ps. 7. 15, 16; 9. 15, 16; 35. 8; 73. 19. Pr. 11. 6, 8; 21. 18. Da. 6. 7, 24.</p>",
+      "citations": [
+        {
+          "book": "EST",
+          "chapter": 9,
+          "verses": [
+            [
+              25,
+              25
+            ]
+          ],
+          "label": "Esther 9:25"
+        },
+        {
+          "book": "PSA",
+          "chapter": 7,
+          "verses": [
+            [
+              15,
+              15
+            ],
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Psalms 7:15, 16"
+        },
+        {
+          "book": "PSA",
+          "chapter": 9,
+          "verses": [
+            [
+              15,
+              15
+            ],
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Psalms 9:15, 16"
+        },
+        {
+          "book": "PSA",
+          "chapter": 35,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Psalms 35:8"
+        },
+        {
+          "book": "PSA",
+          "chapter": 73,
+          "verses": [
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Psalms 73:19"
+        },
+        {
+          "book": "PRO",
+          "chapter": 11,
+          "verses": [
+            [
+              6,
+              6
+            ],
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Proverbs 11:6, 8"
+        },
+        {
+          "book": "PRO",
+          "chapter": 21,
+          "verses": [
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Proverbs 21:18"
+        },
+        {
+          "book": "DAN",
+          "chapter": 6,
+          "verses": [
+            [
+              7,
+              7
+            ],
+            [
+              24,
+              24
+            ]
+          ],
+          "label": "Daniel 6:7, 24"
+        }
+      ]
+    },
+    "est7-n25": {
+      "marker": "q",
+      "kind": "ref",
+      "anchor": "pacified",
+      "html": "<p class=\"note-refs\">Eze. 16. 63. Zec. 6. 8.</p>",
+      "citations": [
+        {
+          "book": "EZK",
+          "chapter": 16,
+          "verses": [
+            [
+              63,
+              63
+            ]
+          ],
+          "label": "Ezekiel 16:63"
+        },
+        {
+          "book": "ZEC",
+          "chapter": 6,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Zechariah 6:8"
+        }
+      ]
+    }
+  },
+  "verseCommentary": {
+    "title": "CHAPTER VII.",
+    "items": []
+  },
+  "reflections": {
+    "title": "Chapter VII. Reflections.",
+    "paragraphs": [
+      "God often strangely animates his enemies in power to encourage his people’s requests for favour. And a tender regard for natural life at stake makes us very earnest in supplicating deliverance: and surely then we ought to be much more earnest for the life of our own and others’ souls. The most ruinous and wicked projects are often laid to gratify men’s sinful lusts. And though persecution of the people of God is not only impious, but even exceedingly detrimental to the state, where nothing can repair the loss of pious and industrious subjects, how often is it practised!",
+      "Men are ready often to startle at the mention of that very wickedness to which they had given their consent! And sin generally becomes vexatious and burdensome at the last. That is often done thoughtlessly with which, on a moment’s cool reflection, we cannot but be shocked. Many seem amazed at the wickedness of others, who overlook the same, or a greater, in themselves. And accomplices in guilt quickly become the bitterest enemies one to another. How dejected in adversity are those who were most proud in prosperity!",
+      "The most insolent enemies of God’s people may quickly be glad to bow at their feet. And every motion creates suspicion against a man whose character is once proved infamous and abandoned. All hands will eagerly help down with falling courtiers; and the ruin of the wicked comes upon them in an instant! Yea, the enemies of God’s church are astonishingly taken in their own craftiness, and have their pride brought down, their persecution punished, and their mischief returned on their head."
+    ],
+    "continues": false
+  },
+  "prev": 6,
+  "next": 8,
+  "source": {
+    "pages": "932-933"
+  }
+}

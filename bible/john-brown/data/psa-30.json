@@ -1,0 +1,1139 @@
+{
+  "book": "Psalms",
+  "bookCode": "PSA",
+  "chapter": 30,
+  "chapterLabel": "XXX",
+  "title": "Psalms 30",
+  "summary": "<b>1</b> David praiseth God for his deliverance. <b>4</b> He exhorteth others to praise him by the example of God’s dealing with him.",
+  "verses": [
+    {
+      "n": 1,
+      "html": "I will[[psa30-n01]] extol thee, O LORD; for thou hast lifted me up, and hast not made my foes to rejoice over me.[[psa30-n02]]"
+    },
+    {
+      "n": 2,
+      "html": "O[[psa30-n03]] LORD my God, I cried unto thee, and thou hast healed me."
+    },
+    {
+      "n": 3,
+      "html": "O[[psa30-n04]] LORD, thou hast brought up my soul from the grave:[[psa30-n05]] thou hast kept me alive, that I should not go down to the pit."
+    },
+    {
+      "n": 4,
+      "html": "Sing[[psa30-n06]] unto the LORD, O ye saints of his, and give thanks at the remembrance[[psa30-n07]] of his holiness."
+    },
+    {
+      "n": 5,
+      "html": "For[[psa30-n08]] his anger <em class=\"supplied\">endureth but</em> a moment;[[psa30-n09]] in his favour <em class=\"supplied\">is</em> life: weeping may endure for a night,[[psa30-n10]] but joy[[psa30-n11]] <em class=\"supplied\">cometh</em> in the morning."
+    },
+    {
+      "n": 6,
+      "html": "And[[psa30-n12]] in my prosperity I said, I shall never be moved."
+    },
+    {
+      "n": 7,
+      "html": "LORD,[[psa30-n13]] by thy favour thou hast made my mountain to stand strong:[[psa30-n14]] thou[[psa30-n15]] didst hide thy face, <em class=\"supplied\">and</em> I was troubled."
+    },
+    {
+      "n": 8,
+      "html": "I[[psa30-n16]] cried to thee, O LORD; and unto the LORD I made supplication."
+    },
+    {
+      "n": 9,
+      "html": "What[[psa30-n17]] profit <em class=\"supplied\">is there</em> in my blood, when I go down to the pit? Shall the dust praise thee? shall it declare thy truth?"
+    },
+    {
+      "n": 10,
+      "html": "Hear,[[psa30-n18]] O LORD, and have mercy upon me: LORD, be thou my helper."
+    },
+    {
+      "n": 11,
+      "html": "Thou hast turned for me my mourning into dancing: thou hast put off my sackcloth, and girded me with gladness;"
+    },
+    {
+      "n": 12,
+      "html": "To the end that [[psa30-n19]]<em class=\"supplied\">my</em> glory[[psa30-n20]] may sing praise to thee, and not be silent. [[psa30-n21]]O LORD my God, I will give thanks unto thee for ever."
+    }
+  ],
+  "notes": {
+    "psa30-n01": {
+      "marker": "b",
+      "kind": "ref",
+      "anchor": "will",
+      "html": "<p class=\"note-refs\">Ps. 34. 1–7; 75. 1, 2; 116. 1–7; 27. 6; 25. 2; 41. 11; 28. 9.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 34,
+          "verses": [
+            [
+              1,
+              7
+            ]
+          ],
+          "label": "Psalms 34:1–7"
+        },
+        {
+          "book": "PSA",
+          "chapter": 75,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Psalms 75:1, 2"
+        },
+        {
+          "book": "PSA",
+          "chapter": 116,
+          "verses": [
+            [
+              1,
+              7
+            ]
+          ],
+          "label": "Psalms 116:1–7"
+        },
+        {
+          "book": "PSA",
+          "chapter": 27,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Psalms 27:6"
+        },
+        {
+          "book": "PSA",
+          "chapter": 25,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Psalms 25:2"
+        },
+        {
+          "book": "PSA",
+          "chapter": 41,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Psalms 41:11"
+        },
+        {
+          "book": "PSA",
+          "chapter": 28,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Psalms 28:9"
+        }
+      ]
+    },
+    "psa30-n02": {
+      "marker": "1",
+      "kind": "note",
+      "anchor": "me",
+      "html": "<p>‘The psalmist passes now from the almost despairing elegy to the joyful thanksgiving. In the calm after the storm he sees in quiet retrospect the working of God’s ways in all that before had been perplexing to his faith, and in his gratitude he feels his heart warmed towards others who are still in suffering, and pours forth his experience as a lesson of trust to them, and an indication of God’s mode of dealing with mankind.’—P.</p>",
+      "citations": []
+    },
+    "psa30-n03": {
+      "marker": "c",
+      "kind": "ref",
+      "anchor": "O",
+      "html": "<p class=\"note-refs\">Ps. 6. 2, 3; 51. 8; 55. 16; 103. 3; 116. 3–8.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 6,
+          "verses": [
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Psalms 6:2, 3"
+        },
+        {
+          "book": "PSA",
+          "chapter": 51,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Psalms 51:8"
+        },
+        {
+          "book": "PSA",
+          "chapter": 55,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Psalms 55:16"
+        },
+        {
+          "book": "PSA",
+          "chapter": 103,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Psalms 103:3"
+        },
+        {
+          "book": "PSA",
+          "chapter": 116,
+          "verses": [
+            [
+              3,
+              8
+            ]
+          ],
+          "label": "Psalms 116:3–8"
+        }
+      ]
+    },
+    "psa30-n04": {
+      "marker": "d",
+      "kind": "ref",
+      "anchor": "O",
+      "html": "<p class=\"note-refs\">Ps. 18. 16–18; 40. 1, 2; 71. 20; 86. 13. Is. 38. 17. Jonah 2. 4, 6.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 18,
+          "verses": [
+            [
+              16,
+              18
+            ]
+          ],
+          "label": "Psalms 18:16–18"
+        },
+        {
+          "book": "PSA",
+          "chapter": 40,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Psalms 40:1, 2"
+        },
+        {
+          "book": "PSA",
+          "chapter": 71,
+          "verses": [
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Psalms 71:20"
+        },
+        {
+          "book": "PSA",
+          "chapter": 86,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "Psalms 86:13"
+        },
+        {
+          "book": "ISA",
+          "chapter": 38,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Isaiah 38:17"
+        },
+        {
+          "book": "JON",
+          "chapter": 2,
+          "verses": [
+            [
+              4,
+              4
+            ],
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Jonah 2:4, 6"
+        }
+      ]
+    },
+    "psa30-n05": {
+      "marker": "2",
+      "kind": "note",
+      "anchor": "grave",
+      "html": "<p>Who is this? Let the inquirer compare Ps. 16. 10 with Ac. 2. 27, and then read this verse, and the question is answered. Christ alone could say, ‘Thou hast brought up my soul from the grave.’—C.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 16,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Psalms 16:10"
+        },
+        {
+          "book": "ACT",
+          "chapter": 2,
+          "verses": [
+            [
+              27,
+              27
+            ]
+          ],
+          "label": "Acts 2:27"
+        }
+      ]
+    },
+    "psa30-n06": {
+      "marker": "e",
+      "kind": "ref",
+      "anchor": "Sing",
+      "html": "<p class=\"note-refs\">Ps. 33. 1; 32. 11; 107. 2; 97. 12. Phi. 4. 4. Ex. 15. 11. Hab. 1. 12, 13.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 33,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Psalms 33:1"
+        },
+        {
+          "book": "PSA",
+          "chapter": 32,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Psalms 32:11"
+        },
+        {
+          "book": "PSA",
+          "chapter": 107,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Psalms 107:2"
+        },
+        {
+          "book": "PSA",
+          "chapter": 97,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Psalms 97:12"
+        },
+        {
+          "book": "PHP",
+          "chapter": 4,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Philippians 4:4"
+        },
+        {
+          "book": "EXO",
+          "chapter": 15,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Exodus 15:11"
+        },
+        {
+          "book": "HAB",
+          "chapter": 1,
+          "verses": [
+            [
+              12,
+              12
+            ],
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "Habakkuk 1:12, 13"
+        }
+      ]
+    },
+    "psa30-n07": {
+      "marker": "3",
+      "kind": "reading",
+      "anchor": "remembrance",
+      "html": "<p>Or, to the <i>memorial</i>.</p>",
+      "citations": []
+    },
+    "psa30-n08": {
+      "marker": "g",
+      "kind": "ref",
+      "anchor": "For",
+      "html": "<p class=\"note-refs\">Ps. 103. 9; 126. 5. Is. 57. 16; 26. 20; 54. 7, 8; 12. 1–3. 2 Co. 4. 17.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 103,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Psalms 103:9"
+        },
+        {
+          "book": "PSA",
+          "chapter": 126,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Psalms 126:5"
+        },
+        {
+          "book": "ISA",
+          "chapter": 57,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Isaiah 57:16"
+        },
+        {
+          "book": "ISA",
+          "chapter": 26,
+          "verses": [
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Isaiah 26:20"
+        },
+        {
+          "book": "ISA",
+          "chapter": 54,
+          "verses": [
+            [
+              7,
+              7
+            ],
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Isaiah 54:7, 8"
+        },
+        {
+          "book": "ISA",
+          "chapter": 12,
+          "verses": [
+            [
+              1,
+              3
+            ]
+          ],
+          "label": "Isaiah 12:1–3"
+        },
+        {
+          "book": "2CO",
+          "chapter": 4,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "2 Corinthians 4:17"
+        }
+      ]
+    },
+    "psa30-n09": {
+      "marker": "4",
+      "kind": "reading",
+      "anchor": "moment",
+      "html": "<p>Heb. there is but <i>a moment in his anger</i>.</p>",
+      "citations": []
+    },
+    "psa30-n10": {
+      "marker": "5",
+      "kind": "reading",
+      "anchor": "night",
+      "html": "<p>Heb. <i>in the evening</i>.</p>",
+      "citations": []
+    },
+    "psa30-n11": {
+      "marker": "6",
+      "kind": "reading",
+      "anchor": "joy",
+      "html": "<p>Heb. <i>singing</i>.</p>",
+      "citations": []
+    },
+    "psa30-n12": {
+      "marker": "h",
+      "kind": "ref",
+      "anchor": "And",
+      "html": "<p class=\"note-refs\">Job 29. 18–20. Lu. 12. 19.</p>",
+      "citations": [
+        {
+          "book": "JOB",
+          "chapter": 29,
+          "verses": [
+            [
+              18,
+              20
+            ]
+          ],
+          "label": "Job 29:18–20"
+        },
+        {
+          "book": "LUK",
+          "chapter": 12,
+          "verses": [
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Luke 12:19"
+        }
+      ]
+    },
+    "psa30-n13": {
+      "marker": "i",
+      "kind": "ref",
+      "anchor": "LORD",
+      "html": "<p class=\"note-refs\">Ps. 18. 35, 36; 5. 12; 44. 3; 89. 17.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 18,
+          "verses": [
+            [
+              35,
+              35
+            ],
+            [
+              36,
+              36
+            ]
+          ],
+          "label": "Psalms 18:35, 36"
+        },
+        {
+          "book": "PSA",
+          "chapter": 5,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Psalms 5:12"
+        },
+        {
+          "book": "PSA",
+          "chapter": 44,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Psalms 44:3"
+        },
+        {
+          "book": "PSA",
+          "chapter": 89,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Psalms 89:17"
+        }
+      ]
+    },
+    "psa30-n14": {
+      "marker": "7",
+      "kind": "reading",
+      "anchor": "strong",
+      "html": "<p>Heb. <i>settled strength for my mountain</i>.</p>",
+      "citations": []
+    },
+    "psa30-n15": {
+      "marker": "j",
+      "kind": "ref",
+      "anchor": "thou",
+      "html": "<p class=\"note-refs\">Ps. 104. 29; 6. 2, 3; 10. 1; 13. 1–3; 42. 9; 102. 10; 143. 7.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 104,
+          "verses": [
+            [
+              29,
+              29
+            ]
+          ],
+          "label": "Psalms 104:29"
+        },
+        {
+          "book": "PSA",
+          "chapter": 6,
+          "verses": [
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Psalms 6:2, 3"
+        },
+        {
+          "book": "PSA",
+          "chapter": 10,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Psalms 10:1"
+        },
+        {
+          "book": "PSA",
+          "chapter": 13,
+          "verses": [
+            [
+              1,
+              3
+            ]
+          ],
+          "label": "Psalms 13:1–3"
+        },
+        {
+          "book": "PSA",
+          "chapter": 42,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Psalms 42:9"
+        },
+        {
+          "book": "PSA",
+          "chapter": 102,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Psalms 102:10"
+        },
+        {
+          "book": "PSA",
+          "chapter": 143,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Psalms 143:7"
+        }
+      ]
+    },
+    "psa30-n16": {
+      "marker": "k",
+      "kind": "ref",
+      "anchor": "I",
+      "html": "<p class=\"note-refs\">Ps. 34. 6; 6. 2, 3; 5. 2, 3; 130. 1, 2; 77. 1, 2.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 34,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Psalms 34:6"
+        },
+        {
+          "book": "PSA",
+          "chapter": 6,
+          "verses": [
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Psalms 6:2, 3"
+        },
+        {
+          "book": "PSA",
+          "chapter": 5,
+          "verses": [
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Psalms 5:2, 3"
+        },
+        {
+          "book": "PSA",
+          "chapter": 130,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Psalms 130:1, 2"
+        },
+        {
+          "book": "PSA",
+          "chapter": 77,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Psalms 77:1, 2"
+        }
+      ]
+    },
+    "psa30-n17": {
+      "marker": "l",
+      "kind": "ref",
+      "anchor": "What",
+      "html": "<p class=\"note-refs\">Is. 38. 18. Ps. 6. 5; 88. 11; 115. 17. Ec. 9. 5.</p>",
+      "citations": [
+        {
+          "book": "ISA",
+          "chapter": 38,
+          "verses": [
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Isaiah 38:18"
+        },
+        {
+          "book": "PSA",
+          "chapter": 6,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Psalms 6:5"
+        },
+        {
+          "book": "PSA",
+          "chapter": 88,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Psalms 88:11"
+        },
+        {
+          "book": "PSA",
+          "chapter": 115,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Psalms 115:17"
+        },
+        {
+          "book": "ECC",
+          "chapter": 9,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Ecclesiastes 9:5"
+        }
+      ]
+    },
+    "psa30-n18": {
+      "marker": "n",
+      "kind": "ref",
+      "anchor": "Hear",
+      "html": "<p class=\"note-refs\">Ps. 4. 1; 5. 1; 51. 1; 56. 1; 57. 1; 40. 17; 143. 1, 7–9.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 4,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Psalms 4:1"
+        },
+        {
+          "book": "PSA",
+          "chapter": 5,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Psalms 5:1"
+        },
+        {
+          "book": "PSA",
+          "chapter": 51,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Psalms 51:1"
+        },
+        {
+          "book": "PSA",
+          "chapter": 56,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Psalms 56:1"
+        },
+        {
+          "book": "PSA",
+          "chapter": 57,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Psalms 57:1"
+        },
+        {
+          "book": "PSA",
+          "chapter": 40,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Psalms 40:17"
+        },
+        {
+          "book": "PSA",
+          "chapter": 143,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              7,
+              9
+            ]
+          ],
+          "label": "Psalms 143:1, 7–9"
+        }
+      ]
+    },
+    "psa30-n19": {
+      "marker": "o",
+      "kind": "ref",
+      "anchor": "my",
+      "html": "<p class=\"note-refs\">2 Sa. 6. 14. Ps. 126. 1, 2, 5. Is. 61. 3. Es. 9. 22.</p>",
+      "citations": [
+        {
+          "book": "2SA",
+          "chapter": 6,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "2 Samuel 6:14"
+        },
+        {
+          "book": "PSA",
+          "chapter": 126,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Psalms 126:1, 2, 5"
+        },
+        {
+          "book": "ISA",
+          "chapter": 61,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Isaiah 61:3"
+        },
+        {
+          "book": "EST",
+          "chapter": 9,
+          "verses": [
+            [
+              22,
+              22
+            ]
+          ],
+          "label": "Esther 9:22"
+        }
+      ]
+    },
+    "psa30-n20": {
+      "marker": "8",
+      "kind": "note",
+      "anchor": "glory",
+      "html": "<p>That is, my <i>tongue</i> or my <i>soul</i>, Ps. 16. 9.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 16,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Psalms 16:9"
+        }
+      ]
+    },
+    "psa30-n21": {
+      "marker": "p",
+      "kind": "ref",
+      "anchor": "O",
+      "html": "<p class=\"note-refs\">Ps. 7. 17; 9. 1, 2; 13. 6; 59. 16, 17; 71. 14–24; ciii. cxvi. cxviii. cxlv. &c.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 7,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Psalms 7:17"
+        },
+        {
+          "book": "PSA",
+          "chapter": 9,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Psalms 9:1, 2"
+        },
+        {
+          "book": "PSA",
+          "chapter": 13,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Psalms 13:6"
+        },
+        {
+          "book": "PSA",
+          "chapter": 59,
+          "verses": [
+            [
+              16,
+              16
+            ],
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Psalms 59:16, 17"
+        },
+        {
+          "book": "PSA",
+          "chapter": 71,
+          "verses": [
+            [
+              14,
+              24
+            ]
+          ],
+          "label": "Psalms 71:14–24"
+        }
+      ]
+    }
+  },
+  "verseCommentary": {
+    "title": "PSALM XXX.",
+    "items": [
+      {
+        "heading": "Ver. 5.",
+        "paragraphs": [
+          "It was early in the morning ‘as it began to dawn,’ that the resurrection of Jesus was discovered, Mat. 28. 1; and then did the late weepers of the night run ‘with fear and great joy,’ Mat. 28. 8, to communicate the blessed news. C."
+        ]
+      },
+      {
+        "heading": "Ver. 7.",
+        "paragraphs": [
+          "Didst hide thy face, &c. Jesus, the Man of Sorrows, realized this sad description: ‘Now is my soul troubled; and what shall I say?’ See also Mat. 26. 38. And hear of the hidings of his Father’s face, when he exclaims, ‘My God, my God, why hast thou forsaken me?’ Mat. 27. 46. C."
+        ]
+      },
+      {
+        "heading": "Ver. 9.",
+        "paragraphs": [
+          "The meaning of this verse is:—‘What advantage would it be to God’s kingdom on earth if I should die? Could my lifeless body—my mouldering remains—advance his cause? Could the dust of the tomb declare the truth of God to mankind?’ It is in this bold form that the psalmist pleads with his God. P."
+        ]
+      }
+    ]
+  },
+  "reflections": {
+    "title": "Chapter XXX. Reflections.",
+    "paragraphs": [
+      "To what plagues and sickness the best of saints are by sin obnoxious in this world! But the prayer of faith is always availing under every trouble. And there is great ground of praise and thanksgiving in every deliverance which comes through Jesus Christ. How delightful to saints is God’s infinite and sanctifying holiness! His favours are greatly beneficial: and short-lived, but preciously fruitful, are his frowns and his people’s griefs. Fellowship with him on earth, and chiefly in heaven, turns their mourning into joys unspeakable and full of glory. Outward prosperity, or even ravishing frames of spiritual joy, quickly occasion security and pride; and become means of casting us down into the depths of desertion and trouble. There is great need then to be always humble and watchful amidst smiles of Providence, and to believe and pray amidst depths of distress. And it is not our own advantages, but the services we can render to God on earth, that should make us desire to live! Quickly God changes the lot and frame of his people, and fills their lips with his praise. And it is delightful when high songs of redeeming love are remarkably begun on earth."
+    ],
+    "continues": false
+  },
+  "prev": 29,
+  "next": 31,
+  "source": {
+    "pages": "1003-1004"
+  }
+}

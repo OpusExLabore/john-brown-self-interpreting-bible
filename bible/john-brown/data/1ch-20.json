@@ -1,0 +1,400 @@
+{
+  "book": "1 Chronicles",
+  "bookCode": "1CH",
+  "chapter": 20,
+  "chapterLabel": "XX",
+  "title": "1 Chronicles 20",
+  "summary": "<b>1</b> Rabbah is besieged by Joab, spoiled by David, and the people thereof tortured. <b>4</b> Three giants are slain by David’s servants in three several battles with the Philistines.",
+  "verses": [
+    {
+      "n": 1,
+      "html": "And it came to pass, that after the year was expired,[[1ch20-n01]] at the time that kings go out <em class=\"supplied\">to battle</em>,[[1ch20-n02]] Joab led forth the power of the army, and wasted the country of the children of Ammon, and came and besieged Rabbah. But David[[1ch20-n03]] tarried at Jerusalem. And Joab [[1ch20-n04]]smote Rabbah, and destroyed it."
+    },
+    {
+      "n": 2,
+      "html": "And David took the crown of their king from off his head,[[1ch20-n05]] and found it to weigh[[1ch20-n06]] a talent of gold,[[1ch20-n07]] and <em class=\"supplied\">there were</em> precious stones in it; and it was set upon David’s head: and he brought also exceeding much spoil out of the city."
+    },
+    {
+      "n": 3,
+      "html": "And he brought out the people that <em class=\"supplied\">were</em> in it, and cut <em class=\"supplied\">them</em> with[[1ch20-n08]] saws, and with harrows of iron, and with axes.[[1ch20-n09]] Even so [[1ch20-n10]]dealt David with all the cities of the children of Ammon. And David and all the people returned to Jerusalem.[[1ch20-n11]]"
+    },
+    {
+      "n": 4,
+      "html": "And it came to pass after this, that [[1ch20-n12]]there [[1ch20-n13]]arose[[1ch20-n14]] war at Gezer[[1ch20-n15]] with the Philistines; at which time Sibbechai the Hushathite slew Sippai, <em class=\"supplied\">that was</em> of the children of the giant:[[1ch20-n16]] and they were subdued.[[1ch20-n17]]"
+    },
+    {
+      "n": 5,
+      "html": "And there was war again with the Philistines; and Elhanan the son of [[1ch20-n18]]Jair slew Lahmi the brother of Goliath the Gittite, whose spear staff <em class=\"supplied\">was</em> like a weaver’s beam.[[1ch20-n19]]"
+    },
+    {
+      "n": 6,
+      "html": "And yet again [[1ch20-n20]]there was war at Gath, where was a man of <em class=\"supplied\">great</em> stature,[[1ch20-n21]] whose fingers and toes <em class=\"supplied\">were</em> four and twenty, six <em class=\"supplied\">on each hand</em>, and six <em class=\"supplied\">on each foot:</em>[[1ch20-n22]] and he also was the son of the giant.[[1ch20-n23]]"
+    },
+    {
+      "n": 7,
+      "html": "But when he [[1ch20-n24]]defied Israel, Jonathan the son of [[1ch20-n25]]Shimea David’s brother slew him."
+    },
+    {
+      "n": 8,
+      "html": "These were born unto the giant in Gath; and they fell by the hand of David, and by the hand of his servants."
+    }
+  ],
+  "notes": {
+    "1ch20-n01": {
+      "marker": "1",
+      "kind": "reading",
+      "anchor": "expired",
+      "html": "<p>Heb. <i>at the return of the year.</i></p>",
+      "citations": []
+    },
+    "1ch20-n02": {
+      "marker": "2",
+      "kind": "note",
+      "anchor": "battle",
+      "html": "<p>At the beginning of the Jewish sacred year, in the spring. This is still the season when warlike expeditions are undertaken by the tribes of Western Asia. At this season the weather is suitable for sleeping in the open air and for tent life; the fruits of the field also are approaching maturity, so that supplies can be easily procured both for man and beast. It would seem there had been a cessation of hostilities during the winter months.—P.</p>",
+      "citations": []
+    },
+    "1ch20-n03": {
+      "marker": "3",
+      "kind": "note",
+      "anchor": "David",
+      "html": "<p>His adultery and murder are not mentioned.</p>",
+      "citations": []
+    },
+    "1ch20-n04": {
+      "marker": "a",
+      "kind": "ref",
+      "anchor": "smote",
+      "html": "<p class=\"note-refs\">2 Sa. 12. 26–31.</p>",
+      "citations": [
+        {
+          "book": "2SA",
+          "chapter": 12,
+          "verses": [
+            [
+              26,
+              31
+            ]
+          ],
+          "label": "2 Samuel 12:26–31"
+        }
+      ]
+    },
+    "1ch20-n05": {
+      "marker": "4",
+      "kind": "note",
+      "anchor": "head",
+      "html": "<p>B.C. 1034.</p>",
+      "citations": []
+    },
+    "1ch20-n06": {
+      "marker": "5",
+      "kind": "reading",
+      "anchor": "weigh",
+      "html": "<p>Heb. <i>the weight or worth.</i></p>",
+      "citations": []
+    },
+    "1ch20-n07": {
+      "marker": "6",
+      "kind": "note",
+      "anchor": "gold",
+      "html": "<p>The <i>talent</i> at different times and in different places was a name for different weights, so that here we are unable to fix the exact weight of the crown. The ordinary talent of 114 lb. 15 dwt. would seem out of the question as a crown to be worn on the head. There are, however, examples in antiquity of crowns being suspended over, and not worn on the head; and this may have been the case with the crown of Ammon.—C.</p>",
+      "citations": []
+    },
+    "1ch20-n08": {
+      "marker": "7",
+      "kind": "note",
+      "anchor": "with",
+      "html": "<p>Kennicott has found in seven MSS. ‘he put them under,’ instead of ‘he <i>cut</i> them with,’ as in the parallel passage, 2 Sa. 12. 31. See note.—C.</p>",
+      "citations": [
+        {
+          "book": "2SA",
+          "chapter": 12,
+          "verses": [
+            [
+              31,
+              31
+            ]
+          ],
+          "label": "2 Samuel 12:31"
+        }
+      ]
+    },
+    "1ch20-n09": {
+      "marker": "8",
+      "kind": "reading",
+      "anchor": "axes",
+      "html": "<p>Or, made them sawers of stone, diggers of iron, and cutters of wood.</p>",
+      "citations": []
+    },
+    "1ch20-n10": {
+      "marker": "b",
+      "kind": "ref",
+      "anchor": "dealt",
+      "html": "<p class=\"note-refs\">ch. 19. 2, 4. Am. 1. 13. Ju. 8. 6, 7.</p>",
+      "citations": [
+        {
+          "book": "1CH",
+          "chapter": 19,
+          "verses": [
+            [
+              2,
+              2
+            ],
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "1 Chronicles 19:2, 4"
+        },
+        {
+          "book": "AMO",
+          "chapter": 1,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "Amos 1:13"
+        },
+        {
+          "book": "JDG",
+          "chapter": 8,
+          "verses": [
+            [
+              6,
+              6
+            ],
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Judges 8:6, 7"
+        }
+      ]
+    },
+    "1ch20-n11": {
+      "marker": "9",
+      "kind": "note",
+      "anchor": "Jerusalem",
+      "html": "<p>B.C. 1020.</p>",
+      "citations": []
+    },
+    "1ch20-n12": {
+      "marker": "c",
+      "kind": "ref",
+      "anchor": "there",
+      "html": "<p class=\"note-refs\">2 Sa. 21. 18–22.</p>",
+      "citations": [
+        {
+          "book": "2SA",
+          "chapter": 21,
+          "verses": [
+            [
+              18,
+              22
+            ]
+          ],
+          "label": "2 Samuel 21:18–22"
+        }
+      ]
+    },
+    "1ch20-n13": {
+      "marker": "1",
+      "kind": "reading",
+      "anchor": "arose",
+      "html": "<p>Or, <i>continued.</i></p>",
+      "citations": []
+    },
+    "1ch20-n14": {
+      "marker": "2",
+      "kind": "reading",
+      "anchor": "arose",
+      "html": "<p>Heb. <i>stood.</i></p>",
+      "citations": []
+    },
+    "1ch20-n15": {
+      "marker": "3",
+      "kind": "reading",
+      "anchor": "Gezer",
+      "html": "<p>Or, <i>Gob.</i></p>",
+      "citations": []
+    },
+    "1ch20-n16": {
+      "marker": "4",
+      "kind": "reading",
+      "anchor": "giant",
+      "html": "<p>Or, <i>Rapha.</i></p>",
+      "citations": []
+    },
+    "1ch20-n17": {
+      "marker": "5",
+      "kind": "note",
+      "anchor": "subdued",
+      "html": "<p>These incidents do not profess to be given in chronological order. They occurred at different periods, and are grouped together in this place at the close of the history of David’s wars. In the book of Samuel they are inserted at the close of David’s whole history.—P.</p>",
+      "citations": []
+    },
+    "1ch20-n18": {
+      "marker": "d",
+      "kind": "reading",
+      "anchor": "Jair",
+      "html": "<p>Called also <i>Jaare-origim</i>, 2 Sa. 21. 19.</p>",
+      "citations": [
+        {
+          "book": "2SA",
+          "chapter": 21,
+          "verses": [
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "2 Samuel 21:19"
+        }
+      ]
+    },
+    "1ch20-n19": {
+      "marker": "6",
+      "kind": "note",
+      "anchor": "beam",
+      "html": "<p>B.C. 1018.</p>",
+      "citations": []
+    },
+    "1ch20-n20": {
+      "marker": "e",
+      "kind": "ref",
+      "anchor": "there",
+      "html": "<p class=\"note-refs\">2 Sa. 21. 20.</p>",
+      "citations": [
+        {
+          "book": "2SA",
+          "chapter": 21,
+          "verses": [
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "2 Samuel 21:20"
+        }
+      ]
+    },
+    "1ch20-n21": {
+      "marker": "7",
+      "kind": "reading",
+      "anchor": "stature",
+      "html": "<p>Heb. <i>a man of measure.</i></p>",
+      "citations": []
+    },
+    "1ch20-n22": {
+      "marker": "8",
+      "kind": "note",
+      "anchor": "foot",
+      "html": "<p>Several examples of this kind are on record. The daughters of Caius Horatius were called the ‘six-fingered.’ Pliny (l. ii. c. 43) relates that Volcatius had the same formation; and Maupertuis mentions two families near Berlin in which <i>sex-digitism</i> seemed to be hereditary.—C.</p>",
+      "citations": []
+    },
+    "1ch20-n23": {
+      "marker": "9",
+      "kind": "reading",
+      "anchor": "giant",
+      "html": "<p>Heb. <i>born to the giant, or Rapha.</i></p>",
+      "citations": []
+    },
+    "1ch20-n24": {
+      "marker": "f",
+      "kind": "reading",
+      "anchor": "defied",
+      "html": "<p>Or, <i>reproached</i>, 1 Sa. 17. 10.</p>",
+      "citations": [
+        {
+          "book": "1SA",
+          "chapter": 17,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "1 Samuel 17:10"
+        }
+      ]
+    },
+    "1ch20-n25": {
+      "marker": "g",
+      "kind": "reading",
+      "anchor": "Shimea",
+      "html": "<p>2 Sa. 13. 3, 32. Called <i>Shammah</i>, 1 Sa. 16. 9, or <i>Shimma</i>, ch. 2. 13.</p>",
+      "citations": [
+        {
+          "book": "2SA",
+          "chapter": 13,
+          "verses": [
+            [
+              3,
+              3
+            ],
+            [
+              32,
+              32
+            ]
+          ],
+          "label": "2 Samuel 13:3, 32"
+        },
+        {
+          "book": "1SA",
+          "chapter": 16,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "1 Samuel 16:9"
+        },
+        {
+          "book": "1CH",
+          "chapter": 2,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "1 Chronicles 2:13"
+        }
+      ]
+    }
+  },
+  "verseCommentary": {
+    "title": "CHAPTER XX.",
+    "items": [
+      {
+        "heading": "Ver. 3.",
+        "paragraphs": [
+          "[A careful study of this passage makes it clear that the writer must have been acquainted with the whole narrative as recorded in the book of Samuel; for in ver. 1 he says, ‘but David tarried in Jerusalem,’ whereas in the succeeding verses the acts of David at the seat of war are mentioned; and in ver. 3 it is said, ‘And David returned to Jerusalem.’ The author deliberately omits the painful story of Bathsheba. P.]"
+        ]
+      },
+      {
+        "heading": "Ver. 8.",
+        "paragraphs": [
+          "[The harmony and consistency of Scripture history are strikingly illustrated by the incidents narrated in this chapter. In the days of Abraham we read of the gigantic race of the Rephaim, who inhabited the country east of the Jordan. At the exodus the spies reported that they saw in the mountains of Palestine ‘the giants, the sons of Anak, which came of the giants. And we were in our own sight as grasshoppers, and so we were in their sight,’ Nu. 13. 33. We again read that in the conquest of Canaan by Joshua, ‘He cut off the Anakims (sons of Anak) from the mountains of Judah, and from all the mountains of Israel. . . There was none of the Anakims left in the land of the children of Israel, only in Gaza, in Gath, and in Ashdod there remained,’ Jos. 11. 22. Again we find an upland plain among the mountains near Jerusalem called the plain or valley of the giants, 2 Sa. 5. 18. And finally we have in this chapter an account of the overthrow and death of some of the remnants of this strange race who resided in Gath, one of the three cities in which alone, according to Joshua, they existed. Thus in a manner altogether undesigned, the truthfulness and consistency of the sacred narrative are remarkably established. P.]"
+        ]
+      }
+    ]
+  },
+  "reflections": {
+    "title": "Chapter XX. Reflections.",
+    "paragraphs": [
+      "We should conceal the faults of the godly with candour if we can do it with faithfulness. Nay, if we cannot say good of persons, we had generally best say nothing of them. But however long the powerful enemies of God and his church stand their ground, they shall be brought down at last, whether outward or inward. Nor need the saints be ever disheartened by their enemies’ insolence and pride while they have the Almighty God on their side. Yea, ordinarily those bring to themselves ruin who reproach and defy God and his people."
+    ],
+    "continues": false
+  },
+  "prev": 19,
+  "next": 21,
+  "source": {
+    "pages": "833"
+  }
+}

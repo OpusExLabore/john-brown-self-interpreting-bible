@@ -1,0 +1,640 @@
+{
+  "book": "Psalms",
+  "bookCode": "PSA",
+  "chapter": 129,
+  "chapterLabel": "CXXIX",
+  "title": "Psalms 129",
+  "summary": "<b>1</b> An exhortation to praise God for saving Israel in their great afflictions. <b>5</b> The haters of the church are cursed.",
+  "verses": [
+    {
+      "n": 1,
+      "html": "Many a[[psa129-n01]] time have they afflicted me from my [[psa129-n02]]youth, may Israel now say:"
+    },
+    {
+      "n": 2,
+      "html": "Many a time have they afflicted me from my youth: yet [[psa129-n03]]they have not prevailed against me."
+    },
+    {
+      "n": 3,
+      "html": "The [[psa129-n04]]ploughers ploughed upon my back: they made long their furrows."
+    },
+    {
+      "n": 4,
+      "html": "The[[psa129-n05]] LORD <em class=\"supplied\">is</em> righteous: he hath cut asunder the cords of the wicked.[[psa129-n06]]"
+    },
+    {
+      "n": 5,
+      "html": "Let[[psa129-n07]] them all be confounded and turned back that hate Zion."
+    },
+    {
+      "n": 6,
+      "html": "Let[[psa129-n08]] them be as the grass <em class=\"supplied\">upon</em> the housetops, which withereth afore it groweth up:[[psa129-n09]]"
+    },
+    {
+      "n": 7,
+      "html": "Wherewith the mower filleth not his hand; nor he that bindeth sheaves his bosom."
+    },
+    {
+      "n": 8,
+      "html": "Neither do they which go by say, [[psa129-n10]]The blessing of the LORD <em class=\"supplied\">be</em> upon you: we bless you in the name of the LORD.[[psa129-n11]]"
+    }
+  ],
+  "notes": {
+    "psa129-n01": {
+      "marker": "b",
+      "kind": "reading",
+      "anchor": "a",
+      "html": "<p>Or, <i>Much</i>, Ex. i. Ju. iii. iv. vi. x. xiii. 1 Sa. iv. xiii. xxxi. 2 Ch. xii. xiv. xxi. xxviii. xxxii. xxxvi. Ezr. iv. v. La. i. 3.</p>",
+      "citations": [
+        {
+          "book": "EXO",
+          "chapter": 1,
+          "verses": [
+            [
+              1,
+              22
+            ]
+          ],
+          "whole": true,
+          "label": "Exodus 1"
+        },
+        {
+          "book": "JDG",
+          "chapter": 3,
+          "verses": [
+            [
+              1,
+              31
+            ]
+          ],
+          "whole": true,
+          "label": "Judges 3"
+        },
+        {
+          "book": "1SA",
+          "chapter": 4,
+          "verses": [
+            [
+              1,
+              22
+            ]
+          ],
+          "whole": true,
+          "label": "1 Samuel 4"
+        },
+        {
+          "book": "2CH",
+          "chapter": 12,
+          "verses": [
+            [
+              1,
+              16
+            ]
+          ],
+          "whole": true,
+          "label": "2 Chronicles 12"
+        },
+        {
+          "book": "EZR",
+          "chapter": 4,
+          "verses": [
+            [
+              1,
+              24
+            ]
+          ],
+          "whole": true,
+          "label": "Ezra 4"
+        },
+        {
+          "book": "LAM",
+          "chapter": 1,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Lamentations 1:3"
+        }
+      ]
+    },
+    "psa129-n02": {
+      "marker": "c",
+      "kind": "ref",
+      "anchor": "youth",
+      "html": "<p class=\"note-refs\">Je. 2. 2. Ho. 2. 15; 11. 1. Eze. 16. 1–14; 23. 3.</p>",
+      "citations": [
+        {
+          "book": "JER",
+          "chapter": 2,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Jeremiah 2:2"
+        },
+        {
+          "book": "HOS",
+          "chapter": 2,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Hosea 2:15"
+        },
+        {
+          "book": "HOS",
+          "chapter": 11,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Hosea 11:1"
+        },
+        {
+          "book": "EZK",
+          "chapter": 16,
+          "verses": [
+            [
+              1,
+              14
+            ]
+          ],
+          "label": "Ezekiel 16:1–14"
+        },
+        {
+          "book": "EZK",
+          "chapter": 23,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Ezekiel 23:3"
+        }
+      ]
+    },
+    "psa129-n03": {
+      "marker": "d",
+      "kind": "ref",
+      "anchor": "they",
+      "html": "<p class=\"note-refs\">Jn. 16. 33. Job 5. 19. Ps. 34. 19. Re. 12. 7, 8.</p>",
+      "citations": [
+        {
+          "book": "JHN",
+          "chapter": 16,
+          "verses": [
+            [
+              33,
+              33
+            ]
+          ],
+          "label": "John 16:33"
+        },
+        {
+          "book": "JOB",
+          "chapter": 5,
+          "verses": [
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Job 5:19"
+        },
+        {
+          "book": "PSA",
+          "chapter": 34,
+          "verses": [
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Psalms 34:19"
+        },
+        {
+          "book": "REV",
+          "chapter": 12,
+          "verses": [
+            [
+              7,
+              7
+            ],
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Revelation 12:7, 8"
+        }
+      ]
+    },
+    "psa129-n04": {
+      "marker": "e",
+      "kind": "ref",
+      "anchor": "ploughers",
+      "html": "<p class=\"note-refs\">Is. 51. 23. He. 11. 36. ver. 1, 2. Job 4. 8. Ho. 10. 13.</p>",
+      "citations": [
+        {
+          "book": "ISA",
+          "chapter": 51,
+          "verses": [
+            [
+              23,
+              23
+            ]
+          ],
+          "label": "Isaiah 51:23"
+        },
+        {
+          "book": "HEB",
+          "chapter": 11,
+          "verses": [
+            [
+              36,
+              36
+            ]
+          ],
+          "label": "Hebrews 11:36"
+        },
+        {
+          "book": "PSA",
+          "chapter": 129,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Psalms 129:1, 2"
+        },
+        {
+          "book": "JOB",
+          "chapter": 4,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Job 4:8"
+        },
+        {
+          "book": "HOS",
+          "chapter": 10,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "Hosea 10:13"
+        }
+      ]
+    },
+    "psa129-n05": {
+      "marker": "g",
+      "kind": "ref",
+      "anchor": "The",
+      "html": "<p class=\"note-refs\">De. 32. 35, 36. 2 Th. 1. 6, 7. Ps. 140. 5; 124. 7, 8.</p>",
+      "citations": [
+        {
+          "book": "DEU",
+          "chapter": 32,
+          "verses": [
+            [
+              35,
+              35
+            ],
+            [
+              36,
+              36
+            ]
+          ],
+          "label": "Deuteronomy 32:35, 36"
+        },
+        {
+          "book": "2TH",
+          "chapter": 1,
+          "verses": [
+            [
+              6,
+              6
+            ],
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "2 Thessalonians 1:6, 7"
+        },
+        {
+          "book": "PSA",
+          "chapter": 140,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Psalms 140:5"
+        },
+        {
+          "book": "PSA",
+          "chapter": 124,
+          "verses": [
+            [
+              7,
+              7
+            ],
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Psalms 124:7, 8"
+        }
+      ]
+    },
+    "psa129-n06": {
+      "marker": "1",
+      "kind": "note",
+      "anchor": "wicked",
+      "html": "<p>The cords of bondage. He hath freed us from slavery—he did so in Egypt, and often in Palestine when our idolatries brought upon us the curse of Heaven and the slavery of man.—P.</p>",
+      "citations": []
+    },
+    "psa129-n07": {
+      "marker": "h",
+      "kind": "ref",
+      "anchor": "Let",
+      "html": "<p class=\"note-refs\">1 Co. 16. 22. Ps. 6. 10; 35. 27; 21. 8–12; 48. 3–7; 83. 9–18. Is. 37. 34–38. Je. 1. 11. Re. vi. xviii. xvi. Es. vii. ix.</p>",
+      "citations": [
+        {
+          "book": "1CO",
+          "chapter": 16,
+          "verses": [
+            [
+              22,
+              22
+            ]
+          ],
+          "label": "1 Corinthians 16:22"
+        },
+        {
+          "book": "PSA",
+          "chapter": 6,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Psalms 6:10"
+        },
+        {
+          "book": "PSA",
+          "chapter": 35,
+          "verses": [
+            [
+              27,
+              27
+            ]
+          ],
+          "label": "Psalms 35:27"
+        },
+        {
+          "book": "PSA",
+          "chapter": 21,
+          "verses": [
+            [
+              8,
+              12
+            ]
+          ],
+          "label": "Psalms 21:8–12"
+        },
+        {
+          "book": "PSA",
+          "chapter": 48,
+          "verses": [
+            [
+              3,
+              7
+            ]
+          ],
+          "label": "Psalms 48:3–7"
+        },
+        {
+          "book": "PSA",
+          "chapter": 83,
+          "verses": [
+            [
+              9,
+              18
+            ]
+          ],
+          "label": "Psalms 83:9–18"
+        },
+        {
+          "book": "ISA",
+          "chapter": 37,
+          "verses": [
+            [
+              34,
+              38
+            ]
+          ],
+          "label": "Isaiah 37:34–38"
+        },
+        {
+          "book": "JER",
+          "chapter": 1,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Jeremiah 1:11"
+        },
+        {
+          "book": "REV",
+          "chapter": 6,
+          "verses": [
+            [
+              1,
+              17
+            ]
+          ],
+          "whole": true,
+          "label": "Revelation 6"
+        },
+        {
+          "book": "EST",
+          "chapter": 7,
+          "verses": [
+            [
+              1,
+              10
+            ]
+          ],
+          "whole": true,
+          "label": "Esther 7"
+        }
+      ]
+    },
+    "psa129-n08": {
+      "marker": "i",
+      "kind": "ref",
+      "anchor": "Let",
+      "html": "<p class=\"note-refs\">Ps. 37. 2; 73. 19; 92. 7; 58. 9. Mat. 13. 6, 21.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 37,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Psalms 37:2"
+        },
+        {
+          "book": "PSA",
+          "chapter": 73,
+          "verses": [
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Psalms 73:19"
+        },
+        {
+          "book": "PSA",
+          "chapter": 92,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Psalms 92:7"
+        },
+        {
+          "book": "PSA",
+          "chapter": 58,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Psalms 58:9"
+        },
+        {
+          "book": "MAT",
+          "chapter": 13,
+          "verses": [
+            [
+              6,
+              6
+            ],
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "Matthew 13:6, 21"
+        }
+      ]
+    },
+    "psa129-n09": {
+      "marker": "2",
+      "kind": "note",
+      "anchor": "up",
+      "html": "<p>The roofs of all eastern houses are flat, and covered with clay pressed down and carefully rolled. In early spring grass shoots up upon it luxuriantly; but as the season advances, and the rain ceases, the sun scorches it, and it withers more rapidly than it grew.—P.</p>",
+      "citations": []
+    },
+    "psa129-n10": {
+      "marker": "j",
+      "kind": "ref",
+      "anchor": "The",
+      "html": "<p class=\"note-refs\">Ru. 2. 4. Ps. 118. 26.</p>",
+      "citations": [
+        {
+          "book": "RUT",
+          "chapter": 2,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Ruth 2:4"
+        },
+        {
+          "book": "PSA",
+          "chapter": 118,
+          "verses": [
+            [
+              26,
+              26
+            ]
+          ],
+          "label": "Psalms 118:26"
+        }
+      ]
+    },
+    "psa129-n11": {
+      "marker": "3",
+      "kind": "note",
+      "anchor": "LORD",
+      "html": "<p>It is the universal practice in Palestine when passing a field of reapers, to address them with a blessing. The words usually employed at the present day are those in this verse. The meaning evidently is that such a blessing could never be given to those cutting the withered grass on the house-top. It would be a mockery.—P.</p>",
+      "citations": []
+    }
+  },
+  "verseCommentary": {
+    "title": "PSALM CXXIX.",
+    "items": [
+      {
+        "heading": "Ver. 1.",
+        "paragraphs": [
+          "The now here, as in Ps. 124. 1, refers to no particular time in the history of Israel; but was true at all times since Israel was first persecuted by Esau. And surely till the end, ‘all who live godly in Christ Jesus must suffer persecution,’ 2 Ti. 3. 12. C."
+        ]
+      },
+      {
+        "heading": "Ver. 2.",
+        "paragraphs": [
+          "Prevailed. That is, they have not prevailed to lead Israel into apostasy, as Midian, Nu. 25. 2, 3, and afterwards Antiochus, severally attempted—nor have they prevailed to extirpate the nation, as Haman sought, and several Gentile nations have since endeavoured. C."
+        ]
+      }
+    ]
+  },
+  "reflections": {
+    "title": "Chapter CXXIX. Reflections.",
+    "paragraphs": [
+      "In every age the seed of the serpent has raged in enmity against Jesus Christ and his church. There is no going honourably to heaven but through great tribulation. But let the wicked lay their plots, and execute them as they will, God will deliver all who accept Christ; and unbelievers shall plunge themselves at last into the most dreadful disappointment and ruin. The curse of God shall blast them, with all their schemes and attempts."
+    ],
+    "continues": false
+  },
+  "prev": 128,
+  "next": 130,
+  "source": {
+    "pages": "1071-1072"
+  }
+}

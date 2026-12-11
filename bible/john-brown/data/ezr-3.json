@@ -1,0 +1,1337 @@
+{
+  "book": "Ezra",
+  "bookCode": "EZR",
+  "chapter": 3,
+  "chapterLabel": "III",
+  "title": "Ezra 3",
+  "summary": "<b>1</b> The altar is set up. <b>4</b> Offerings frequented. <b>7</b> Workmen prepared. <b>8</b> The foundations of the temple are laid in great joy and mourning.",
+  "verses": [
+    {
+      "n": 1,
+      "html": "And when the [[ezr3-n01]]seventh month[[ezr3-n02]] was come, and the children of Israel <em class=\"supplied\">were</em> in the cities, the people gathered themselves together [[ezr3-n03]]as one man to Jerusalem."
+    },
+    {
+      "n": 2,
+      "html": "Then stood up [[ezr3-n04]]Jeshua the son of Jozadak, and his brethren the priests, and [[ezr3-n05]]Zerubbabel the son of Shealtiel, and his brethren, and builded the altar of the God of Israel, to offer burnt offerings thereon, as <em class=\"supplied\">it is</em> [[ezr3-n06]]written in the law of Moses the man of God.[[ezr3-n07]]"
+    },
+    {
+      "n": 3,
+      "html": "And they set the altar upon his [[ezr3-n08]]bases; (for[[ezr3-n09]] fear <em class=\"supplied\">was</em> upon them because of the people of those countries;) and they offered [[ezr3-n10]]burnt offerings thereon unto the LORD, <em class=\"supplied\">even</em> burnt offerings morning and evening."
+    },
+    {
+      "n": 4,
+      "html": "They kept also the feast of tabernacles, as <em class=\"supplied\">it is</em> written, and <em class=\"supplied\">offered</em> the daily burnt offerings by number, according to the custom, as the duty of every day required;"
+    },
+    {
+      "n": 5,
+      "html": "And afterward <em class=\"supplied\">offered</em> the continual burnt offering, both of the new moons, and of all the set feasts of the LORD that were consecrated, and of every one that [[ezr3-n11]]willingly offered a freewill offering unto the LORD."
+    },
+    {
+      "n": 6,
+      "html": "From [[ezr3-n12]]the first day of the seventh month began they to offer burnt offerings unto the LORD. But the foundation of the temple of the LORD was not <em class=\"supplied\">yet</em> laid."
+    },
+    {
+      "n": 7,
+      "html": "They [[ezr3-n13]]gave money also unto the masons, and to the carpenters; and meat, and drink, and oil,[[ezr3-n14]] unto them of Zidon, and to them of Tyre, to bring cedar trees from Lebanon to the sea of Joppa,[[ezr3-n15]] according to the [[ezr3-n16]]grant that they had of Cyrus king of Persia."
+    },
+    {
+      "n": 8,
+      "html": "Now, in the second year[[ezr3-n17]] of their coming unto the house of God at Jerusalem, in the second month, began [[ezr3-n18]]Zerubbabel the son of Shealtiel, and Jeshua the son of Jozadak, and the remnant of their brethren the priests and the Levites, and all they that were come out of the captivity unto Jerusalem; and appointed the Levites, from [[ezr3-n19]]twenty years old and upward, to set forward the work of the house of the LORD."
+    },
+    {
+      "n": 9,
+      "html": "Then stood [[ezr3-n20]]Jeshua, <em class=\"supplied\">with</em> his sons and his brethren, Kadmiel and his sons, the sons of Judah,[[ezr3-n21]] [[ezr3-n22]]together,[[ezr3-n23]] to set forward the workmen in the house of God: the sons of Henadad, <em class=\"supplied\">with</em> their sons and their brethren the Levites."
+    },
+    {
+      "n": 10,
+      "html": "And when the builders laid the foundation of the temple of the LORD, they [[ezr3-n24]]set the priests in their apparel with trumpets, and the Levites the sons of Asaph, with cymbals, to praise the LORD, after the ordinance of David king of Israel."
+    },
+    {
+      "n": 11,
+      "html": "And they [[ezr3-n25]]sang together by course in praising and giving thanks unto the LORD; because <em class=\"supplied\">he is</em> good, for his mercy <em class=\"supplied\">endureth</em> for ever toward Israel. And all the people shouted with a great shout, when they praised the LORD, because the foundation of the house of the LORD was laid."
+    },
+    {
+      "n": 12,
+      "html": "But many of the priests and Levites and chief of the fathers, <em class=\"supplied\">who were</em> ancient men, that had seen the first house,[[ezr3-n26]] when the foundation of this house was laid before their eyes, wept[[ezr3-n27]] with a loud voice; and many shouted aloud for joy:"
+    },
+    {
+      "n": 13,
+      "html": "So that the people could not discern the noise of the shout of joy from the noise of the weeping of the people: for the people [[ezr3-n28]]shouted with a loud shout, and the noise was heard afar off."
+    }
+  ],
+  "notes": {
+    "ezr3-n01": {
+      "marker": "a",
+      "kind": "ref",
+      "anchor": "seventh",
+      "html": "<p class=\"note-refs\">Le. 23. 24, 34–41. Ex. 23. 14–17; 34. 23. De. 16. 16. Nu. xxix.</p>",
+      "citations": [
+        {
+          "book": "LEV",
+          "chapter": 23,
+          "verses": [
+            [
+              24,
+              24
+            ],
+            [
+              34,
+              41
+            ]
+          ],
+          "label": "Leviticus 23:24, 34–41"
+        },
+        {
+          "book": "EXO",
+          "chapter": 23,
+          "verses": [
+            [
+              14,
+              17
+            ]
+          ],
+          "label": "Exodus 23:14–17"
+        },
+        {
+          "book": "EXO",
+          "chapter": 34,
+          "verses": [
+            [
+              23,
+              23
+            ]
+          ],
+          "label": "Exodus 34:23"
+        },
+        {
+          "book": "DEU",
+          "chapter": 16,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Deuteronomy 16:16"
+        },
+        {
+          "book": "NUM",
+          "chapter": 29,
+          "verses": [
+            [
+              1,
+              40
+            ]
+          ],
+          "whole": true,
+          "label": "Numbers 29"
+        }
+      ]
+    },
+    "ezr3-n02": {
+      "marker": "1",
+      "kind": "note",
+      "anchor": "month",
+      "html": "<p>Tisri or Ethanim, the first month of the civil year.—C.</p>",
+      "citations": []
+    },
+    "ezr3-n03": {
+      "marker": "b",
+      "kind": "ref",
+      "anchor": "as",
+      "html": "<p class=\"note-refs\">Zep. 3. 9. Ac. 4. 32; 2. 46. 1 Co. 1. 10.</p>",
+      "citations": [
+        {
+          "book": "ZEP",
+          "chapter": 3,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Zephaniah 3:9"
+        },
+        {
+          "book": "ACT",
+          "chapter": 4,
+          "verses": [
+            [
+              32,
+              32
+            ]
+          ],
+          "label": "Acts 4:32"
+        },
+        {
+          "book": "ACT",
+          "chapter": 2,
+          "verses": [
+            [
+              46,
+              46
+            ]
+          ],
+          "label": "Acts 2:46"
+        },
+        {
+          "book": "1CO",
+          "chapter": 1,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "1 Corinthians 1:10"
+        }
+      ]
+    },
+    "ezr3-n04": {
+      "marker": "c",
+      "kind": "reading",
+      "anchor": "Jeshua",
+      "html": "<p>Or, <i>Joshua</i>, Zec. 6. 11. Hag. 1. 1, 12, 14; 2. 2, 4. 1 Ch. 6. 15.</p>",
+      "citations": [
+        {
+          "book": "ZEC",
+          "chapter": 6,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Zechariah 6:11"
+        },
+        {
+          "book": "HAG",
+          "chapter": 1,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              12,
+              12
+            ],
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Haggai 1:1, 12, 14"
+        },
+        {
+          "book": "HAG",
+          "chapter": 2,
+          "verses": [
+            [
+              2,
+              2
+            ],
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Haggai 2:2, 4"
+        },
+        {
+          "book": "1CH",
+          "chapter": 6,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "1 Chronicles 6:15"
+        }
+      ]
+    },
+    "ezr3-n05": {
+      "marker": "d",
+      "kind": "reading",
+      "anchor": "Zerubbabel",
+      "html": "<p>Or <i>Zorobabel</i>, son of <i>Salathiel</i>, Mat. 1. 12. Lu. 3. 27. 1 Ch. 3. 17, 19. Hag. 2. 21, 23. Zec. 4. 6–10.</p>",
+      "citations": [
+        {
+          "book": "MAT",
+          "chapter": 1,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Matthew 1:12"
+        },
+        {
+          "book": "LUK",
+          "chapter": 3,
+          "verses": [
+            [
+              27,
+              27
+            ]
+          ],
+          "label": "Luke 3:27"
+        },
+        {
+          "book": "1CH",
+          "chapter": 3,
+          "verses": [
+            [
+              17,
+              17
+            ],
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "1 Chronicles 3:17, 19"
+        },
+        {
+          "book": "HAG",
+          "chapter": 2,
+          "verses": [
+            [
+              21,
+              21
+            ],
+            [
+              23,
+              23
+            ]
+          ],
+          "label": "Haggai 2:21, 23"
+        },
+        {
+          "book": "ZEC",
+          "chapter": 4,
+          "verses": [
+            [
+              6,
+              10
+            ]
+          ],
+          "label": "Zechariah 4:6–10"
+        }
+      ]
+    },
+    "ezr3-n06": {
+      "marker": "e",
+      "kind": "ref",
+      "anchor": "written",
+      "html": "<p class=\"note-refs\">De. 12. 5–7. 2 Ch. 6. 6. Ps. 48. 1, 2; 78. 68, 69; 132. 13, 14.</p>",
+      "citations": [
+        {
+          "book": "DEU",
+          "chapter": 12,
+          "verses": [
+            [
+              5,
+              7
+            ]
+          ],
+          "label": "Deuteronomy 12:5–7"
+        },
+        {
+          "book": "2CH",
+          "chapter": 6,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "2 Chronicles 6:6"
+        },
+        {
+          "book": "PSA",
+          "chapter": 48,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Psalms 48:1, 2"
+        },
+        {
+          "book": "PSA",
+          "chapter": 78,
+          "verses": [
+            [
+              68,
+              68
+            ],
+            [
+              69,
+              69
+            ]
+          ],
+          "label": "Psalms 78:68, 69"
+        },
+        {
+          "book": "PSA",
+          "chapter": 132,
+          "verses": [
+            [
+              13,
+              13
+            ],
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Psalms 132:13, 14"
+        }
+      ]
+    },
+    "ezr3-n07": {
+      "marker": "2",
+      "kind": "note",
+      "anchor": "God",
+      "html": "<p>It is interesting to observe that ‘the law of Moses,’ i.e. <i>the Pentateuch</i>, was in the hands of the Jews on their return from exile. The priests had no doubt carried away with them the temple copy, had preserved it with religious care during the captivity, and had now brought it back with them to Jerusalem.—P.</p>",
+      "citations": []
+    },
+    "ezr3-n08": {
+      "marker": "3",
+      "kind": "note",
+      "anchor": "bases",
+      "html": "<p>This was an altar of stones, for it was builded (ver. 2), and unhewn (Ex. 20. 25). These formed the bases, being surmounted by the altar overlaid with brass, Ex. 27. 1, 2.—C.</p>",
+      "citations": [
+        {
+          "book": "EZR",
+          "chapter": 3,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Ezra 3:2"
+        },
+        {
+          "book": "EXO",
+          "chapter": 20,
+          "verses": [
+            [
+              25,
+              25
+            ]
+          ],
+          "label": "Exodus 20:25"
+        },
+        {
+          "book": "EXO",
+          "chapter": 27,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Exodus 27:1, 2"
+        }
+      ]
+    },
+    "ezr3-n09": {
+      "marker": "4",
+      "kind": "note",
+      "anchor": "for",
+      "html": "<p>Not <i>for</i>, but <i>though</i> fear was upon them, lest the Samaritans and others should be jealous of their religious assembly, or take offence at their peculiar and exclusive worship.—C.</p>",
+      "citations": []
+    },
+    "ezr3-n10": {
+      "marker": "f",
+      "kind": "ref",
+      "anchor": "burnt offerings",
+      "html": "<p class=\"note-refs\">Ex. 29. 38–42. Nu. 28. 2–8.</p>",
+      "citations": [
+        {
+          "book": "EXO",
+          "chapter": 29,
+          "verses": [
+            [
+              38,
+              42
+            ]
+          ],
+          "label": "Exodus 29:38–42"
+        },
+        {
+          "book": "NUM",
+          "chapter": 28,
+          "verses": [
+            [
+              2,
+              8
+            ]
+          ],
+          "label": "Numbers 28:2–8"
+        }
+      ]
+    },
+    "ezr3-n11": {
+      "marker": "h",
+      "kind": "ref",
+      "anchor": "willingly",
+      "html": "<p class=\"note-refs\">ch. 2. 68. Ex. 25. 2; 35. 5, 21. 2 Co. 8. 12; 9. 7.</p>",
+      "citations": [
+        {
+          "book": "EZR",
+          "chapter": 2,
+          "verses": [
+            [
+              68,
+              68
+            ]
+          ],
+          "label": "Ezra 2:68"
+        },
+        {
+          "book": "EXO",
+          "chapter": 25,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Exodus 25:2"
+        },
+        {
+          "book": "EXO",
+          "chapter": 35,
+          "verses": [
+            [
+              5,
+              5
+            ],
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "Exodus 35:5, 21"
+        },
+        {
+          "book": "2CO",
+          "chapter": 8,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "2 Corinthians 8:12"
+        },
+        {
+          "book": "2CO",
+          "chapter": 9,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "2 Corinthians 9:7"
+        }
+      ]
+    },
+    "ezr3-n12": {
+      "marker": "i",
+      "kind": "ref",
+      "anchor": "the",
+      "html": "<p class=\"note-refs\">Le. 23. 24, 25. Nu. 29. 1–6.</p>",
+      "citations": [
+        {
+          "book": "LEV",
+          "chapter": 23,
+          "verses": [
+            [
+              24,
+              24
+            ],
+            [
+              25,
+              25
+            ]
+          ],
+          "label": "Leviticus 23:24, 25"
+        },
+        {
+          "book": "NUM",
+          "chapter": 29,
+          "verses": [
+            [
+              1,
+              6
+            ]
+          ],
+          "label": "Numbers 29:1–6"
+        }
+      ]
+    },
+    "ezr3-n13": {
+      "marker": "k",
+      "kind": "ref",
+      "anchor": "gave",
+      "html": "<p class=\"note-refs\">2 Ch. 2. 8–16. 1 Ki. 5. 1–9. 2 Ki. 12. 11, 12; 22. 5, 6.</p>",
+      "citations": [
+        {
+          "book": "2CH",
+          "chapter": 2,
+          "verses": [
+            [
+              8,
+              16
+            ]
+          ],
+          "label": "2 Chronicles 2:8–16"
+        },
+        {
+          "book": "1KI",
+          "chapter": 5,
+          "verses": [
+            [
+              1,
+              9
+            ]
+          ],
+          "label": "1 Kings 5:1–9"
+        },
+        {
+          "book": "2KI",
+          "chapter": 12,
+          "verses": [
+            [
+              11,
+              11
+            ],
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "2 Kings 12:11, 12"
+        },
+        {
+          "book": "2KI",
+          "chapter": 22,
+          "verses": [
+            [
+              5,
+              5
+            ],
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "2 Kings 22:5, 6"
+        }
+      ]
+    },
+    "ezr3-n14": {
+      "marker": "4",
+      "kind": "note",
+      "anchor": "oil",
+      "html": "<p>God has wisely and mercifully diversified the productions of different countries, so that what one country wants another possesses, and they are thus rendered mutually dependent, and through common interest constrained to peace and good offices.—C.</p>",
+      "citations": []
+    },
+    "ezr3-n15": {
+      "marker": "5",
+      "kind": "note",
+      "anchor": "Joppa",
+      "html": "<p>The Phœnicians of Tyre and Sidon had rendered important service to Solomon in the building and decoration of the first temple; and here we find them again aiding in the erection of the second. They were accustomed to the felling of timber in Lebanon for the supply of their dockyards; they were also skilful mariners, and could thus convey timber from the ports of Phœnicia at the base of Lebanon to Joppa the port of Jerusalem.—P.</p>",
+      "citations": []
+    },
+    "ezr3-n16": {
+      "marker": "l",
+      "kind": "ref",
+      "anchor": "grant",
+      "html": "<p class=\"note-refs\">ch. 6. 3–5.</p>",
+      "citations": [
+        {
+          "book": "EZR",
+          "chapter": 6,
+          "verses": [
+            [
+              3,
+              5
+            ]
+          ],
+          "label": "Ezra 6:3–5"
+        }
+      ]
+    },
+    "ezr3-n17": {
+      "marker": "6",
+      "kind": "note",
+      "anchor": "year",
+      "html": "<p>B.C. 535.</p>",
+      "citations": []
+    },
+    "ezr3-n18": {
+      "marker": "m",
+      "kind": "ref",
+      "anchor": "Zerubbabel",
+      "html": "<p class=\"note-refs\">ver. 2, 9; ch. 2. 2–61; 3. 2, 3; 5. 2. Hag. 1. 12, 14; 2. 21, 23. Zec. 3. 1; 4. 6–9.</p>",
+      "citations": [
+        {
+          "book": "EZR",
+          "chapter": 3,
+          "verses": [
+            [
+              2,
+              2
+            ],
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Ezra 3:2, 9"
+        },
+        {
+          "book": "EZR",
+          "chapter": 2,
+          "verses": [
+            [
+              2,
+              61
+            ]
+          ],
+          "label": "Ezra 2:2–61"
+        },
+        {
+          "book": "EZR",
+          "chapter": 3,
+          "verses": [
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Ezra 3:2, 3"
+        },
+        {
+          "book": "EZR",
+          "chapter": 5,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Ezra 5:2"
+        },
+        {
+          "book": "HAG",
+          "chapter": 1,
+          "verses": [
+            [
+              12,
+              12
+            ],
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Haggai 1:12, 14"
+        },
+        {
+          "book": "HAG",
+          "chapter": 2,
+          "verses": [
+            [
+              21,
+              21
+            ],
+            [
+              23,
+              23
+            ]
+          ],
+          "label": "Haggai 2:21, 23"
+        },
+        {
+          "book": "ZEC",
+          "chapter": 3,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Zechariah 3:1"
+        },
+        {
+          "book": "ZEC",
+          "chapter": 4,
+          "verses": [
+            [
+              6,
+              9
+            ]
+          ],
+          "label": "Zechariah 4:6–9"
+        }
+      ]
+    },
+    "ezr3-n19": {
+      "marker": "n",
+      "kind": "ref",
+      "anchor": "twenty",
+      "html": "<p class=\"note-refs\">1 Ch. 23. 24, 27.</p>",
+      "citations": [
+        {
+          "book": "1CH",
+          "chapter": 23,
+          "verses": [
+            [
+              24,
+              24
+            ],
+            [
+              27,
+              27
+            ]
+          ],
+          "label": "1 Chronicles 23:24, 27"
+        }
+      ]
+    },
+    "ezr3-n20": {
+      "marker": "o",
+      "kind": "ref",
+      "anchor": "Jeshua",
+      "html": "<p class=\"note-refs\">ch. 2. 40; ver. 2.</p>",
+      "citations": [
+        {
+          "book": "EZR",
+          "chapter": 2,
+          "verses": [
+            [
+              40,
+              40
+            ]
+          ],
+          "label": "Ezra 2:40"
+        },
+        {
+          "book": "EZR",
+          "chapter": 3,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Ezra 3:2"
+        }
+      ]
+    },
+    "ezr3-n21": {
+      "marker": "p",
+      "kind": "reading",
+      "anchor": "Judah",
+      "html": "<p>Or, <i>Hodaviah</i>, ch. 2. 40.</p>",
+      "citations": [
+        {
+          "book": "EZR",
+          "chapter": 2,
+          "verses": [
+            [
+              40,
+              40
+            ]
+          ],
+          "label": "Ezra 2:40"
+        }
+      ]
+    },
+    "ezr3-n22": {
+      "marker": "7",
+      "kind": "reading",
+      "anchor": "together",
+      "html": "<p>Heb. <i>as one</i>.</p>",
+      "citations": []
+    },
+    "ezr3-n23": {
+      "marker": "8",
+      "kind": "note",
+      "anchor": "together",
+      "html": "<p><i>As one</i>, a beautiful illustration of that ‘unity of the spirit in the bond of peace,’ by which the church of Christ should ever be distinguished, Ac. 4. 32.—C.</p>",
+      "citations": [
+        {
+          "book": "ACT",
+          "chapter": 4,
+          "verses": [
+            [
+              32,
+              32
+            ]
+          ],
+          "label": "Acts 4:32"
+        }
+      ]
+    },
+    "ezr3-n24": {
+      "marker": "q",
+      "kind": "ref",
+      "anchor": "set",
+      "html": "<p class=\"note-refs\">1 Ch. 15. 24, 27; 16. 5, 6, 37; 6. 39; 25. 1–7. Ex. 28. 40–42. Nu. 10. 1–10. 1 Sa. 22. 18. 2 Ch. 35. 15.</p>",
+      "citations": [
+        {
+          "book": "1CH",
+          "chapter": 15,
+          "verses": [
+            [
+              24,
+              24
+            ],
+            [
+              27,
+              27
+            ]
+          ],
+          "label": "1 Chronicles 15:24, 27"
+        },
+        {
+          "book": "1CH",
+          "chapter": 16,
+          "verses": [
+            [
+              5,
+              5
+            ],
+            [
+              6,
+              6
+            ],
+            [
+              37,
+              37
+            ]
+          ],
+          "label": "1 Chronicles 16:5, 6, 37"
+        },
+        {
+          "book": "1CH",
+          "chapter": 6,
+          "verses": [
+            [
+              39,
+              39
+            ]
+          ],
+          "label": "1 Chronicles 6:39"
+        },
+        {
+          "book": "1CH",
+          "chapter": 25,
+          "verses": [
+            [
+              1,
+              7
+            ]
+          ],
+          "label": "1 Chronicles 25:1–7"
+        },
+        {
+          "book": "EXO",
+          "chapter": 28,
+          "verses": [
+            [
+              40,
+              42
+            ]
+          ],
+          "label": "Exodus 28:40–42"
+        },
+        {
+          "book": "NUM",
+          "chapter": 10,
+          "verses": [
+            [
+              1,
+              10
+            ]
+          ],
+          "label": "Numbers 10:1–10"
+        },
+        {
+          "book": "1SA",
+          "chapter": 22,
+          "verses": [
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "1 Samuel 22:18"
+        },
+        {
+          "book": "2CH",
+          "chapter": 35,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "2 Chronicles 35:15"
+        }
+      ]
+    },
+    "ezr3-n25": {
+      "marker": "r",
+      "kind": "ref",
+      "anchor": "sang",
+      "html": "<p class=\"note-refs\">2 Ch. 7. 3. Ex. 15. 21. Ne. 12. 24. 1 Ch. 16. 34, 41. Je. 33. 11. Lu. 2. 10–14. Zec. 9. 9. Ps. cxxxv. cxxxvi. cxlv.–cl.xlvii.</p>",
+      "citations": [
+        {
+          "book": "2CH",
+          "chapter": 7,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "2 Chronicles 7:3"
+        },
+        {
+          "book": "EXO",
+          "chapter": 15,
+          "verses": [
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "Exodus 15:21"
+        },
+        {
+          "book": "NEH",
+          "chapter": 12,
+          "verses": [
+            [
+              24,
+              24
+            ]
+          ],
+          "label": "Nehemiah 12:24"
+        },
+        {
+          "book": "1CH",
+          "chapter": 16,
+          "verses": [
+            [
+              34,
+              34
+            ],
+            [
+              41,
+              41
+            ]
+          ],
+          "label": "1 Chronicles 16:34, 41"
+        },
+        {
+          "book": "JER",
+          "chapter": 33,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Jeremiah 33:11"
+        },
+        {
+          "book": "LUK",
+          "chapter": 2,
+          "verses": [
+            [
+              10,
+              14
+            ]
+          ],
+          "label": "Luke 2:10–14"
+        },
+        {
+          "book": "ZEC",
+          "chapter": 9,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Zechariah 9:9"
+        },
+        {
+          "book": "PSA",
+          "chapter": 135,
+          "verses": [
+            [
+              1,
+              21
+            ]
+          ],
+          "whole": true,
+          "label": "Psalms 135"
+        }
+      ]
+    },
+    "ezr3-n26": {
+      "marker": "9",
+      "kind": "note",
+      "anchor": "house",
+      "html": "<p>The temple was destroyed by Nebuchadnezzar (2 Ch. 36. 17, 21, A.M. 3416), and the rebuilding commenced in the second year of Cyrus (Ezr. 1. 1; 3. 8, A.M. 3470), a period of about 53 years inclusive. But this does not give the date of the captivity nor the commencement of the 70 years, 2 Ch. 36. 21. They are to be computed from the first captivity in the time of Jehoiakim, 2 Ki. 24. 1, 2. 2 Ch. 36. 6, 7, A.M. 3398, which gives the full period of the prophetic denunciation.—C.</p>",
+      "citations": [
+        {
+          "book": "2CH",
+          "chapter": 36,
+          "verses": [
+            [
+              17,
+              17
+            ],
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "2 Chronicles 36:17, 21"
+        },
+        {
+          "book": "EZR",
+          "chapter": 1,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Ezra 1:1"
+        },
+        {
+          "book": "EZR",
+          "chapter": 3,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Ezra 3:8"
+        },
+        {
+          "book": "2CH",
+          "chapter": 36,
+          "verses": [
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "2 Chronicles 36:21"
+        },
+        {
+          "book": "2KI",
+          "chapter": 24,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "2 Kings 24:1, 2"
+        },
+        {
+          "book": "2CH",
+          "chapter": 36,
+          "verses": [
+            [
+              6,
+              6
+            ],
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "2 Chronicles 36:6, 7"
+        }
+      ]
+    },
+    "ezr3-n27": {
+      "marker": "s",
+      "kind": "ref",
+      "anchor": "wept",
+      "html": "<p class=\"note-refs\">Hag. 2. 3. Zec. 4. 10. Job 8. 7. Mat. 13. 31, 32. Is. 41. 10, 14–16; 60. 22.</p>",
+      "citations": [
+        {
+          "book": "HAG",
+          "chapter": 2,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Haggai 2:3"
+        },
+        {
+          "book": "ZEC",
+          "chapter": 4,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Zechariah 4:10"
+        },
+        {
+          "book": "JOB",
+          "chapter": 8,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Job 8:7"
+        },
+        {
+          "book": "MAT",
+          "chapter": 13,
+          "verses": [
+            [
+              31,
+              31
+            ],
+            [
+              32,
+              32
+            ]
+          ],
+          "label": "Matthew 13:31, 32"
+        },
+        {
+          "book": "ISA",
+          "chapter": 41,
+          "verses": [
+            [
+              10,
+              10
+            ],
+            [
+              14,
+              16
+            ]
+          ],
+          "label": "Isaiah 41:10, 14–16"
+        },
+        {
+          "book": "ISA",
+          "chapter": 60,
+          "verses": [
+            [
+              22,
+              22
+            ]
+          ],
+          "label": "Isaiah 60:22"
+        }
+      ]
+    },
+    "ezr3-n28": {
+      "marker": "t",
+      "kind": "ref",
+      "anchor": "shouted",
+      "html": "<p class=\"note-refs\">Zec. 4. 7. Ps. 5. 11. Ne. 12. 43.</p>",
+      "citations": [
+        {
+          "book": "ZEC",
+          "chapter": 4,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Zechariah 4:7"
+        },
+        {
+          "book": "PSA",
+          "chapter": 5,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Psalms 5:11"
+        },
+        {
+          "book": "NEH",
+          "chapter": 12,
+          "verses": [
+            [
+              43,
+              43
+            ]
+          ],
+          "label": "Nehemiah 12:43"
+        }
+      ]
+    }
+  },
+  "verseCommentary": {
+    "title": "CHAPTER III.",
+    "items": []
+  },
+  "reflections": {
+    "title": "Chapter III. Reflections.",
+    "paragraphs": [
+      "Let us learn to prefer the business of religion to our most pressing temporal affairs; and in the worship of God do what we can when we cannot do what we would. And let leaders in church and state be peculiarly active and zealous. Never should the fear of men hinder us from, but hasten us to, fellowship with God. The more enemies we have, the more need have we that God should befriend us.",
+      "If we have been long secluded from the public or solemn ordinances of God, more readily should we improve opportunities when put into our hands; and by no means neglect the daily sacrifices of the closet and family. If God bring us out of the furnace of affliction our hearts should burn with love to him; and never should we grudge to spare from ourselves that we may have wherewith to honour him or to relieve his poor saints; always taking care to dispose of it to the best advantage.",
+      "If a good work is to be done, let us set about it with all our might and without delay, be the difficulties ever so great. Never should we despise the day of small things, but encourage ourselves in the everlasting power and mercy of God; praising him for the beginnings of his returning mercy; assured that they will issue in perfection at last. And while we are in this world, where shouts of joy can scarcely be discerned from the groans of weeping, let us rejoice with them that rejoice, and weep with them that weep."
+    ],
+    "continues": false
+  },
+  "prev": 2,
+  "next": 4,
+  "source": {
+    "pages": "894, 896"
+  }
+}

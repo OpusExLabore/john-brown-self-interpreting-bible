@@ -1,0 +1,798 @@
+{
+  "book": "Psalms",
+  "bookCode": "PSA",
+  "chapter": 122,
+  "chapterLabel": "CXXII",
+  "title": "Psalms 122",
+  "summary": "<b>1</b> David expresseth his joy for the church, <b>6</b> and prayeth for the peace thereof.",
+  "verses": [
+    {
+      "n": 1,
+      "html": "I was glad[[psa122-n01]] when they said unto me, [[psa122-n02]]Let us go into the house of the LORD."
+    },
+    {
+      "n": 2,
+      "html": "Our[[psa122-n03]] feet shall stand within thy gates, O Jerusalem."
+    },
+    {
+      "n": 3,
+      "html": "Jerusalem[[psa122-n04]] is builded as a city that is compact together;"
+    },
+    {
+      "n": 4,
+      "html": "Whither[[psa122-n05]] the tribes go up, the tribes of the LORD, unto the [[psa122-n06]]testimony of Israel, to give thanks unto the name of the LORD."
+    },
+    {
+      "n": 5,
+      "html": "For there are set[[psa122-n07]] thrones[[psa122-n08]] of judgment, the thrones of the house of David."
+    },
+    {
+      "n": 6,
+      "html": "Pray[[psa122-n09]] for the peace of Jerusalem: they shall prosper that love thee.[[psa122-n10]]"
+    },
+    {
+      "n": 7,
+      "html": "Peace[[psa122-n11]] be within thy walls, <em class=\"supplied\">and</em> prosperity within thy palaces."
+    },
+    {
+      "n": 8,
+      "html": "For[[psa122-n12]] my brethren and companions’ sakes, I will now say, Peace <em class=\"supplied\">be</em> within thee."
+    },
+    {
+      "n": 9,
+      "html": "Because[[psa122-n13]] of the house of the LORD our God I will seek thy good."
+    }
+  ],
+  "notes": {
+    "psa122-n01": {
+      "marker": "b",
+      "kind": "ref",
+      "anchor": "glad",
+      "html": "<p class=\"note-refs\">Ps. 84. 1, 2; 42. 4; 55. 14.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 84,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Psalms 84:1, 2"
+        },
+        {
+          "book": "PSA",
+          "chapter": 42,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Psalms 42:4"
+        },
+        {
+          "book": "PSA",
+          "chapter": 55,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Psalms 55:14"
+        }
+      ]
+    },
+    "psa122-n02": {
+      "marker": "c",
+      "kind": "ref",
+      "anchor": "Let",
+      "html": "<p class=\"note-refs\">Is. 2. 2, 3. Zec. 8. 21–23. Je. 31. 6; 50. 5.</p>",
+      "citations": [
+        {
+          "book": "ISA",
+          "chapter": 2,
+          "verses": [
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Isaiah 2:2, 3"
+        },
+        {
+          "book": "ZEC",
+          "chapter": 8,
+          "verses": [
+            [
+              21,
+              23
+            ]
+          ],
+          "label": "Zechariah 8:21–23"
+        },
+        {
+          "book": "JER",
+          "chapter": 31,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Jeremiah 31:6"
+        },
+        {
+          "book": "JER",
+          "chapter": 50,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Jeremiah 50:5"
+        }
+      ]
+    },
+    "psa122-n03": {
+      "marker": "d",
+      "kind": "ref",
+      "anchor": "Our",
+      "html": "<p class=\"note-refs\">Ps. 84. 7; 87. 1–3. 2 Ch. 6. 6. Re. 22. 14.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 84,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Psalms 84:7"
+        },
+        {
+          "book": "PSA",
+          "chapter": 87,
+          "verses": [
+            [
+              1,
+              3
+            ]
+          ],
+          "label": "Psalms 87:1–3"
+        },
+        {
+          "book": "2CH",
+          "chapter": 6,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "2 Chronicles 6:6"
+        },
+        {
+          "book": "REV",
+          "chapter": 22,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Revelation 22:14"
+        }
+      ]
+    },
+    "psa122-n04": {
+      "marker": "e",
+      "kind": "ref",
+      "anchor": "Jerusalem",
+      "html": "<p class=\"note-refs\">2 Sa. 5. 9. Ep. 2. 21. Re. xxi.</p>",
+      "citations": [
+        {
+          "book": "2SA",
+          "chapter": 5,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "2 Samuel 5:9"
+        },
+        {
+          "book": "EPH",
+          "chapter": 2,
+          "verses": [
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "Ephesians 2:21"
+        },
+        {
+          "book": "REV",
+          "chapter": 21,
+          "verses": [
+            [
+              1,
+              27
+            ]
+          ],
+          "whole": true,
+          "label": "Revelation 21"
+        }
+      ]
+    },
+    "psa122-n05": {
+      "marker": "g",
+      "kind": "ref",
+      "anchor": "Whither",
+      "html": "<p class=\"note-refs\">Is. 33. 20; 56. 7. Ex. 23. 17; 34. 23. De. 12. 5, 6, 11; 16. 16. Ps. 100. 4; 111. 1.</p>",
+      "citations": [
+        {
+          "book": "ISA",
+          "chapter": 33,
+          "verses": [
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Isaiah 33:20"
+        },
+        {
+          "book": "ISA",
+          "chapter": 56,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Isaiah 56:7"
+        },
+        {
+          "book": "EXO",
+          "chapter": 23,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Exodus 23:17"
+        },
+        {
+          "book": "EXO",
+          "chapter": 34,
+          "verses": [
+            [
+              23,
+              23
+            ]
+          ],
+          "label": "Exodus 34:23"
+        },
+        {
+          "book": "DEU",
+          "chapter": 12,
+          "verses": [
+            [
+              5,
+              5
+            ],
+            [
+              6,
+              6
+            ],
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Deuteronomy 12:5, 6, 11"
+        },
+        {
+          "book": "DEU",
+          "chapter": 16,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Deuteronomy 16:16"
+        },
+        {
+          "book": "PSA",
+          "chapter": 100,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Psalms 100:4"
+        },
+        {
+          "book": "PSA",
+          "chapter": 111,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Psalms 111:1"
+        }
+      ]
+    },
+    "psa122-n06": {
+      "marker": "h",
+      "kind": "ref",
+      "anchor": "testimony",
+      "html": "<p class=\"note-refs\">Ark, Ex. 16. 34; 26. 33, 34.</p>",
+      "citations": [
+        {
+          "book": "EXO",
+          "chapter": 16,
+          "verses": [
+            [
+              34,
+              34
+            ]
+          ],
+          "label": "Exodus 16:34"
+        },
+        {
+          "book": "EXO",
+          "chapter": 26,
+          "verses": [
+            [
+              33,
+              33
+            ],
+            [
+              34,
+              34
+            ]
+          ],
+          "label": "Exodus 26:33, 34"
+        }
+      ]
+    },
+    "psa122-n07": {
+      "marker": "1",
+      "kind": "reading",
+      "anchor": "set",
+      "html": "<p>Heb. <i>do sit</i>.</p>",
+      "citations": []
+    },
+    "psa122-n08": {
+      "marker": "i",
+      "kind": "ref",
+      "anchor": "thrones",
+      "html": "<p class=\"note-refs\">2 Ch. 19. 8. De. 17. 8, 9. Mat. 19. 28.</p>",
+      "citations": [
+        {
+          "book": "2CH",
+          "chapter": 19,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "2 Chronicles 19:8"
+        },
+        {
+          "book": "DEU",
+          "chapter": 17,
+          "verses": [
+            [
+              8,
+              8
+            ],
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Deuteronomy 17:8, 9"
+        },
+        {
+          "book": "MAT",
+          "chapter": 19,
+          "verses": [
+            [
+              28,
+              28
+            ]
+          ],
+          "label": "Matthew 19:28"
+        }
+      ]
+    },
+    "psa122-n09": {
+      "marker": "j",
+      "kind": "ref",
+      "anchor": "Pray",
+      "html": "<p class=\"note-refs\">Ps. 51. 18; 137. 5, 6; 35. 27; 69. 36; 102. 28. Is. 62. 6, 7. Je. 51. 50.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 51,
+          "verses": [
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Psalms 51:18"
+        },
+        {
+          "book": "PSA",
+          "chapter": 137,
+          "verses": [
+            [
+              5,
+              5
+            ],
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Psalms 137:5, 6"
+        },
+        {
+          "book": "PSA",
+          "chapter": 35,
+          "verses": [
+            [
+              27,
+              27
+            ]
+          ],
+          "label": "Psalms 35:27"
+        },
+        {
+          "book": "PSA",
+          "chapter": 69,
+          "verses": [
+            [
+              36,
+              36
+            ]
+          ],
+          "label": "Psalms 69:36"
+        },
+        {
+          "book": "PSA",
+          "chapter": 102,
+          "verses": [
+            [
+              28,
+              28
+            ]
+          ],
+          "label": "Psalms 102:28"
+        },
+        {
+          "book": "ISA",
+          "chapter": 62,
+          "verses": [
+            [
+              6,
+              6
+            ],
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Isaiah 62:6, 7"
+        },
+        {
+          "book": "JER",
+          "chapter": 51,
+          "verses": [
+            [
+              50,
+              50
+            ]
+          ],
+          "label": "Jeremiah 51:50"
+        }
+      ]
+    },
+    "psa122-n10": {
+      "marker": "2",
+      "kind": "note",
+      "anchor": "thee",
+      "html": "<p>Or, ‘May they have rest that love thee.’ It is a prayer rather than a prophecy; but in the prayer there is involved the idea that the prayer will certainly be answered. Jerusalem was the representative of the Church of God. A prayer for its prosperity was a prayer for the church—it was equivalent to ‘Thy kingdom come.’ It is one of the great duties of man to promote the kingdom of God; and in doing so he is bringing upon himself the divine blessing.—P.</p>",
+      "citations": []
+    },
+    "psa122-n11": {
+      "marker": "k",
+      "kind": "ref",
+      "anchor": "Peace",
+      "html": "<p class=\"note-refs\">Is. 2. 4; 9. 7; 54. 13; 66. 12. Jn. 16. 33.</p>",
+      "citations": [
+        {
+          "book": "ISA",
+          "chapter": 2,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Isaiah 2:4"
+        },
+        {
+          "book": "ISA",
+          "chapter": 9,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Isaiah 9:7"
+        },
+        {
+          "book": "ISA",
+          "chapter": 54,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "Isaiah 54:13"
+        },
+        {
+          "book": "ISA",
+          "chapter": 66,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Isaiah 66:12"
+        },
+        {
+          "book": "JHN",
+          "chapter": 16,
+          "verses": [
+            [
+              33,
+              33
+            ]
+          ],
+          "label": "John 16:33"
+        }
+      ]
+    },
+    "psa122-n12": {
+      "marker": "l",
+      "kind": "ref",
+      "anchor": "For",
+      "html": "<p class=\"note-refs\">Ps. 16. 3; 119. 63, with Je. 29. 7. Phi. 2. 4.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 16,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Psalms 16:3"
+        },
+        {
+          "book": "PSA",
+          "chapter": 119,
+          "verses": [
+            [
+              63,
+              63
+            ]
+          ],
+          "label": "Psalms 119:63"
+        },
+        {
+          "book": "JER",
+          "chapter": 29,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Jeremiah 29:7"
+        },
+        {
+          "book": "PHP",
+          "chapter": 2,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Philippians 2:4"
+        }
+      ]
+    },
+    "psa122-n13": {
+      "marker": "n",
+      "kind": "ref",
+      "anchor": "Because",
+      "html": "<p class=\"note-refs\">Ne. 2. 10. Ps. 26. 8; 51. 18; 132. 7–9; 137. 5, 6; 34. 1, 2, 10. Is. 62. 1, 6, 7.</p>",
+      "citations": [
+        {
+          "book": "NEH",
+          "chapter": 2,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Nehemiah 2:10"
+        },
+        {
+          "book": "PSA",
+          "chapter": 26,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Psalms 26:8"
+        },
+        {
+          "book": "PSA",
+          "chapter": 51,
+          "verses": [
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Psalms 51:18"
+        },
+        {
+          "book": "PSA",
+          "chapter": 132,
+          "verses": [
+            [
+              7,
+              9
+            ]
+          ],
+          "label": "Psalms 132:7–9"
+        },
+        {
+          "book": "PSA",
+          "chapter": 137,
+          "verses": [
+            [
+              5,
+              5
+            ],
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Psalms 137:5, 6"
+        },
+        {
+          "book": "PSA",
+          "chapter": 34,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Psalms 34:1, 2, 10"
+        },
+        {
+          "book": "ISA",
+          "chapter": 62,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              6,
+              6
+            ],
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Isaiah 62:1, 6, 7"
+        }
+      ]
+    }
+  },
+  "plates": [
+    {
+      "sourcePdf": "vol2",
+      "pdfPage": 512,
+      "orientation": "cw",
+      "caption": "DAMASCUS GATE—OPENING TOWARDS NAZARETH. [PSALMS, cxxii:2.]—“Our feet shall stand within thy gates, O Jerusalem.” Damascus gate, or the gate of the column through which passes the north road to Galilee and Damascus, is the most ornamental of all the gates which stand in the walls of Jerusalem. It is made picturesque because of its many turrets and battlements. The Damascus gate, according to Bartlett, is a fine piece of Saracenic architecture. Other authorities claim that it dates back to a more remote antiquity than Bartlett supposes. This gate is not a great ways from the place supposed by many now to be the site of Mount Calvary. The tombs of the kings are about 1100 paces north of Damascus gate. Next to Jaffa gate, the Damascus gate is the one most frequently used of any in the Jerusalem walls.",
+      "ref": "Psalms 122:2",
+      "image": "plates/vol2-p512.jpg"
+    }
+  ],
+  "verseCommentary": {
+    "title": "PSALM CXXII.",
+    "items": [
+      {
+        "heading": "Ver. 1.",
+        "paragraphs": [
+          "I was glad. There is clearly but a single speaker in ver. 1, 8, 9, and this is the Prince of peace, who alone has power to grant true peace to his church. Jn. 14. 27. C."
+        ]
+      },
+      {
+        "heading": "Ver. 6.",
+        "paragraphs": [
+          "Pray. Intercession forms, at present, the great work of Christ in heaven, He. 7. 25; and if Christ be in us the hope of glory, Col. 1. 27, his power and presence will chiefly appear in the concurrence of our spirit with his. C."
+        ]
+      },
+      {
+        "heading": "Ver. 8.",
+        "paragraphs": [
+          "For my brethren. Can Christ ever call sinners brethren? The mystery is solved by their ‘being born again of water and of the Spirit,’ and therefore he is not ashamed to call them brethren. He. 2. 11, 12. C."
+        ]
+      }
+    ]
+  },
+  "reflections": {
+    "title": "Chapter CXXII. Reflections.",
+    "paragraphs": [
+      "They who love God himself cannot but delight to draw near unto him in the ordinances of his worship; cannot but love his church, and be earnestly concerned in prayer and in practice for her real welfare. From regard to the saints, who are therein begotten and nourished up to eternal life, and especially from regard to the honour of her God, they will constantly seek her good."
+    ],
+    "continues": false
+  },
+  "prev": 121,
+  "next": 123,
+  "source": {
+    "pages": "1069"
+  }
+}

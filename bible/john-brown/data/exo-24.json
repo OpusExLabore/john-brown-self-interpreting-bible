@@ -1,0 +1,1914 @@
+{
+  "book": "Exodus",
+  "bookCode": "EXO",
+  "chapter": 24,
+  "chapterLabel": "XXIV",
+  "title": "Exodus 24",
+  "summary": "<b>1</b> Moses is called up into the mountain. <b>3</b> The people promise obedience. <b>4</b> Moses buildeth an altar, and twelve pillars. <b>6</b> He sprinkleth the blood of the covenant. <b>9</b> The glory of God appeareth. <b>14</b> Aaron and Hur have the charge of the people. <b>15</b> Moses goeth into the mount, where he continueth forty days and forty nights.",
+  "verses": [
+    {
+      "n": 1,
+      "html": "And he said unto Moses, [[ex24-n01]]Come up unto the LORD, thou, and Aaron, Nadab, and Abihu, and [[ex24-n02]]seventy of the elders of Israel; and worship ye afar off."
+    },
+    {
+      "n": 2,
+      "html": "And [[ex24-n03]]Moses alone shall come near the LORD: but they shall not come nigh; neither shall the people go up with him."
+    },
+    {
+      "n": 3,
+      "html": "And Moses came and told the people all[[ex24-n04]] the words of the LORD, and all the judgments: and all the people answered with one voice, and said, [[ex24-n05]]All the words which the LORD hath said will we do."
+    },
+    {
+      "n": 4,
+      "html": "And Moses [[ex24-n06]]wrote all the words of the LORD, and [[ex24-n07]]rose up early in the morning, and builded[[ex24-n08]] an altar under the hill, and twelve pillars, according to the twelve tribes of Israel."
+    },
+    {
+      "n": 5,
+      "html": "And he sent [[ex24-n09]]young men of the children of Israel, which offered [[ex24-n10]]burnt offerings, and sacrificed peace offerings of oxen unto the LORD."
+    },
+    {
+      "n": 6,
+      "html": "And Moses [[ex24-n11]]took half of the blood, and put <em class=\"supplied\">it</em> in basons; and half of the blood he sprinkled [[ex24-n12]]on the altar."
+    },
+    {
+      "n": 7,
+      "html": "And he took the book of the covenant, and read in the audience of the people: and they said, [[ex24-n13]]All that the LORD hath said will we do, and be obedient."
+    },
+    {
+      "n": 8,
+      "html": "And Moses took the [[ex24-n14]]blood, and sprinkled <em class=\"supplied\">it</em> on the people, and said, Behold [[ex24-n15]]the blood of the covenant, which the LORD hath made with you concerning all these words."
+    },
+    {
+      "n": 9,
+      "html": "Then[[ex24-n16]] went up Moses, and Aaron, Nadab, and Abihu, and seventy[[ex24-n17]] of the elders of Israel:"
+    },
+    {
+      "n": 10,
+      "html": "And they saw the [[ex24-n18]]God of Israel: and <em class=\"supplied\">there was</em> under his feet as it were a paved work of a sapphire stone, and as it were the body of heaven in <em class=\"supplied\">his</em> clearness."
+    },
+    {
+      "n": 11,
+      "html": "And upon the [[ex24-n19]]nobles[[ex24-n20]] of the children of Israel he [[ex24-n21]]laid not his hand: also [[ex24-n22]]they saw God, and [[ex24-n23]]did eat and drink."
+    },
+    {
+      "n": 12,
+      "html": "And the LORD said unto Moses, Come up to me into the mount, and be there: and I [[ex24-n24]]will give thee tables of stone, and a law, and commandments which I have written; that thou mayest teach them."
+    },
+    {
+      "n": 13,
+      "html": "And Moses rose up, and his [[ex24-n25]]minister Joshua: and Moses went up into the mount of God."
+    },
+    {
+      "n": 14,
+      "html": "And he said unto the elders, Tarry ye here for us, until we come again unto you: and, behold, Aaron and Hur <em class=\"supplied\">are</em> with you: if any man have any matters to do, let him come unto them."
+    },
+    {
+      "n": 15,
+      "html": "And Moses went up into the mount, and a [[ex24-n26]]cloud covered the mount."
+    },
+    {
+      "n": 16,
+      "html": "And the [[ex24-n27]]glory of the LORD abode upon mount Sinai, and the cloud covered it six days: and [[ex24-n28]]the seventh day he called unto Moses out of the midst of the cloud."
+    },
+    {
+      "n": 17,
+      "html": "And the sight of the glory of the LORD <em class=\"supplied\">was</em> like [[ex24-n29]]devouring fire on the top of the mount, in the eyes of the children of Israel."
+    },
+    {
+      "n": 18,
+      "html": "And Moses went into the midst of the cloud, and gat him up into the mount: and [[ex24-n30]]Moses was in the mount forty days and forty nights.[[ex24-n31]]"
+    }
+  ],
+  "notes": {
+    "ex24-n01": {
+      "marker": "a",
+      "kind": "ref",
+      "anchor": "Come",
+      "html": "<p class=\"note-refs\">ch. 3. 5; 19. 9, 24; 20. 19; 28. 1. Nu. 11. 16, 17, with Ge. 46. 27.</p>",
+      "citations": [
+        {
+          "book": "EXO",
+          "chapter": 3,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Exodus 3:5"
+        },
+        {
+          "book": "EXO",
+          "chapter": 19,
+          "verses": [
+            [
+              9,
+              9
+            ],
+            [
+              24,
+              24
+            ]
+          ],
+          "label": "Exodus 19:9, 24"
+        },
+        {
+          "book": "EXO",
+          "chapter": 20,
+          "verses": [
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Exodus 20:19"
+        },
+        {
+          "book": "EXO",
+          "chapter": 28,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Exodus 28:1"
+        },
+        {
+          "book": "NUM",
+          "chapter": 11,
+          "verses": [
+            [
+              16,
+              16
+            ],
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Numbers 11:16, 17"
+        },
+        {
+          "book": "GEN",
+          "chapter": 46,
+          "verses": [
+            [
+              27,
+              27
+            ]
+          ],
+          "label": "Genesis 46:27"
+        }
+      ]
+    },
+    "ex24-n02": {
+      "marker": "b",
+      "kind": "ref",
+      "anchor": "seventy",
+      "html": "<p class=\"note-refs\">See ch. 1. 5; 3. 16; 12. 21; 17. 5; 18. 12; 19. 7. Ge. 46. 27. Nu. 11. 25. De. 31. 28.</p>",
+      "citations": [
+        {
+          "book": "EXO",
+          "chapter": 1,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Exodus 1:5"
+        },
+        {
+          "book": "EXO",
+          "chapter": 3,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Exodus 3:16"
+        },
+        {
+          "book": "EXO",
+          "chapter": 12,
+          "verses": [
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "Exodus 12:21"
+        },
+        {
+          "book": "EXO",
+          "chapter": 17,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Exodus 17:5"
+        },
+        {
+          "book": "EXO",
+          "chapter": 18,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Exodus 18:12"
+        },
+        {
+          "book": "EXO",
+          "chapter": 19,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Exodus 19:7"
+        },
+        {
+          "book": "GEN",
+          "chapter": 46,
+          "verses": [
+            [
+              27,
+              27
+            ]
+          ],
+          "label": "Genesis 46:27"
+        },
+        {
+          "book": "NUM",
+          "chapter": 11,
+          "verses": [
+            [
+              25,
+              25
+            ]
+          ],
+          "label": "Numbers 11:25"
+        },
+        {
+          "book": "DEU",
+          "chapter": 31,
+          "verses": [
+            [
+              28,
+              28
+            ]
+          ],
+          "label": "Deuteronomy 31:28"
+        }
+      ]
+    },
+    "ex24-n03": {
+      "marker": "c",
+      "kind": "ref",
+      "anchor": "Moses",
+      "html": "<p class=\"note-refs\">ver. 9, 10, 18. Nu. 12. 8. De. 34. 10. ch. 19. 20. Ga. 3. 19, 20. 1 Ti. 2. 5. Je. 30. 21.</p>",
+      "citations": [
+        {
+          "book": "EXO",
+          "chapter": 24,
+          "verses": [
+            [
+              9,
+              9
+            ],
+            [
+              10,
+              10
+            ],
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Exodus 24:9, 10, 18"
+        },
+        {
+          "book": "NUM",
+          "chapter": 12,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Numbers 12:8"
+        },
+        {
+          "book": "DEU",
+          "chapter": 34,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Deuteronomy 34:10"
+        },
+        {
+          "book": "EXO",
+          "chapter": 19,
+          "verses": [
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Exodus 19:20"
+        },
+        {
+          "book": "GAL",
+          "chapter": 3,
+          "verses": [
+            [
+              19,
+              19
+            ],
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Galatians 3:19, 20"
+        },
+        {
+          "book": "1TI",
+          "chapter": 2,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "1 Timothy 2:5"
+        },
+        {
+          "book": "JER",
+          "chapter": 30,
+          "verses": [
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "Jeremiah 30:21"
+        }
+      ]
+    },
+    "ex24-n04": {
+      "marker": "d",
+      "kind": "ref",
+      "anchor": "all",
+      "html": "<p class=\"note-refs\">Eze. 3. 17. Ac. 20. 27. 1 Co. 4. 2.</p>",
+      "citations": [
+        {
+          "book": "EZK",
+          "chapter": 3,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Ezekiel 3:17"
+        },
+        {
+          "book": "ACT",
+          "chapter": 20,
+          "verses": [
+            [
+              27,
+              27
+            ]
+          ],
+          "label": "Acts 20:27"
+        },
+        {
+          "book": "1CO",
+          "chapter": 4,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "1 Corinthians 4:2"
+        }
+      ]
+    },
+    "ex24-n05": {
+      "marker": "e",
+      "kind": "ref",
+      "anchor": "All",
+      "html": "<p class=\"note-refs\">ver. 7; ch. 19. 8. De. 5. 27. Mat. 19. 16. Ac. 2. 37. Ro. 10. 2, 3.</p>",
+      "citations": [
+        {
+          "book": "EXO",
+          "chapter": 24,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Exodus 24:7"
+        },
+        {
+          "book": "EXO",
+          "chapter": 19,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Exodus 19:8"
+        },
+        {
+          "book": "DEU",
+          "chapter": 5,
+          "verses": [
+            [
+              27,
+              27
+            ]
+          ],
+          "label": "Deuteronomy 5:27"
+        },
+        {
+          "book": "MAT",
+          "chapter": 19,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Matthew 19:16"
+        },
+        {
+          "book": "ACT",
+          "chapter": 2,
+          "verses": [
+            [
+              37,
+              37
+            ]
+          ],
+          "label": "Acts 2:37"
+        },
+        {
+          "book": "ROM",
+          "chapter": 10,
+          "verses": [
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Romans 10:2, 3"
+        }
+      ]
+    },
+    "ex24-n06": {
+      "marker": "f",
+      "kind": "ref",
+      "anchor": "wrote",
+      "html": "<p class=\"note-refs\">ver. 7. He. 9. 19.</p>",
+      "citations": [
+        {
+          "book": "EXO",
+          "chapter": 24,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Exodus 24:7"
+        },
+        {
+          "book": "HEB",
+          "chapter": 9,
+          "verses": [
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Hebrews 9:19"
+        }
+      ]
+    },
+    "ex24-n07": {
+      "marker": "g",
+      "kind": "ref",
+      "anchor": "rose",
+      "html": "<p class=\"note-refs\">Ec. 9. 10. Ge. 22. 3. Ps. 119. 59.</p>",
+      "citations": [
+        {
+          "book": "ECC",
+          "chapter": 9,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Ecclesiastes 9:10"
+        },
+        {
+          "book": "GEN",
+          "chapter": 22,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Genesis 22:3"
+        },
+        {
+          "book": "PSA",
+          "chapter": 119,
+          "verses": [
+            [
+              59,
+              59
+            ]
+          ],
+          "label": "Psalms 119:59"
+        }
+      ]
+    },
+    "ex24-n08": {
+      "marker": "h",
+      "kind": "ref",
+      "anchor": "builded",
+      "html": "<p class=\"note-refs\">Ge. 8. 20; 12. 7, 8; 28. 18. ch. 17. 15.</p>",
+      "citations": [
+        {
+          "book": "GEN",
+          "chapter": 8,
+          "verses": [
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Genesis 8:20"
+        },
+        {
+          "book": "GEN",
+          "chapter": 12,
+          "verses": [
+            [
+              7,
+              7
+            ],
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Genesis 12:7, 8"
+        },
+        {
+          "book": "GEN",
+          "chapter": 28,
+          "verses": [
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Genesis 28:18"
+        },
+        {
+          "book": "EXO",
+          "chapter": 17,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Exodus 17:15"
+        }
+      ]
+    },
+    "ex24-n09": {
+      "marker": "i",
+      "kind": "note",
+      "anchor": "young",
+      "html": "<p>Priests, ch. 19. 22, 24.</p>",
+      "citations": [
+        {
+          "book": "EXO",
+          "chapter": 19,
+          "verses": [
+            [
+              22,
+              22
+            ],
+            [
+              24,
+              24
+            ]
+          ],
+          "label": "Exodus 19:22, 24"
+        }
+      ]
+    },
+    "ex24-n10": {
+      "marker": "k",
+      "kind": "ref",
+      "anchor": "burnt offerings",
+      "html": "<p class=\"note-refs\">Le. i. iii. Nu. 7. 15, 17; xxviii. xxix.</p>",
+      "citations": [
+        {
+          "book": "LEV",
+          "chapter": 1,
+          "verses": [
+            [
+              1,
+              17
+            ]
+          ],
+          "whole": true,
+          "label": "Leviticus 1"
+        },
+        {
+          "book": "NUM",
+          "chapter": 7,
+          "verses": [
+            [
+              15,
+              15
+            ],
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Numbers 7:15, 17"
+        }
+      ]
+    },
+    "ex24-n11": {
+      "marker": "l",
+      "kind": "ref",
+      "anchor": "took",
+      "html": "<p class=\"note-refs\">ch. 12. 7, 22. Col. 1. 20.</p>",
+      "citations": [
+        {
+          "book": "EXO",
+          "chapter": 12,
+          "verses": [
+            [
+              7,
+              7
+            ],
+            [
+              22,
+              22
+            ]
+          ],
+          "label": "Exodus 12:7, 22"
+        },
+        {
+          "book": "COL",
+          "chapter": 1,
+          "verses": [
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Colossians 1:20"
+        }
+      ]
+    },
+    "ex24-n12": {
+      "marker": "m",
+      "kind": "ref",
+      "anchor": "on",
+      "html": "<p class=\"note-refs\">ch. 29. 16–20, 37. Le. 1. 5, 11; 3. 2, 8; 4. 6. Mat. 23. 19. He. 13. 9. Re. 6. 9.</p>",
+      "citations": [
+        {
+          "book": "EXO",
+          "chapter": 29,
+          "verses": [
+            [
+              16,
+              20
+            ],
+            [
+              37,
+              37
+            ]
+          ],
+          "label": "Exodus 29:16–20, 37"
+        },
+        {
+          "book": "LEV",
+          "chapter": 1,
+          "verses": [
+            [
+              5,
+              5
+            ],
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Leviticus 1:5, 11"
+        },
+        {
+          "book": "LEV",
+          "chapter": 3,
+          "verses": [
+            [
+              2,
+              2
+            ],
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Leviticus 3:2, 8"
+        },
+        {
+          "book": "LEV",
+          "chapter": 4,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Leviticus 4:6"
+        },
+        {
+          "book": "MAT",
+          "chapter": 23,
+          "verses": [
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Matthew 23:19"
+        },
+        {
+          "book": "HEB",
+          "chapter": 13,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Hebrews 13:9"
+        },
+        {
+          "book": "REV",
+          "chapter": 6,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Revelation 6:9"
+        }
+      ]
+    },
+    "ex24-n13": {
+      "marker": "n",
+      "kind": "ref",
+      "anchor": "All",
+      "html": "<p class=\"note-refs\">See ver. 3.</p>",
+      "citations": [
+        {
+          "book": "EXO",
+          "chapter": 24,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Exodus 24:3"
+        }
+      ]
+    },
+    "ex24-n14": {
+      "marker": "o",
+      "kind": "note",
+      "anchor": "blood",
+      "html": "<p>In the bason, ver. 6.</p>",
+      "citations": [
+        {
+          "book": "EXO",
+          "chapter": 24,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Exodus 24:6"
+        }
+      ]
+    },
+    "ex24-n15": {
+      "marker": "p",
+      "kind": "ref",
+      "anchor": "the blood",
+      "html": "<p class=\"note-refs\">He. 9. 18–23; 13. 20. Mat. 26. 28. 1 Pe. 1. 2. Ep. 1. 7; 2. 16. Col. 1. 14. Ro. 3. 24, 25. 1 Co. 5. 21. 1 Jn. 1. 7; 4. 9, 10; 2. 2.</p>",
+      "citations": [
+        {
+          "book": "HEB",
+          "chapter": 9,
+          "verses": [
+            [
+              18,
+              23
+            ]
+          ],
+          "label": "Hebrews 9:18–23"
+        },
+        {
+          "book": "HEB",
+          "chapter": 13,
+          "verses": [
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Hebrews 13:20"
+        },
+        {
+          "book": "MAT",
+          "chapter": 26,
+          "verses": [
+            [
+              28,
+              28
+            ]
+          ],
+          "label": "Matthew 26:28"
+        },
+        {
+          "book": "1PE",
+          "chapter": 1,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "1 Peter 1:2"
+        },
+        {
+          "book": "EPH",
+          "chapter": 1,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Ephesians 1:7"
+        },
+        {
+          "book": "EPH",
+          "chapter": 2,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Ephesians 2:16"
+        },
+        {
+          "book": "COL",
+          "chapter": 1,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Colossians 1:14"
+        },
+        {
+          "book": "ROM",
+          "chapter": 3,
+          "verses": [
+            [
+              24,
+              24
+            ],
+            [
+              25,
+              25
+            ]
+          ],
+          "label": "Romans 3:24, 25"
+        },
+        {
+          "book": "1JN",
+          "chapter": 1,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "1 John 1:7"
+        },
+        {
+          "book": "1JN",
+          "chapter": 4,
+          "verses": [
+            [
+              9,
+              9
+            ],
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "1 John 4:9, 10"
+        },
+        {
+          "book": "1JN",
+          "chapter": 2,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "1 John 2:2"
+        }
+      ]
+    },
+    "ex24-n16": {
+      "marker": "q",
+      "kind": "ref",
+      "anchor": "Then",
+      "html": "<p class=\"note-refs\">See ver. 1. De. 4. 2; 12. 32. Ec. 9. 10.</p>",
+      "citations": [
+        {
+          "book": "EXO",
+          "chapter": 24,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Exodus 24:1"
+        },
+        {
+          "book": "DEU",
+          "chapter": 4,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Deuteronomy 4:2"
+        },
+        {
+          "book": "DEU",
+          "chapter": 12,
+          "verses": [
+            [
+              32,
+              32
+            ]
+          ],
+          "label": "Deuteronomy 12:32"
+        },
+        {
+          "book": "ECC",
+          "chapter": 9,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Ecclesiastes 9:10"
+        }
+      ]
+    },
+    "ex24-n17": {
+      "marker": "9",
+      "kind": "note",
+      "anchor": "seventy",
+      "html": "<p>Making in all, including Joshua, Moses’ attendant, 75 witnesses; representing the original number of Jacob’s kindred that came into Egypt, Ac. 7. 14.—C.</p>",
+      "citations": [
+        {
+          "book": "ACT",
+          "chapter": 7,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Acts 7:14"
+        }
+      ]
+    },
+    "ex24-n18": {
+      "marker": "r",
+      "kind": "note",
+      "anchor": "God",
+      "html": "<p>A token of his presence, Jn. 1. 18. 1 Ti. 6. 16. De. 4. 15. Eze. 1. 4–28; x. Jn. 1. 14.</p>",
+      "citations": [
+        {
+          "book": "JHN",
+          "chapter": 1,
+          "verses": [
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "John 1:18"
+        },
+        {
+          "book": "1TI",
+          "chapter": 6,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "1 Timothy 6:16"
+        },
+        {
+          "book": "DEU",
+          "chapter": 4,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Deuteronomy 4:15"
+        },
+        {
+          "book": "EZK",
+          "chapter": 1,
+          "verses": [
+            [
+              4,
+              28
+            ]
+          ],
+          "label": "Ezekiel 1:4–28"
+        },
+        {
+          "book": "JHN",
+          "chapter": 1,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "John 1:14"
+        }
+      ]
+    },
+    "ex24-n19": {
+      "marker": "s",
+      "kind": "note",
+      "anchor": "nobles",
+      "html": "<p>Elders, ver. 1, 9.</p>",
+      "citations": [
+        {
+          "book": "EXO",
+          "chapter": 24,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Exodus 24:1, 9"
+        }
+      ]
+    },
+    "ex24-n20": {
+      "marker": "1",
+      "kind": "note",
+      "anchor": "nobles",
+      "html": "<p>The nobles of Israel were the fittest witnesses of the evidences of the divine mission of Moses, as, from their rank, they were least under his influence, and from their education, the most competent judges. God <i>laid not his hand</i> upon them now, though, had they so much as <i>touched</i> the mount formerly, ch. 19. 12, they must have been put to death. But now they are <i>safe</i>, for now they have been <i>called</i>. The <i>nobles</i> are the typical representatives of those who are <i>truly ennobled</i> by being called to be ‘sons of God.’ Such a <i>noble</i> may be the poorest, who is yet rich in faith, and an heir of the kingdom of Jesus. And such a <i>poor man</i> may be the <i>noblest</i> who has learned, like the elders in the vision, Re. 4. 10, to cast their crowns at the feet of the Lamb, and worship, not the world, but him that liveth for ever and ever.—C.</p>",
+      "citations": [
+        {
+          "book": "EXO",
+          "chapter": 19,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Exodus 19:12"
+        },
+        {
+          "book": "REV",
+          "chapter": 4,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Revelation 4:10"
+        }
+      ]
+    },
+    "ex24-n21": {
+      "marker": "t",
+      "kind": "ref",
+      "anchor": "laid",
+      "html": "<p class=\"note-refs\">Ne. 13. 21. Ps. 55. 20; 138. 7.</p>",
+      "citations": [
+        {
+          "book": "NEH",
+          "chapter": 13,
+          "verses": [
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "Nehemiah 13:21"
+        },
+        {
+          "book": "PSA",
+          "chapter": 55,
+          "verses": [
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Psalms 55:20"
+        },
+        {
+          "book": "PSA",
+          "chapter": 138,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Psalms 138:7"
+        }
+      ]
+    },
+    "ex24-n22": {
+      "marker": "u",
+      "kind": "ref",
+      "anchor": "they saw",
+      "html": "<p class=\"note-refs\">Ge. 32. 30; 16. 13. ch. 33. 20. De. 4. 33. Ju. 13. 23.</p>",
+      "citations": [
+        {
+          "book": "GEN",
+          "chapter": 32,
+          "verses": [
+            [
+              30,
+              30
+            ]
+          ],
+          "label": "Genesis 32:30"
+        },
+        {
+          "book": "GEN",
+          "chapter": 16,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "Genesis 16:13"
+        },
+        {
+          "book": "EXO",
+          "chapter": 33,
+          "verses": [
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Exodus 33:20"
+        },
+        {
+          "book": "DEU",
+          "chapter": 4,
+          "verses": [
+            [
+              33,
+              33
+            ]
+          ],
+          "label": "Deuteronomy 4:33"
+        },
+        {
+          "book": "JDG",
+          "chapter": 13,
+          "verses": [
+            [
+              23,
+              23
+            ]
+          ],
+          "label": "Judges 13:23"
+        }
+      ]
+    },
+    "ex24-n23": {
+      "marker": "x",
+      "kind": "ref",
+      "anchor": "did",
+      "html": "<p class=\"note-refs\">Lu. 22. 30. ver. 5. ch. 18. 12.</p>",
+      "citations": [
+        {
+          "book": "LUK",
+          "chapter": 22,
+          "verses": [
+            [
+              30,
+              30
+            ]
+          ],
+          "label": "Luke 22:30"
+        },
+        {
+          "book": "EXO",
+          "chapter": 24,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Exodus 24:5"
+        },
+        {
+          "book": "EXO",
+          "chapter": 18,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Exodus 18:12"
+        }
+      ]
+    },
+    "ex24-n24": {
+      "marker": "y",
+      "kind": "ref",
+      "anchor": "will",
+      "html": "<p class=\"note-refs\">Ps. 147. 19, 20. Ro. 9. 4. ch. 31. 18; 32. 16. De. 9. 10. 2 Co. 3. 3. Je. 31. 33.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 147,
+          "verses": [
+            [
+              19,
+              19
+            ],
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Psalms 147:19, 20"
+        },
+        {
+          "book": "ROM",
+          "chapter": 9,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Romans 9:4"
+        },
+        {
+          "book": "EXO",
+          "chapter": 31,
+          "verses": [
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Exodus 31:18"
+        },
+        {
+          "book": "EXO",
+          "chapter": 32,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Exodus 32:16"
+        },
+        {
+          "book": "DEU",
+          "chapter": 9,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Deuteronomy 9:10"
+        },
+        {
+          "book": "2CO",
+          "chapter": 3,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "2 Corinthians 3:3"
+        },
+        {
+          "book": "JER",
+          "chapter": 31,
+          "verses": [
+            [
+              33,
+              33
+            ]
+          ],
+          "label": "Jeremiah 31:33"
+        }
+      ]
+    },
+    "ex24-n25": {
+      "marker": "z",
+      "kind": "ref",
+      "anchor": "minister",
+      "html": "<p class=\"note-refs\">ch. 17. 9, 10, 13; 32. 7. Nu. 11. 28; 13. 8, 16; 14. 6, 30; 26. 65; 27. 18, with Ga. 4. 4; 3. 13. Phi. 2. 8. He. 5. 8.</p>",
+      "citations": [
+        {
+          "book": "EXO",
+          "chapter": 17,
+          "verses": [
+            [
+              9,
+              9
+            ],
+            [
+              10,
+              10
+            ],
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "Exodus 17:9, 10, 13"
+        },
+        {
+          "book": "EXO",
+          "chapter": 32,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Exodus 32:7"
+        },
+        {
+          "book": "NUM",
+          "chapter": 11,
+          "verses": [
+            [
+              28,
+              28
+            ]
+          ],
+          "label": "Numbers 11:28"
+        },
+        {
+          "book": "NUM",
+          "chapter": 13,
+          "verses": [
+            [
+              8,
+              8
+            ],
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Numbers 13:8, 16"
+        },
+        {
+          "book": "NUM",
+          "chapter": 14,
+          "verses": [
+            [
+              6,
+              6
+            ],
+            [
+              30,
+              30
+            ]
+          ],
+          "label": "Numbers 14:6, 30"
+        },
+        {
+          "book": "NUM",
+          "chapter": 26,
+          "verses": [
+            [
+              65,
+              65
+            ]
+          ],
+          "label": "Numbers 26:65"
+        },
+        {
+          "book": "NUM",
+          "chapter": 27,
+          "verses": [
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Numbers 27:18"
+        },
+        {
+          "book": "GAL",
+          "chapter": 4,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Galatians 4:4"
+        },
+        {
+          "book": "GAL",
+          "chapter": 3,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "Galatians 3:13"
+        },
+        {
+          "book": "PHP",
+          "chapter": 2,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Philippians 2:8"
+        },
+        {
+          "book": "HEB",
+          "chapter": 5,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Hebrews 5:8"
+        }
+      ]
+    },
+    "ex24-n26": {
+      "marker": "a",
+      "kind": "ref",
+      "anchor": "cloud",
+      "html": "<p class=\"note-refs\">ch. 19. 9, 16; 20. 18. Mat. 17. 5. 2 Ch. 6. 1. He. 12. 18. Ps. 97. 2. 2 Sa. 18. 12. Re. 1. 10.</p>",
+      "citations": [
+        {
+          "book": "EXO",
+          "chapter": 19,
+          "verses": [
+            [
+              9,
+              9
+            ],
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Exodus 19:9, 16"
+        },
+        {
+          "book": "EXO",
+          "chapter": 20,
+          "verses": [
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Exodus 20:18"
+        },
+        {
+          "book": "MAT",
+          "chapter": 17,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Matthew 17:5"
+        },
+        {
+          "book": "2CH",
+          "chapter": 6,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "2 Chronicles 6:1"
+        },
+        {
+          "book": "HEB",
+          "chapter": 12,
+          "verses": [
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Hebrews 12:18"
+        },
+        {
+          "book": "PSA",
+          "chapter": 97,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Psalms 97:2"
+        },
+        {
+          "book": "2SA",
+          "chapter": 18,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "2 Samuel 18:12"
+        },
+        {
+          "book": "REV",
+          "chapter": 1,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Revelation 1:10"
+        }
+      ]
+    },
+    "ex24-n27": {
+      "marker": "b",
+      "kind": "ref",
+      "anchor": "glory",
+      "html": "<p class=\"note-refs\">ch. 16. 10. Nu. 14. 10. ver. 17.</p>",
+      "citations": [
+        {
+          "book": "EXO",
+          "chapter": 16,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Exodus 16:10"
+        },
+        {
+          "book": "NUM",
+          "chapter": 14,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Numbers 14:10"
+        },
+        {
+          "book": "EXO",
+          "chapter": 24,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Exodus 24:17"
+        }
+      ]
+    },
+    "ex24-n28": {
+      "marker": "c",
+      "kind": "ref",
+      "anchor": "the seventh day",
+      "html": "<p class=\"note-refs\">ch. 19. 11; 20. 10. Re. 1. 10.</p>",
+      "citations": [
+        {
+          "book": "EXO",
+          "chapter": 19,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Exodus 19:11"
+        },
+        {
+          "book": "EXO",
+          "chapter": 20,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Exodus 20:10"
+        },
+        {
+          "book": "REV",
+          "chapter": 1,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Revelation 1:10"
+        }
+      ]
+    },
+    "ex24-n29": {
+      "marker": "d",
+      "kind": "ref",
+      "anchor": "devouring",
+      "html": "<p class=\"note-refs\">De. 4. 24, 36. Ps. 50. 3. He. 12. 28, 29.</p>",
+      "citations": [
+        {
+          "book": "DEU",
+          "chapter": 4,
+          "verses": [
+            [
+              24,
+              24
+            ],
+            [
+              36,
+              36
+            ]
+          ],
+          "label": "Deuteronomy 4:24, 36"
+        },
+        {
+          "book": "PSA",
+          "chapter": 50,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Psalms 50:3"
+        },
+        {
+          "book": "HEB",
+          "chapter": 12,
+          "verses": [
+            [
+              28,
+              28
+            ],
+            [
+              29,
+              29
+            ]
+          ],
+          "label": "Hebrews 12:28, 29"
+        }
+      ]
+    },
+    "ex24-n30": {
+      "marker": "e",
+      "kind": "ref",
+      "anchor": "Moses",
+      "html": "<p class=\"note-refs\">ch. 34. 28. De. 9. 9, 18, 25. 1 Ki. 19. 8. Mat. 4. 2. Ac. 1. 3.</p>",
+      "citations": [
+        {
+          "book": "EXO",
+          "chapter": 34,
+          "verses": [
+            [
+              28,
+              28
+            ]
+          ],
+          "label": "Exodus 34:28"
+        },
+        {
+          "book": "DEU",
+          "chapter": 9,
+          "verses": [
+            [
+              9,
+              9
+            ],
+            [
+              18,
+              18
+            ],
+            [
+              25,
+              25
+            ]
+          ],
+          "label": "Deuteronomy 9:9, 18, 25"
+        },
+        {
+          "book": "1KI",
+          "chapter": 19,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "1 Kings 19:8"
+        },
+        {
+          "book": "MAT",
+          "chapter": 4,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Matthew 4:2"
+        },
+        {
+          "book": "ACT",
+          "chapter": 1,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Acts 1:3"
+        }
+      ]
+    },
+    "ex24-n31": {
+      "marker": "2",
+      "kind": "note",
+      "anchor": "nights",
+      "html": "<p>It is stated in ch. 34. 25 that during the whole of this time Moses neither ate nor drank. The event was typical of our Lord’s fast and sojourn in the wilderness.—P.</p>",
+      "citations": [
+        {
+          "book": "EXO",
+          "chapter": 34,
+          "verses": [
+            [
+              25,
+              25
+            ]
+          ],
+          "label": "Exodus 34:25"
+        }
+      ]
+    }
+  },
+  "verseCommentary": {
+    "title": "CHAPTER XXIV.",
+    "items": [
+      {
+        "heading": "Ver. 4.",
+        "paragraphs": [
+          "The altar represented God the chief party in the covenant, and the twelve stony pillars the tribes of Israel, as having hard and stony hearts."
+        ]
+      },
+      {
+        "heading": "Ver. 6–8.",
+        "paragraphs": [
+          "The sprinkling of the blood on the altar, the book, the young men, the elders, and the pillars which represented the people, denoted the satisfaction of God’s perfections, the fulfilment of the broken law, and the purification of men’s consciences by the blood of Jesus. Hence, in ver. 9, 10, God, perhaps in human shape, appears as smiling on them; and they, with comfort and safety, feast in his presence."
+        ]
+      },
+      {
+        "heading": "Ver. 10.",
+        "paragraphs": [
+          "[Body of heaven in his clearness. It is only in the unclouded skies of the countries within or approaching the tropics, that the power of this expression can be fully appreciated. C.]"
+        ]
+      },
+      {
+        "heading": "Ver. 12.",
+        "paragraphs": [
+          "[The ten commandments had already been spoken by the voice of Jehovah from Sinai; but no authentic copy of them had yet been given to Moses. It was for the purpose of giving him an authentic copy that the Lord now summoned Moses to the mount. P.]"
+        ]
+      },
+      {
+        "heading": "Ver. 16.",
+        "paragraphs": [
+          "In these six days Moses is prepared to receive new commandments, as the people were in three days prepared for hearing the law."
+        ]
+      }
+    ]
+  },
+  "reflections": {
+    "title": "Chapter XXIV. Reflections.",
+    "paragraphs": [
+      "—One instance of fellowship with God insures and prepares for another more remarkable, while believers are allowed to come even to his seat—for this purpose his oracles are revealed and his ordinances dispensed to us. But how many rashly consent to God’s word, and resolve on duty, who in the issue prove very unsteadfast! Let me then bless the Lord that our testament is made with all the true, however unworthy in themselves; and that it is a new testament in Christ’s blood. His finished atonement hath glorified his Father’s compassion to the highest; hath magnified the law; and pacifies and purges our conscience from dead works. By these means I am determined to receive his words into my heart as indeed the word of God, since I am allowed the clear and amiable displays of a reconciled God, while in his presence I feast on the flesh and blood of his Son. But behold, likewise, how my Redeemer, having fulfilled the law, and by himself purged away our sins, ascends into the hill of God, sits down on the right hand of the Majesty in the heavens, and thence, in due time, he will return without sin unto salvation."
+    ],
+    "continues": false
+  },
+  "prev": 23,
+  "next": 25,
+  "source": {
+    "pages": "353"
+  }
+}

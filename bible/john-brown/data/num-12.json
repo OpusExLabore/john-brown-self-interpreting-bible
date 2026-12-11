@@ -1,0 +1,1566 @@
+{
+  "book": "Numbers",
+  "bookCode": "NUM",
+  "chapter": 12,
+  "chapterLabel": "XII",
+  "title": "Numbers 12",
+  "summary": "<b>1</b> God rebuketh the sedition of Miriam and Aaron. <b>10</b> Miriam’s leprosy is healed at the prayer of Moses. <b>14</b> God commandeth her to be shut out of the camp seven days.",
+  "verses": [
+    {
+      "n": 1,
+      "html": "And Miriam and Aaron[[num12-n01]] spake against Moses because of the Ethiopian woman whom he had married: for he had married an [[num12-n02]]Ethiopian woman."
+    },
+    {
+      "n": 2,
+      "html": "And [[num12-n03]]they said, Hath the LORD indeed spoken only by Moses? hath he not spoken also by us? And the LORD [[num12-n04]]heard <em class=\"supplied\">it</em>."
+    },
+    {
+      "n": 3,
+      "html": "(Now the man Moses <em class=\"supplied\">was</em> [[num12-n05]]very meek, above all the men which <em class=\"supplied\">were</em> upon the face of the earth.)[[num12-n06]]"
+    },
+    {
+      "n": 4,
+      "html": "And the LORD spake [[num12-n07]]suddenly unto Moses, and unto Aaron, and unto Miriam, Come out ye three unto the tabernacle of the congregation. And they three came out."
+    },
+    {
+      "n": 5,
+      "html": "And the LORD [[num12-n08]]came down in the pillar of the cloud, and stood <em class=\"supplied\">in</em> the door of the tabernacle, and called Aaron and Miriam: and they both came forth."
+    },
+    {
+      "n": 6,
+      "html": "And he said, Hear now my words: [[num12-n09]]If there be a prophet among you, <em class=\"supplied\">I</em> the LORD will make myself known unto him in a vision, <em class=\"supplied\">and</em> will speak unto him in a dream."
+    },
+    {
+      "n": 7,
+      "html": "My servant Moses <em class=\"supplied\">is</em> not [[num12-n10]]so, [[num12-n11]]who <em class=\"supplied\">is</em> faithful in all mine house."
+    },
+    {
+      "n": 8,
+      "html": "With him will I speak [[num12-n12]]mouth to mouth, even apparently, and [[num12-n13]]not in dark speeches; and the [[num12-n14]]similitude of the LORD shall he behold: wherefore then were ye not [[num12-n15]]afraid to speak against my servant Moses?"
+    },
+    {
+      "n": 9,
+      "html": "And [[num12-n16]]the anger of the LORD was kindled against them; and he departed."
+    },
+    {
+      "n": 10,
+      "html": "And the cloud departed from off the tabernacle; and, behold, [[num12-n17]]Miriam <em class=\"supplied\">became</em> leprous, <em class=\"supplied\">white</em> as snow: and Aaron looked upon Miriam, and, behold, <em class=\"supplied\">she was</em> leprous."
+    },
+    {
+      "n": 11,
+      "html": "And Aaron said unto Moses, [[num12-n18]]Alas, my lord, I beseech thee, lay not the sin upon us, wherein we have done foolishly, and wherein we have sinned."
+    },
+    {
+      "n": 12,
+      "html": "Let her not be as one [[num12-n19]]dead, of whom the flesh is half consumed when he cometh out of his mother’s womb."
+    },
+    {
+      "n": 13,
+      "html": "And Moses [[num12-n20]]cried unto the LORD, saying, Heal her now, O God, I beseech thee."
+    },
+    {
+      "n": 14,
+      "html": "And the LORD said unto Moses, If her father had but [[num12-n21]]spit in her face,[[num12-n22]] should she not be ashamed seven days? let her be [[num12-n23]]shut out from the camp seven days, and after that let her be received in <em class=\"supplied\">again</em>."
+    },
+    {
+      "n": 15,
+      "html": "And Miriam was shut out from the camp seven days: and the people journeyed not [[num12-n24]]till Miriam was brought in <em class=\"supplied\">again</em>."
+    },
+    {
+      "n": 16,
+      "html": "And afterward the people removed from Hazeroth, and pitched in the [[num12-n25]]wilderness of Paran.[[num12-n26]]"
+    }
+  ],
+  "notes": {
+    "num12-n01": {
+      "marker": "1",
+      "kind": "note",
+      "anchor": "Aaron",
+      "html": "<p>It seems they thought he had polluted the holy seed in marrying Zipporah; and that he had followed her advice in the appointment of the seventy elders, and not theirs.</p>",
+      "citations": []
+    },
+    "num12-n02": {
+      "marker": "a",
+      "kind": "reading",
+      "anchor": "Ethiopian",
+      "html": "<p>Or, <i>Cushite</i>, Ex. 2. 16, 21; 4. 20, 21; 18. 2, 5, 6.</p>",
+      "citations": [
+        {
+          "book": "EXO",
+          "chapter": 2,
+          "verses": [
+            [
+              16,
+              16
+            ],
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "Exodus 2:16, 21"
+        },
+        {
+          "book": "EXO",
+          "chapter": 4,
+          "verses": [
+            [
+              20,
+              20
+            ],
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "Exodus 4:20, 21"
+        },
+        {
+          "book": "EXO",
+          "chapter": 18,
+          "verses": [
+            [
+              2,
+              2
+            ],
+            [
+              5,
+              5
+            ],
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Exodus 18:2, 5, 6"
+        }
+      ]
+    },
+    "num12-n03": {
+      "marker": "b",
+      "kind": "ref",
+      "anchor": "they",
+      "html": "<p class=\"note-refs\">Pr. 13. 10. Ex. 4. 30; 5. 1; 7. 10, 15, 20. Mi. 6. 4.</p>",
+      "citations": [
+        {
+          "book": "PRO",
+          "chapter": 13,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Proverbs 13:10"
+        },
+        {
+          "book": "EXO",
+          "chapter": 4,
+          "verses": [
+            [
+              30,
+              30
+            ]
+          ],
+          "label": "Exodus 4:30"
+        },
+        {
+          "book": "EXO",
+          "chapter": 5,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Exodus 5:1"
+        },
+        {
+          "book": "EXO",
+          "chapter": 7,
+          "verses": [
+            [
+              10,
+              10
+            ],
+            [
+              15,
+              15
+            ],
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Exodus 7:10, 15, 20"
+        },
+        {
+          "book": "MIC",
+          "chapter": 6,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Micah 6:4"
+        }
+      ]
+    },
+    "num12-n04": {
+      "marker": "c",
+      "kind": "ref",
+      "anchor": "heard",
+      "html": "<p class=\"note-refs\">Ge. 29. 33. Ps. 94. 7–9; 90. 8. Je. 16. 19.</p>",
+      "citations": [
+        {
+          "book": "GEN",
+          "chapter": 29,
+          "verses": [
+            [
+              33,
+              33
+            ]
+          ],
+          "label": "Genesis 29:33"
+        },
+        {
+          "book": "PSA",
+          "chapter": 94,
+          "verses": [
+            [
+              7,
+              9
+            ]
+          ],
+          "label": "Psalms 94:7–9"
+        },
+        {
+          "book": "PSA",
+          "chapter": 90,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Psalms 90:8"
+        },
+        {
+          "book": "JER",
+          "chapter": 16,
+          "verses": [
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Jeremiah 16:19"
+        }
+      ]
+    },
+    "num12-n05": {
+      "marker": "d",
+      "kind": "ref",
+      "anchor": "very",
+      "html": "<p class=\"note-refs\">2 Co. 11. 5, 6. Ps. 106. 23, 32. Mat. 11. 29; 21. 5; 5. 5. 2 Ti. 2. 10, 24, 25. 1 Ti. 6. 11.</p>",
+      "citations": [
+        {
+          "book": "2CO",
+          "chapter": 11,
+          "verses": [
+            [
+              5,
+              5
+            ],
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "2 Corinthians 11:5, 6"
+        },
+        {
+          "book": "PSA",
+          "chapter": 106,
+          "verses": [
+            [
+              23,
+              23
+            ],
+            [
+              32,
+              32
+            ]
+          ],
+          "label": "Psalms 106:23, 32"
+        },
+        {
+          "book": "MAT",
+          "chapter": 11,
+          "verses": [
+            [
+              29,
+              29
+            ]
+          ],
+          "label": "Matthew 11:29"
+        },
+        {
+          "book": "MAT",
+          "chapter": 21,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Matthew 21:5"
+        },
+        {
+          "book": "MAT",
+          "chapter": 5,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Matthew 5:5"
+        },
+        {
+          "book": "2TI",
+          "chapter": 2,
+          "verses": [
+            [
+              10,
+              10
+            ],
+            [
+              24,
+              24
+            ],
+            [
+              25,
+              25
+            ]
+          ],
+          "label": "2 Timothy 2:10, 24, 25"
+        },
+        {
+          "book": "1TI",
+          "chapter": 6,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "1 Timothy 6:11"
+        }
+      ]
+    },
+    "num12-n06": {
+      "marker": "2",
+      "kind": "note",
+      "anchor": "earth",
+      "html": "<p>This is no self-eulogy inspired by vanity; it is a simple truthful delineation of personal character, necessary to the proper understanding of the incident, and prompted, not by self-love, but by the Spirit of God.—P.</p>",
+      "citations": []
+    },
+    "num12-n07": {
+      "marker": "e",
+      "kind": "ref",
+      "anchor": "suddenly",
+      "html": "<p class=\"note-refs\">Ps. 76. 9; 7. 9. Is. 30. 13. Ec. 8. 11. ch. 16. 16. Mat. 24. 42–44.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 76,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Psalms 76:9"
+        },
+        {
+          "book": "PSA",
+          "chapter": 7,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Psalms 7:9"
+        },
+        {
+          "book": "ISA",
+          "chapter": 30,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "Isaiah 30:13"
+        },
+        {
+          "book": "ECC",
+          "chapter": 8,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Ecclesiastes 8:11"
+        },
+        {
+          "book": "NUM",
+          "chapter": 16,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Numbers 16:16"
+        },
+        {
+          "book": "MAT",
+          "chapter": 24,
+          "verses": [
+            [
+              42,
+              44
+            ]
+          ],
+          "label": "Matthew 24:42–44"
+        }
+      ]
+    },
+    "num12-n08": {
+      "marker": "f",
+      "kind": "ref",
+      "anchor": "came",
+      "html": "<p class=\"note-refs\">Ge. 11. 5. Ex. 34. 5; 40. 38. Ps. 99. 7.</p>",
+      "citations": [
+        {
+          "book": "GEN",
+          "chapter": 11,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Genesis 11:5"
+        },
+        {
+          "book": "EXO",
+          "chapter": 34,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Exodus 34:5"
+        },
+        {
+          "book": "EXO",
+          "chapter": 40,
+          "verses": [
+            [
+              38,
+              38
+            ]
+          ],
+          "label": "Exodus 40:38"
+        },
+        {
+          "book": "PSA",
+          "chapter": 99,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Psalms 99:7"
+        }
+      ]
+    },
+    "num12-n09": {
+      "marker": "g",
+      "kind": "ref",
+      "anchor": "If",
+      "html": "<p class=\"note-refs\">Ge. 15. 1; 20. 3; 46. 2; 31. 10, 11. He. 1. 1. Job 33. 15; 4. 12–19. Eze. 1. 1. Da. 8. 25; 10. 8, 16, 17. 1 Ki. 3. 5.</p>",
+      "citations": [
+        {
+          "book": "GEN",
+          "chapter": 15,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Genesis 15:1"
+        },
+        {
+          "book": "GEN",
+          "chapter": 20,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Genesis 20:3"
+        },
+        {
+          "book": "GEN",
+          "chapter": 46,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Genesis 46:2"
+        },
+        {
+          "book": "GEN",
+          "chapter": 31,
+          "verses": [
+            [
+              10,
+              10
+            ],
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Genesis 31:10, 11"
+        },
+        {
+          "book": "HEB",
+          "chapter": 1,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Hebrews 1:1"
+        },
+        {
+          "book": "JOB",
+          "chapter": 33,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Job 33:15"
+        },
+        {
+          "book": "JOB",
+          "chapter": 4,
+          "verses": [
+            [
+              12,
+              19
+            ]
+          ],
+          "label": "Job 4:12–19"
+        },
+        {
+          "book": "EZK",
+          "chapter": 1,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Ezekiel 1:1"
+        },
+        {
+          "book": "DAN",
+          "chapter": 8,
+          "verses": [
+            [
+              25,
+              25
+            ]
+          ],
+          "label": "Daniel 8:25"
+        },
+        {
+          "book": "DAN",
+          "chapter": 10,
+          "verses": [
+            [
+              8,
+              8
+            ],
+            [
+              16,
+              16
+            ],
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Daniel 10:8, 16, 17"
+        },
+        {
+          "book": "1KI",
+          "chapter": 3,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "1 Kings 3:5"
+        }
+      ]
+    },
+    "num12-n10": {
+      "marker": "3",
+      "kind": "reading",
+      "anchor": "so",
+      "html": "<p>Not an ordinary prophet.</p>",
+      "citations": []
+    },
+    "num12-n11": {
+      "marker": "h",
+      "kind": "ref",
+      "anchor": "who",
+      "html": "<p class=\"note-refs\">He. 3. 2. 1 Co. 4. 2. 1 Ti. 3. 15. Mat. 25. 21, 23.</p>",
+      "citations": [
+        {
+          "book": "HEB",
+          "chapter": 3,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Hebrews 3:2"
+        },
+        {
+          "book": "1CO",
+          "chapter": 4,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "1 Corinthians 4:2"
+        },
+        {
+          "book": "1TI",
+          "chapter": 3,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "1 Timothy 3:15"
+        },
+        {
+          "book": "MAT",
+          "chapter": 25,
+          "verses": [
+            [
+              21,
+              21
+            ],
+            [
+              23,
+              23
+            ]
+          ],
+          "label": "Matthew 25:21, 23"
+        }
+      ]
+    },
+    "num12-n12": {
+      "marker": "i",
+      "kind": "ref",
+      "anchor": "mouth",
+      "html": "<p class=\"note-refs\">Ex. 33. 11. ch. 14. 14. De. 34. 10.</p>",
+      "citations": [
+        {
+          "book": "EXO",
+          "chapter": 33,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Exodus 33:11"
+        },
+        {
+          "book": "NUM",
+          "chapter": 14,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Numbers 14:14"
+        },
+        {
+          "book": "DEU",
+          "chapter": 34,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Deuteronomy 34:10"
+        }
+      ]
+    },
+    "num12-n13": {
+      "marker": "k",
+      "kind": "ref",
+      "anchor": "not",
+      "html": "<p class=\"note-refs\">Eze. 17. 2, 3. Ps. 49. 5; 78. 2. 1 Co. 13. 12.</p>",
+      "citations": [
+        {
+          "book": "EZK",
+          "chapter": 17,
+          "verses": [
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Ezekiel 17:2, 3"
+        },
+        {
+          "book": "PSA",
+          "chapter": 49,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Psalms 49:5"
+        },
+        {
+          "book": "PSA",
+          "chapter": 78,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Psalms 78:2"
+        },
+        {
+          "book": "1CO",
+          "chapter": 13,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "1 Corinthians 13:12"
+        }
+      ]
+    },
+    "num12-n14": {
+      "marker": "l",
+      "kind": "ref",
+      "anchor": "similitude",
+      "html": "<p class=\"note-refs\">Ex. 33. 23; 34. 5–7, with De. 4. 15.</p>",
+      "citations": [
+        {
+          "book": "EXO",
+          "chapter": 33,
+          "verses": [
+            [
+              23,
+              23
+            ]
+          ],
+          "label": "Exodus 33:23"
+        },
+        {
+          "book": "EXO",
+          "chapter": 34,
+          "verses": [
+            [
+              5,
+              7
+            ]
+          ],
+          "label": "Exodus 34:5–7"
+        },
+        {
+          "book": "DEU",
+          "chapter": 4,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Deuteronomy 4:15"
+        }
+      ]
+    },
+    "num12-n15": {
+      "marker": "m",
+      "kind": "ref",
+      "anchor": "afraid",
+      "html": "<p class=\"note-refs\">2 Pe. 2. 10. Jude 8.</p>",
+      "citations": [
+        {
+          "book": "2PE",
+          "chapter": 2,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "2 Peter 2:10"
+        },
+        {
+          "book": "JUD",
+          "chapter": 1,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Jude 1:8"
+        }
+      ]
+    },
+    "num12-n16": {
+      "marker": "n",
+      "kind": "ref",
+      "anchor": "the",
+      "html": "<p class=\"note-refs\">ch. 11. 1, 10. Ho. 5. 15. ver. 10.</p>",
+      "citations": [
+        {
+          "book": "NUM",
+          "chapter": 11,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Numbers 11:1, 10"
+        },
+        {
+          "book": "HOS",
+          "chapter": 5,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Hosea 5:15"
+        },
+        {
+          "book": "NUM",
+          "chapter": 12,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Numbers 12:10"
+        }
+      ]
+    },
+    "num12-n17": {
+      "marker": "o",
+      "kind": "ref",
+      "anchor": "Miriam",
+      "html": "<p class=\"note-refs\">ver. 1. De. 24. 9. 2 Ki. 5. 27. 2 Ch. 26. 16–21. Le. xiii. Je. 2. 17, 19; 4. 18; 5. 25; 6. 18.</p>",
+      "citations": [
+        {
+          "book": "NUM",
+          "chapter": 12,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Numbers 12:1"
+        },
+        {
+          "book": "DEU",
+          "chapter": 24,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Deuteronomy 24:9"
+        },
+        {
+          "book": "2KI",
+          "chapter": 5,
+          "verses": [
+            [
+              27,
+              27
+            ]
+          ],
+          "label": "2 Kings 5:27"
+        },
+        {
+          "book": "2CH",
+          "chapter": 26,
+          "verses": [
+            [
+              16,
+              21
+            ]
+          ],
+          "label": "2 Chronicles 26:16–21"
+        },
+        {
+          "book": "LEV",
+          "chapter": 13,
+          "verses": [
+            [
+              1,
+              59
+            ]
+          ],
+          "whole": true,
+          "label": "Leviticus 13"
+        },
+        {
+          "book": "JER",
+          "chapter": 2,
+          "verses": [
+            [
+              17,
+              17
+            ],
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Jeremiah 2:17, 19"
+        },
+        {
+          "book": "JER",
+          "chapter": 4,
+          "verses": [
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Jeremiah 4:18"
+        },
+        {
+          "book": "JER",
+          "chapter": 5,
+          "verses": [
+            [
+              25,
+              25
+            ]
+          ],
+          "label": "Jeremiah 5:25"
+        },
+        {
+          "book": "JER",
+          "chapter": 6,
+          "verses": [
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Jeremiah 6:18"
+        }
+      ]
+    },
+    "num12-n18": {
+      "marker": "p",
+      "kind": "ref",
+      "anchor": "Alas",
+      "html": "<p class=\"note-refs\">2 Sa. 24. 10. Ps. 25. 11; 38. 5; 40. 11–13. Je. 3. 12, 13, 23–25.</p>",
+      "citations": [
+        {
+          "book": "2SA",
+          "chapter": 24,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "2 Samuel 24:10"
+        },
+        {
+          "book": "PSA",
+          "chapter": 25,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Psalms 25:11"
+        },
+        {
+          "book": "PSA",
+          "chapter": 38,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Psalms 38:5"
+        },
+        {
+          "book": "PSA",
+          "chapter": 40,
+          "verses": [
+            [
+              11,
+              13
+            ]
+          ],
+          "label": "Psalms 40:11–13"
+        },
+        {
+          "book": "JER",
+          "chapter": 3,
+          "verses": [
+            [
+              12,
+              12
+            ],
+            [
+              13,
+              13
+            ],
+            [
+              23,
+              25
+            ]
+          ],
+          "label": "Jeremiah 3:12, 13, 23–25"
+        }
+      ]
+    },
+    "num12-n19": {
+      "marker": "q",
+      "kind": "ref",
+      "anchor": "dead",
+      "html": "<p class=\"note-refs\">ch. 5. 2. Le. 13. 7–46.</p>",
+      "citations": [
+        {
+          "book": "NUM",
+          "chapter": 5,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Numbers 5:2"
+        },
+        {
+          "book": "LEV",
+          "chapter": 13,
+          "verses": [
+            [
+              7,
+              46
+            ]
+          ],
+          "label": "Leviticus 13:7–46"
+        }
+      ]
+    },
+    "num12-n20": {
+      "marker": "r",
+      "kind": "ref",
+      "anchor": "cried",
+      "html": "<p class=\"note-refs\">Ps. 35. 13, 14. Lu. 23. 34. Mat. 5. 44, 45. ch. 11. 2. Ex. 8. 12, 30; 9. 29, 33; 10. 18.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 35,
+          "verses": [
+            [
+              13,
+              13
+            ],
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Psalms 35:13, 14"
+        },
+        {
+          "book": "LUK",
+          "chapter": 23,
+          "verses": [
+            [
+              34,
+              34
+            ]
+          ],
+          "label": "Luke 23:34"
+        },
+        {
+          "book": "MAT",
+          "chapter": 5,
+          "verses": [
+            [
+              44,
+              44
+            ],
+            [
+              45,
+              45
+            ]
+          ],
+          "label": "Matthew 5:44, 45"
+        },
+        {
+          "book": "NUM",
+          "chapter": 11,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Numbers 11:2"
+        },
+        {
+          "book": "EXO",
+          "chapter": 8,
+          "verses": [
+            [
+              12,
+              12
+            ],
+            [
+              30,
+              30
+            ]
+          ],
+          "label": "Exodus 8:12, 30"
+        },
+        {
+          "book": "EXO",
+          "chapter": 9,
+          "verses": [
+            [
+              29,
+              29
+            ],
+            [
+              33,
+              33
+            ]
+          ],
+          "label": "Exodus 9:29, 33"
+        },
+        {
+          "book": "EXO",
+          "chapter": 10,
+          "verses": [
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Exodus 10:18"
+        }
+      ]
+    },
+    "num12-n21": {
+      "marker": "s",
+      "kind": "ref",
+      "anchor": "spit",
+      "html": "<p class=\"note-refs\">Job 30. 10. Is. 50. 6.</p>",
+      "citations": [
+        {
+          "book": "JOB",
+          "chapter": 30,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Job 30:10"
+        },
+        {
+          "book": "ISA",
+          "chapter": 50,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Isaiah 50:6"
+        }
+      ]
+    },
+    "num12-n22": {
+      "marker": "4",
+      "kind": "note",
+      "anchor": "face",
+      "html": "<p>From De. 25. 9 it appears that <i>spitting in, or rather, before the face,</i> was a legal <i>mode</i> of recording a fact. Moses, by the expression, does not sanction any passionate rudeness of an irascible and unreasonable father, but a legal custom of censuring an undutiful child. From the melancholy records of our Redeemer’s trial before Caiaphas, Mat 26. 67; 27. 30, it seems to have continued as a mark of condemnation; and almost every eastern traveller in modern times has noticed and recorded the prevalence and permanence of the custom.—C.</p>",
+      "citations": [
+        {
+          "book": "DEU",
+          "chapter": 25,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Deuteronomy 25:9"
+        },
+        {
+          "book": "MAT",
+          "chapter": 26,
+          "verses": [
+            [
+              67,
+              67
+            ]
+          ],
+          "label": "Matthew 26:67"
+        },
+        {
+          "book": "MAT",
+          "chapter": 27,
+          "verses": [
+            [
+              30,
+              30
+            ]
+          ],
+          "label": "Matthew 27:30"
+        }
+      ]
+    },
+    "num12-n23": {
+      "marker": "t",
+      "kind": "ref",
+      "anchor": "shut",
+      "html": "<p class=\"note-refs\">Le. 13. 45, 46; 14. 8. ch. 5. 2. 2 Ch. 26. 20, 21.</p>",
+      "citations": [
+        {
+          "book": "LEV",
+          "chapter": 13,
+          "verses": [
+            [
+              45,
+              45
+            ],
+            [
+              46,
+              46
+            ]
+          ],
+          "label": "Leviticus 13:45, 46"
+        },
+        {
+          "book": "LEV",
+          "chapter": 14,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Leviticus 14:8"
+        },
+        {
+          "book": "NUM",
+          "chapter": 5,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Numbers 5:2"
+        },
+        {
+          "book": "2CH",
+          "chapter": 26,
+          "verses": [
+            [
+              20,
+              20
+            ],
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "2 Chronicles 26:20, 21"
+        }
+      ]
+    },
+    "num12-n24": {
+      "marker": "u",
+      "kind": "ref",
+      "anchor": "till",
+      "html": "<p class=\"note-refs\">Mi. 6. 4; 7. 8. Hab. 3. 2. La. 3. 32.</p>",
+      "citations": [
+        {
+          "book": "MIC",
+          "chapter": 6,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Micah 6:4"
+        },
+        {
+          "book": "MIC",
+          "chapter": 7,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Micah 7:8"
+        },
+        {
+          "book": "HAB",
+          "chapter": 3,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Habakkuk 3:2"
+        },
+        {
+          "book": "LAM",
+          "chapter": 3,
+          "verses": [
+            [
+              32,
+              32
+            ]
+          ],
+          "label": "Lamentations 3:32"
+        }
+      ]
+    },
+    "num12-n25": {
+      "marker": "x",
+      "kind": "ref",
+      "anchor": "wilderness",
+      "html": "<p class=\"note-refs\">ch. 10. 12; 11. 35; 33. 18; 13. 3. De. 1. 1; 33. 2. He. 3. 3. Ge. 21. 21.</p>",
+      "citations": [
+        {
+          "book": "NUM",
+          "chapter": 10,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Numbers 10:12"
+        },
+        {
+          "book": "NUM",
+          "chapter": 11,
+          "verses": [
+            [
+              35,
+              35
+            ]
+          ],
+          "label": "Numbers 11:35"
+        },
+        {
+          "book": "NUM",
+          "chapter": 33,
+          "verses": [
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Numbers 33:18"
+        },
+        {
+          "book": "NUM",
+          "chapter": 13,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Numbers 13:3"
+        },
+        {
+          "book": "DEU",
+          "chapter": 1,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Deuteronomy 1:1"
+        },
+        {
+          "book": "DEU",
+          "chapter": 33,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Deuteronomy 33:2"
+        },
+        {
+          "book": "HEB",
+          "chapter": 3,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Hebrews 3:3"
+        },
+        {
+          "book": "GEN",
+          "chapter": 21,
+          "verses": [
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "Genesis 21:21"
+        }
+      ]
+    },
+    "num12-n26": {
+      "marker": "5",
+      "kind": "note",
+      "anchor": "Paran",
+      "html": "<p>See note on ch. 10.12.—P.</p>",
+      "citations": [
+        {
+          "book": "NUM",
+          "chapter": 10,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Numbers 10:12"
+        }
+      ]
+    }
+  },
+  "plates": [
+    {
+      "sourcePdf": "vol1",
+      "pdfPage": 452,
+      "caption": "SITE OF ANCIENT MEMPHIS—WHERE MOSES PASSED HIS YOUTH. [NUMBERS, xii : 1.]—Memphis was the royal residence of the Pharaohs of the sixth dynasty. It was an old capital of Egypt. It was founded by Menes, the first king of Egypt. Here was the temple consecrated to the worship of Isis, and here was the temple of Apis. To-day it is in utter desolation. Nothing remains above ground but ruins, and these overgrown with palm trees. Material for building old Cairo was brought from Memphis. The most interesting thing connected with this once splendid city is that it was here that Moses was brought up. The great cemetery near the site of Memphis contains the tombs of the ancient empire, that is, the tombs built during the first eleven dynasties. Among these is the celebrated Step Pyramid,",
+      "ref": "Numbers xii:1",
+      "image": "plates/vol1-p452.jpg"
+    }
+  ],
+  "reflections": {
+    "title": "Chapter XII. Reflections.",
+    "paragraphs": [
+      "—Too common, but very sinful, are contentions among saints; nor doth anything produce hotter disputes than jealousy of power. Grace, natural affection, duty, and safety, are all trampled under foot when men strive for grandeur and rule.",
+      "But God takes a peculiar pleasure in vindicating and honouring his faithful ministers or people. He remarks exactly, and justly punishes, the injuries done to those who, from a meek regard to his law, will not avenge themselves. It is dangerous therefore to revile God’s servants: they who do it shall at last be obliged to bow to them, and confess their sin. Yea, often God deals most sharply with his principal children when they offend him; and marks the abominable nature of their sin in the filth, pain, or shame of their punishment.",
+      "But it is becoming when offending saints make the deepest submissions. And acceptable to God, honourable to us, and effectual for our neighbour’s advantage, are sincere and affectionate intercessions for those who have injured us. But even while our sins hinder our heavenly journeys, the Lord will take care of our honour and comfort, if once we be penitent and humble."
+    ],
+    "continues": false
+  },
+  "prev": 11,
+  "next": 13,
+  "source": {
+    "pages": "433, 435"
+  },
+  "verseCommentary": {
+    "title": "CHAPTER XII.",
+    "items": [
+      {
+        "heading": "[Ver. 1.",
+        "paragraphs": [
+          "Or Cushite—Cush was the son of Ham, Ge. 10. 6, and father of Nimrod, who founded the first great empire: and this wife is supposed to give offence as a descendant of Ham—whereas Zipporah, who is generally supposed to be now dead, is considered as a descendant of Midian, the son of Abraham by Keturah, Ge. 25. 2. But from Ex. 18. 5, 6 it appears that Zipporah had been brought to the camp, at most, a very short time before this event; and as there is no mention of her sudden death, an occurrence not likely to be overlooked, so there is no reason to suppose that Moses had married another wife; but that the offence is taken at Zipporah’s real or imaginary influence with her husband. Ethiopia, as a geographical term, is one of very indefinite and general application in Scripture, unquestionably extending both to Asia and Africa, Ge. 2. 13; Eze. 30. 5; 38. 5. But if the name Ethiopian, or Cushite, be taken, not from the country, but the lineage of the woman, Moses had violated no law by his marriage: as God’s prohibition on that head extended only to the Canaanites, De. 7. 3. C.—‘Ethiopian’ is in the Hebrew Cushite. There were two divisions of the Cushites: one settled in Arabia, and mingled with the Joktanites and Ishmaelites; the other crossed into Africa and colonized Ethiopia. The wife of Moses—doubtless a second wife—was not necessarily an Ethiopian; she was probably an Arabian Cushite. Zipporah was a Midianite, and could not therefore be termed a Cushite. P.]"
+        ]
+      },
+      {
+        "heading": "Ver. 3.",
+        "paragraphs": [
+          "[These words, as so highly commendatory of Moses, are by some supposed an addition of Ezra, or some other inspired writer: but why indulge suppositions without evidence? The word translated meek may be justly rendered broken, afflicted, in which sense it would be an accurate description of his condition with his relatives and the whole people. But taking the word meek as descriptive of placidity of temper, there is no offence against modesty: because there is no offence against truth. C.]"
+        ]
+      }
+    ]
+  }
+}

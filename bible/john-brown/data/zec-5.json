@@ -1,0 +1,1478 @@
+{
+  "book": "Zechariah",
+  "bookCode": "ZEC",
+  "chapter": 5,
+  "chapterLabel": "V",
+  "title": "Zechariah 5",
+  "summary": "<b>1</b> By the flying roll is showed the curse of thieves and swearers. <b>5</b> By a woman pressed in an ephah, the final damnation of Babylon.",
+  "verses": [
+    {
+      "n": 1,
+      "html": "Then I turned,[[zec5-n01]] and lifted up mine eyes, and looked, and behold a flying [[zec5-n02]]roll."
+    },
+    {
+      "n": 2,
+      "html": "And he said unto me, What seest thou? And I answered, I see a [[zec5-n03]]flying roll; the length thereof <em class=\"supplied\">is</em> [[zec5-n04]]twenty cubits, and the breadth thereof ten cubits."
+    },
+    {
+      "n": 3,
+      "html": "Then said he unto me, This <em class=\"supplied\">is</em> [[zec5-n05]]the curse that goeth forth over the face of the whole earth:[[zec5-n06]] for [[zec5-n07]]every one that stealeth shall be cut off <em class=\"supplied\">as</em> on this side according to it;[[zec5-n08]] and every one that sweareth[[zec5-n09]] shall be cut off <em class=\"supplied\">as</em> on that side[[zec5-n10]] according to it."
+    },
+    {
+      "n": 4,
+      "html": "I will bring it forth, saith the LORD of hosts, and it shall [[zec5-n11]]enter into the house of the thief, and into the house of him [[zec5-n12]]that sweareth falsely by my name: and it shall remain in the midst of his house, and [[zec5-n13]]shall consume it with the timber thereof and the stones thereof."
+    },
+    {
+      "n": 5,
+      "html": "Then the angel [[zec5-n14]]that talked with me went forth, and said unto me, Lift up now thine eyes, and see what <em class=\"supplied\">is</em> this that goeth forth."
+    },
+    {
+      "n": 6,
+      "html": "And I said, What <em class=\"supplied\">is</em> it? And he said, This <em class=\"supplied\">is</em> [[zec5-n15]]an ephah[[zec5-n16]] that goeth forth. He said moreover, This <em class=\"supplied\">is</em> their resemblance through all the earth."
+    },
+    {
+      "n": 7,
+      "html": "And, behold, there was lifted up a [[zec5-n17]]talent[[zec5-n18]] of lead: and this <em class=\"supplied\">is</em> a [[zec5-n19]]woman that sitteth in the midst of the ephah."
+    },
+    {
+      "n": 8,
+      "html": "And he said, This <em class=\"supplied\">is</em> wickedness. And he cast it into the midst of the ephah; and he [[zec5-n20]]cast the weight of lead upon the mouth thereof."
+    },
+    {
+      "n": 9,
+      "html": "Then lifted I up mine eyes, and looked, and, behold, there [[zec5-n21]]came out[[zec5-n22]] two women, and the wind <em class=\"supplied\">was</em> in their wings; for they had wings[[zec5-n23]] like the wings of a stork: and they lifted up the ephah between the earth and the heaven."
+    },
+    {
+      "n": 10,
+      "html": "Then said I to the angel that talked with me, Whither do these bear the ephah?"
+    },
+    {
+      "n": 11,
+      "html": "And he said unto me, [[zec5-n24]]To build it an house in the land of Shinar:[[zec5-n25]] and it shall be established, and set there upon her own base.[[zec5-n26]]"
+    }
+  ],
+  "notes": {
+    "zec5-n01": {
+      "marker": "1",
+      "kind": "note",
+      "anchor": "turned",
+      "html": "<p>This presents the sixth vision.—C.</p>",
+      "citations": []
+    },
+    "zec5-n02": {
+      "marker": "a",
+      "kind": "ref",
+      "anchor": "roll",
+      "html": "<p class=\"note-refs\">Is. 8. 1. Je. 36. 1. Eze. 2. 9.</p>",
+      "citations": [
+        {
+          "book": "ISA",
+          "chapter": 8,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Isaiah 8:1"
+        },
+        {
+          "book": "JER",
+          "chapter": 36,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Jeremiah 36:1"
+        },
+        {
+          "book": "EZK",
+          "chapter": 2,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Ezekiel 2:9"
+        }
+      ]
+    },
+    "zec5-n03": {
+      "marker": "b",
+      "kind": "ref",
+      "anchor": "flying",
+      "html": "<p class=\"note-refs\">ver. 1. Mal. 3. 5. Zep. 1. 7, 14. 2 Pe. 2. 3.</p>",
+      "citations": [
+        {
+          "book": "ZEC",
+          "chapter": 5,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Zechariah 5:1"
+        },
+        {
+          "book": "MAL",
+          "chapter": 3,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Malachi 3:5"
+        },
+        {
+          "book": "ZEP",
+          "chapter": 1,
+          "verses": [
+            [
+              7,
+              7
+            ],
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Zephaniah 1:7, 14"
+        },
+        {
+          "book": "2PE",
+          "chapter": 2,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "2 Peter 2:3"
+        }
+      ]
+    },
+    "zec5-n04": {
+      "marker": "c",
+      "kind": "ref",
+      "anchor": "twenty",
+      "html": "<p class=\"note-refs\">Ge. 6. 1. Re. 18. 5.</p>",
+      "citations": [
+        {
+          "book": "GEN",
+          "chapter": 6,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Genesis 6:1"
+        },
+        {
+          "book": "REV",
+          "chapter": 18,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Revelation 18:5"
+        }
+      ]
+    },
+    "zec5-n05": {
+      "marker": "d",
+      "kind": "ref",
+      "anchor": "the",
+      "html": "<p class=\"note-refs\">ch. 8. 17. De. 11. 29; 28. 15, &amp;c.; 30. 19. Mal. 4. 6. Re. 14. 10. Is. 3. 11.</p>",
+      "citations": [
+        {
+          "book": "ZEC",
+          "chapter": 8,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Zechariah 8:17"
+        },
+        {
+          "book": "DEU",
+          "chapter": 11,
+          "verses": [
+            [
+              29,
+              29
+            ]
+          ],
+          "label": "Deuteronomy 11:29"
+        },
+        {
+          "book": "DEU",
+          "chapter": 28,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Deuteronomy 28:15"
+        },
+        {
+          "book": "DEU",
+          "chapter": 30,
+          "verses": [
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Deuteronomy 30:19"
+        },
+        {
+          "book": "MAL",
+          "chapter": 4,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Malachi 4:6"
+        },
+        {
+          "book": "REV",
+          "chapter": 14,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Revelation 14:10"
+        },
+        {
+          "book": "ISA",
+          "chapter": 3,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Isaiah 3:11"
+        }
+      ]
+    },
+    "zec5-n06": {
+      "marker": "2",
+      "kind": "note",
+      "anchor": "earth",
+      "html": "<p><i>Whole earth</i>—whole land of Judea.—C.</p>",
+      "citations": []
+    },
+    "zec5-n07": {
+      "marker": "e",
+      "kind": "ref",
+      "anchor": "every",
+      "html": "<p class=\"note-refs\">Ho. 4. 2. Pr. 29. 24; 30. 9. Mal. 1. 8; 3. 8, 9. Ne. 13. 10, 11. Ex. 20. 7, 15. ver. 4.</p>",
+      "citations": [
+        {
+          "book": "HOS",
+          "chapter": 4,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Hosea 4:2"
+        },
+        {
+          "book": "PRO",
+          "chapter": 29,
+          "verses": [
+            [
+              24,
+              24
+            ]
+          ],
+          "label": "Proverbs 29:24"
+        },
+        {
+          "book": "PRO",
+          "chapter": 30,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Proverbs 30:9"
+        },
+        {
+          "book": "MAL",
+          "chapter": 1,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Malachi 1:8"
+        },
+        {
+          "book": "MAL",
+          "chapter": 3,
+          "verses": [
+            [
+              8,
+              8
+            ],
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Malachi 3:8, 9"
+        },
+        {
+          "book": "NEH",
+          "chapter": 13,
+          "verses": [
+            [
+              10,
+              10
+            ],
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Nehemiah 13:10, 11"
+        },
+        {
+          "book": "EXO",
+          "chapter": 20,
+          "verses": [
+            [
+              7,
+              7
+            ],
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Exodus 20:7, 15"
+        },
+        {
+          "book": "ZEC",
+          "chapter": 5,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Zechariah 5:4"
+        }
+      ]
+    },
+    "zec5-n08": {
+      "marker": "3",
+      "kind": "reading",
+      "anchor": "it",
+      "html": "<p>Or, every one of this people that stealeth, holdeth himself guiltless, as it doth.</p>",
+      "citations": []
+    },
+    "zec5-n09": {
+      "marker": "4",
+      "kind": "note",
+      "anchor": "sweareth",
+      "html": "<p><i>Every one that stealeth</i>—and <i>every one that sweareth</i>. Sins very prevalent among the Jews in the days of our Lord. See Mat. 5. 33–36; 23. 14, 16–22. Lu. 11. 52. Jn. 10. 8, 10. Ro. 2. 21.—C.</p>",
+      "citations": [
+        {
+          "book": "MAT",
+          "chapter": 5,
+          "verses": [
+            [
+              33,
+              36
+            ]
+          ],
+          "label": "Matthew 5:33–36"
+        },
+        {
+          "book": "MAT",
+          "chapter": 23,
+          "verses": [
+            [
+              14,
+              14
+            ],
+            [
+              16,
+              22
+            ]
+          ],
+          "label": "Matthew 23:14, 16–22"
+        },
+        {
+          "book": "LUK",
+          "chapter": 11,
+          "verses": [
+            [
+              52,
+              52
+            ]
+          ],
+          "label": "Luke 11:52"
+        },
+        {
+          "book": "JHN",
+          "chapter": 10,
+          "verses": [
+            [
+              8,
+              8
+            ],
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "John 10:8, 10"
+        },
+        {
+          "book": "ROM",
+          "chapter": 2,
+          "verses": [
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "Romans 2:21"
+        }
+      ]
+    },
+    "zec5-n10": {
+      "marker": "5",
+      "kind": "note",
+      "anchor": "side",
+      "html": "<p><i>This side and that side.</i> The roll was written on both sides, as in Eze. 2. 10; one side containing the curses against robbers, the other against blasphemers.—C.</p>",
+      "citations": [
+        {
+          "book": "EZK",
+          "chapter": 2,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Ezekiel 2:10"
+        }
+      ]
+    },
+    "zec5-n11": {
+      "marker": "g",
+      "kind": "ref",
+      "anchor": "enter",
+      "html": "<p class=\"note-refs\">Ps. 110. 4. He. 4. 14–16; 7. 24, 25.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 110,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Psalms 110:4"
+        },
+        {
+          "book": "HEB",
+          "chapter": 4,
+          "verses": [
+            [
+              14,
+              16
+            ]
+          ],
+          "label": "Hebrews 4:14–16"
+        },
+        {
+          "book": "HEB",
+          "chapter": 7,
+          "verses": [
+            [
+              24,
+              24
+            ],
+            [
+              25,
+              25
+            ]
+          ],
+          "label": "Hebrews 7:24, 25"
+        }
+      ]
+    },
+    "zec5-n12": {
+      "marker": "h",
+      "kind": "ref",
+      "anchor": "that",
+      "html": "<p class=\"note-refs\">Le. 19. 12.</p>",
+      "citations": [
+        {
+          "book": "LEV",
+          "chapter": 19,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Leviticus 19:12"
+        }
+      ]
+    },
+    "zec5-n13": {
+      "marker": "i",
+      "kind": "ref",
+      "anchor": "shall",
+      "html": "<p class=\"note-refs\">Le. 14. 45. Job 18. 14, 15; 20. 23. Lu. 19. 44.</p>",
+      "citations": [
+        {
+          "book": "LEV",
+          "chapter": 14,
+          "verses": [
+            [
+              45,
+              45
+            ]
+          ],
+          "label": "Leviticus 14:45"
+        },
+        {
+          "book": "JOB",
+          "chapter": 18,
+          "verses": [
+            [
+              14,
+              14
+            ],
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Job 18:14, 15"
+        },
+        {
+          "book": "JOB",
+          "chapter": 20,
+          "verses": [
+            [
+              23,
+              23
+            ]
+          ],
+          "label": "Job 20:23"
+        },
+        {
+          "book": "LUK",
+          "chapter": 19,
+          "verses": [
+            [
+              44,
+              44
+            ]
+          ],
+          "label": "Luke 19:44"
+        }
+      ]
+    },
+    "zec5-n14": {
+      "marker": "j",
+      "kind": "ref",
+      "anchor": "that",
+      "html": "<p class=\"note-refs\">ch. 2. 3; 4. 1; 1. 14.</p>",
+      "citations": [
+        {
+          "book": "ZEC",
+          "chapter": 2,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Zechariah 2:3"
+        },
+        {
+          "book": "ZEC",
+          "chapter": 4,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Zechariah 4:1"
+        },
+        {
+          "book": "ZEC",
+          "chapter": 1,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Zechariah 1:14"
+        }
+      ]
+    },
+    "zec5-n15": {
+      "marker": "k",
+      "kind": "ref",
+      "anchor": "an",
+      "html": "<p class=\"note-refs\">Mat. 23. 32. Ge. 15. 16, with Am. 8. 5.</p>",
+      "citations": [
+        {
+          "book": "MAT",
+          "chapter": 23,
+          "verses": [
+            [
+              32,
+              32
+            ]
+          ],
+          "label": "Matthew 23:32"
+        },
+        {
+          "book": "GEN",
+          "chapter": 15,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Genesis 15:16"
+        },
+        {
+          "book": "AMO",
+          "chapter": 8,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Amos 8:5"
+        }
+      ]
+    },
+    "zec5-n16": {
+      "marker": "6",
+      "kind": "note",
+      "anchor": "ephah",
+      "html": "<p><i>An ephah</i>—a measure much in use among the Jews, Ex. 16. 36. Le. 19. 36. Ru. 2. 17, resembling the common bushel in shape, and containing about seven gallons.—<i>Their resemblance</i>: the emblem of the Jews as traffickers in all lands.—C.</p>",
+      "citations": [
+        {
+          "book": "EXO",
+          "chapter": 16,
+          "verses": [
+            [
+              36,
+              36
+            ]
+          ],
+          "label": "Exodus 16:36"
+        },
+        {
+          "book": "LEV",
+          "chapter": 19,
+          "verses": [
+            [
+              36,
+              36
+            ]
+          ],
+          "label": "Leviticus 19:36"
+        },
+        {
+          "book": "RUT",
+          "chapter": 2,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Ruth 2:17"
+        }
+      ]
+    },
+    "zec5-n17": {
+      "marker": "7",
+      "kind": "reading",
+      "anchor": "talent",
+      "html": "<p>Or, <i>weighty piece</i>, Mat. 18. 24. Am. 2. 13. Is. 43. 24. Eze. 16. 43. Ge. 13. 13, or Is. 13. 1; 15. 1; 17. 1; 19. 1; 21. 1; 22. 1; xxiv. lix.</p>",
+      "citations": [
+        {
+          "book": "MAT",
+          "chapter": 18,
+          "verses": [
+            [
+              24,
+              24
+            ]
+          ],
+          "label": "Matthew 18:24"
+        },
+        {
+          "book": "AMO",
+          "chapter": 2,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "Amos 2:13"
+        },
+        {
+          "book": "ISA",
+          "chapter": 43,
+          "verses": [
+            [
+              24,
+              24
+            ]
+          ],
+          "label": "Isaiah 43:24"
+        },
+        {
+          "book": "EZK",
+          "chapter": 16,
+          "verses": [
+            [
+              43,
+              43
+            ]
+          ],
+          "label": "Ezekiel 16:43"
+        },
+        {
+          "book": "GEN",
+          "chapter": 13,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "Genesis 13:13"
+        },
+        {
+          "book": "ISA",
+          "chapter": 13,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Isaiah 13:1"
+        },
+        {
+          "book": "ISA",
+          "chapter": 15,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Isaiah 15:1"
+        },
+        {
+          "book": "ISA",
+          "chapter": 17,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Isaiah 17:1"
+        },
+        {
+          "book": "ISA",
+          "chapter": 19,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Isaiah 19:1"
+        },
+        {
+          "book": "ISA",
+          "chapter": 21,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Isaiah 21:1"
+        },
+        {
+          "book": "ISA",
+          "chapter": 22,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Isaiah 22:1"
+        }
+      ]
+    },
+    "zec5-n18": {
+      "marker": "8",
+      "kind": "note",
+      "anchor": "talent",
+      "html": "<p><i>A talent</i>—125 pounds.—C.</p>",
+      "citations": []
+    },
+    "zec5-n19": {
+      "marker": "l",
+      "kind": "ref",
+      "anchor": "woman",
+      "html": "<p class=\"note-refs\">Eze. xvi. xxiii. Je. 3. 1, 2. Is. xlvii. Ps. 137. 8. Re. xvii.</p>",
+      "citations": [
+        {
+          "book": "EZK",
+          "chapter": 16,
+          "verses": [
+            [
+              1,
+              63
+            ]
+          ],
+          "whole": true,
+          "label": "Ezekiel 16"
+        },
+        {
+          "book": "JER",
+          "chapter": 3,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Jeremiah 3:1, 2"
+        },
+        {
+          "book": "ISA",
+          "chapter": 47,
+          "verses": [
+            [
+              1,
+              15
+            ]
+          ],
+          "whole": true,
+          "label": "Isaiah 47"
+        },
+        {
+          "book": "PSA",
+          "chapter": 137,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Psalms 137:8"
+        },
+        {
+          "book": "REV",
+          "chapter": 17,
+          "verses": [
+            [
+              1,
+              18
+            ]
+          ],
+          "whole": true,
+          "label": "Revelation 17"
+        }
+      ]
+    },
+    "zec5-n20": {
+      "marker": "n",
+      "kind": "ref",
+      "anchor": "cast",
+      "html": "<p class=\"note-refs\">Ps. 38. 2–8. Pr. 5. 22. La. 1. 13, 14. Je. 2. 17, 19; 48. 44; 16. 16; 15. 3. Is. 24. 17, 18. Am. 9. 1–4.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 38,
+          "verses": [
+            [
+              2,
+              8
+            ]
+          ],
+          "label": "Psalms 38:2–8"
+        },
+        {
+          "book": "PRO",
+          "chapter": 5,
+          "verses": [
+            [
+              22,
+              22
+            ]
+          ],
+          "label": "Proverbs 5:22"
+        },
+        {
+          "book": "LAM",
+          "chapter": 1,
+          "verses": [
+            [
+              13,
+              13
+            ],
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Lamentations 1:13, 14"
+        },
+        {
+          "book": "JER",
+          "chapter": 2,
+          "verses": [
+            [
+              17,
+              17
+            ],
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Jeremiah 2:17, 19"
+        },
+        {
+          "book": "JER",
+          "chapter": 48,
+          "verses": [
+            [
+              44,
+              44
+            ]
+          ],
+          "label": "Jeremiah 48:44"
+        },
+        {
+          "book": "JER",
+          "chapter": 16,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Jeremiah 16:16"
+        },
+        {
+          "book": "JER",
+          "chapter": 15,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Jeremiah 15:3"
+        },
+        {
+          "book": "ISA",
+          "chapter": 24,
+          "verses": [
+            [
+              17,
+              17
+            ],
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Isaiah 24:17, 18"
+        },
+        {
+          "book": "AMO",
+          "chapter": 9,
+          "verses": [
+            [
+              1,
+              4
+            ]
+          ],
+          "label": "Amos 9:1–4"
+        }
+      ]
+    },
+    "zec5-n21": {
+      "marker": "o",
+      "kind": "ref",
+      "anchor": "came",
+      "html": "<p class=\"note-refs\">Eze. 12. 22. Zep. 1. 7. Mal. 3. 5. 2 Pe. 3. 1, 3.</p>",
+      "citations": [
+        {
+          "book": "EZK",
+          "chapter": 12,
+          "verses": [
+            [
+              22,
+              22
+            ]
+          ],
+          "label": "Ezekiel 12:22"
+        },
+        {
+          "book": "ZEP",
+          "chapter": 1,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Zephaniah 1:7"
+        },
+        {
+          "book": "MAL",
+          "chapter": 3,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Malachi 3:5"
+        },
+        {
+          "book": "2PE",
+          "chapter": 3,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "2 Peter 3:1, 3"
+        }
+      ]
+    },
+    "zec5-n22": {
+      "marker": "9",
+      "kind": "note",
+      "anchor": "out",
+      "html": "<p><i>There came out.</i> ‘There went forth’ (Newcome).—<i>Two women</i>: the two nations of Assyria and Babylon.—<i>Lifted up the ephah</i>: carried the unjust and blasphemous people captive.—C.</p>",
+      "citations": []
+    },
+    "zec5-n23": {
+      "marker": "p",
+      "kind": "ref",
+      "anchor": "wings",
+      "html": "<p class=\"note-refs\">De. 28. 49. Ho. 8. 1. Je. 49. 22. 2 Ki. 15. 19, 29; 17. 3–6; 24. 1, 10–15; 25. 1–11. Je. 50. 17. Da. 9. 26, 27. Lu. 19. 43, 44; 21. 20, 24. Mat. 22. 7.</p>",
+      "citations": [
+        {
+          "book": "DEU",
+          "chapter": 28,
+          "verses": [
+            [
+              49,
+              49
+            ]
+          ],
+          "label": "Deuteronomy 28:49"
+        },
+        {
+          "book": "HOS",
+          "chapter": 8,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Hosea 8:1"
+        },
+        {
+          "book": "JER",
+          "chapter": 49,
+          "verses": [
+            [
+              22,
+              22
+            ]
+          ],
+          "label": "Jeremiah 49:22"
+        },
+        {
+          "book": "2KI",
+          "chapter": 15,
+          "verses": [
+            [
+              19,
+              19
+            ],
+            [
+              29,
+              29
+            ]
+          ],
+          "label": "2 Kings 15:19, 29"
+        },
+        {
+          "book": "2KI",
+          "chapter": 17,
+          "verses": [
+            [
+              3,
+              6
+            ]
+          ],
+          "label": "2 Kings 17:3–6"
+        },
+        {
+          "book": "2KI",
+          "chapter": 24,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              10,
+              15
+            ]
+          ],
+          "label": "2 Kings 24:1, 10–15"
+        },
+        {
+          "book": "2KI",
+          "chapter": 25,
+          "verses": [
+            [
+              1,
+              11
+            ]
+          ],
+          "label": "2 Kings 25:1–11"
+        },
+        {
+          "book": "JER",
+          "chapter": 50,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Jeremiah 50:17"
+        },
+        {
+          "book": "DAN",
+          "chapter": 9,
+          "verses": [
+            [
+              26,
+              26
+            ],
+            [
+              27,
+              27
+            ]
+          ],
+          "label": "Daniel 9:26, 27"
+        },
+        {
+          "book": "LUK",
+          "chapter": 19,
+          "verses": [
+            [
+              43,
+              43
+            ],
+            [
+              44,
+              44
+            ]
+          ],
+          "label": "Luke 19:43, 44"
+        },
+        {
+          "book": "LUK",
+          "chapter": 21,
+          "verses": [
+            [
+              20,
+              20
+            ],
+            [
+              24,
+              24
+            ]
+          ],
+          "label": "Luke 21:20, 24"
+        },
+        {
+          "book": "MAT",
+          "chapter": 22,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Matthew 22:7"
+        }
+      ]
+    },
+    "zec5-n24": {
+      "marker": "q",
+      "kind": "ref",
+      "anchor": "To",
+      "html": "<p class=\"note-refs\">Le. 26. 33. De. 28. 59. Ho. 3. 4. Lu. 21. 24, with Je. 29. 5, 28.</p>",
+      "citations": [
+        {
+          "book": "LEV",
+          "chapter": 26,
+          "verses": [
+            [
+              33,
+              33
+            ]
+          ],
+          "label": "Leviticus 26:33"
+        },
+        {
+          "book": "DEU",
+          "chapter": 28,
+          "verses": [
+            [
+              59,
+              59
+            ]
+          ],
+          "label": "Deuteronomy 28:59"
+        },
+        {
+          "book": "HOS",
+          "chapter": 3,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Hosea 3:4"
+        },
+        {
+          "book": "LUK",
+          "chapter": 21,
+          "verses": [
+            [
+              24,
+              24
+            ]
+          ],
+          "label": "Luke 21:24"
+        },
+        {
+          "book": "JER",
+          "chapter": 29,
+          "verses": [
+            [
+              5,
+              5
+            ],
+            [
+              28,
+              28
+            ]
+          ],
+          "label": "Jeremiah 29:5, 28"
+        }
+      ]
+    },
+    "zec5-n25": {
+      "marker": "1",
+      "kind": "reading",
+      "anchor": "Shinar",
+      "html": "<p><i>Chaldea</i>, Ge. 10. 10; 11. 2, 9; 14. 1; or <i>shaking out</i>, De. 28. 64–68. Le. 26. 33–39. Lu. 21. 24.</p>",
+      "citations": [
+        {
+          "book": "GEN",
+          "chapter": 10,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Genesis 10:10"
+        },
+        {
+          "book": "GEN",
+          "chapter": 11,
+          "verses": [
+            [
+              2,
+              2
+            ],
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Genesis 11:2, 9"
+        },
+        {
+          "book": "GEN",
+          "chapter": 14,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Genesis 14:1"
+        },
+        {
+          "book": "DEU",
+          "chapter": 28,
+          "verses": [
+            [
+              64,
+              68
+            ]
+          ],
+          "label": "Deuteronomy 28:64–68"
+        },
+        {
+          "book": "LEV",
+          "chapter": 26,
+          "verses": [
+            [
+              33,
+              39
+            ]
+          ],
+          "label": "Leviticus 26:33–39"
+        },
+        {
+          "book": "LUK",
+          "chapter": 21,
+          "verses": [
+            [
+              24,
+              24
+            ]
+          ],
+          "label": "Luke 21:24"
+        }
+      ]
+    },
+    "zec5-n26": {
+      "marker": "2",
+      "kind": "note",
+      "anchor": "base",
+      "html": "<p><i>Her own base.</i> The distinctive character of the Jewish nation shall remain firm as the pedestal of a statue, or foundation of a building, during the entire period of their dispersion.—C. N.B. If this vision relates to Babylon, see Is. xiii. xiv. xlvii. Je. l. li.</p>",
+      "citations": [
+        {
+          "book": "ISA",
+          "chapter": 13,
+          "verses": [
+            [
+              1,
+              22
+            ]
+          ],
+          "whole": true,
+          "label": "Isaiah 13"
+        },
+        {
+          "book": "JER",
+          "chapter": 50,
+          "verses": [
+            [
+              1,
+              46
+            ]
+          ],
+          "whole": true,
+          "label": "Jeremiah 50"
+        }
+      ]
+    }
+  },
+  "verseCommentary": {
+    "title": "CHAPTER V.",
+    "items": [
+      {
+        "heading": "Ver. 6–11.",
+        "paragraphs": [
+          "The ephah, a large measure, denotes that they would fill up a very large measure of iniquity everywhere before God would execute his judgments upon them. The woman sitting in the ephah denotes the Jewish nation awfully abandoned to wickedness. The talent of lead, for covering the mouth of the ephah, denotes the dreadful and unavoidable weight of their calamities. The two winged women, who carried the ephah, denote the Roman armies destroying the Jews, and carrying them into a miserable and lasting captivity. Their fixing an house for it in the land of Shinar imports that the dispersion of the Jews by the Romans would be as miserable, and much more lasting, than the captivity in Babylon."
+        ]
+      }
+    ]
+  },
+  "reflections": {
+    "title": "Chapter V. Reflections.",
+    "paragraphs": [
+      "Fearful is the curse which all men are under by nature; and which will find them out, go where they will, if they continue without Christ. Thieves and profane swearers, those brethren in sin, are infamous and self-destroying wretches. And unavoidable, insupportable, and lasting is the wrath of God, which falls upon obstinate transgressors, and especially apostates from his true worship."
+    ],
+    "continues": false
+  },
+  "prev": 4,
+  "next": 6,
+  "source": {
+    "pages": "1488, 1490"
+  }
+}

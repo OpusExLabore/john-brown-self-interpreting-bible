@@ -1,0 +1,1857 @@
+{
+  "book": "Ecclesiastes",
+  "bookCode": "ECC",
+  "chapter": 10,
+  "chapterLabel": "X",
+  "title": "Ecclesiastes 10",
+  "summary": "<b>1</b> Observations on wisdom and folly: <b>16</b> on the defects of governors; <b>18</b> slothfulness, <b>19</b> and money. <b>20</b> Men’s thoughts of kings ought to be reverent.",
+  "verses": [
+    {
+      "n": 1,
+      "html": "Dead flies[[ecc10-n01]] cause the ointment of the apothecary to send forth a stinking savour: <em class=\"supplied\">so [[ecc10-n02]]doth</em> a little folly him that is in reputation for wisdom <em class=\"supplied\">and</em> honour."
+    },
+    {
+      "n": 2,
+      "html": "A[[ecc10-n03]] wise man’s heart <em class=\"supplied\">is</em> at his right hand; but [[ecc10-n04]]a fool’s heart at his left."
+    },
+    {
+      "n": 3,
+      "html": "Yea also, when he that is a fool walketh by the way,[[ecc10-n05]] his wisdom[[ecc10-n06]] faileth <em class=\"supplied\">him</em>, and [[ecc10-n07]]he saith to every one <em class=\"supplied\">that</em> he <em class=\"supplied\">is</em> a fool."
+    },
+    {
+      "n": 4,
+      "html": "If the spirit of the ruler[[ecc10-n08]] rise up against thee, [[ecc10-n09]]leave not thy place; for [[ecc10-n10]]yielding[[ecc10-n11]] pacifieth great offences."
+    },
+    {
+      "n": 5,
+      "html": "There[[ecc10-n12]] is an evil <em class=\"supplied\">which</em> I have seen under the sun, as an error <em class=\"supplied\">which</em> proceedeth from[[ecc10-n13]] the ruler;"
+    },
+    {
+      "n": 6,
+      "html": "Folly[[ecc10-n14]] is set in great [[ecc10-n15]]dignity, [[ecc10-n16]]and the rich[[ecc10-n17]] sit in low place.[[ecc10-n18]]"
+    },
+    {
+      "n": 7,
+      "html": "I[[ecc10-n19]] have seen servants upon horses, and princes walking as servants upon the earth."
+    },
+    {
+      "n": 8,
+      "html": "He[[ecc10-n20]] that diggeth a pit shall fall into it; and whoso breaketh an hedge, a serpent shall bite him."
+    },
+    {
+      "n": 9,
+      "html": "Whoso removeth stones shall be hurt therewith; <em class=\"supplied\">and</em> he that cleaveth wood shall be endangered thereby."
+    },
+    {
+      "n": 10,
+      "html": "If the iron be blunt, and he do not whet the edge, then must he put to more strength: but [[ecc10-n21]]wisdom <em class=\"supplied\">is</em> profitable to direct."
+    },
+    {
+      "n": 11,
+      "html": "Surely [[ecc10-n22]]the serpent will bite without enchantment; and a babbler[[ecc10-n23]] is no better."
+    },
+    {
+      "n": 12,
+      "html": "The[[ecc10-n24]] words of a wise man’s mouth <em class=\"supplied\">are</em> gracious;[[ecc10-n25]] but[[ecc10-n26]] the lips of a fool will swallow up himself."
+    },
+    {
+      "n": 13,
+      "html": "The beginning of the words of his mouth <em class=\"supplied\">is</em> foolishness; and the end of his talk[[ecc10-n27]] <em class=\"supplied\">is</em> mischievous madness."
+    },
+    {
+      "n": 14,
+      "html": "A[[ecc10-n28]] fool also is full of words:[[ecc10-n29]] a man cannot tell what shall be; and [[ecc10-n30]]what shall be after him, who can tell him?"
+    },
+    {
+      "n": 15,
+      "html": "The[[ecc10-n31]] labour of the foolish wearieth every one of them, because he knoweth not how to go to the city.[[ecc10-n32]]"
+    },
+    {
+      "n": 16,
+      "html": "Woe[[ecc10-n33]] to thee, O land, when thy king <em class=\"supplied\">is</em> a child, and thy princes eat in the morning!"
+    },
+    {
+      "n": 17,
+      "html": "Blessed[[ecc10-n34]] <em class=\"supplied\">art</em> thou, O land, when thy king <em class=\"supplied\">is</em> the son of nobles,[[ecc10-n35]] and thy princes eat in due season, for strength, and not for drunkenness!"
+    },
+    {
+      "n": 18,
+      "html": "By[[ecc10-n36]] much slothfulness the building decayeth; and through idleness of the hands the house droppeth through."
+    },
+    {
+      "n": 19,
+      "html": "A[[ecc10-n37]] feast is made for laughter, and [[ecc10-n38]]wine maketh[[ecc10-n39]] merry: [[ecc10-n40]]but money answereth all [[ecc10-n41]]<em class=\"supplied\">things</em>."
+    },
+    {
+      "n": 20,
+      "html": "Curse[[ecc10-n42]] not the king, no, not in thy thought;[[ecc10-n43]] and curse not the rich in thy bedchamber: for [[ecc10-n44]]a bird of the air shall carry the voice, and that which hath wings shall tell the matter."
+    }
+  ],
+  "notes": {
+    "ecc10-n01": {
+      "marker": "1",
+      "kind": "reading",
+      "anchor": "flies",
+      "html": "<p>Heb. <i>Flies of death</i>.</p>",
+      "citations": []
+    },
+    "ecc10-n02": {
+      "marker": "a",
+      "kind": "ref",
+      "anchor": "doth",
+      "html": "<p class=\"note-refs\">Mat.5.13. 2 Sa.19.1. 2 Ch.19.2. Je.12.1,2. 1 Ki.11.1. Ps.106.33.</p>",
+      "citations": [
+        {
+          "book": "MAT",
+          "chapter": 5,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "Matthew 5:13"
+        },
+        {
+          "book": "2SA",
+          "chapter": 19,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "2 Samuel 19:1"
+        },
+        {
+          "book": "2CH",
+          "chapter": 19,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "2 Chronicles 19:2"
+        },
+        {
+          "book": "JER",
+          "chapter": 12,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Jeremiah 12:1, 2"
+        },
+        {
+          "book": "1KI",
+          "chapter": 11,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "1 Kings 11:1"
+        },
+        {
+          "book": "PSA",
+          "chapter": 106,
+          "verses": [
+            [
+              33,
+              33
+            ]
+          ],
+          "label": "Psalms 106:33"
+        }
+      ]
+    },
+    "ecc10-n03": {
+      "marker": "b",
+      "kind": "ref",
+      "anchor": "A",
+      "html": "<p class=\"note-refs\">Mat.6.33. Col.3.1. Lu.14.28-32.</p>",
+      "citations": [
+        {
+          "book": "MAT",
+          "chapter": 6,
+          "verses": [
+            [
+              33,
+              33
+            ]
+          ],
+          "label": "Matthew 6:33"
+        },
+        {
+          "book": "COL",
+          "chapter": 3,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Colossians 3:1"
+        },
+        {
+          "book": "LUK",
+          "chapter": 14,
+          "verses": [
+            [
+              28,
+              32
+            ]
+          ],
+          "label": "Luke 14:28–32"
+        }
+      ]
+    },
+    "ecc10-n04": {
+      "marker": "c",
+      "kind": "ref",
+      "anchor": "a",
+      "html": "<p class=\"note-refs\">Lu.12.18,19; 18.11.</p>",
+      "citations": [
+        {
+          "book": "LUK",
+          "chapter": 12,
+          "verses": [
+            [
+              18,
+              18
+            ],
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Luke 12:18, 19"
+        },
+        {
+          "book": "LUK",
+          "chapter": 18,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Luke 18:11"
+        }
+      ]
+    },
+    "ecc10-n05": {
+      "marker": "2",
+      "kind": "note",
+      "anchor": "way",
+      "html": "<p>His very walk has a physiognomy that betrays him.—C.</p>",
+      "citations": []
+    },
+    "ecc10-n06": {
+      "marker": "3",
+      "kind": "reading",
+      "anchor": "wisdom",
+      "html": "<p>Heb. <i>his heart</i>.</p>",
+      "citations": []
+    },
+    "ecc10-n07": {
+      "marker": "d",
+      "kind": "ref",
+      "anchor": "he",
+      "html": "<p class=\"note-refs\">Pr.6.12-14; 12.23; 13.16; 18.2. 1 Pe.4.4.</p>",
+      "citations": [
+        {
+          "book": "PRO",
+          "chapter": 6,
+          "verses": [
+            [
+              12,
+              14
+            ]
+          ],
+          "label": "Proverbs 6:12–14"
+        },
+        {
+          "book": "PRO",
+          "chapter": 12,
+          "verses": [
+            [
+              23,
+              23
+            ]
+          ],
+          "label": "Proverbs 12:23"
+        },
+        {
+          "book": "PRO",
+          "chapter": 13,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Proverbs 13:16"
+        },
+        {
+          "book": "PRO",
+          "chapter": 18,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Proverbs 18:2"
+        },
+        {
+          "book": "1PE",
+          "chapter": 4,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "1 Peter 4:4"
+        }
+      ]
+    },
+    "ecc10-n08": {
+      "marker": "4",
+      "kind": "note",
+      "anchor": "ruler",
+      "html": "<p>This <i>ruler</i> may be father, mother, teacher, minister of the Word, or civil governor.—<i>Leave not thy place</i>—do not try to evade reprehension.—C.</p>",
+      "citations": []
+    },
+    "ecc10-n09": {
+      "marker": "e",
+      "kind": "ref",
+      "anchor": "leave",
+      "html": "<p class=\"note-refs\">ch.8.3. Pr.6.3; 15.1; 25.15. Ro.13.1.</p>",
+      "citations": [
+        {
+          "book": "ECC",
+          "chapter": 8,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Ecclesiastes 8:3"
+        },
+        {
+          "book": "PRO",
+          "chapter": 6,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Proverbs 6:3"
+        },
+        {
+          "book": "PRO",
+          "chapter": 15,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Proverbs 15:1"
+        },
+        {
+          "book": "PRO",
+          "chapter": 25,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Proverbs 25:15"
+        },
+        {
+          "book": "ROM",
+          "chapter": 13,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Romans 13:1"
+        }
+      ]
+    },
+    "ecc10-n10": {
+      "marker": "g",
+      "kind": "ref",
+      "anchor": "yielding",
+      "html": "<p class=\"note-refs\">1 Sa.25.24,&amp;c.</p>",
+      "citations": [
+        {
+          "book": "1SA",
+          "chapter": 25,
+          "verses": [
+            [
+              24,
+              24
+            ]
+          ],
+          "label": "1 Samuel 25:24"
+        }
+      ]
+    },
+    "ecc10-n11": {
+      "marker": "5",
+      "kind": "note",
+      "anchor": "yielding",
+      "html": "<p><i>Yielding.</i> This does not inculcate a servile spirit, but demands yielding where the party admonished has been in error.—C.</p>",
+      "citations": []
+    },
+    "ecc10-n12": {
+      "marker": "h",
+      "kind": "ref",
+      "anchor": "There",
+      "html": "<p class=\"note-refs\">ch.3.16; 4.1,7; 5.13; 6.1.</p>",
+      "citations": [
+        {
+          "book": "ECC",
+          "chapter": 3,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Ecclesiastes 3:16"
+        },
+        {
+          "book": "ECC",
+          "chapter": 4,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Ecclesiastes 4:1, 7"
+        },
+        {
+          "book": "ECC",
+          "chapter": 5,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "Ecclesiastes 5:13"
+        },
+        {
+          "book": "ECC",
+          "chapter": 6,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Ecclesiastes 6:1"
+        }
+      ]
+    },
+    "ecc10-n13": {
+      "marker": "6",
+      "kind": "reading",
+      "anchor": "from",
+      "html": "<p>Heb. <i>from before</i>.</p>",
+      "citations": []
+    },
+    "ecc10-n14": {
+      "marker": "i",
+      "kind": "ref",
+      "anchor": "Folly",
+      "html": "<p class=\"note-refs\">1 Ki.12.13,14. Es.3.1. Ps.12.8.</p>",
+      "citations": [
+        {
+          "book": "1KI",
+          "chapter": 12,
+          "verses": [
+            [
+              13,
+              13
+            ],
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "1 Kings 12:13, 14"
+        },
+        {
+          "book": "EST",
+          "chapter": 3,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Esther 3:1"
+        },
+        {
+          "book": "PSA",
+          "chapter": 12,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Psalms 12:8"
+        }
+      ]
+    },
+    "ecc10-n15": {
+      "marker": "7",
+      "kind": "reading",
+      "anchor": "dignity",
+      "html": "<p>Heb. <i>in great heights</i>.</p>",
+      "citations": []
+    },
+    "ecc10-n16": {
+      "marker": "j",
+      "kind": "ref",
+      "anchor": "and",
+      "html": "<p class=\"note-refs\">He.11.37,38. Ja.2.5.</p>",
+      "citations": [
+        {
+          "book": "HEB",
+          "chapter": 11,
+          "verses": [
+            [
+              37,
+              37
+            ],
+            [
+              38,
+              38
+            ]
+          ],
+          "label": "Hebrews 11:37, 38"
+        },
+        {
+          "book": "JAS",
+          "chapter": 2,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "James 2:5"
+        }
+      ]
+    },
+    "ecc10-n17": {
+      "marker": "8",
+      "kind": "note",
+      "anchor": "rich",
+      "html": "<p>It must mean ‘the really rich;’ the rich in wisdom, faith, and good works; otherwise the observation would be seldom realized.—C.</p>",
+      "citations": []
+    },
+    "ecc10-n18": {
+      "marker": "9",
+      "kind": "note",
+      "anchor": "place",
+      "html": "<p>See note * below.</p><p>* ‘The humiliation of the people of God, and the triumph of the world, is a heavy stone of stumbling. But in his own good time God will remove this offence out of the way; those who have used violence will meet with recompense: and it is the less possible that they should escape ruin as they are utterly destitute of the corrective and preservative element of wisdom.’ Such are the great lessons inculcated in ver. 5-10. In ver. 5-7 the apparently unjust dealings of providence are stated. In ver. 7-10 God’s overruling wisdom and goodness are indicated in the language of symbol and proverb.—P.</p>",
+      "citations": [
+        {
+          "book": "ECC",
+          "chapter": 10,
+          "verses": [
+            [
+              5,
+              10
+            ]
+          ],
+          "label": "Ecclesiastes 10:5–10"
+        },
+        {
+          "book": "ECC",
+          "chapter": 10,
+          "verses": [
+            [
+              5,
+              7
+            ]
+          ],
+          "label": "Ecclesiastes 10:5–7"
+        },
+        {
+          "book": "ECC",
+          "chapter": 10,
+          "verses": [
+            [
+              7,
+              10
+            ]
+          ],
+          "label": "Ecclesiastes 10:7–10"
+        }
+      ]
+    },
+    "ecc10-n19": {
+      "marker": "k",
+      "kind": "ref",
+      "anchor": "I",
+      "html": "<p class=\"note-refs\">Pr.30.22; 19.20. 2 Sa.15.30.</p>",
+      "citations": [
+        {
+          "book": "PRO",
+          "chapter": 30,
+          "verses": [
+            [
+              22,
+              22
+            ]
+          ],
+          "label": "Proverbs 30:22"
+        },
+        {
+          "book": "PRO",
+          "chapter": 19,
+          "verses": [
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Proverbs 19:20"
+        },
+        {
+          "book": "2SA",
+          "chapter": 15,
+          "verses": [
+            [
+              30,
+              30
+            ]
+          ],
+          "label": "2 Samuel 15:30"
+        }
+      ]
+    },
+    "ecc10-n20": {
+      "marker": "l",
+      "kind": "ref",
+      "anchor": "He",
+      "html": "<p class=\"note-refs\">Ps.7.15,16; 9.15,16. Pr.26.27. Ac.28.3. Es.7.10. Am.5.19. Ju.9.53. 2 Sa.17.23; 18.15. 1 Ki.2.25,27,34,46.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 7,
+          "verses": [
+            [
+              15,
+              15
+            ],
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Psalms 7:15, 16"
+        },
+        {
+          "book": "PSA",
+          "chapter": 9,
+          "verses": [
+            [
+              15,
+              15
+            ],
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Psalms 9:15, 16"
+        },
+        {
+          "book": "PRO",
+          "chapter": 26,
+          "verses": [
+            [
+              27,
+              27
+            ]
+          ],
+          "label": "Proverbs 26:27"
+        },
+        {
+          "book": "ACT",
+          "chapter": 28,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Acts 28:3"
+        },
+        {
+          "book": "EST",
+          "chapter": 7,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Esther 7:10"
+        },
+        {
+          "book": "AMO",
+          "chapter": 5,
+          "verses": [
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Amos 5:19"
+        },
+        {
+          "book": "JDG",
+          "chapter": 9,
+          "verses": [
+            [
+              53,
+              53
+            ]
+          ],
+          "label": "Judges 9:53"
+        },
+        {
+          "book": "2SA",
+          "chapter": 17,
+          "verses": [
+            [
+              23,
+              23
+            ]
+          ],
+          "label": "2 Samuel 17:23"
+        },
+        {
+          "book": "2SA",
+          "chapter": 18,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "2 Samuel 18:15"
+        },
+        {
+          "book": "1KI",
+          "chapter": 2,
+          "verses": [
+            [
+              25,
+              25
+            ],
+            [
+              27,
+              27
+            ],
+            [
+              34,
+              34
+            ],
+            [
+              46,
+              46
+            ]
+          ],
+          "label": "1 Kings 2:25, 27, 34, 46"
+        }
+      ]
+    },
+    "ecc10-n21": {
+      "marker": "n",
+      "kind": "ref",
+      "anchor": "wisdom",
+      "html": "<p class=\"note-refs\">1 Ch.12.32. 1 Ki.3.9. 2 Ch.19.5. ch.9.15-18. Ja.1.5.</p>",
+      "citations": [
+        {
+          "book": "1CH",
+          "chapter": 12,
+          "verses": [
+            [
+              32,
+              32
+            ]
+          ],
+          "label": "1 Chronicles 12:32"
+        },
+        {
+          "book": "1KI",
+          "chapter": 3,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "1 Kings 3:9"
+        },
+        {
+          "book": "2CH",
+          "chapter": 19,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "2 Chronicles 19:5"
+        },
+        {
+          "book": "ECC",
+          "chapter": 9,
+          "verses": [
+            [
+              15,
+              18
+            ]
+          ],
+          "label": "Ecclesiastes 9:15–18"
+        },
+        {
+          "book": "JAS",
+          "chapter": 1,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "James 1:5"
+        }
+      ]
+    },
+    "ecc10-n22": {
+      "marker": "o",
+      "kind": "ref",
+      "anchor": "the",
+      "html": "<p class=\"note-refs\">Je.8.17. Ps.58.5. Pr.23.32.</p>",
+      "citations": [
+        {
+          "book": "JER",
+          "chapter": 8,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Jeremiah 8:17"
+        },
+        {
+          "book": "PSA",
+          "chapter": 58,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Psalms 58:5"
+        },
+        {
+          "book": "PRO",
+          "chapter": 23,
+          "verses": [
+            [
+              32,
+              32
+            ]
+          ],
+          "label": "Proverbs 23:32"
+        }
+      ]
+    },
+    "ecc10-n23": {
+      "marker": "1",
+      "kind": "reading",
+      "anchor": "babbler",
+      "html": "<p>Heb. <i>the master of the tongue</i>.</p>",
+      "citations": []
+    },
+    "ecc10-n24": {
+      "marker": "p",
+      "kind": "ref",
+      "anchor": "The",
+      "html": "<p class=\"note-refs\">Pr.15.2; 10.32; 12.13; 22.11. Job 4.3,4; 16.5. Ep.4.29.</p>",
+      "citations": [
+        {
+          "book": "PRO",
+          "chapter": 15,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Proverbs 15:2"
+        },
+        {
+          "book": "PRO",
+          "chapter": 10,
+          "verses": [
+            [
+              32,
+              32
+            ]
+          ],
+          "label": "Proverbs 10:32"
+        },
+        {
+          "book": "PRO",
+          "chapter": 12,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "Proverbs 12:13"
+        },
+        {
+          "book": "PRO",
+          "chapter": 22,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Proverbs 22:11"
+        },
+        {
+          "book": "JOB",
+          "chapter": 4,
+          "verses": [
+            [
+              3,
+              3
+            ],
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Job 4:3, 4"
+        },
+        {
+          "book": "JOB",
+          "chapter": 16,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Job 16:5"
+        },
+        {
+          "book": "EPH",
+          "chapter": 4,
+          "verses": [
+            [
+              29,
+              29
+            ]
+          ],
+          "label": "Ephesians 4:29"
+        }
+      ]
+    },
+    "ecc10-n25": {
+      "marker": "2",
+      "kind": "reading",
+      "anchor": "gracious",
+      "html": "<p>Heb. <i>grace</i>, Col.4.6.</p>",
+      "citations": [
+        {
+          "book": "COL",
+          "chapter": 4,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Colossians 4:6"
+        }
+      ]
+    },
+    "ecc10-n26": {
+      "marker": "q",
+      "kind": "ref",
+      "anchor": "but",
+      "html": "<p class=\"note-refs\">Pr.10.8,10,14; 13.3; 12.13; 18.7. Ps.64.8. Ja.3.6,8.</p>",
+      "citations": [
+        {
+          "book": "PRO",
+          "chapter": 10,
+          "verses": [
+            [
+              8,
+              8
+            ],
+            [
+              10,
+              10
+            ],
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Proverbs 10:8, 10, 14"
+        },
+        {
+          "book": "PRO",
+          "chapter": 13,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Proverbs 13:3"
+        },
+        {
+          "book": "PRO",
+          "chapter": 12,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "Proverbs 12:13"
+        },
+        {
+          "book": "PRO",
+          "chapter": 18,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Proverbs 18:7"
+        },
+        {
+          "book": "PSA",
+          "chapter": 64,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Psalms 64:8"
+        },
+        {
+          "book": "JAS",
+          "chapter": 3,
+          "verses": [
+            [
+              6,
+              6
+            ],
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "James 3:6, 8"
+        }
+      ]
+    },
+    "ecc10-n27": {
+      "marker": "3",
+      "kind": "reading",
+      "anchor": "talk",
+      "html": "<p>Heb. <i>his mouth</i>.</p>",
+      "citations": []
+    },
+    "ecc10-n28": {
+      "marker": "r",
+      "kind": "ref",
+      "anchor": "A",
+      "html": "<p class=\"note-refs\">Pr.15.2. ch.5.3,7.</p>",
+      "citations": [
+        {
+          "book": "PRO",
+          "chapter": 15,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Proverbs 15:2"
+        },
+        {
+          "book": "ECC",
+          "chapter": 5,
+          "verses": [
+            [
+              3,
+              3
+            ],
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Ecclesiastes 5:3, 7"
+        }
+      ]
+    },
+    "ecc10-n29": {
+      "marker": "4",
+      "kind": "reading",
+      "anchor": "words",
+      "html": "<p>Heb. <i>multiplieth words</i>.</p>",
+      "citations": []
+    },
+    "ecc10-n30": {
+      "marker": "s",
+      "kind": "ref",
+      "anchor": "what",
+      "html": "<p class=\"note-refs\">ch.3.22; 6.12; 8.7. Ja.4.13,14.</p>",
+      "citations": [
+        {
+          "book": "ECC",
+          "chapter": 3,
+          "verses": [
+            [
+              22,
+              22
+            ]
+          ],
+          "label": "Ecclesiastes 3:22"
+        },
+        {
+          "book": "ECC",
+          "chapter": 6,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Ecclesiastes 6:12"
+        },
+        {
+          "book": "ECC",
+          "chapter": 8,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Ecclesiastes 8:7"
+        },
+        {
+          "book": "JAS",
+          "chapter": 4,
+          "verses": [
+            [
+              13,
+              13
+            ],
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "James 4:13, 14"
+        }
+      ]
+    },
+    "ecc10-n31": {
+      "marker": "t",
+      "kind": "ref",
+      "anchor": "The",
+      "html": "<p class=\"note-refs\">Hab.2.6,13. Is.47.12; 57.10, with ver.3.</p>",
+      "citations": [
+        {
+          "book": "HAB",
+          "chapter": 2,
+          "verses": [
+            [
+              6,
+              6
+            ],
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "Habakkuk 2:6, 13"
+        },
+        {
+          "book": "ISA",
+          "chapter": 47,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Isaiah 47:12"
+        },
+        {
+          "book": "ISA",
+          "chapter": 57,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Isaiah 57:10"
+        },
+        {
+          "book": "ECC",
+          "chapter": 10,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Ecclesiastes 10:3"
+        }
+      ]
+    },
+    "ecc10-n32": {
+      "marker": "5",
+      "kind": "note",
+      "anchor": "city",
+      "html": "<p>The allusion seems to be to Ps.122.3-5 (see also He.11.10,16; 12.22; 13.14), and is a just description of those who know not, and will not know, that Jesus is ‘the way, the truth, and the life.’—C.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 122,
+          "verses": [
+            [
+              3,
+              5
+            ]
+          ],
+          "label": "Psalms 122:3–5"
+        },
+        {
+          "book": "HEB",
+          "chapter": 11,
+          "verses": [
+            [
+              10,
+              10
+            ],
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Hebrews 11:10, 16"
+        },
+        {
+          "book": "HEB",
+          "chapter": 12,
+          "verses": [
+            [
+              22,
+              22
+            ]
+          ],
+          "label": "Hebrews 12:22"
+        },
+        {
+          "book": "HEB",
+          "chapter": 13,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Hebrews 13:14"
+        }
+      ]
+    },
+    "ecc10-n33": {
+      "marker": "u",
+      "kind": "ref",
+      "anchor": "Woe",
+      "html": "<p class=\"note-refs\">Is.3.3-5,12; 5.11,22. Je.21.12. Pr.31.4,5. Ho.7.5-7.</p>",
+      "citations": [
+        {
+          "book": "ISA",
+          "chapter": 3,
+          "verses": [
+            [
+              3,
+              5
+            ],
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Isaiah 3:3–5, 12"
+        },
+        {
+          "book": "ISA",
+          "chapter": 5,
+          "verses": [
+            [
+              11,
+              11
+            ],
+            [
+              22,
+              22
+            ]
+          ],
+          "label": "Isaiah 5:11, 22"
+        },
+        {
+          "book": "JER",
+          "chapter": 21,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Jeremiah 21:12"
+        },
+        {
+          "book": "PRO",
+          "chapter": 31,
+          "verses": [
+            [
+              4,
+              4
+            ],
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Proverbs 31:4, 5"
+        },
+        {
+          "book": "HOS",
+          "chapter": 7,
+          "verses": [
+            [
+              5,
+              7
+            ]
+          ],
+          "label": "Hosea 7:5–7"
+        }
+      ]
+    },
+    "ecc10-n34": {
+      "marker": "v",
+      "kind": "ref",
+      "anchor": "Blessed",
+      "html": "<p class=\"note-refs\">Pr.29.2,4; 20.26; 31.4,5. Je.30.21.</p>",
+      "citations": [
+        {
+          "book": "PRO",
+          "chapter": 29,
+          "verses": [
+            [
+              2,
+              2
+            ],
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Proverbs 29:2, 4"
+        },
+        {
+          "book": "PRO",
+          "chapter": 20,
+          "verses": [
+            [
+              26,
+              26
+            ]
+          ],
+          "label": "Proverbs 20:26"
+        },
+        {
+          "book": "PRO",
+          "chapter": 31,
+          "verses": [
+            [
+              4,
+              4
+            ],
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Proverbs 31:4, 5"
+        },
+        {
+          "book": "JER",
+          "chapter": 30,
+          "verses": [
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "Jeremiah 30:21"
+        }
+      ]
+    },
+    "ecc10-n35": {
+      "marker": "6",
+      "kind": "note",
+      "anchor": "nobles",
+      "html": "<p>Not the mere nobility of descent and title, but the nobility that superadds cultivated intellect and religious principles.—C.</p>",
+      "citations": []
+    },
+    "ecc10-n36": {
+      "marker": "x",
+      "kind": "ref",
+      "anchor": "By",
+      "html": "<p class=\"note-refs\">Pr.24.30,31; 12.24,27; 21.25; 19.15; 13.4; 20.4; 23.21. He.6.11,12.</p>",
+      "citations": [
+        {
+          "book": "PRO",
+          "chapter": 24,
+          "verses": [
+            [
+              30,
+              30
+            ],
+            [
+              31,
+              31
+            ]
+          ],
+          "label": "Proverbs 24:30, 31"
+        },
+        {
+          "book": "PRO",
+          "chapter": 12,
+          "verses": [
+            [
+              24,
+              24
+            ],
+            [
+              27,
+              27
+            ]
+          ],
+          "label": "Proverbs 12:24, 27"
+        },
+        {
+          "book": "PRO",
+          "chapter": 21,
+          "verses": [
+            [
+              25,
+              25
+            ]
+          ],
+          "label": "Proverbs 21:25"
+        },
+        {
+          "book": "PRO",
+          "chapter": 19,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Proverbs 19:15"
+        },
+        {
+          "book": "PRO",
+          "chapter": 13,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Proverbs 13:4"
+        },
+        {
+          "book": "PRO",
+          "chapter": 20,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Proverbs 20:4"
+        },
+        {
+          "book": "PRO",
+          "chapter": 23,
+          "verses": [
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "Proverbs 23:21"
+        },
+        {
+          "book": "HEB",
+          "chapter": 6,
+          "verses": [
+            [
+              11,
+              11
+            ],
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Hebrews 6:11, 12"
+        }
+      ]
+    },
+    "ecc10-n37": {
+      "marker": "y",
+      "kind": "ref",
+      "anchor": "A",
+      "html": "<p class=\"note-refs\">Ge.21.8; 26.30; 29.22; 43.34. Es.1.5. Da.5.1.</p>",
+      "citations": [
+        {
+          "book": "GEN",
+          "chapter": 21,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Genesis 21:8"
+        },
+        {
+          "book": "GEN",
+          "chapter": 26,
+          "verses": [
+            [
+              30,
+              30
+            ]
+          ],
+          "label": "Genesis 26:30"
+        },
+        {
+          "book": "GEN",
+          "chapter": 29,
+          "verses": [
+            [
+              22,
+              22
+            ]
+          ],
+          "label": "Genesis 29:22"
+        },
+        {
+          "book": "GEN",
+          "chapter": 43,
+          "verses": [
+            [
+              34,
+              34
+            ]
+          ],
+          "label": "Genesis 43:34"
+        },
+        {
+          "book": "EST",
+          "chapter": 1,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Esther 1:5"
+        },
+        {
+          "book": "DAN",
+          "chapter": 5,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Daniel 5:1"
+        }
+      ]
+    },
+    "ecc10-n38": {
+      "marker": "z",
+      "kind": "ref",
+      "anchor": "wine",
+      "html": "<p class=\"note-refs\">Ps.104.15. 1 Ti.5.23.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 104,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Psalms 104:15"
+        },
+        {
+          "book": "1TI",
+          "chapter": 5,
+          "verses": [
+            [
+              23,
+              23
+            ]
+          ],
+          "label": "1 Timothy 5:23"
+        }
+      ]
+    },
+    "ecc10-n39": {
+      "marker": "7",
+      "kind": "reading",
+      "anchor": "maketh",
+      "html": "<p>Heb. <i>maketh glad the life</i>.</p>",
+      "citations": []
+    },
+    "ecc10-n40": {
+      "marker": "a",
+      "kind": "ref",
+      "anchor": "but",
+      "html": "<p class=\"note-refs\">Pr.14.20. ch.7.12. 1 Ch.21.24. Is.8.21.</p>",
+      "citations": [
+        {
+          "book": "PRO",
+          "chapter": 14,
+          "verses": [
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Proverbs 14:20"
+        },
+        {
+          "book": "ECC",
+          "chapter": 7,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Ecclesiastes 7:12"
+        },
+        {
+          "book": "1CH",
+          "chapter": 21,
+          "verses": [
+            [
+              24,
+              24
+            ]
+          ],
+          "label": "1 Chronicles 21:24"
+        },
+        {
+          "book": "ISA",
+          "chapter": 8,
+          "verses": [
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "Isaiah 8:21"
+        }
+      ]
+    },
+    "ecc10-n41": {
+      "marker": "8",
+      "kind": "note",
+      "anchor": "things",
+      "html": "<p>‘The love of money is the root of all evil;’ but not so its diligent acquirement, its careful keeping, and its charitable use.—C.</p>",
+      "citations": []
+    },
+    "ecc10-n42": {
+      "marker": "b",
+      "kind": "ref",
+      "anchor": "Curse",
+      "html": "<p class=\"note-refs\">Ex.22.28. Ac.23.5.</p>",
+      "citations": [
+        {
+          "book": "EXO",
+          "chapter": 22,
+          "verses": [
+            [
+              28,
+              28
+            ]
+          ],
+          "label": "Exodus 22:28"
+        },
+        {
+          "book": "ACT",
+          "chapter": 23,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Acts 23:5"
+        }
+      ]
+    },
+    "ecc10-n43": {
+      "marker": "9",
+      "kind": "reading",
+      "anchor": "thought",
+      "html": "<p>Or, <i>conscience</i>.</p>",
+      "citations": []
+    },
+    "ecc10-n44": {
+      "marker": "c",
+      "kind": "ref",
+      "anchor": "a",
+      "html": "<p class=\"note-refs\">Lu.19.40.</p>",
+      "citations": [
+        {
+          "book": "LUK",
+          "chapter": 19,
+          "verses": [
+            [
+              40,
+              40
+            ]
+          ],
+          "label": "Luke 19:40"
+        }
+      ]
+    }
+  },
+  "verseCommentary": {
+    "title": "CHAPTER X.",
+    "items": [
+      {
+        "heading": "Ver. 1–20.",
+        "paragraphs": [
+          "A little imprudence or wickedness much hurts the character of one who has been reckoned uncommonly wise. 2. A wise man’s understanding and inward abilities are always in readiness to direct him in his work: but a fool is unready in all he does, and knows not how to manage his affairs. 3. Nay, even in the most ordinary business his weakness appears, and he plainly discovers his folly to every one. 4. If the magistrate takes offence at thee, never desert thy station or employment, or withdraw thy subjection: but by submissive and patient carriage endeavour to pacify him. 5–7. Very often, to the great hurt of the subjects, magistrates employ, as their deputies and agents, persons of a weak or mercenary spirit, while persons of ability and true dignity are overlooked and contemned. 8. Both prince and people have need to beware of innovations; for he that endeavours to ensnare and ruin another shall thereby perish himself: and he that passes his due bounds to wrong others, brings unexpected mischief upon himself. 9. He that rashly attempts things too high and hard for him shall be hurt by it; and he that deals with men of stubborn tempers endangers himself. 10. If a man do not use proper means for his work, it will cost him so much more labour and pains. Wisdom is therefore necessary and profitable to direct in the choice and use of means. 11. As unenchanted serpents are disposed to bite, so rash and talkative persons are sure to do mischief with their words unless they be wisely prevented. 12. Wise men’s words being pious, friendly, and profitable, procure them favour: but foolish, slanderous, and sinful speeches suddenly and irrecoverably ruin a man. 13. A fool at the first talks in a useless and impertinent manner; and at length he grows insolent and abusive, sticking at nothing wicked or malicious. 14. A fool pours forth his incoherent babblings, and pretends to know everything secret or future; and no one can tell what he will say next, or what mischief his foolish speeches may produce. 15. Fools find their work tedious and wearisome, because they want sense and prudence to manage the most ordinary business, even where the rules are ever so plain. 16. It is a great misery to a nation when their magistrates are ignorant, wilful, and unexperienced, and minding their sensual pleasures when they should be employed about the business of their office. 17. But happy is that nation whose magistrates are of truly excellent dispositions and endowments, and who use the enjoyments of life, not to satisfy inordinate lusts, but to fit them for their business. 18. Through sloth and indolence, estates, families, and nations are gradually reduced to wretchedness and ruin. 19. Even feasting affords but a very slight and transient pleasure; but a plentiful estate procures every outward advantage: we should therefore beware of spending it in luxury. 20. It is neither lawful nor safe to contemn, reproach, or wish evil to magistrates, however secretly, as it may be very quickly and surprisingly discovered to them."
+        ]
+      },
+      {
+        "heading": "Ver. 1.",
+        "paragraphs": [
+          "Folly. Solomon means by folly, (1) Childishness, Pr. 22. 11, that is, waywardness of temper, being easily disturbed; preference of toys to things of real value; and preference of amusement and self-will to learning and due control. (2) Want of prudent forecast, Pr. 13. 14. (3) Deceitfulness, Pr. 14. 3. (4) A hasty temper, Pr. 14. 29. (5) Pleasure in other men’s folly, Pr. 15. 21. (6) Rejecting good advice, Ec. 4. 13. When folly is employed to designate the highest criminality, as De. 22. 21; Jos. 7. 15; Ho. 2. 10, it can easily be reduced to one or more of these heads. C."
+        ]
+      },
+      {
+        "heading": "Ver. 2.",
+        "paragraphs": [
+          "The wise man honours his heart; that is, his affections and their objects, by placing them at his right hand, the position of honour. The fool degrades all that he should hold dear. C."
+        ]
+      },
+      {
+        "heading": "Ver. 9.",
+        "paragraphs": [
+          "That is, he that doeth these things fraudulently and violently, as in digging a pit, or breaking a hedge, ver. 8. C."
+        ]
+      },
+      {
+        "heading": "Ver. 11.",
+        "paragraphs": [
+          "This translation is founded on the general opinion of ‘serpent-charming’ by music being a reality and not a juggling imposition: a matter still undecided. May not the verse be translated, ‘Surely the serpent will bite without hissing’ (that is to give warning of danger): ‘and a calumniator is no better?’ C."
+        ]
+      },
+      {
+        "heading": "Ver. 16.",
+        "paragraphs": [
+          "Either really a child, a minor, under a selfish regency, living in luxury, and abusing their power; or one of those who are always children, and never attain to the majority of intellect, because never acquainted with the Son of God, who alone can make men free, Jn. 8. 32, 36. C."
+        ]
+      },
+      {
+        "heading": "Ver. 20.",
+        "paragraphs": [
+          "Solomon warns against an uncharitable thought, because it would soon break out into a voice, and certainly be discovered. And thus he admonishes, not for the sake of a factious loyalty, but because he that frets himself into cursing the king will speedily be in danger of cursing his God. See Is. 8. 21.—Note, The bird is most probably a reference to the use of carrier pigeons for speedy and secret missives. C."
+        ]
+      }
+    ]
+  },
+  "reflections": {
+    "title": "Chapter X. Reflections.",
+    "paragraphs": [
+      "Men of character have need to be careful, lest they should inadvertently ruin it. Many are extremely ill qualified for the business they take in hand; and imprudently expose their own folly and wickedness. But it is very dangerous when either rulers or subjects leave their proper stations and attempt violent changes of the public settlement. Vain and imprudent talking is often attended with the most hurtful consequences. It is necessary then to have our words always with grace, seasoned with salt. An imprudent management of their business frequently robs men of both the comfort and the benefit thereof. But it is a great mercy for nations when rulers and subjects do all diligently and prudently attend to their proper work, and act according to their station, neither doing or speaking evil, but provoking one another to love and to good works."
+    ],
+    "continues": false
+  },
+  "prev": 9,
+  "next": 11,
+  "source": {
+    "pages": "1124-1125"
+  }
+}

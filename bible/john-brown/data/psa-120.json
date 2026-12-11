@@ -1,0 +1,491 @@
+{
+  "book": "Psalms",
+  "bookCode": "PSA",
+  "chapter": 120,
+  "chapterLabel": "CXX",
+  "title": "Psalms 120",
+  "summary": "<b>1</b> David, praying against Doeg, <b>3</b> reproveth his tongue, <b>5</b> complaineth of his necessary conversation with the wicked.",
+  "verses": [
+    {
+      "n": 1,
+      "html": "In my[[psa120-n01]] distress I cried unto the LORD, and he heard me."
+    },
+    {
+      "n": 2,
+      "html": "Deliver[[psa120-n02]] my soul, O LORD, from lying lips, <em class=\"supplied\">and</em> from a deceitful tongue."
+    },
+    {
+      "n": 3,
+      "html": "What shall be given unto thee? or what shall be done[[psa120-n03]] unto thee, thou false tongue?[[psa120-n04]]"
+    },
+    {
+      "n": 4,
+      "html": "Sharp[[psa120-n05]] arrows of the mighty, with coals of juniper.[[psa120-n06]]"
+    },
+    {
+      "n": 5,
+      "html": "Woe[[psa120-n07]] is me that I sojourn in Mesech, <em class=\"supplied\">that</em> I dwell in the tents of Kedar![[psa120-n08]]"
+    },
+    {
+      "n": 6,
+      "html": "My soul hath long dwelt with him [[psa120-n09]]that hateth peace."
+    },
+    {
+      "n": 7,
+      "html": "I <em class=\"supplied\">am for</em>[[psa120-n10]] peace:[[psa120-n11]] but[[psa120-n12]] when I speak, they <em class=\"supplied\">are</em> for war."
+    }
+  ],
+  "notes": {
+    "psa120-n01": {
+      "marker": "b",
+      "kind": "ref",
+      "anchor": "my",
+      "html": "<p class=\"note-refs\">Ps. 18. 6; 34. 6, 15, 19; 118. 5. Jonah 2. 2. He. 5. 7. Lu. 22. 42.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 18,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Psalms 18:6"
+        },
+        {
+          "book": "PSA",
+          "chapter": 34,
+          "verses": [
+            [
+              6,
+              6
+            ],
+            [
+              15,
+              15
+            ],
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Psalms 34:6, 15, 19"
+        },
+        {
+          "book": "PSA",
+          "chapter": 118,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Psalms 118:5"
+        },
+        {
+          "book": "JON",
+          "chapter": 2,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Jonah 2:2"
+        },
+        {
+          "book": "HEB",
+          "chapter": 5,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Hebrews 5:7"
+        },
+        {
+          "book": "LUK",
+          "chapter": 22,
+          "verses": [
+            [
+              42,
+              42
+            ]
+          ],
+          "label": "Luke 22:42"
+        }
+      ]
+    },
+    "psa120-n02": {
+      "marker": "c",
+      "kind": "ref",
+      "anchor": "Deliver",
+      "html": "<p class=\"note-refs\">Ps. 52. 2–4; 140. 1–11; 31. 20. Is. 54. 17.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 52,
+          "verses": [
+            [
+              2,
+              4
+            ]
+          ],
+          "label": "Psalms 52:2–4"
+        },
+        {
+          "book": "PSA",
+          "chapter": 140,
+          "verses": [
+            [
+              1,
+              11
+            ]
+          ],
+          "label": "Psalms 140:1–11"
+        },
+        {
+          "book": "PSA",
+          "chapter": 31,
+          "verses": [
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Psalms 31:20"
+        },
+        {
+          "book": "ISA",
+          "chapter": 54,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Isaiah 54:17"
+        }
+      ]
+    },
+    "psa120-n03": {
+      "marker": "1",
+      "kind": "reading",
+      "anchor": "done",
+      "html": "<p>Heb. <i>added</i>.</p>",
+      "citations": []
+    },
+    "psa120-n04": {
+      "marker": "2",
+      "kind": "reading",
+      "anchor": "tongue",
+      "html": "<p>Or, <i>What shall</i> the deceitful tongue <i>give unto thee?</i> or, <i>what shall it profit thee?</i></p>",
+      "citations": []
+    },
+    "psa120-n05": {
+      "marker": "d",
+      "kind": "ref",
+      "anchor": "Sharp",
+      "html": "<p class=\"note-refs\">Ps. 52. 5; 7. 13; 140. 10. De. 32. 23, 24. Is. 3. 11; 30. 33; 33. 14.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 52,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Psalms 52:5"
+        },
+        {
+          "book": "PSA",
+          "chapter": 7,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "Psalms 7:13"
+        },
+        {
+          "book": "PSA",
+          "chapter": 140,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Psalms 140:10"
+        },
+        {
+          "book": "DEU",
+          "chapter": 32,
+          "verses": [
+            [
+              23,
+              23
+            ],
+            [
+              24,
+              24
+            ]
+          ],
+          "label": "Deuteronomy 32:23, 24"
+        },
+        {
+          "book": "ISA",
+          "chapter": 3,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Isaiah 3:11"
+        },
+        {
+          "book": "ISA",
+          "chapter": 30,
+          "verses": [
+            [
+              33,
+              33
+            ]
+          ],
+          "label": "Isaiah 30:33"
+        },
+        {
+          "book": "ISA",
+          "chapter": 33,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Isaiah 33:14"
+        }
+      ]
+    },
+    "psa120-n06": {
+      "marker": "3",
+      "kind": "reading",
+      "anchor": "juniper",
+      "html": "<p>Or, it is as <i>the sharp arrows of the mighty</i> man <i>with coals of juniper</i>.</p>",
+      "citations": []
+    },
+    "psa120-n07": {
+      "marker": "e",
+      "kind": "ref",
+      "anchor": "Woe",
+      "html": "<p class=\"note-refs\">Mi. 7. 1–5. Ps. 140. 1–11; 142. 4, with Ge. 10. 2; 25. 13.</p>",
+      "citations": [
+        {
+          "book": "MIC",
+          "chapter": 7,
+          "verses": [
+            [
+              1,
+              5
+            ]
+          ],
+          "label": "Micah 7:1–5"
+        },
+        {
+          "book": "PSA",
+          "chapter": 140,
+          "verses": [
+            [
+              1,
+              11
+            ]
+          ],
+          "label": "Psalms 140:1–11"
+        },
+        {
+          "book": "PSA",
+          "chapter": 142,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Psalms 142:4"
+        },
+        {
+          "book": "GEN",
+          "chapter": 10,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Genesis 10:2"
+        },
+        {
+          "book": "GEN",
+          "chapter": 25,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "Genesis 25:13"
+        }
+      ]
+    },
+    "psa120-n08": {
+      "marker": "4",
+      "kind": "note",
+      "anchor": "Kedar",
+      "html": "<p>The idea is that he was exposed to as much danger and pain from vile slanders, as if he were living an exile among the barbarous Meschlites, or in the black tents of the wild Arabs.—P.</p>",
+      "citations": []
+    },
+    "psa120-n09": {
+      "marker": "g",
+      "kind": "ref",
+      "anchor": "that",
+      "html": "<p class=\"note-refs\">Ro. 3. 17. Tit. 3. 3.</p>",
+      "citations": [
+        {
+          "book": "ROM",
+          "chapter": 3,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Romans 3:17"
+        },
+        {
+          "book": "TIT",
+          "chapter": 3,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Titus 3:3"
+        }
+      ]
+    },
+    "psa120-n10": {
+      "marker": "5",
+      "kind": "reading",
+      "anchor": "for",
+      "html": "<p>Or, a man <i>of peace</i>.</p>",
+      "citations": []
+    },
+    "psa120-n11": {
+      "marker": "6",
+      "kind": "note",
+      "anchor": "peace",
+      "html": "<p>The proper characteristic of Christ, the Prince of peace, Is. ix. But alas! how ungratefully is his love repaid by carnal minds—enmity against God! Ro. 8. 7.—C.</p>",
+      "citations": [
+        {
+          "book": "ISA",
+          "chapter": 9,
+          "verses": [
+            [
+              1,
+              21
+            ]
+          ],
+          "whole": true,
+          "label": "Isaiah 9"
+        },
+        {
+          "book": "ROM",
+          "chapter": 8,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Romans 8:7"
+        }
+      ]
+    },
+    "psa120-n12": {
+      "marker": "h",
+      "kind": "ref",
+      "anchor": "but",
+      "html": "<p class=\"note-refs\">Ps. 109. 4, 5; 35. 20.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 109,
+          "verses": [
+            [
+              4,
+              4
+            ],
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Psalms 109:4, 5"
+        },
+        {
+          "book": "PSA",
+          "chapter": 35,
+          "verses": [
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Psalms 35:20"
+        }
+      ]
+    }
+  },
+  "verseCommentary": {
+    "title": "PSALM CXX.",
+    "items": [
+      {
+        "heading": "Title.",
+        "paragraphs": [
+          "This and the fourteen following psalms are entitled Songs of Degrees, or Ascending. Why or from whom they received this title, no man knows, and conjectures are manifold, but useless. C."
+        ]
+      },
+      {
+        "heading": "Ver. 1.",
+        "paragraphs": [
+          "In my distress. There can be no question that Ps. cxviii. is delivered in the name of Christ. See ver. 22. On comparing this verse with Ps. 118. 5, the identity of the speaker in the two psalms will scarcely be questioned. Comp. also Ps. lii. C."
+        ]
+      },
+      {
+        "heading": "Ver. 4.",
+        "paragraphs": [
+          "In ver. 3 a question is asked substantially as follows:— ‘What shall the deceitful tongue give thee—what will it do to thee?’ Reference is made to the person who uses his tongue in this manner. What effect will it entail upon him—what punishment will it bring? The reply is given in ver. 4, in language highly figurative. It will entail such punishment as would be inflicted by the sharp arrows of the warrior; it will bring such exquisite pain as would be produced by the glowing coals of juniper, the heat of which is intense. P."
+        ]
+      }
+    ]
+  },
+  "reflections": {
+    "title": "Chapter CXX. Reflections.",
+    "paragraphs": [
+      "Inveterate malice against the saints never refuses the basest means of venting itself: and it is the saints’ ordinary lot to be virulently reproached by the wicked. But dreadful, penetrating, destructive, furious, and lasting is the ruin of their reproachers at last! It is grievous for the lovers of God to be long removed from public ordinances, or to be forced by necessity into continued connections with the wicked. But every one born of God ought to be a child of peace. Envy and strife are all from hell. And though others continue inveterate, we ought to abound in charity, and follow the things which make for peace."
+    ],
+    "continues": false
+  },
+  "prev": 119,
+  "next": 121,
+  "source": {
+    "pages": "1067"
+  }
+}

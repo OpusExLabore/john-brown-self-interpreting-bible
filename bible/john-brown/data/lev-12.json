@@ -1,0 +1,703 @@
+{
+  "book": "Leviticus",
+  "bookCode": "LEV",
+  "chapter": 12,
+  "chapterLabel": "XII",
+  "title": "Leviticus 12",
+  "summary": "<b>1</b> The purification of a woman after child-birth. <b>6</b> Her offerings for her purifying.",
+  "verses": [
+    {
+      "n": 1,
+      "html": "And the LORD spake unto Moses, saying,"
+    },
+    {
+      "n": 2,
+      "html": "Speak unto the children of Israel, saying, If a [[lev12-n01]]woman have conceived seed, and born a man-child, then she shall be unclean seven days; according to the days of the separation for her infirmity shall she be unclean."
+    },
+    {
+      "n": 3,
+      "html": "And in the [[lev12-n02]]eighth day the flesh of his foreskin shall be circumcised."
+    },
+    {
+      "n": 4,
+      "html": "And she shall then [[lev12-n03]]continue in the blood of her purifying [[lev12-n04]]three and thirty days: she shall touch no hallowed thing, nor come into the sanctuary, until the days of her purifying be fulfilled."
+    },
+    {
+      "n": 5,
+      "html": "But if she bear [[lev12-n05]]a maid-child, then she shall be unclean two weeks, as in her separation: and she shall continue in the blood of her purifying threescore and six days.[[lev12-n06]]"
+    },
+    {
+      "n": 6,
+      "html": "And when the days of her purifying are fulfilled for a son, or for a daughter, she [[lev12-n07]]shall bring a lamb of the first year[[lev12-n08]] for a burnt-offering, and a young pigeon or a turtle-dove for a sin-offering, unto the door of the tabernacle of the congregation, unto the priest;"
+    },
+    {
+      "n": 7,
+      "html": "Who shall offer it before the LORD, and make an [[lev12-n09]]atonement for her; and she shall be cleansed from the issue of her blood. This <em class=\"supplied\">is</em> the law for her that hath born [[lev12-n10]]a male or a female."
+    },
+    {
+      "n": 8,
+      "html": "And if [[lev12-n11]]she be not able to [[lev12-n12]]bring a lamb,[[lev12-n13]] then she shall bring two turtles, or two young pigeons; the one for the burnt-offering, and the other for a sin-offering: and the priest shall make an atonement for her, and she shall be clean."
+    }
+  ],
+  "notes": {
+    "lev12-n01": {
+      "marker": "a",
+      "kind": "ref",
+      "anchor": "woman",
+      "html": "<p class=\"note-refs\">ch. 15. 19, 20. Ps. 51. 5. Ro. 5. 12, 19. Job 14. 4.</p>",
+      "citations": [
+        {
+          "book": "LEV",
+          "chapter": 15,
+          "verses": [
+            [
+              19,
+              19
+            ],
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Leviticus 15:19, 20"
+        },
+        {
+          "book": "PSA",
+          "chapter": 51,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Psalms 51:5"
+        },
+        {
+          "book": "ROM",
+          "chapter": 5,
+          "verses": [
+            [
+              12,
+              12
+            ],
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Romans 5:12, 19"
+        },
+        {
+          "book": "JOB",
+          "chapter": 14,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Job 14:4"
+        }
+      ]
+    },
+    "lev12-n02": {
+      "marker": "b",
+      "kind": "ref",
+      "anchor": "eighth",
+      "html": "<p class=\"note-refs\">Ge. 17. 11, 12. Lu. 2. 21; 1. 59. Jn. 7. 22. Col. 2. 11. De. 30. 6.</p>",
+      "citations": [
+        {
+          "book": "GEN",
+          "chapter": 17,
+          "verses": [
+            [
+              11,
+              11
+            ],
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Genesis 17:11, 12"
+        },
+        {
+          "book": "LUK",
+          "chapter": 2,
+          "verses": [
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "Luke 2:21"
+        },
+        {
+          "book": "LUK",
+          "chapter": 1,
+          "verses": [
+            [
+              59,
+              59
+            ]
+          ],
+          "label": "Luke 1:59"
+        },
+        {
+          "book": "JHN",
+          "chapter": 7,
+          "verses": [
+            [
+              22,
+              22
+            ]
+          ],
+          "label": "John 7:22"
+        },
+        {
+          "book": "COL",
+          "chapter": 2,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Colossians 2:11"
+        },
+        {
+          "book": "DEU",
+          "chapter": 30,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Deuteronomy 30:6"
+        }
+      ]
+    },
+    "lev12-n03": {
+      "marker": "c",
+      "kind": "ref",
+      "anchor": "continue",
+      "html": "<p class=\"note-refs\">Lu. 2. 22. Hag. 2. 13.</p>",
+      "citations": [
+        {
+          "book": "LUK",
+          "chapter": 2,
+          "verses": [
+            [
+              22,
+              22
+            ]
+          ],
+          "label": "Luke 2:22"
+        },
+        {
+          "book": "HAG",
+          "chapter": 2,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "Haggai 2:13"
+        }
+      ]
+    },
+    "lev12-n04": {
+      "marker": "d",
+      "kind": "ref",
+      "anchor": "three",
+      "html": "<p class=\"note-refs\">Lu. 3. 23; xxii. xxiii.</p>",
+      "citations": [
+        {
+          "book": "LUK",
+          "chapter": 3,
+          "verses": [
+            [
+              23,
+              23
+            ]
+          ],
+          "label": "Luke 3:23"
+        }
+      ]
+    },
+    "lev12-n05": {
+      "marker": "e",
+      "kind": "ref",
+      "anchor": "a maid-child",
+      "html": "<p class=\"note-refs\">ver. 2, 4, with 1 Ti. 2. 14. Ge. 3. 13.</p>",
+      "citations": [
+        {
+          "book": "LEV",
+          "chapter": 12,
+          "verses": [
+            [
+              2,
+              2
+            ],
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Leviticus 12:2, 4"
+        },
+        {
+          "book": "1TI",
+          "chapter": 2,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "1 Timothy 2:14"
+        },
+        {
+          "book": "GEN",
+          "chapter": 3,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "Genesis 3:13"
+        }
+      ]
+    },
+    "lev12-n06": {
+      "marker": "1",
+      "kind": "note",
+      "anchor": "days",
+      "html": "<p>Thus the female sex was marked with dishonour till Christ came. [Though the venerable Brown and others look upon this <i>doubling</i> of the time for purification after the birth of a <i>female</i> as a mark of <i>dishonour</i> upon her sex, we dare not adopt the opinion; nothing seems more contrary to the spirit of the Scripture than any such <i>dishonouring</i> distinction. The original promise to ‘the seed of the <i>woman</i>;’ the dignity of Sarah, as representative of the covenant of grace, Ga. 4. 24; Solomon’s inspired and glowing description of female excellence, Pr. xxxi., combine, with many similar references and records, to induce us to search for an explanation, not implying dishonour, but embodying some <i>important lesson</i>. May not the explanation be found in the <i>double transgression</i> of the woman in Eden? 1. Her error of judgment, which lay in <i>two</i> things: <i>viz.</i> disregarding God’s threatening, and believing Satan’s promise. 2. Her <i>actual sin</i>, which also lay in <i>two</i> points: <i>viz.</i> herself first <i>eating</i>, then <i>giving</i> to her husband. This view seems clearly supported by Paul, 1 Ti. 2. 14: ‘And Adam was not <i>deceived</i>, but the woman <i>being deceived</i> was in the <i>transgression</i>.’ We discover, therefore, in this law, not a stigma affixed, but an abiding <i>memorial</i> set up, and an <i>instructive lesson</i> delivered to all the daughters of Eve. It is a <i>repeated</i> memorial of the original sin and its heavy but deserved sentence; it is a solemn warning to guard against deception, to distrust specious promises, as those of the serpent were; to seek the wisdom that cometh from above, and to continue in the faith of ‘the promised seed,’ the ‘child’ to be born, the <i>Son</i> to be ‘<i>given</i>,’ ‘the Saviour of the body,’ Ep. 5. 23. 1 Ti. 2. 15.—C.]</p>",
+      "citations": [
+        {
+          "book": "GAL",
+          "chapter": 4,
+          "verses": [
+            [
+              24,
+              24
+            ]
+          ],
+          "label": "Galatians 4:24"
+        },
+        {
+          "book": "PRO",
+          "chapter": 31,
+          "verses": [
+            [
+              1,
+              31
+            ]
+          ],
+          "whole": true,
+          "label": "Proverbs 31"
+        },
+        {
+          "book": "PRO",
+          "chapter": 2,
+          "verses": [
+            [
+              1,
+              22
+            ]
+          ],
+          "whole": true,
+          "label": "Proverbs 2"
+        },
+        {
+          "book": "1TI",
+          "chapter": 2,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "1 Timothy 2:14"
+        },
+        {
+          "book": "EPH",
+          "chapter": 5,
+          "verses": [
+            [
+              23,
+              23
+            ]
+          ],
+          "label": "Ephesians 5:23"
+        },
+        {
+          "book": "1TI",
+          "chapter": 2,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "1 Timothy 2:15"
+        }
+      ]
+    },
+    "lev12-n07": {
+      "marker": "f",
+      "kind": "ref",
+      "anchor": "shall",
+      "html": "<p class=\"note-refs\">ch. 1. 10–13; 5. 7, 10; 15. 14, 29; 14. 22. Nu. 6. 10. Jn. 1. 29. 1 Pe. 1. 18, 19. He. 7. 26. 2 Co. 5. 21.</p>",
+      "citations": [
+        {
+          "book": "LEV",
+          "chapter": 1,
+          "verses": [
+            [
+              10,
+              13
+            ]
+          ],
+          "label": "Leviticus 1:10–13"
+        },
+        {
+          "book": "LEV",
+          "chapter": 5,
+          "verses": [
+            [
+              7,
+              7
+            ],
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Leviticus 5:7, 10"
+        },
+        {
+          "book": "LEV",
+          "chapter": 15,
+          "verses": [
+            [
+              14,
+              14
+            ],
+            [
+              29,
+              29
+            ]
+          ],
+          "label": "Leviticus 15:14, 29"
+        },
+        {
+          "book": "LEV",
+          "chapter": 14,
+          "verses": [
+            [
+              22,
+              22
+            ]
+          ],
+          "label": "Leviticus 14:22"
+        },
+        {
+          "book": "NUM",
+          "chapter": 6,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Numbers 6:10"
+        },
+        {
+          "book": "JHN",
+          "chapter": 1,
+          "verses": [
+            [
+              29,
+              29
+            ]
+          ],
+          "label": "John 1:29"
+        },
+        {
+          "book": "1PE",
+          "chapter": 1,
+          "verses": [
+            [
+              18,
+              18
+            ],
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "1 Peter 1:18, 19"
+        },
+        {
+          "book": "HEB",
+          "chapter": 7,
+          "verses": [
+            [
+              26,
+              26
+            ]
+          ],
+          "label": "Hebrews 7:26"
+        },
+        {
+          "book": "2CO",
+          "chapter": 5,
+          "verses": [
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "2 Corinthians 5:21"
+        }
+      ]
+    },
+    "lev12-n08": {
+      "marker": "2",
+      "kind": "reading",
+      "anchor": "year",
+      "html": "<p>Heb. <i>a son of his year.</i></p>",
+      "citations": []
+    },
+    "lev12-n09": {
+      "marker": "g",
+      "kind": "ref",
+      "anchor": "atonement",
+      "html": "<p class=\"note-refs\">See ch. 4. 20, 26, 31, 35. He. 9. 12–14. 1 Co. 7. 14. Job 14. 4. Ro. 3. 23–26.</p>",
+      "citations": [
+        {
+          "book": "LEV",
+          "chapter": 4,
+          "verses": [
+            [
+              20,
+              20
+            ],
+            [
+              26,
+              26
+            ],
+            [
+              31,
+              31
+            ],
+            [
+              35,
+              35
+            ]
+          ],
+          "label": "Leviticus 4:20, 26, 31, 35"
+        },
+        {
+          "book": "HEB",
+          "chapter": 9,
+          "verses": [
+            [
+              12,
+              14
+            ]
+          ],
+          "label": "Hebrews 9:12–14"
+        },
+        {
+          "book": "1CO",
+          "chapter": 7,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "1 Corinthians 7:14"
+        },
+        {
+          "book": "JOB",
+          "chapter": 14,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Job 14:4"
+        },
+        {
+          "book": "ROM",
+          "chapter": 3,
+          "verses": [
+            [
+              23,
+              26
+            ]
+          ],
+          "label": "Romans 3:23–26"
+        }
+      ]
+    },
+    "lev12-n10": {
+      "marker": "h",
+      "kind": "ref",
+      "anchor": "a male",
+      "html": "<p class=\"note-refs\">Ga. 3. 28.</p>",
+      "citations": [
+        {
+          "book": "GAL",
+          "chapter": 3,
+          "verses": [
+            [
+              28,
+              28
+            ]
+          ],
+          "label": "Galatians 3:28"
+        }
+      ]
+    },
+    "lev12-n11": {
+      "marker": "i",
+      "kind": "ref",
+      "anchor": "she",
+      "html": "<p class=\"note-refs\">ch. 5. 7; 1. 14; 14. 22; 15. 14, 29. Nu. 6. 10. Lu. 2. 24. Col. 3. 11. 2 Co. 8. 9.</p>",
+      "citations": [
+        {
+          "book": "LEV",
+          "chapter": 5,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Leviticus 5:7"
+        },
+        {
+          "book": "LEV",
+          "chapter": 1,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Leviticus 1:14"
+        },
+        {
+          "book": "LEV",
+          "chapter": 14,
+          "verses": [
+            [
+              22,
+              22
+            ]
+          ],
+          "label": "Leviticus 14:22"
+        },
+        {
+          "book": "LEV",
+          "chapter": 15,
+          "verses": [
+            [
+              14,
+              14
+            ],
+            [
+              29,
+              29
+            ]
+          ],
+          "label": "Leviticus 15:14, 29"
+        },
+        {
+          "book": "NUM",
+          "chapter": 6,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Numbers 6:10"
+        },
+        {
+          "book": "LUK",
+          "chapter": 2,
+          "verses": [
+            [
+              24,
+              24
+            ]
+          ],
+          "label": "Luke 2:24"
+        },
+        {
+          "book": "COL",
+          "chapter": 3,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Colossians 3:11"
+        },
+        {
+          "book": "2CO",
+          "chapter": 8,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "2 Corinthians 8:9"
+        }
+      ]
+    },
+    "lev12-n12": {
+      "marker": "2",
+      "kind": "reading",
+      "anchor": "bring",
+      "html": "<p>Heb. <i>her hand find not sufficiency of.</i></p>",
+      "citations": []
+    },
+    "lev12-n13": {
+      "marker": "3",
+      "kind": "note",
+      "anchor": "lamb",
+      "html": "<p>It is interesting to remark, as has often been done, that she who was the mother of our Lord, according to the flesh, seems to have been too poor to offer a <i>lamb</i>, and was obliged to accept of the alternative of two turtle-doves or two young pigeons. How admirable and astonishing the condescension of the Son of God.—I.</p>",
+      "citations": []
+    }
+  },
+  "verseCommentary": {
+    "title": "CHAPTER XII.",
+    "items": []
+  },
+  "reflections": {
+    "title": "Chapter XII. Reflections.",
+    "paragraphs": [
+      "—What alarming stigmas the Lord put upon that sex by which sin entered into our race, till Jesus, the woman’s seed, had finished transgression! but alas! sinful uncleanness cleaves to all, yea, even to our most unnatural and necessary actions, and would for ever exclude us from fellowship with God in his ordinances, and in heaven, had not he sent forth his Son to be the propitiation for our sins, and the fountain opened to purge away our sin and our uncleanness.",
+      "So infectious is original corruption, and so infinitely necessary is it to improve Jesus’ atonement and purifying influence, while we thank him for his mercies, and devote ourselves to his service.—Let parents consider what gratitude, what thanksgiving, what solemn dedication of themselves and seed to God ought to attend safe deliveries in childbirth, and how desirable, comfortable, and edifying to have children early circumcised with the circumcision which is of Christ!"
+    ],
+    "continues": false
+  },
+  "prev": 11,
+  "next": 13,
+  "source": {
+    "pages": "398-399"
+  }
+}

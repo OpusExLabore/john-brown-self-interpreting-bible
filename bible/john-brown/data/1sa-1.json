@@ -1,0 +1,2450 @@
+{
+  "book": "1 Samuel",
+  "bookCode": "1SA",
+  "chapter": 1,
+  "chapterLabel": "I",
+  "title": "1 Samuel 1",
+  "bookIntroduction": {
+    "title": "THE FIRST BOOK OF SAMUEL.",
+    "paragraphs": [
+      "This book and the following are denominated from the prophet Samuel, perhaps because he wrote the first twenty-four chapters of this; at least from his being the subject of much of it; and whatever relates to David, the subject of the other, is but the issue of his unction to the kingdom by Samuel. This book contains the history of at least eighty years; and exhibits an account (1) Of Eli’s negligence and the wickedness of his sons; with the terrible calamities occasioned by these to the Israelites; and even to the Philistines, who took captive the ark, ii.–vi. (2) Of Samuel’s birth; education; call to be a prophet; deliverance and government of Israel; resignation of his government; and death, i. ii. iii. vii.–xii. xiii. xv. xvi. xix. xxv. (3) Of the Israelites’ resolute demand of a king; and the instalment, prosperity, maladministration, and unhappy end of Saul, viii.–xxvi. xxviii. xxxi. (4) Of the unction of David to be king; his diverting of Saul when melancholy with his music; his conquest of Goliath; his friendship with Jonathan; persecution by Saul; marriage with Michal the daughter of Saul, and with Abigail the widow of Nabal; his retreat into the land of the Philistines; discharge from their army; and his slaughter of the Amalekites who had burned Ziklag, xvi.–xxvii. xxix. xxx.",
+      "[The books of Samuel were originally regarded as one. The first time the division into two books was made was on the publication of the Septuagint version, about B.C. 260. But long after that period they formed only one book in Hebrew manuscripts; and the early Rabbins universally speak of them as ‘The Book of Samuel.’ In the first edition of the Hebrew Bible, printed in 1488, they appeared as one continuous history; and it was not until the year 1518 that the present division was adopted in the Bible printed at Venice.",
+      "Although this book bears the name Samuel, this is no proof that Samuel was its author, any more than that Ruth and Esther were the authors of the books which bear their names. It is a remarkable fact that there is not in this book itself, or in any other book of Scripture, or in Josephus, a single statement throwing light on the authorship. The common belief in the church is that the first twenty-four chapters were written by Samuel, and the rest by the prophets Nathan and Gad. This view was probably suggested by 1 Ch. 29. 29; though, as will be shown (see note on that passage), there is really nothing in that passage to sanction it. The authorship of the books of Samuel must be regarded a matter of conjecture.",
+      "The precise date of the book cannot be fixed; but there are incidental allusions, especially in the early chapters, tending to prove that the narrative must have been written by a contemporary. The language and style also show the book to be of the golden age of Hebrew literature. There appear to be traces of different authors, who probably took up in succession the thread of history, each drawing it out as far as his own knowledge extended.",
+      "In the study of the books of Samuel, it is of great importance to read in connection the parallel history of Chronicles. Much additional light is thus thrown upon the narrative, and upon the sentiments of the Jewish people, and the tendency of Jewish thought and feeling at two different epochs.",
+      "Samuel, whose name this book bears, was one of the most prominent characters in Jewish history. He was a connecting link between two epochs and two forms of government. He was the last of the judges, and he was the founder of the monarchy. He was also the first of the great line of prophets whose writings embody the leading events in the history of the Jewish church, and whose predictions embody the leading doctrines of the Christian church. Peter makes emphatic mention of him in this latter character:—‘All the prophets from Samuel and those that follow after, as many as have spoken, have likewise foretold of these days.’ It is remarkable that of all the great men of Israelitish history Samuel is the only one whose genealogy is unknown. We cannot tell with certainty from what tribe he sprung. It is generally supposed he was a Levite, because he was attached to the sanctuary; but thoughtful examination shows that this is mere conjecture, for his dedication originated in his mother’s vow, and the ecclesiastical duties he subsequently discharged, he discharged as a prophet and not as a priest.— There is another circumstance worthy of note in the life of Samuel. It was he who instituted the system of regular institutions for religious training. They appear to have been established at the noted sanctuaries. There young men were instructed at first under his immediate superintendence (1 Sa. 10. 5, 10; 19. 20). His instructions were remarkably blessed and acknowledged of God. The spirit of prophecy often descended on the whole company of his disciples, and was even imparted, as in the case of Saul (1 Sa. 10. 11), to others who were brought into immediate connection with them. Gad, Nathan, and David were pupils of this first and greatest of prophetic teachers. The schools of Jewish law and literature, and the universities and colleges of Christendom, may be regarded as the natural developments of the schools founded by Samuel. P.]"
+    ]
+  },
+  "summary": "<b>1</b> Elkanah a Levite, having two wives, worshippeth yearly at Shiloh. <b>4</b> He cherisheth Hannah, though barren, and provoked by Peninnah. <b>9</b> Hannah in grief prayeth for a child. <b>12</b> Eli at first rebuking her, afterwards blesseth her. <b>19</b> Hannah having born Samuel, stayeth at home till he is weaned. <b>24</b> She presenteth him to the LORD according to her vow.",
+  "verses": [
+    {
+      "n": 1,
+      "html": "Now there was a certain man of Ramathaim-zophim, of [[1sa1-n01]]mount Ephraim,[[1sa1-n02]] and his name <em class=\"supplied\">was</em> [[1sa1-n03]]Elkanah, the son of Jeroham, the son of Elihu, the son of Tohu, the son of Zuph, an Ephrathite:"
+    },
+    {
+      "n": 2,
+      "html": "And he had [[1sa1-n04]]two wives; the name of the one <em class=\"supplied\">was</em> Hannah, and the name of the other Peninnah: and Peninnah had children, but Hannah had no children."
+    },
+    {
+      "n": 3,
+      "html": "And this man went up out of his city [[1sa1-n05]]yearly[[1sa1-n06]] to worship and to sacrifice unto the LORD of [[1sa1-n07]]hosts [[1sa1-n08]]in Shiloh. And the [[1sa1-n09]]two sons of Eli, Hophni and Phinehas, the priests of the LORD, <em class=\"supplied\">were</em> there."
+    },
+    {
+      "n": 4,
+      "html": "And when the time was that Elkanah offered, he gave to Peninnah his wife, and to all her sons and her daughters, [[1sa1-n10]]portions:[[1sa1-n11]]"
+    },
+    {
+      "n": 5,
+      "html": "But unto Hannah he gave [[1sa1-n12]]a worthy[[1sa1-n13]] portion; [[1sa1-n14]]for he loved Hannah: but the LORD had shut up her womb."
+    },
+    {
+      "n": 6,
+      "html": "And her [[1sa1-n15]]adversary also provoked her sore, for to make her fret, because the LORD had shut up her womb."
+    },
+    {
+      "n": 7,
+      "html": "And <em class=\"supplied\">as</em> [[1sa1-n16]]he did so year by year,[[1sa1-n17]] when she went up[[1sa1-n18]] to the house of the LORD, so she provoked her; therefore she wept, and did not eat."
+    },
+    {
+      "n": 8,
+      "html": "Then said Elkanah her husband to her, Hannah, [[1sa1-n19]]why weepest thou? and why eatest thou not? and why is thy heart grieved? <em class=\"supplied\">am</em> not I [[1sa1-n20]]better to thee than ten sons?"
+    },
+    {
+      "n": 9,
+      "html": "So Hannah rose up after they had eaten in Shiloh, and after they had drunk.[[1sa1-n21]] Now Eli the priest sat upon a seat by a post of [[1sa1-n22]]the temple of the LORD."
+    },
+    {
+      "n": 10,
+      "html": "And she <em class=\"supplied\">was</em> [[1sa1-n23]]in bitterness of soul,[[1sa1-n24]] and prayed unto the LORD, and wept sore."
+    },
+    {
+      "n": 11,
+      "html": "And she [[1sa1-n25]]vowed a vow, and said, O LORD of hosts,[[1sa1-n26]] if thou wilt indeed look on the affliction of thine handmaid, and remember me, and not forget thine handmaid, but wilt give unto thine handmaid a man child,[[1sa1-n27]] then I will give him unto the LORD all the days of his life, and [[1sa1-n28]]there shall no razor come upon his head."
+    },
+    {
+      "n": 12,
+      "html": "And it came to pass, as she [[1sa1-n29]]continued praying[[1sa1-n30]] before the LORD, that Eli marked her mouth."
+    },
+    {
+      "n": 13,
+      "html": "Now Hannah, she [[1sa1-n31]]spake in her heart; only her lips moved, but her voice was not heard: therefore Eli [[1sa1-n32]]thought she had been drunken."
+    },
+    {
+      "n": 14,
+      "html": "And Eli said unto her, [[1sa1-n33]]How long wilt thou be drunken? put away thy wine from thee."
+    },
+    {
+      "n": 15,
+      "html": "And Hannah answered and said, [[1sa1-n34]]No, my lord, I <em class=\"supplied\">am</em> a woman of a sorrowful spirit:[[1sa1-n35]] I have drunk neither wine nor strong drink, but have [[1sa1-n36]]poured out my soul before the LORD."
+    },
+    {
+      "n": 16,
+      "html": "Count not thine handmaid [[1sa1-n37]]for a daughter of Belial: for [[1sa1-n38]]out of the abundance of my complaint[[1sa1-n39]] and grief have I spoken hitherto."
+    },
+    {
+      "n": 17,
+      "html": "Then Eli answered and said, [[1sa1-n40]]Go in peace: and the God of Israel grant <em class=\"supplied\">thee</em> thy petition that thou hast asked of him."
+    },
+    {
+      "n": 18,
+      "html": "And she said, [[1sa1-n41]]Let thine handmaid find grace in thy sight. So the woman went her way, and did eat, and her [[1sa1-n42]]countenance was no more <em class=\"supplied\">sad</em>.[[1sa1-n43]]"
+    },
+    {
+      "n": 19,
+      "html": "And they rose up in the morning [[1sa1-n44]]early, and worshipped before the LORD, and returned, and came to their house to Ramah: and Elkanah knew Hannah his wife; and the LORD remembered[[1sa1-n45]] her."
+    },
+    {
+      "n": 20,
+      "html": "Wherefore it came to pass, when the time was come about[[1sa1-n46]] after Hannah had conceived, that she bare a son,[[1sa1-n47]] and called his name Samuel,[[1sa1-n48]] <em class=\"supplied\">saying</em>, Because I have asked him of the LORD.[[1sa1-n49]]"
+    },
+    {
+      "n": 21,
+      "html": "And [[1sa1-n50]]the man Elkanah, and all his house, went up to offer unto the LORD the yearly sacrifice, and his vow."
+    },
+    {
+      "n": 22,
+      "html": "But [[1sa1-n51]]Hannah went not up;[[1sa1-n52]] for she said unto her husband, <em class=\"supplied\">I will not go up</em> until the child be weaned, and <em class=\"supplied\">then</em> I will bring him, that he may appear before the LORD, and there abide[[1sa1-n53]] for ever."
+    },
+    {
+      "n": 23,
+      "html": "And Elkanah her husband said unto her, Do what seemeth thee good; tarry until thou have weaned him; only the LORD [[1sa1-n54]]establish his word.[[1sa1-n55]] So the woman abode, and [[1sa1-n56]]gave her son suck until she weaned him."
+    },
+    {
+      "n": 24,
+      "html": "And when she had weaned him, she took[[1sa1-n57]] him up with her, with three bullocks,[[1sa1-n58]] and one ephah of flour, and a bottle of wine,[[1sa1-n59]] and brought him unto the house of the LORD in Shiloh:[[1sa1-n60]] and the child <em class=\"supplied\">was</em> young."
+    },
+    {
+      "n": 25,
+      "html": "And they slew a bullock, and brought the child to Eli."
+    },
+    {
+      "n": 26,
+      "html": "And she said, Oh my lord, [[1sa1-n61]]<em class=\"supplied\">as</em> thy soul liveth, my lord, I <em class=\"supplied\">am</em> the woman that stood by thee here, praying unto the LORD."
+    },
+    {
+      "n": 27,
+      "html": "For[[1sa1-n62]] this child I prayed; and the LORD hath given me my petition which I asked of him:"
+    },
+    {
+      "n": 28,
+      "html": "Therefore also I have [[1sa1-n63]]lent[[1sa1-n64]] him to the LORD; as long as he liveth he shall be lent to the LORD. And [[1sa1-n65]]he worshipped the LORD there.[[1sa1-n66]]"
+    }
+  ],
+  "notes": {
+    "1sa1-n01": {
+      "marker": "a",
+      "kind": "ref",
+      "anchor": "mount",
+      "html": "<p class=\"note-refs\">Jos. 17. 15, 18. Ju. 17. 1; 19. 1.</p>",
+      "citations": [
+        {
+          "book": "JOS",
+          "chapter": 17,
+          "verses": [
+            [
+              15,
+              15
+            ],
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Joshua 17:15, 18"
+        },
+        {
+          "book": "JDG",
+          "chapter": 17,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Judges 17:1"
+        },
+        {
+          "book": "JDG",
+          "chapter": 19,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Judges 19:1"
+        }
+      ]
+    },
+    "1sa1-n02": {
+      "marker": "1",
+      "kind": "note",
+      "anchor": "Ephraim",
+      "html": "<p>From these words it would at first sight appear as if Ramathaim had been situated in the district called Mount Ephraim. The construction of the original does not, however, make this certain. The words may mean, not that Ramathaim was in Mount Ephraim, but rather that Elkanah was in some way of Mount Ephraim, though resident in Ramathaim.—P.</p>",
+      "citations": []
+    },
+    "1sa1-n03": {
+      "marker": "b",
+      "kind": "ref",
+      "anchor": "Elkanah",
+      "html": "<p class=\"note-refs\">1 Ch. 6. 27–34. Ju. 12. 5.</p>",
+      "citations": [
+        {
+          "book": "1CH",
+          "chapter": 6,
+          "verses": [
+            [
+              27,
+              34
+            ]
+          ],
+          "label": "1 Chronicles 6:27–34"
+        },
+        {
+          "book": "JDG",
+          "chapter": 12,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Judges 12:5"
+        }
+      ]
+    },
+    "1sa1-n04": {
+      "marker": "c",
+      "kind": "ref",
+      "anchor": "two",
+      "html": "<p class=\"note-refs\">Ge. 4. 23; 29. 23, 29, 31. Ju. 13. 2.</p>",
+      "citations": [
+        {
+          "book": "GEN",
+          "chapter": 4,
+          "verses": [
+            [
+              23,
+              23
+            ]
+          ],
+          "label": "Genesis 4:23"
+        },
+        {
+          "book": "GEN",
+          "chapter": 29,
+          "verses": [
+            [
+              23,
+              23
+            ],
+            [
+              29,
+              29
+            ],
+            [
+              31,
+              31
+            ]
+          ],
+          "label": "Genesis 29:23, 29, 31"
+        },
+        {
+          "book": "JDG",
+          "chapter": 13,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Judges 13:2"
+        }
+      ]
+    },
+    "1sa1-n05": {
+      "marker": "d",
+      "kind": "ref",
+      "anchor": "yearly",
+      "html": "<p class=\"note-refs\">Ex. 23. 14, 17; 34. 23. De. 16. 16.</p>",
+      "citations": [
+        {
+          "book": "EXO",
+          "chapter": 23,
+          "verses": [
+            [
+              14,
+              14
+            ],
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Exodus 23:14, 17"
+        },
+        {
+          "book": "EXO",
+          "chapter": 34,
+          "verses": [
+            [
+              23,
+              23
+            ]
+          ],
+          "label": "Exodus 34:23"
+        },
+        {
+          "book": "DEU",
+          "chapter": 16,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Deuteronomy 16:16"
+        }
+      ]
+    },
+    "1sa1-n06": {
+      "marker": "2",
+      "kind": "reading",
+      "anchor": "yearly",
+      "html": "<p>Heb. <i>from year to year</i>.—[The marginal reading ‘from year to year’ is the preferable translation; for ‘yearly’ signifies but once a year—‘from year to year’ may include the three annual visits which the law required at the sanctuary.—C.]</p>",
+      "citations": []
+    },
+    "1sa1-n07": {
+      "marker": "3",
+      "kind": "note",
+      "anchor": "hosts",
+      "html": "<p>See note ver. 11.</p>",
+      "citations": [
+        {
+          "book": "1SA",
+          "chapter": 1,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "1 Samuel 1:11"
+        }
+      ]
+    },
+    "1sa1-n08": {
+      "marker": "e",
+      "kind": "ref",
+      "anchor": "in",
+      "html": "<p class=\"note-refs\">Jos. 18. 1. Ju. 21. 2, 4, 12; 18. 31. ch. 3. 21; 4. 3. Ps. 78. 60. Je. 7. 12, 14. ver. 24.</p>",
+      "citations": [
+        {
+          "book": "JOS",
+          "chapter": 18,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Joshua 18:1"
+        },
+        {
+          "book": "JDG",
+          "chapter": 21,
+          "verses": [
+            [
+              2,
+              2
+            ],
+            [
+              4,
+              4
+            ],
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Judges 21:2, 4, 12"
+        },
+        {
+          "book": "JDG",
+          "chapter": 18,
+          "verses": [
+            [
+              31,
+              31
+            ]
+          ],
+          "label": "Judges 18:31"
+        },
+        {
+          "book": "1SA",
+          "chapter": 3,
+          "verses": [
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "1 Samuel 3:21"
+        },
+        {
+          "book": "1SA",
+          "chapter": 4,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "1 Samuel 4:3"
+        },
+        {
+          "book": "PSA",
+          "chapter": 78,
+          "verses": [
+            [
+              60,
+              60
+            ]
+          ],
+          "label": "Psalms 78:60"
+        },
+        {
+          "book": "JER",
+          "chapter": 7,
+          "verses": [
+            [
+              12,
+              12
+            ],
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Jeremiah 7:12, 14"
+        },
+        {
+          "book": "1SA",
+          "chapter": 1,
+          "verses": [
+            [
+              24,
+              24
+            ]
+          ],
+          "label": "1 Samuel 1:24"
+        }
+      ]
+    },
+    "1sa1-n09": {
+      "marker": "f",
+      "kind": "ref",
+      "anchor": "two sons",
+      "html": "<p class=\"note-refs\">ch. 2. 12–17, 34; 4. 4, 11, 17; ver. 9.</p>",
+      "citations": [
+        {
+          "book": "1SA",
+          "chapter": 2,
+          "verses": [
+            [
+              12,
+              17
+            ],
+            [
+              34,
+              34
+            ]
+          ],
+          "label": "1 Samuel 2:12–17, 34"
+        },
+        {
+          "book": "1SA",
+          "chapter": 4,
+          "verses": [
+            [
+              4,
+              4
+            ],
+            [
+              11,
+              11
+            ],
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "1 Samuel 4:4, 11, 17"
+        },
+        {
+          "book": "1SA",
+          "chapter": 1,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "1 Samuel 1:9"
+        }
+      ]
+    },
+    "1sa1-n10": {
+      "marker": "g",
+      "kind": "ref",
+      "anchor": "portions",
+      "html": "<p class=\"note-refs\">De. 12. 12; 16. 11. Le. 3. 4, 5; 7. 15; 9. 22.</p>",
+      "citations": [
+        {
+          "book": "DEU",
+          "chapter": 12,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Deuteronomy 12:12"
+        },
+        {
+          "book": "DEU",
+          "chapter": 16,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Deuteronomy 16:11"
+        },
+        {
+          "book": "LEV",
+          "chapter": 3,
+          "verses": [
+            [
+              4,
+              4
+            ],
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Leviticus 3:4, 5"
+        },
+        {
+          "book": "LEV",
+          "chapter": 7,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Leviticus 7:15"
+        },
+        {
+          "book": "LEV",
+          "chapter": 9,
+          "verses": [
+            [
+              22,
+              22
+            ]
+          ],
+          "label": "Leviticus 9:22"
+        }
+      ]
+    },
+    "1sa1-n11": {
+      "marker": "4",
+      "kind": "note",
+      "anchor": "portions",
+      "html": "<p>All the family were entitled to partake of the peace-offering, being a sacrifice and feast conjoined; an emblem of communion through sacrifice, both between God and men, and worshipper and worshipper.—C.</p>",
+      "citations": []
+    },
+    "1sa1-n12": {
+      "marker": "h",
+      "kind": "ref",
+      "anchor": "a worthy",
+      "html": "<p class=\"note-refs\">Ge. 43. 34. ch. 9. 23.</p>",
+      "citations": [
+        {
+          "book": "GEN",
+          "chapter": 43,
+          "verses": [
+            [
+              34,
+              34
+            ]
+          ],
+          "label": "Genesis 43:34"
+        },
+        {
+          "book": "1SA",
+          "chapter": 9,
+          "verses": [
+            [
+              23,
+              23
+            ]
+          ],
+          "label": "1 Samuel 9:23"
+        }
+      ]
+    },
+    "1sa1-n13": {
+      "marker": "5",
+      "kind": "note",
+      "anchor": "worthy",
+      "html": "<p>The giving of ‘double portions,’ to mark affection or respect, was a custom, civil,—not a religious ordinance. Joseph, Ge. 43. 34, gave not merely a double but a fourfold portion to Benjamin. It is still practised, both in the east of Europe and the western parts of Asia.—C.</p>",
+      "citations": [
+        {
+          "book": "GEN",
+          "chapter": 43,
+          "verses": [
+            [
+              34,
+              34
+            ]
+          ],
+          "label": "Genesis 43:34"
+        }
+      ]
+    },
+    "1sa1-n14": {
+      "marker": "i",
+      "kind": "ref",
+      "anchor": "for",
+      "html": "<p class=\"note-refs\">Ge. 29. 30; 16. 2; 20. 18; 30. 2.</p>",
+      "citations": [
+        {
+          "book": "GEN",
+          "chapter": 29,
+          "verses": [
+            [
+              30,
+              30
+            ]
+          ],
+          "label": "Genesis 29:30"
+        },
+        {
+          "book": "GEN",
+          "chapter": 16,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Genesis 16:2"
+        },
+        {
+          "book": "GEN",
+          "chapter": 20,
+          "verses": [
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Genesis 20:18"
+        },
+        {
+          "book": "GEN",
+          "chapter": 30,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Genesis 30:2"
+        }
+      ]
+    },
+    "1sa1-n15": {
+      "marker": "k",
+      "kind": "ref",
+      "anchor": "adversary",
+      "html": "<p class=\"note-refs\">Le. 18. 18. Job 1. 11; 2. 9; 6. 14.</p>",
+      "citations": [
+        {
+          "book": "LEV",
+          "chapter": 18,
+          "verses": [
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Leviticus 18:18"
+        },
+        {
+          "book": "JOB",
+          "chapter": 1,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Job 1:11"
+        },
+        {
+          "book": "JOB",
+          "chapter": 2,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Job 2:9"
+        },
+        {
+          "book": "JOB",
+          "chapter": 6,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Job 6:14"
+        }
+      ]
+    },
+    "1sa1-n16": {
+      "marker": "l",
+      "kind": "ref",
+      "anchor": "he",
+      "html": "<p class=\"note-refs\">ver. 3, 21; ch. 2. 19.</p>",
+      "citations": [
+        {
+          "book": "1SA",
+          "chapter": 1,
+          "verses": [
+            [
+              3,
+              3
+            ],
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "1 Samuel 1:3, 21"
+        },
+        {
+          "book": "1SA",
+          "chapter": 2,
+          "verses": [
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "1 Samuel 2:19"
+        }
+      ]
+    },
+    "1sa1-n17": {
+      "marker": "6",
+      "kind": "reading",
+      "anchor": "year",
+      "html": "<p>Or, <i>from the time that she</i>, &amp;c.</p>",
+      "citations": []
+    },
+    "1sa1-n18": {
+      "marker": "7",
+      "kind": "reading",
+      "anchor": "up",
+      "html": "<p>Heb. <i>from her going up</i>.</p>",
+      "citations": []
+    },
+    "1sa1-n19": {
+      "marker": "m",
+      "kind": "ref",
+      "anchor": "why",
+      "html": "<p class=\"note-refs\">Job 6. 14. 1 Th. 5. 14. Jn. 20. 13, 15.</p>",
+      "citations": [
+        {
+          "book": "JOB",
+          "chapter": 6,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Job 6:14"
+        },
+        {
+          "book": "1TH",
+          "chapter": 5,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "1 Thessalonians 5:14"
+        },
+        {
+          "book": "JHN",
+          "chapter": 20,
+          "verses": [
+            [
+              13,
+              13
+            ],
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "John 20:13, 15"
+        }
+      ]
+    },
+    "1sa1-n20": {
+      "marker": "n",
+      "kind": "ref",
+      "anchor": "better",
+      "html": "<p class=\"note-refs\">Ru. 4. 15. Pr. 17. 17; 18. 24.</p>",
+      "citations": [
+        {
+          "book": "RUT",
+          "chapter": 4,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Ruth 4:15"
+        },
+        {
+          "book": "PRO",
+          "chapter": 17,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Proverbs 17:17"
+        },
+        {
+          "book": "PRO",
+          "chapter": 18,
+          "verses": [
+            [
+              24,
+              24
+            ]
+          ],
+          "label": "Proverbs 18:24"
+        }
+      ]
+    },
+    "1sa1-n21": {
+      "marker": "8",
+      "kind": "note",
+      "anchor": "drunk",
+      "html": "<p>The priests and their families partook of the sacrificial meal and drank certain portions of the libations. It was after this meal that Hannah went to weep and pray at the sanctuary.—P.</p>",
+      "citations": []
+    },
+    "1sa1-n22": {
+      "marker": "o",
+      "kind": "note",
+      "anchor": "the temple",
+      "html": "<p><i>i.e.</i> the tabernacle, ch. 3. 3, 15; 22. 7. Ex. xxvi. xl. 2 Sa. 7. 2.</p>",
+      "citations": [
+        {
+          "book": "1SA",
+          "chapter": 3,
+          "verses": [
+            [
+              3,
+              3
+            ],
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "1 Samuel 3:3, 15"
+        },
+        {
+          "book": "1SA",
+          "chapter": 22,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "1 Samuel 22:7"
+        },
+        {
+          "book": "EXO",
+          "chapter": 26,
+          "verses": [
+            [
+              1,
+              37
+            ]
+          ],
+          "whole": true,
+          "label": "Exodus 26"
+        },
+        {
+          "book": "2SA",
+          "chapter": 7,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "2 Samuel 7:2"
+        }
+      ]
+    },
+    "1sa1-n23": {
+      "marker": "p",
+      "kind": "ref",
+      "anchor": "in",
+      "html": "<p class=\"note-refs\">Job 6. 2, 3; 7. 15; 9. 18; 10. 1. Is. 38. 2, 3, 15. La. 3. 15.</p>",
+      "citations": [
+        {
+          "book": "JOB",
+          "chapter": 6,
+          "verses": [
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Job 6:2, 3"
+        },
+        {
+          "book": "JOB",
+          "chapter": 7,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Job 7:15"
+        },
+        {
+          "book": "JOB",
+          "chapter": 9,
+          "verses": [
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Job 9:18"
+        },
+        {
+          "book": "JOB",
+          "chapter": 10,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Job 10:1"
+        },
+        {
+          "book": "ISA",
+          "chapter": 38,
+          "verses": [
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Isaiah 38:2, 3, 15"
+        },
+        {
+          "book": "LAM",
+          "chapter": 3,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Lamentations 3:15"
+        }
+      ]
+    },
+    "1sa1-n24": {
+      "marker": "9",
+      "kind": "reading",
+      "anchor": "soul",
+      "html": "<p>Heb. <i>bitter of soul</i>.</p>",
+      "citations": []
+    },
+    "1sa1-n25": {
+      "marker": "q",
+      "kind": "ref",
+      "anchor": "vowed",
+      "html": "<p class=\"note-refs\">Ge. 28. 20. Nu. 21. 2; 30. 8. Ju. 11. 30. Ec. 5. 4.</p>",
+      "citations": [
+        {
+          "book": "GEN",
+          "chapter": 28,
+          "verses": [
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Genesis 28:20"
+        },
+        {
+          "book": "NUM",
+          "chapter": 21,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Numbers 21:2"
+        },
+        {
+          "book": "NUM",
+          "chapter": 30,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Numbers 30:8"
+        },
+        {
+          "book": "JDG",
+          "chapter": 11,
+          "verses": [
+            [
+              30,
+              30
+            ]
+          ],
+          "label": "Judges 11:30"
+        },
+        {
+          "book": "ECC",
+          "chapter": 5,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Ecclesiastes 5:4"
+        }
+      ]
+    },
+    "1sa1-n26": {
+      "marker": "1",
+      "kind": "note",
+      "anchor": "hosts",
+      "html": "<p>The first mention of <i>hosts</i> in Scripture occurs, Ge. 32. 2, where Mahanaim signifies camps, armies, hosts, &amp;c.; these were angels. The second instance occurs, Ex. 12. 41, where the hosts are God’s delivered people, in marching array, going forth to war. A third instance occurs, Is. 40. 26, where the word evidently signifies the sun, moon, and stars of heaven.—<i>Hosts</i> are therefore angels, men, or stars, arranged in order by the almighty Ruler.—C.</p>",
+      "citations": [
+        {
+          "book": "GEN",
+          "chapter": 32,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Genesis 32:2"
+        },
+        {
+          "book": "EXO",
+          "chapter": 12,
+          "verses": [
+            [
+              41,
+              41
+            ]
+          ],
+          "label": "Exodus 12:41"
+        },
+        {
+          "book": "ISA",
+          "chapter": 40,
+          "verses": [
+            [
+              26,
+              26
+            ]
+          ],
+          "label": "Isaiah 40:26"
+        }
+      ]
+    },
+    "1sa1-n27": {
+      "marker": "2",
+      "kind": "reading",
+      "anchor": "man child",
+      "html": "<p>Heb. <i>seed of men</i>.</p>",
+      "citations": []
+    },
+    "1sa1-n28": {
+      "marker": "r",
+      "kind": "ref",
+      "anchor": "there",
+      "html": "<p class=\"note-refs\">Nu. 6. 5. Ju. 13. 5; 16. 17.</p>",
+      "citations": [
+        {
+          "book": "NUM",
+          "chapter": 6,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Numbers 6:5"
+        },
+        {
+          "book": "JDG",
+          "chapter": 13,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Judges 13:5"
+        },
+        {
+          "book": "JDG",
+          "chapter": 16,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Judges 16:17"
+        }
+      ]
+    },
+    "1sa1-n29": {
+      "marker": "s",
+      "kind": "ref",
+      "anchor": "continued",
+      "html": "<p class=\"note-refs\">Ja. 5. 16. Ep. 6. 18. Col. 4. 2. Lu. 18. 1.</p>",
+      "citations": [
+        {
+          "book": "JAS",
+          "chapter": 5,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "James 5:16"
+        },
+        {
+          "book": "EPH",
+          "chapter": 6,
+          "verses": [
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Ephesians 6:18"
+        },
+        {
+          "book": "COL",
+          "chapter": 4,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Colossians 4:2"
+        },
+        {
+          "book": "LUK",
+          "chapter": 18,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Luke 18:1"
+        }
+      ]
+    },
+    "1sa1-n30": {
+      "marker": "3",
+      "kind": "reading",
+      "anchor": "praying",
+      "html": "<p>Heb. <i>multiplied to pray</i>.</p>",
+      "citations": []
+    },
+    "1sa1-n31": {
+      "marker": "t",
+      "kind": "ref",
+      "anchor": "spake",
+      "html": "<p class=\"note-refs\">Ne. 2. 4. Ro. 8. 26. Ex. 14. 15.</p>",
+      "citations": [
+        {
+          "book": "NEH",
+          "chapter": 2,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Nehemiah 2:4"
+        },
+        {
+          "book": "ROM",
+          "chapter": 8,
+          "verses": [
+            [
+              26,
+              26
+            ]
+          ],
+          "label": "Romans 8:26"
+        },
+        {
+          "book": "EXO",
+          "chapter": 14,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Exodus 14:15"
+        }
+      ]
+    },
+    "1sa1-n32": {
+      "marker": "u",
+      "kind": "ref",
+      "anchor": "thought",
+      "html": "<p class=\"note-refs\">Ac. 11. 3. 1 Co. 13. 7.</p>",
+      "citations": [
+        {
+          "book": "ACT",
+          "chapter": 11,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Acts 11:3"
+        },
+        {
+          "book": "1CO",
+          "chapter": 13,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "1 Corinthians 13:7"
+        }
+      ]
+    },
+    "1sa1-n33": {
+      "marker": "x",
+      "kind": "ref",
+      "anchor": "How",
+      "html": "<p class=\"note-refs\">Mat. 7. 1, 3. Job 11. 14–20. Pr. 4. 24.</p>",
+      "citations": [
+        {
+          "book": "MAT",
+          "chapter": 7,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Matthew 7:1, 3"
+        },
+        {
+          "book": "JOB",
+          "chapter": 11,
+          "verses": [
+            [
+              14,
+              20
+            ]
+          ],
+          "label": "Job 11:14–20"
+        },
+        {
+          "book": "PRO",
+          "chapter": 4,
+          "verses": [
+            [
+              24,
+              24
+            ]
+          ],
+          "label": "Proverbs 4:24"
+        }
+      ]
+    },
+    "1sa1-n34": {
+      "marker": "y",
+      "kind": "ref",
+      "anchor": "No",
+      "html": "<p class=\"note-refs\">Pr. 15. 1; 25. 15.</p>",
+      "citations": [
+        {
+          "book": "PRO",
+          "chapter": 15,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Proverbs 15:1"
+        },
+        {
+          "book": "PRO",
+          "chapter": 25,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Proverbs 25:15"
+        }
+      ]
+    },
+    "1sa1-n35": {
+      "marker": "4",
+      "kind": "reading",
+      "anchor": "spirit",
+      "html": "<p>Heb. <i>hard of spirit</i>.</p>",
+      "citations": []
+    },
+    "1sa1-n36": {
+      "marker": "z",
+      "kind": "ref",
+      "anchor": "poured",
+      "html": "<p class=\"note-refs\">Ps. 62. 8; 142. 2. La. 2. 19.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 62,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Psalms 62:8"
+        },
+        {
+          "book": "PSA",
+          "chapter": 142,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Psalms 142:2"
+        },
+        {
+          "book": "LAM",
+          "chapter": 2,
+          "verses": [
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Lamentations 2:19"
+        }
+      ]
+    },
+    "1sa1-n37": {
+      "marker": "a",
+      "kind": "ref",
+      "anchor": "for",
+      "html": "<p class=\"note-refs\">De. 13. 13. ch. 2. 12; 10. 27; 25. 26.</p>",
+      "citations": [
+        {
+          "book": "DEU",
+          "chapter": 13,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "Deuteronomy 13:13"
+        },
+        {
+          "book": "1SA",
+          "chapter": 2,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "1 Samuel 2:12"
+        },
+        {
+          "book": "1SA",
+          "chapter": 10,
+          "verses": [
+            [
+              27,
+              27
+            ]
+          ],
+          "label": "1 Samuel 10:27"
+        },
+        {
+          "book": "1SA",
+          "chapter": 25,
+          "verses": [
+            [
+              26,
+              26
+            ]
+          ],
+          "label": "1 Samuel 25:26"
+        }
+      ]
+    },
+    "1sa1-n38": {
+      "marker": "b",
+      "kind": "ref",
+      "anchor": "out",
+      "html": "<p class=\"note-refs\">Ps. 102. title. Job 6. 2, 3; 10. 1.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 102,
+          "verses": [
+            [
+              1,
+              28
+            ]
+          ],
+          "whole": true,
+          "label": "Psalms 102"
+        },
+        {
+          "book": "JOB",
+          "chapter": 6,
+          "verses": [
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Job 6:2, 3"
+        },
+        {
+          "book": "JOB",
+          "chapter": 10,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Job 10:1"
+        }
+      ]
+    },
+    "1sa1-n39": {
+      "marker": "5",
+      "kind": "reading",
+      "anchor": "complaint",
+      "html": "<p>Or, <i>meditation</i>.</p>",
+      "citations": []
+    },
+    "1sa1-n40": {
+      "marker": "c",
+      "kind": "ref",
+      "anchor": "Go",
+      "html": "<p class=\"note-refs\">Ex. 4. 18. Ju. 18. 6. ch. 25. 35; 29. 7. 2 Ki. 5. 19.</p>",
+      "citations": [
+        {
+          "book": "EXO",
+          "chapter": 4,
+          "verses": [
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Exodus 4:18"
+        },
+        {
+          "book": "JDG",
+          "chapter": 18,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Judges 18:6"
+        },
+        {
+          "book": "1SA",
+          "chapter": 25,
+          "verses": [
+            [
+              35,
+              35
+            ]
+          ],
+          "label": "1 Samuel 25:35"
+        },
+        {
+          "book": "1SA",
+          "chapter": 29,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "1 Samuel 29:7"
+        },
+        {
+          "book": "2KI",
+          "chapter": 5,
+          "verses": [
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "2 Kings 5:19"
+        }
+      ]
+    },
+    "1sa1-n41": {
+      "marker": "d",
+      "kind": "ref",
+      "anchor": "Let",
+      "html": "<p class=\"note-refs\">Ge. 32. 5; 33. 8, 15. Ru. 2. 10, 13.</p>",
+      "citations": [
+        {
+          "book": "GEN",
+          "chapter": 32,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Genesis 32:5"
+        },
+        {
+          "book": "GEN",
+          "chapter": 33,
+          "verses": [
+            [
+              8,
+              8
+            ],
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Genesis 33:8, 15"
+        },
+        {
+          "book": "RUT",
+          "chapter": 2,
+          "verses": [
+            [
+              10,
+              10
+            ],
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "Ruth 2:10, 13"
+        }
+      ]
+    },
+    "1sa1-n42": {
+      "marker": "e",
+      "kind": "ref",
+      "anchor": "countenance",
+      "html": "<p class=\"note-refs\">Ec. 9. 7. Ro. 15. 13. Ps. 119. 81; 27. 13, 14.</p>",
+      "citations": [
+        {
+          "book": "ECC",
+          "chapter": 9,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Ecclesiastes 9:7"
+        },
+        {
+          "book": "ROM",
+          "chapter": 15,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "Romans 15:13"
+        },
+        {
+          "book": "PSA",
+          "chapter": 119,
+          "verses": [
+            [
+              81,
+              81
+            ]
+          ],
+          "label": "Psalms 119:81"
+        },
+        {
+          "book": "PSA",
+          "chapter": 27,
+          "verses": [
+            [
+              13,
+              13
+            ],
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Psalms 27:13, 14"
+        }
+      ]
+    },
+    "1sa1-n43": {
+      "marker": "6",
+      "kind": "note",
+      "anchor": "sad",
+      "html": "<p>Nothing so much promotes cheerfulness as pious prayer, with such sure dependence as Scripture warrants, that our prayers will be heard, so far as they may serve for God’s glory and our own good.—C.</p>",
+      "citations": []
+    },
+    "1sa1-n44": {
+      "marker": "f",
+      "kind": "ref",
+      "anchor": "early",
+      "html": "<p class=\"note-refs\">Ps. 5. 3; 119. 147. Pr. 8. 17. Ge. 24. 26.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 5,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Psalms 5:3"
+        },
+        {
+          "book": "PSA",
+          "chapter": 119,
+          "verses": [
+            [
+              147,
+              147
+            ]
+          ],
+          "label": "Psalms 119:147"
+        },
+        {
+          "book": "PRO",
+          "chapter": 8,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Proverbs 8:17"
+        },
+        {
+          "book": "GEN",
+          "chapter": 24,
+          "verses": [
+            [
+              26,
+              26
+            ]
+          ],
+          "label": "Genesis 24:26"
+        }
+      ]
+    },
+    "1sa1-n45": {
+      "marker": "g",
+      "kind": "ref",
+      "anchor": "remembered",
+      "html": "<p class=\"note-refs\">Ge. 8. 1; 21. 1. ver. 11.</p>",
+      "citations": [
+        {
+          "book": "GEN",
+          "chapter": 8,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Genesis 8:1"
+        },
+        {
+          "book": "GEN",
+          "chapter": 21,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Genesis 21:1"
+        },
+        {
+          "book": "1SA",
+          "chapter": 1,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "1 Samuel 1:11"
+        }
+      ]
+    },
+    "1sa1-n46": {
+      "marker": "6",
+      "kind": "reading",
+      "anchor": "about",
+      "html": "<p>Heb. <i>in revolution of days</i>.</p>",
+      "citations": []
+    },
+    "1sa1-n47": {
+      "marker": "7",
+      "kind": "note",
+      "anchor": "son",
+      "html": "<p>1134 or 1170.</p>",
+      "citations": []
+    },
+    "1sa1-n48": {
+      "marker": "8",
+      "kind": "reading",
+      "anchor": "Samuel",
+      "html": "<p><i>i.e. Asked of God</i>.</p>",
+      "citations": []
+    },
+    "1sa1-n49": {
+      "marker": "9",
+      "kind": "note",
+      "anchor": "LORD",
+      "html": "<p>The words ‘because I have asked him of the Lord’ are not to be regarded as an etymological explanation of the name Samuel, but rather an exposition founded on the facts connected with his birth. Samuel signifies ‘heard of God.’—P.</p>",
+      "citations": []
+    },
+    "1sa1-n50": {
+      "marker": "h",
+      "kind": "ref",
+      "anchor": "the man",
+      "html": "<p class=\"note-refs\">Ex. 23. 14–17; 34. 23. De. 16. 16. Jos. 24. 15.</p>",
+      "citations": [
+        {
+          "book": "EXO",
+          "chapter": 23,
+          "verses": [
+            [
+              14,
+              17
+            ]
+          ],
+          "label": "Exodus 23:14–17"
+        },
+        {
+          "book": "EXO",
+          "chapter": 34,
+          "verses": [
+            [
+              23,
+              23
+            ]
+          ],
+          "label": "Exodus 34:23"
+        },
+        {
+          "book": "DEU",
+          "chapter": 16,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Deuteronomy 16:16"
+        },
+        {
+          "book": "JOS",
+          "chapter": 24,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Joshua 24:15"
+        }
+      ]
+    },
+    "1sa1-n51": {
+      "marker": "i",
+      "kind": "ref",
+      "anchor": "Hannah",
+      "html": "<p class=\"note-refs\">Ex. 23. 17; 34. 23. De. 16. 16.</p>",
+      "citations": [
+        {
+          "book": "EXO",
+          "chapter": 23,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Exodus 23:17"
+        },
+        {
+          "book": "EXO",
+          "chapter": 34,
+          "verses": [
+            [
+              23,
+              23
+            ]
+          ],
+          "label": "Exodus 34:23"
+        },
+        {
+          "book": "DEU",
+          "chapter": 16,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Deuteronomy 16:16"
+        }
+      ]
+    },
+    "1sa1-n52": {
+      "marker": "1",
+      "kind": "note",
+      "anchor": "up",
+      "html": "<p>This was no evidence of religious neglect in Hannah, for she was not legally bound to go, the males only being required to appear before the Lord, and her resolution to stay at home being founded on the care of her child.—<i>Note</i>, Christians should well examine the reasons they employ for absence from the sanctuary. If satisfactory to conscience, the Lord desires mercy, not sacrifice; but let conscience be satisfied on scriptural grounds.—C.</p>",
+      "citations": []
+    },
+    "1sa1-n53": {
+      "marker": "k",
+      "kind": "ref",
+      "anchor": "abide",
+      "html": "<p class=\"note-refs\">ver. 11. Ex. 21. 6. Le. 27. 28. De. 18. 6, 7. Ps. 110. 4. Is. 9. 7.</p>",
+      "citations": [
+        {
+          "book": "1SA",
+          "chapter": 1,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "1 Samuel 1:11"
+        },
+        {
+          "book": "EXO",
+          "chapter": 21,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Exodus 21:6"
+        },
+        {
+          "book": "LEV",
+          "chapter": 27,
+          "verses": [
+            [
+              28,
+              28
+            ]
+          ],
+          "label": "Leviticus 27:28"
+        },
+        {
+          "book": "DEU",
+          "chapter": 18,
+          "verses": [
+            [
+              6,
+              6
+            ],
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Deuteronomy 18:6, 7"
+        },
+        {
+          "book": "PSA",
+          "chapter": 110,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Psalms 110:4"
+        },
+        {
+          "book": "ISA",
+          "chapter": 9,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Isaiah 9:7"
+        }
+      ]
+    },
+    "1sa1-n54": {
+      "marker": "l",
+      "kind": "ref",
+      "anchor": "establish",
+      "html": "<p class=\"note-refs\">2 Sa. 7. 25. Is. 44. 26.</p>",
+      "citations": [
+        {
+          "book": "2SA",
+          "chapter": 7,
+          "verses": [
+            [
+              25,
+              25
+            ]
+          ],
+          "label": "2 Samuel 7:25"
+        },
+        {
+          "book": "ISA",
+          "chapter": 44,
+          "verses": [
+            [
+              26,
+              26
+            ]
+          ],
+          "label": "Isaiah 44:26"
+        }
+      ]
+    },
+    "1sa1-n55": {
+      "marker": "2",
+      "kind": "note",
+      "anchor": "word",
+      "html": "<p>Both Elkanah and Hannah seem to have considered the response of the high-priest, ver. 17, as prophetic, and an evidence of the acceptance of Hannah’s vow. This is agreeable to Jn. 11. 51.—C.</p>",
+      "citations": [
+        {
+          "book": "1SA",
+          "chapter": 1,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "1 Samuel 1:17"
+        },
+        {
+          "book": "JHN",
+          "chapter": 11,
+          "verses": [
+            [
+              51,
+              51
+            ]
+          ],
+          "label": "John 11:51"
+        }
+      ]
+    },
+    "1sa1-n56": {
+      "marker": "m",
+      "kind": "ref",
+      "anchor": "gave",
+      "html": "<p class=\"note-refs\">Ge. 21. 7. Ps. 22. 9. Ju. 13. 4, 14.</p>",
+      "citations": [
+        {
+          "book": "GEN",
+          "chapter": 21,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Genesis 21:7"
+        },
+        {
+          "book": "PSA",
+          "chapter": 22,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Psalms 22:9"
+        },
+        {
+          "book": "JDG",
+          "chapter": 13,
+          "verses": [
+            [
+              4,
+              4
+            ],
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Judges 13:4, 14"
+        }
+      ]
+    },
+    "1sa1-n57": {
+      "marker": "n",
+      "kind": "ref",
+      "anchor": "took",
+      "html": "<p class=\"note-refs\">Lu. 2. 22. De. 16. 16. Nu. 15. 9, 10. 2 Ti. 3. 15. Ex. 23. 15; 34. 20.</p>",
+      "citations": [
+        {
+          "book": "LUK",
+          "chapter": 2,
+          "verses": [
+            [
+              22,
+              22
+            ]
+          ],
+          "label": "Luke 2:22"
+        },
+        {
+          "book": "DEU",
+          "chapter": 16,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Deuteronomy 16:16"
+        },
+        {
+          "book": "NUM",
+          "chapter": 15,
+          "verses": [
+            [
+              9,
+              9
+            ],
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Numbers 15:9, 10"
+        },
+        {
+          "book": "2TI",
+          "chapter": 3,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "2 Timothy 3:15"
+        },
+        {
+          "book": "EXO",
+          "chapter": 23,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Exodus 23:15"
+        },
+        {
+          "book": "EXO",
+          "chapter": 34,
+          "verses": [
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Exodus 34:20"
+        }
+      ]
+    },
+    "1sa1-n58": {
+      "marker": "3",
+      "kind": "note",
+      "anchor": "bullocks",
+      "html": "<p>For a burnt-offering, a sin-offering, and a peace-offering.—C.</p>",
+      "citations": []
+    },
+    "1sa1-n59": {
+      "marker": "4",
+      "kind": "note",
+      "anchor": "wine",
+      "html": "<p>Such bottles were skins curiously joined together, so as to contain liquids.—C.</p>",
+      "citations": []
+    },
+    "1sa1-n60": {
+      "marker": "5",
+      "kind": "note",
+      "anchor": "Shiloh",
+      "html": "<p>1127 or 1167.</p>",
+      "citations": []
+    },
+    "1sa1-n61": {
+      "marker": "o",
+      "kind": "ref",
+      "anchor": "as",
+      "html": "<p class=\"note-refs\">ch. 17. 55; 20. 3. 2 Sa. 11. 11; 14. 9. 2 Ki. 2. 4, 6; 4. 30.</p>",
+      "citations": [
+        {
+          "book": "1SA",
+          "chapter": 17,
+          "verses": [
+            [
+              55,
+              55
+            ]
+          ],
+          "label": "1 Samuel 17:55"
+        },
+        {
+          "book": "1SA",
+          "chapter": 20,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "1 Samuel 20:3"
+        },
+        {
+          "book": "2SA",
+          "chapter": 11,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "2 Samuel 11:11"
+        },
+        {
+          "book": "2SA",
+          "chapter": 14,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "2 Samuel 14:9"
+        },
+        {
+          "book": "2KI",
+          "chapter": 2,
+          "verses": [
+            [
+              4,
+              4
+            ],
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "2 Kings 2:4, 6"
+        },
+        {
+          "book": "2KI",
+          "chapter": 4,
+          "verses": [
+            [
+              30,
+              30
+            ]
+          ],
+          "label": "2 Kings 4:30"
+        }
+      ]
+    },
+    "1sa1-n62": {
+      "marker": "p",
+      "kind": "ref",
+      "anchor": "For",
+      "html": "<p class=\"note-refs\">ver. 11, 13. Mat. 7. 7. Is. 45. 11.</p>",
+      "citations": [
+        {
+          "book": "1SA",
+          "chapter": 1,
+          "verses": [
+            [
+              11,
+              11
+            ],
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "1 Samuel 1:11, 13"
+        },
+        {
+          "book": "MAT",
+          "chapter": 7,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Matthew 7:7"
+        },
+        {
+          "book": "ISA",
+          "chapter": 45,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Isaiah 45:11"
+        }
+      ]
+    },
+    "1sa1-n63": {
+      "marker": "6",
+      "kind": "reading",
+      "anchor": "lent",
+      "html": "<p>Or, <i>returned him, whom I have obtained by petition, to the LORD</i>.</p>",
+      "citations": []
+    },
+    "1sa1-n64": {
+      "marker": "7",
+      "kind": "note",
+      "anchor": "lent",
+      "html": "<p>That is, devoted him, designated him by vow to God.—C.</p>",
+      "citations": []
+    },
+    "1sa1-n65": {
+      "marker": "q",
+      "kind": "note",
+      "anchor": "he",
+      "html": "<p><i>i.e.</i> Samuel, ver. 24. 2 Ti. 3. 15.</p>",
+      "citations": [
+        {
+          "book": "1SA",
+          "chapter": 1,
+          "verses": [
+            [
+              24,
+              24
+            ]
+          ],
+          "label": "1 Samuel 1:24"
+        },
+        {
+          "book": "2TI",
+          "chapter": 3,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "2 Timothy 3:15"
+        }
+      ]
+    },
+    "1sa1-n66": {
+      "marker": "8",
+      "kind": "note",
+      "anchor": "there",
+      "html": "<p>From ch. 2. 11 it appears the child was of sufficient age to aid Eli in the service. Hence we may conclude that the person who worshipped the Lord, ver. 28, was Samuel. The worship of a child! How beautiful! He knew the Scriptures from childhood, and they had made him wise unto salvation.—C.</p>",
+      "citations": [
+        {
+          "book": "1SA",
+          "chapter": 2,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "1 Samuel 2:11"
+        },
+        {
+          "book": "1SA",
+          "chapter": 1,
+          "verses": [
+            [
+              28,
+              28
+            ]
+          ],
+          "label": "1 Samuel 1:28"
+        }
+      ]
+    }
+  },
+  "reflections": {
+    "title": "Chapter I. Reflections.",
+    "paragraphs": [
+      "A divided family is most unhappy: and they bring upon themselves redoubled trouble and vexation who dare transgress God’s institution of marriage in order to obtain redoubled pleasures. Rarely do we behave aright under either remarkable prosperity or remarkable adversity: under the former, the heart swells with pride; under the latter, it sinks and rends with discontent and murmuring. The fretfulness of our temper often lays us open to continual uneasiness; and the unthankfulness of our heart doubles our affliction by overlooking our mercies. But sinful and hurtful is that grief which diverts us from our duty to God, and imbitters the comfort which we have in him. Our most deserved crosses are abundantly mixed with undeserved mercies; and religion and reason will afford us a cure.",
+      "Distress ought to make us double our diligence in attending on the ordinances of God. Fervent prayers and solemn vows are often means of relief to broken spirits: yea, it is peculiarly becoming under sore trials, and amidst general apostasy and profaneness, to be punctual and earnest attenders on the ordinances of God. But base and devilish must that spirit be which can take pleasure to vex the distressed in mind, even when they are attending upon God’s solemn worship. It is more becoming to balance others’ abuse with our tender affection, and do all that we can to comfort those who are cast down. For peculiarly afflicting is it to perplexed souls to have the godly, and even ministers, misinterpreting their wrestlings with God as hypocrisy and wickedness. Yet, however distressing, injurious reproach should always be answered with the greatest candour and meekness. And men, convinced of their mistake, should turn their sinful censures into fervent prayers for the persons injured.",
+      "Devotions towards God ought to be preferred to every convenience of our own. Early and earnest devotions are the best presages of happy days and successful undertakings: and nothing but works of necessity and mercy ought to detain us from the solemn worship of God. With the most distinguished expressions of gratitude ought we to commemorate the mercies which we have received in answer to our prayers. Children ought to be carefully trained up, not merely with an eye to the law of nature, as they are ours, but chiefly with an eye to the promise of grace, as they are given to God. And with great care and expedition ought we to perform our vows, particularly in the solemn surrender of our children to God."
+    ],
+    "continues": false
+  },
+  "prev": null,
+  "next": 2,
+  "source": {
+    "pages": "60, 61, 63"
+  },
+  "verseCommentary": {
+    "title": "CHAPTER I.",
+    "items": [
+      {
+        "heading": "[Ver. 1. Ramathaim-zophim.",
+        "paragraphs": [
+          "This is the only place in Scripture in which the full name occurs. In other places it is written simply Ramah, of which Ramathaim appears to be the dual (‘the two Ramahs’), and Zophim indicates that Zuph, one of Samuel’s ancestors, had migrated from his home in Ephrata and settled in a district which was thence called ‘the land of Zuph,’ 1 Sa. 9. 5. The position of the city is one of the great difficulties of biblical geography. Some seven or eight different localities have been mentioned by different writers as its probable site. None of them appear to me to accord with all the statements of the sacred writers. From a careful comparison of these statements, I have been led to conclude that Ramah was situated a few miles to the west or south-west of Bethlehem; but the exact site is unknown. P.—An Ephrathite. Not that Elkanah was an Ephraimite, that is, of the tribe of Ephraim, but merely a dweller in one of the Levitical cities within the bounds of that tribe; for Elkanah was a Levite, and of the family of Kohath, 1 Ch. 6. 34; 33. 27, 28. C.]"
+        ]
+      },
+      {
+        "heading": "Ver. 3. [Lord of hosts.",
+        "paragraphs": [
+          "The title here for the first time used appears to be an abbreviation of Jehovah God of Hosts. It is applied to the Lord as the supreme Ruler of the universe, who governs all the powers of heaven, visible and invisible, who rules the spheres, and exercises dominion over the earth and all that is therein. P.]"
+        ]
+      },
+      {
+        "heading": "Ver. 9. [Temple of the Lord.",
+        "paragraphs": [
+          "From mention of the temple, some have supposed that this book was not written till after the time of Solomon. But as the temple is mentioned, Ps. 5. 7; 25. 4, in the time of David, no inference as to time can be drawn from the use of the word. C.]"
+        ]
+      },
+      {
+        "heading": "Ver. 11. [And she vowed a vow.",
+        "paragraphs": [
+          "There was a twofold vow—1st. That the son she prayed for should be dedicated to the Lord, and should serve him all his life; 2d. That he should be a Nazarite, as is implied in the words ‘there shall no razor come upon his head.’ As a descendant of Levi his business was to serve the Lord; but by his maternal vow he was bound to a still closer and holier service. P.—Remember me, and not forget thine handmaid. These are not equivalent expressions, approaching tautology, but expressions in which the thoughts vary from each other with the delicacy with which the commingling colours in a painting vary, yet concur. She pleads, (1) Her affliction; (2) Entreats remembrance of her without any characteristic; (3) Prays not to be forgotten as an handmaid, a servant;—all just arguments of prayer, which she had a right to plead with God, to whom she looks in faith, through sacrifice.—I will give him unto the Lord all the days of his life. As a Kohathite, see ver. 1, he was devoted to the Lord from 25 to 50, but his mother devotes him from his birth, and all his days after 50. An emblem of true Christian education, in which a parent ‘trains up a child in the way he should go;’ and of believing perseverance, for, ‘when such an one is old, he will not depart from it.’ C.]"
+        ]
+      },
+      {
+        "heading": "Ver. 16. [Belial",
+        "paragraphs": [
+          "is not a proper name; it signifies ‘worthlessness.’ ‘A daughter of worthlessness’ is equivalent to ‘a worthless woman;’ the quality being here, as is common in Hebrew idiom, personified. P.]"
+        ]
+      }
+    ]
+  }
+}

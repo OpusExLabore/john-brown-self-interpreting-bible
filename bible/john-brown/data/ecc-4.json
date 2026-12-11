@@ -1,0 +1,1241 @@
+{
+  "book": "Ecclesiastes",
+  "bookCode": "ECC",
+  "chapter": 4,
+  "chapterLabel": "IV",
+  "title": "Ecclesiastes 4",
+  "summary": "<b>1</b> Vanity is increased unto men by oppression, <b>4</b> by envy, <b>5</b> by idleness, <b>7</b> by covetousness, <b>9</b> by solitariness, <b>13</b> by wilfulness.",
+  "verses": [
+    {
+      "n": 1,
+      "html": "So I[[ecc4-n01]] returned, and considered all the oppressions that are done under the sun: and behold the tears of <em class=\"supplied\">such as were</em> oppressed, and they had no comforter; and on the side[[ecc4-n02]] of their oppressors <em class=\"supplied\">there was</em> power; but they had no comforter."
+    },
+    {
+      "n": 2,
+      "html": "Wherefore[[ecc4-n03]] I praised the dead which are already dead more than the living which are yet alive."
+    },
+    {
+      "n": 3,
+      "html": "Yea,[[ecc4-n04]] better <em class=\"supplied\">is he</em> than both they, which hath not yet been, who hath not seen the evil work that is done under the sun.[[ecc4-n05]]"
+    },
+    {
+      "n": 4,
+      "html": "Again,[[ecc4-n06]] I considered all travail, and every right [[ecc4-n07]]work, [[ecc4-n08]]that for this a man is envied of[[ecc4-n09]] his neighbour. This <em class=\"supplied\">is</em> also vanity and vexation of spirit."
+    },
+    {
+      "n": 5,
+      "html": "The[[ecc4-n10]] fool foldeth his hands together, and eateth his own flesh."
+    },
+    {
+      "n": 6,
+      "html": "Better[[ecc4-n11]] <em class=\"supplied\">is</em> an handful <em class=\"supplied\">with</em> quietness, than both the hands full <em class=\"supplied\">with</em> travail and vexation of spirit."
+    },
+    {
+      "n": 7,
+      "html": "Then I returned, and I saw vanity under the sun."
+    },
+    {
+      "n": 8,
+      "html": "There is one <em class=\"supplied\">alone</em>, and <em class=\"supplied\">there is</em> not a second; yea, he hath neither child nor brother: yet[[ecc4-n12]] <em class=\"supplied\">is there</em> no end of all his labour; neither is his eye satisfied with riches; neither <em class=\"supplied\">saith he</em>, For[[ecc4-n13]] whom do I labour, and bereave my soul of good?[[ecc4-n14]] This <em class=\"supplied\">is</em> also vanity, yea, it <em class=\"supplied\">is</em> a sore travail."
+    },
+    {
+      "n": 9,
+      "html": "Two[[ecc4-n15]] <em class=\"supplied\">are</em> better than one; because they have a good reward for their labour."
+    },
+    {
+      "n": 10,
+      "html": "For[[ecc4-n16]] if they fall, the one will lift up his fellow: but woe to him <em class=\"supplied\">that is</em> alone when he falleth; for <em class=\"supplied\">he hath</em> not another to help him up."
+    },
+    {
+      "n": 11,
+      "html": "Again, [[ecc4-n17]]if two lie together, then they have heat: but how can one be warm <em class=\"supplied\">alone</em>?"
+    },
+    {
+      "n": 12,
+      "html": "And if one prevail against him, two shall withstand him; and [[ecc4-n18]]a threefold cord is not quickly broken."
+    },
+    {
+      "n": 13,
+      "html": "Better[[ecc4-n19]] <em class=\"supplied\">is</em> a poor and a wise child than an old and foolish king, who[[ecc4-n20]] will no more be admonished.[[ecc4-n21]]"
+    },
+    {
+      "n": 14,
+      "html": "For[[ecc4-n22]] out of prison he cometh to reign; whereas also [[ecc4-n23]]<em class=\"supplied\">he that is</em> born in his kingdom becometh poor."
+    },
+    {
+      "n": 15,
+      "html": "I considered all the living which walk under the sun, with the second child[[ecc4-n24]] that shall stand up in his stead."
+    },
+    {
+      "n": 16,
+      "html": "<em class=\"supplied\">There[[ecc4-n25]] is</em> no end of all the people, <em class=\"supplied\">even</em> of all that have been before them: they also that come after shall not rejoice in him. [[ecc4-n26]]Surely this also <em class=\"supplied\">is</em> vanity and vexation of spirit."
+    }
+  ],
+  "notes": {
+    "ecc4-n01": {
+      "marker": "a",
+      "kind": "ref",
+      "anchor": "I",
+      "html": "<p class=\"note-refs\">Is. 59. 13–16. ch. 3. 16; 5. 8. Mi. 2. 2; 3. 2, 3. Job 24. 7–12. La. 1. 2, 9, 16, 17. 2 Ti. 4. 16. Ps. 69. 20.</p>",
+      "citations": [
+        {
+          "book": "ISA",
+          "chapter": 59,
+          "verses": [
+            [
+              13,
+              16
+            ]
+          ],
+          "label": "Isaiah 59:13–16"
+        },
+        {
+          "book": "ECC",
+          "chapter": 3,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Ecclesiastes 3:16"
+        },
+        {
+          "book": "ECC",
+          "chapter": 5,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Ecclesiastes 5:8"
+        },
+        {
+          "book": "MIC",
+          "chapter": 2,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Micah 2:2"
+        },
+        {
+          "book": "MIC",
+          "chapter": 3,
+          "verses": [
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Micah 3:2, 3"
+        },
+        {
+          "book": "JOB",
+          "chapter": 24,
+          "verses": [
+            [
+              7,
+              12
+            ]
+          ],
+          "label": "Job 24:7–12"
+        },
+        {
+          "book": "LAM",
+          "chapter": 1,
+          "verses": [
+            [
+              2,
+              2
+            ],
+            [
+              9,
+              9
+            ],
+            [
+              16,
+              16
+            ],
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Lamentations 1:2, 9, 16, 17"
+        },
+        {
+          "book": "2TI",
+          "chapter": 4,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "2 Timothy 4:16"
+        },
+        {
+          "book": "PSA",
+          "chapter": 69,
+          "verses": [
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Psalms 69:20"
+        }
+      ]
+    },
+    "ecc4-n02": {
+      "marker": "1",
+      "kind": "reading",
+      "anchor": "side",
+      "html": "<p>Heb. <i>hand</i>.</p>",
+      "citations": []
+    },
+    "ecc4-n03": {
+      "marker": "b",
+      "kind": "ref",
+      "anchor": "Wherefore",
+      "html": "<p class=\"note-refs\">Job 3. 17, &amp;c.; rh. 6. 3.</p>",
+      "citations": [
+        {
+          "book": "JOB",
+          "chapter": 3,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Job 3:17"
+        },
+        {
+          "book": "JOB",
+          "chapter": 6,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Job 6:3"
+        }
+      ]
+    },
+    "ecc4-n04": {
+      "marker": "c",
+      "kind": "ref",
+      "anchor": "Yea",
+      "html": "<p class=\"note-refs\">ch. 6. 3. Job 3. 11, 16, 21; 10. 18, 19.</p>",
+      "citations": [
+        {
+          "book": "ECC",
+          "chapter": 6,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Ecclesiastes 6:3"
+        },
+        {
+          "book": "JOB",
+          "chapter": 3,
+          "verses": [
+            [
+              11,
+              11
+            ],
+            [
+              16,
+              16
+            ],
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "Job 3:11, 16, 21"
+        },
+        {
+          "book": "JOB",
+          "chapter": 10,
+          "verses": [
+            [
+              18,
+              18
+            ],
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Job 10:18, 19"
+        }
+      ]
+    },
+    "ecc4-n05": {
+      "marker": "2",
+      "kind": "note",
+      "anchor": "sun",
+      "html": "<p>This verse is closely connected in sense with the preceding, and may be translated as follows: ‘And more than both (the dead and the living), him that hath not yet been, that hath not seen the evil work that is done under the sun.’—P.</p>",
+      "citations": []
+    },
+    "ecc4-n06": {
+      "marker": "d",
+      "kind": "ref",
+      "anchor": "Again",
+      "html": "<p class=\"note-refs\">ch. 1. 14; 2. 11; 3. 16; 6. 1; ver. 1.</p>",
+      "citations": [
+        {
+          "book": "ECC",
+          "chapter": 1,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Ecclesiastes 1:14"
+        },
+        {
+          "book": "ECC",
+          "chapter": 2,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Ecclesiastes 2:11"
+        },
+        {
+          "book": "ECC",
+          "chapter": 3,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Ecclesiastes 3:16"
+        },
+        {
+          "book": "ECC",
+          "chapter": 6,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Ecclesiastes 6:1"
+        },
+        {
+          "book": "ECC",
+          "chapter": 4,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Ecclesiastes 4:1"
+        }
+      ]
+    },
+    "ecc4-n07": {
+      "marker": "3",
+      "kind": "reading",
+      "anchor": "work",
+      "html": "<p>Heb. <i>all the righteousness of work</i>.</p>",
+      "citations": []
+    },
+    "ecc4-n08": {
+      "marker": "e",
+      "kind": "ref",
+      "anchor": "that",
+      "html": "<p class=\"note-refs\">Ge. 37. 4–11. Jn. 3. 12. Mat. 9. 34. Phi. 1. 15, 16, 18.</p>",
+      "citations": [
+        {
+          "book": "GEN",
+          "chapter": 37,
+          "verses": [
+            [
+              4,
+              11
+            ]
+          ],
+          "label": "Genesis 37:4–11"
+        },
+        {
+          "book": "JHN",
+          "chapter": 3,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "John 3:12"
+        },
+        {
+          "book": "MAT",
+          "chapter": 9,
+          "verses": [
+            [
+              34,
+              34
+            ]
+          ],
+          "label": "Matthew 9:34"
+        },
+        {
+          "book": "PHP",
+          "chapter": 1,
+          "verses": [
+            [
+              15,
+              15
+            ],
+            [
+              16,
+              16
+            ],
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Philippians 1:15, 16, 18"
+        }
+      ]
+    },
+    "ecc4-n09": {
+      "marker": "4",
+      "kind": "reading",
+      "anchor": "of",
+      "html": "<p>Heb. <i>this is the envy of a man from</i>.</p>",
+      "citations": []
+    },
+    "ecc4-n10": {
+      "marker": "g",
+      "kind": "ref",
+      "anchor": "The",
+      "html": "<p class=\"note-refs\">Pr. 6. 10; 12. 27; 24. 33; 13. 4; 20. 4.</p>",
+      "citations": [
+        {
+          "book": "PRO",
+          "chapter": 6,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Proverbs 6:10"
+        },
+        {
+          "book": "PRO",
+          "chapter": 12,
+          "verses": [
+            [
+              27,
+              27
+            ]
+          ],
+          "label": "Proverbs 12:27"
+        },
+        {
+          "book": "PRO",
+          "chapter": 24,
+          "verses": [
+            [
+              33,
+              33
+            ]
+          ],
+          "label": "Proverbs 24:33"
+        },
+        {
+          "book": "PRO",
+          "chapter": 13,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Proverbs 13:4"
+        },
+        {
+          "book": "PRO",
+          "chapter": 20,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Proverbs 20:4"
+        }
+      ]
+    },
+    "ecc4-n11": {
+      "marker": "h",
+      "kind": "ref",
+      "anchor": "Better",
+      "html": "<p class=\"note-refs\">Pr. 15. 16, 17; 17. 1; 16. 8. Ps. 37. 16. 1 Ti. 6. 6.</p>",
+      "citations": [
+        {
+          "book": "PRO",
+          "chapter": 15,
+          "verses": [
+            [
+              16,
+              16
+            ],
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Proverbs 15:16, 17"
+        },
+        {
+          "book": "PRO",
+          "chapter": 17,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Proverbs 17:1"
+        },
+        {
+          "book": "PRO",
+          "chapter": 16,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Proverbs 16:8"
+        },
+        {
+          "book": "PSA",
+          "chapter": 37,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Psalms 37:16"
+        },
+        {
+          "book": "1TI",
+          "chapter": 6,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "1 Timothy 6:6"
+        }
+      ]
+    },
+    "ecc4-n12": {
+      "marker": "i",
+      "kind": "ref",
+      "anchor": "yet",
+      "html": "<p class=\"note-refs\">Pr. 27. 20. Is. 5. 8. 1 Jn. 2. 16. Hab. 2. 5, 9. ch. 5. 10; 6. 2.</p>",
+      "citations": [
+        {
+          "book": "PRO",
+          "chapter": 27,
+          "verses": [
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Proverbs 27:20"
+        },
+        {
+          "book": "ISA",
+          "chapter": 5,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Isaiah 5:8"
+        },
+        {
+          "book": "1JN",
+          "chapter": 2,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "1 John 2:16"
+        },
+        {
+          "book": "HAB",
+          "chapter": 2,
+          "verses": [
+            [
+              5,
+              5
+            ],
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Habakkuk 2:5, 9"
+        },
+        {
+          "book": "ECC",
+          "chapter": 5,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Ecclesiastes 5:10"
+        },
+        {
+          "book": "ECC",
+          "chapter": 6,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Ecclesiastes 6:2"
+        }
+      ]
+    },
+    "ecc4-n13": {
+      "marker": "j",
+      "kind": "ref",
+      "anchor": "For",
+      "html": "<p class=\"note-refs\">Ps. 39. 6.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 39,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Psalms 39:6"
+        }
+      ]
+    },
+    "ecc4-n14": {
+      "marker": "5",
+      "kind": "note",
+      "anchor": "good",
+      "html": "<p>This describes the state of a wretched miser, who, though he have none to possess what he acquires, yet pursues riches, however much he may possess, with an insatiable avidity; and even deprives himself of the necessary enjoyments of life.—I.</p>",
+      "citations": []
+    },
+    "ecc4-n15": {
+      "marker": "k",
+      "kind": "ref",
+      "anchor": "Two",
+      "html": "<p class=\"note-refs\">Ge. 2. 18. Pr. 27. 17. 1 Co. 12. 18. Mar. 6. 7. Ex. 4. 14, 15; 6. 26; 31. 6. Hag. 1. 14. Ac. 13. 2.</p>",
+      "citations": [
+        {
+          "book": "GEN",
+          "chapter": 2,
+          "verses": [
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Genesis 2:18"
+        },
+        {
+          "book": "PRO",
+          "chapter": 27,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Proverbs 27:17"
+        },
+        {
+          "book": "1CO",
+          "chapter": 12,
+          "verses": [
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "1 Corinthians 12:18"
+        },
+        {
+          "book": "MRK",
+          "chapter": 6,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Mark 6:7"
+        },
+        {
+          "book": "EXO",
+          "chapter": 4,
+          "verses": [
+            [
+              14,
+              14
+            ],
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Exodus 4:14, 15"
+        },
+        {
+          "book": "EXO",
+          "chapter": 6,
+          "verses": [
+            [
+              26,
+              26
+            ]
+          ],
+          "label": "Exodus 6:26"
+        },
+        {
+          "book": "EXO",
+          "chapter": 31,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Exodus 31:6"
+        },
+        {
+          "book": "HAG",
+          "chapter": 1,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Haggai 1:14"
+        },
+        {
+          "book": "ACT",
+          "chapter": 13,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Acts 13:2"
+        }
+      ]
+    },
+    "ecc4-n16": {
+      "marker": "l",
+      "kind": "ref",
+      "anchor": "For",
+      "html": "<p class=\"note-refs\">Job 4. 3, 4. He. 10. 24. Ju. 7. 21–23.</p>",
+      "citations": [
+        {
+          "book": "JOB",
+          "chapter": 4,
+          "verses": [
+            [
+              3,
+              3
+            ],
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Job 4:3, 4"
+        },
+        {
+          "book": "HEB",
+          "chapter": 10,
+          "verses": [
+            [
+              24,
+              24
+            ]
+          ],
+          "label": "Hebrews 10:24"
+        },
+        {
+          "book": "JDG",
+          "chapter": 7,
+          "verses": [
+            [
+              21,
+              23
+            ]
+          ],
+          "label": "Judges 7:21–23"
+        }
+      ]
+    },
+    "ecc4-n17": {
+      "marker": "n",
+      "kind": "ref",
+      "anchor": "if",
+      "html": "<p class=\"note-refs\">1 Ki. 1. 1, 2. Ep. 2. 19. Col. 2. 19.</p>",
+      "citations": [
+        {
+          "book": "1KI",
+          "chapter": 1,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "1 Kings 1:1, 2"
+        },
+        {
+          "book": "EPH",
+          "chapter": 2,
+          "verses": [
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Ephesians 2:19"
+        },
+        {
+          "book": "COL",
+          "chapter": 2,
+          "verses": [
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Colossians 2:19"
+        }
+      ]
+    },
+    "ecc4-n18": {
+      "marker": "o",
+      "kind": "ref",
+      "anchor": "a",
+      "html": "<p class=\"note-refs\">Da. 3. 17.</p>",
+      "citations": [
+        {
+          "book": "DAN",
+          "chapter": 3,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Daniel 3:17"
+        }
+      ]
+    },
+    "ecc4-n19": {
+      "marker": "p",
+      "kind": "ref",
+      "anchor": "Better",
+      "html": "<p class=\"note-refs\">Pr. 26. 12. ch. 9. 15, 16. 1 Ti. 4. 12.</p>",
+      "citations": [
+        {
+          "book": "PRO",
+          "chapter": 26,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Proverbs 26:12"
+        },
+        {
+          "book": "ECC",
+          "chapter": 9,
+          "verses": [
+            [
+              15,
+              15
+            ],
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Ecclesiastes 9:15, 16"
+        },
+        {
+          "book": "1TI",
+          "chapter": 4,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "1 Timothy 4:12"
+        }
+      ]
+    },
+    "ecc4-n20": {
+      "marker": "6",
+      "kind": "reading",
+      "anchor": "who",
+      "html": "<p>Heb. <i>who knoweth not to be admonished</i>, 1 Ki. 22. 6, 2 Ch. 16. 10; 24. 22; 25. 16.</p>",
+      "citations": [
+        {
+          "book": "1KI",
+          "chapter": 22,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "1 Kings 22:6"
+        },
+        {
+          "book": "2CH",
+          "chapter": 16,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "2 Chronicles 16:10"
+        },
+        {
+          "book": "2CH",
+          "chapter": 24,
+          "verses": [
+            [
+              22,
+              22
+            ]
+          ],
+          "label": "2 Chronicles 24:22"
+        },
+        {
+          "book": "2CH",
+          "chapter": 25,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "2 Chronicles 25:16"
+        }
+      ]
+    },
+    "ecc4-n21": {
+      "marker": "7",
+      "kind": "note",
+      "anchor": "admonished",
+      "html": "<p>‘Better is a poor and a wise child than an old and foolish king who will no more be admonished,’ either by the counsel of friends or the progress of opinions and providential signs and events. ‘When out of prison, he’—that is, the poor and wise child, ‘cometh to reign’—‘when also’—that is, when in addition to the old and foolish king’s refusal of admonition, such has been the result of his maladministration, that ‘he that was born in his kingdom became poor,’ and the public calamities demanded and compelled the elevation of another to obviate the evils of his foolish and disastrous reign.—<i>Note</i>, ‘<i>Child</i>’ does not necessarily signify an infant, but merely an inexperienced person, 1 Ki. 3. 7.—C.</p>",
+      "citations": [
+        {
+          "book": "1KI",
+          "chapter": 3,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "1 Kings 3:7"
+        }
+      ]
+    },
+    "ecc4-n22": {
+      "marker": "q",
+      "kind": "ref",
+      "anchor": "For",
+      "html": "<p class=\"note-refs\">Job 5. 11. Ps. 113. 7, 8. Ge. 41. 14, 40. 2 Sa. 7. 8.</p>",
+      "citations": [
+        {
+          "book": "JOB",
+          "chapter": 5,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Job 5:11"
+        },
+        {
+          "book": "PSA",
+          "chapter": 113,
+          "verses": [
+            [
+              7,
+              7
+            ],
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Psalms 113:7, 8"
+        },
+        {
+          "book": "GEN",
+          "chapter": 41,
+          "verses": [
+            [
+              14,
+              14
+            ],
+            [
+              40,
+              40
+            ]
+          ],
+          "label": "Genesis 41:14, 40"
+        },
+        {
+          "book": "2SA",
+          "chapter": 7,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "2 Samuel 7:8"
+        }
+      ]
+    },
+    "ecc4-n23": {
+      "marker": "r",
+      "kind": "ref",
+      "anchor": "he",
+      "html": "<p class=\"note-refs\">Da. 4. 31. La. 4. 20.</p>",
+      "citations": [
+        {
+          "book": "DAN",
+          "chapter": 4,
+          "verses": [
+            [
+              31,
+              31
+            ]
+          ],
+          "label": "Daniel 4:31"
+        },
+        {
+          "book": "LAM",
+          "chapter": 4,
+          "verses": [
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Lamentations 4:20"
+        }
+      ]
+    },
+    "ecc4-n24": {
+      "marker": "8",
+      "kind": "note",
+      "anchor": "child",
+      "html": "<p><i>Second child</i>—that is, the son of the ‘poor, but wise child,’ who was called to the throne with all the advantages of personal wisdom and popular accession.—C.</p>",
+      "citations": []
+    },
+    "ecc4-n25": {
+      "marker": "s",
+      "kind": "ref",
+      "anchor": "There",
+      "html": "<p class=\"note-refs\">2 Sa. 15. 12, 13; 20. 2. 1 Ki. 1. 5, 7, 40; 12. 10, 16.</p>",
+      "citations": [
+        {
+          "book": "2SA",
+          "chapter": 15,
+          "verses": [
+            [
+              12,
+              12
+            ],
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "2 Samuel 15:12, 13"
+        },
+        {
+          "book": "2SA",
+          "chapter": 20,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "2 Samuel 20:2"
+        },
+        {
+          "book": "1KI",
+          "chapter": 1,
+          "verses": [
+            [
+              5,
+              5
+            ],
+            [
+              7,
+              7
+            ],
+            [
+              40,
+              40
+            ]
+          ],
+          "label": "1 Kings 1:5, 7, 40"
+        },
+        {
+          "book": "1KI",
+          "chapter": 12,
+          "verses": [
+            [
+              10,
+              10
+            ],
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "1 Kings 12:10, 16"
+        }
+      ]
+    },
+    "ecc4-n26": {
+      "marker": "t",
+      "kind": "ref",
+      "anchor": "Surely",
+      "html": "<p class=\"note-refs\">ch. 1. 14; 2. 11, 17, 26.</p>",
+      "citations": [
+        {
+          "book": "ECC",
+          "chapter": 1,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Ecclesiastes 1:14"
+        },
+        {
+          "book": "ECC",
+          "chapter": 2,
+          "verses": [
+            [
+              11,
+              11
+            ],
+            [
+              17,
+              17
+            ],
+            [
+              26,
+              26
+            ]
+          ],
+          "label": "Ecclesiastes 2:11, 17, 26"
+        }
+      ]
+    }
+  },
+  "verseCommentary": {
+    "title": "CHAPTER IV.",
+    "items": [
+      {
+        "heading": "Ver. 1.",
+        "paragraphs": [
+          "From viewing the various works and judgment-seats of men, and the common graves of all living things, ‘I returned’ to examine the oppressions produced in these works, and legalized by the imperfect administration of human justice; and I found the oppressed and the oppressor alike comfortless.—Note, The books of Judges, of Kings, and of the Prophets abundantly testify, that when a people are oppressed, it is by God’s judgments upon their sins; while the examples of Pharaoh, Jeroboam, Belshazzar, and others, equally testify that the oppressor is judicially given over to his own ways, that he, in his turn, may become a warning to others in power. C."
+        ]
+      },
+      {
+        "heading": "Ver. 9.",
+        "paragraphs": [
+          "Almost all great works have been accomplished by two united spirits. Moses and Aaron, Joshua and Caleb, David and Jonathan, Elijah and Elisha, are striking examples in the Old Testament; and our Saviour is recorded in the New Testament to have sent his disciples ‘two and two,’ with his divine message of salvation. C."
+        ]
+      },
+      {
+        "heading": "Ver. 16.",
+        "paragraphs": [
+          "‘There is no end to all the people, to all by whom he is made a leader; but they that come after shall not rejoice in him.’ That is, the popularity even of the son, not of an old and foolish, but of a young and wise king, may soon pass away: such is the instability of human opinion, and the vanity of human praise. C."
+        ]
+      }
+    ]
+  },
+  "reflections": {
+    "title": "Chapter IV. Reflections.",
+    "paragraphs": [
+      "Into what a hell hath sin turned our earth! Men are often proud of transforming themselves into devils for tormenting their brethren. Often, through want of help and comfort, a man’s life is made worse than death or non-existence. And desperately wicked are men when even right and useful works do but rouse their envy. But great is the mercy that God, with whom every right work is accepted, will be our final Judge. Let me then be diligent in business, and work the work of God while it is called to-day. Sloth of any kind tends to make men poor and miserable. But unhappy are they who are selfish and covetous; and who, without any temptation, deny themselves the comforts of life, and make themselves slaves to business. It is absurd to covet all to themselves, when friendship and social connections are much more calculated to their help, comfort, and improvement. Kings are often but a plague to themselves and their restless people; and tottering honours are rather burdens than advantages."
+    ],
+    "continues": false
+  },
+  "prev": 3,
+  "next": 5,
+  "source": {
+    "pages": "1119-1120"
+  }
+}

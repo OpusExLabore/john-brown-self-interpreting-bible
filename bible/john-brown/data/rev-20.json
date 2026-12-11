@@ -1,0 +1,2234 @@
+{
+  "book": "Revelation",
+  "bookCode": "REV",
+  "chapter": 20,
+  "chapterLabel": "XX",
+  "title": "Revelation 20",
+  "summary": "<b>2</b> Satan bound for a thousand years. <b>6</b> The first resurrection: they blessed that have part therein. <b>7</b> Satan let loose again. <b>8</b> Gog and Magog. <b>10</b> The devil cast into the lake of fire and brimstone. <b>12</b> The last and general resurrection.",
+  "verses": [
+    {
+      "n": 1,
+      "html": "And I[[rev20-n01]] saw an angel[[rev20-n02]] come down from heaven, having the key of the bottomless pit and a great chain in his hand."
+    },
+    {
+      "n": 2,
+      "html": "And he laid hold[[rev20-n03]] on the dragon, that old serpent, which is the Devil, and Satan, and bound him a thousand years,[[rev20-n04]]"
+    },
+    {
+      "n": 3,
+      "html": "And[[rev20-n05]] cast him into the bottomless pit, and shut him up, and set a seal upon him,[[rev20-n06]] that he should deceive the nations no more,[[rev20-n07]] till [[rev20-n08]]the thousand years should be fulfilled: [[rev20-n09]]and after that he must be loosed a little season."
+    },
+    {
+      "n": 4,
+      "html": "And[[rev20-n10]] I saw thrones, and they sat upon them,[[rev20-n11]] and judgment was given unto them: and <em class=\"supplied\">I saw</em> [[rev20-n12]]the souls of them that were beheaded for the witness of Jesus, and for the word of God, and which had not worshipped the beast, neither his image, neither had received <em class=\"supplied\">his</em> mark upon their foreheads, or in their hands; and [[rev20-n13]]they lived and reigned with Christ a thousand years."
+    },
+    {
+      "n": 5,
+      "html": "But [[rev20-n14]]the rest of the dead lived not again until the thousand years were finished. This <em class=\"supplied\">is</em> the [[rev20-n15]]first resurrection."
+    },
+    {
+      "n": 6,
+      "html": "Blessed[[rev20-n16]] and holy <em class=\"supplied\">is</em> he that hath part in the first resurrection: on such the second death hath no power, but [[rev20-n17]]they shall be priests of God and of Christ, and shall reign with him a thousand years."
+    },
+    {
+      "n": 7,
+      "html": "And when the thousand years are expired, Satan shall be loosed out of his prison,"
+    },
+    {
+      "n": 8,
+      "html": "And shall [[rev20-n18]]go out to deceive the nations which[[rev20-n19]] are in the four quarters of the earth, Gog and Magog, to gather them together to battle: the number of whom <em class=\"supplied\">is</em> as the sand of the sea."
+    },
+    {
+      "n": 9,
+      "html": "And[[rev20-n20]] they went up on the breadth of the earth, and compassed [[rev20-n21]]the camp of the saints about, and the beloved city: and [[rev20-n22]]fire came down from God out of heaven, and devoured them."
+    },
+    {
+      "n": 10,
+      "html": "And[[rev20-n23]] the devil that deceived them was cast into the lake of fire and brimstone, where the beast and the false prophet <em class=\"supplied\">are</em>, and shall be tormented day and night for ever and ever."
+    },
+    {
+      "n": 11,
+      "html": "And[[rev20-n24]] I saw a great white throne, and him that sat on it, [[rev20-n25]]from whose face the earth and the heaven fled away; and there was found no place for them."
+    },
+    {
+      "n": 12,
+      "html": "And[[rev20-n26]] I saw the dead, small and great, stand before God; and the books were opened: and [[rev20-n27]]another book was opened, which is <em class=\"supplied\">the book</em> of life: and the dead were judged out of those things which were written in the books, according[[rev20-n28]] to their works."
+    },
+    {
+      "n": 13,
+      "html": "And[[rev20-n29]] the sea gave up the dead which were in it; and death and [[rev20-n30]]hell[[rev20-n31]] delivered up the dead which were in them: and [[rev20-n32]]they were judged every man according to their works."
+    },
+    {
+      "n": 14,
+      "html": "And[[rev20-n33]] death and hell were cast into the lake of fire.[[rev20-n34]] This is the second death."
+    },
+    {
+      "n": 15,
+      "html": "And[[rev20-n35]] whosoever was not found written in the book of life was cast into the lake of fire."
+    }
+  ],
+  "notes": {
+    "rev20-n01": {
+      "marker": "a",
+      "kind": "ref",
+      "anchor": "I",
+      "html": "<p class=\"note-refs\">ch. 11. 15, 17; 1. 18; 9. 1. 1 Pe. 3. 22. Mat. 8. 29. Ps. 76. 10, 12. Lu. 8. 31; 11. 21, 22.</p>",
+      "citations": [
+        {
+          "book": "REV",
+          "chapter": 11,
+          "verses": [
+            [
+              15,
+              15
+            ],
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Revelation 11:15, 17"
+        },
+        {
+          "book": "REV",
+          "chapter": 1,
+          "verses": [
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Revelation 1:18"
+        },
+        {
+          "book": "REV",
+          "chapter": 9,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Revelation 9:1"
+        },
+        {
+          "book": "1PE",
+          "chapter": 3,
+          "verses": [
+            [
+              22,
+              22
+            ]
+          ],
+          "label": "1 Peter 3:22"
+        },
+        {
+          "book": "MAT",
+          "chapter": 8,
+          "verses": [
+            [
+              29,
+              29
+            ]
+          ],
+          "label": "Matthew 8:29"
+        },
+        {
+          "book": "PSA",
+          "chapter": 76,
+          "verses": [
+            [
+              10,
+              10
+            ],
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Psalms 76:10, 12"
+        },
+        {
+          "book": "LUK",
+          "chapter": 8,
+          "verses": [
+            [
+              31,
+              31
+            ]
+          ],
+          "label": "Luke 8:31"
+        },
+        {
+          "book": "LUK",
+          "chapter": 11,
+          "verses": [
+            [
+              21,
+              21
+            ],
+            [
+              22,
+              22
+            ]
+          ],
+          "label": "Luke 11:21, 22"
+        }
+      ]
+    },
+    "rev20-n02": {
+      "marker": "1",
+      "kind": "note",
+      "anchor": "angel",
+      "html": "<p>This ‘angel’ having ‘the key’ seems to indicate Christ, who is self-characterized by possession of ‘the keys of hell and death,’ ch. 1. 18.—C.</p>",
+      "citations": [
+        {
+          "book": "REV",
+          "chapter": 1,
+          "verses": [
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Revelation 1:18"
+        }
+      ]
+    },
+    "rev20-n03": {
+      "marker": "b",
+      "kind": "ref",
+      "anchor": "hold",
+      "html": "<p class=\"note-refs\">ch. 12. 9. Mat. 16. 23. Jn. 6. 70. ch. 2. 10. 2 Pe. 2. 4. Jude 6. 1 Pe. 5. 8. Job 2. 1.</p>",
+      "citations": [
+        {
+          "book": "REV",
+          "chapter": 12,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Revelation 12:9"
+        },
+        {
+          "book": "MAT",
+          "chapter": 16,
+          "verses": [
+            [
+              23,
+              23
+            ]
+          ],
+          "label": "Matthew 16:23"
+        },
+        {
+          "book": "JHN",
+          "chapter": 6,
+          "verses": [
+            [
+              70,
+              70
+            ]
+          ],
+          "label": "John 6:70"
+        },
+        {
+          "book": "REV",
+          "chapter": 2,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Revelation 2:10"
+        },
+        {
+          "book": "2PE",
+          "chapter": 2,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "2 Peter 2:4"
+        },
+        {
+          "book": "JUD",
+          "chapter": 1,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Jude 1:6"
+        },
+        {
+          "book": "1PE",
+          "chapter": 5,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "1 Peter 5:8"
+        },
+        {
+          "book": "JOB",
+          "chapter": 2,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Job 2:1"
+        }
+      ]
+    },
+    "rev20-n04": {
+      "marker": "2",
+      "kind": "note",
+      "anchor": "years",
+      "html": "<p>Satan was the first, the greatest, and the last of man’s enemies, and of Christ’s enemies. All the others were but instruments in Satan’s hands, employed to carry out his foul designs. He has been, and is, and shall be the prime mover in every effort to complete man’s ruin; and Christ, as man’s glorious deliverer, can get no rest until Satan is completely overthrown. Of this overthrow we have a prophetic account in this chapter.—P.</p>",
+      "citations": []
+    },
+    "rev20-n05": {
+      "marker": "c",
+      "kind": "ref",
+      "anchor": "And",
+      "html": "<p class=\"note-refs\">With Da. 6. 17. Mat. 27. 66; 8. 29.</p>",
+      "citations": [
+        {
+          "book": "DAN",
+          "chapter": 6,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Daniel 6:17"
+        },
+        {
+          "book": "MAT",
+          "chapter": 27,
+          "verses": [
+            [
+              66,
+              66
+            ]
+          ],
+          "label": "Matthew 27:66"
+        },
+        {
+          "book": "MAT",
+          "chapter": 8,
+          "verses": [
+            [
+              29,
+              29
+            ]
+          ],
+          "label": "Matthew 8:29"
+        }
+      ]
+    },
+    "rev20-n06": {
+      "marker": "d",
+      "kind": "ref",
+      "anchor": "him",
+      "html": "<p class=\"note-refs\">ch. 16. 14, 16; ver. 8.</p>",
+      "citations": [
+        {
+          "book": "REV",
+          "chapter": 16,
+          "verses": [
+            [
+              14,
+              14
+            ],
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Revelation 16:14, 16"
+        },
+        {
+          "book": "REV",
+          "chapter": 20,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Revelation 20:8"
+        }
+      ]
+    },
+    "rev20-n07": {
+      "marker": "3",
+      "kind": "note",
+      "anchor": "more",
+      "html": "<p><i>That he should deceive the nations no more</i> into false estimates of glory, love of war, oppression of the weak, usurpation of Christ’s authority over his church, support of false doctrines, idolatry, and practice of slavery, &amp;c. &amp;c.—C.</p>",
+      "citations": []
+    },
+    "rev20-n08": {
+      "marker": "e",
+      "kind": "ref",
+      "anchor": "the",
+      "html": "<p class=\"note-refs\">Ps. 90. 4; 105. 8. 2 Pe. 3. 8.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 90,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Psalms 90:4"
+        },
+        {
+          "book": "PSA",
+          "chapter": 105,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Psalms 105:8"
+        },
+        {
+          "book": "2PE",
+          "chapter": 3,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "2 Peter 3:8"
+        }
+      ]
+    },
+    "rev20-n09": {
+      "marker": "g",
+      "kind": "ref",
+      "anchor": "and",
+      "html": "<p class=\"note-refs\">ver. 7–10.</p>",
+      "citations": [
+        {
+          "book": "REV",
+          "chapter": 20,
+          "verses": [
+            [
+              7,
+              10
+            ]
+          ],
+          "label": "Revelation 20:7–10"
+        }
+      ]
+    },
+    "rev20-n10": {
+      "marker": "h",
+      "kind": "ref",
+      "anchor": "And",
+      "html": "<p class=\"note-refs\">Da. 7. 9, 18, 22, 27; 12. 4. 1 Co. 6. 2, 3. Mat. 19. 28. Lu. 22. 30.</p>",
+      "citations": [
+        {
+          "book": "DAN",
+          "chapter": 7,
+          "verses": [
+            [
+              9,
+              9
+            ],
+            [
+              18,
+              18
+            ],
+            [
+              22,
+              22
+            ],
+            [
+              27,
+              27
+            ]
+          ],
+          "label": "Daniel 7:9, 18, 22, 27"
+        },
+        {
+          "book": "DAN",
+          "chapter": 12,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Daniel 12:4"
+        },
+        {
+          "book": "1CO",
+          "chapter": 6,
+          "verses": [
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "1 Corinthians 6:2, 3"
+        },
+        {
+          "book": "MAT",
+          "chapter": 19,
+          "verses": [
+            [
+              28,
+              28
+            ]
+          ],
+          "label": "Matthew 19:28"
+        },
+        {
+          "book": "LUK",
+          "chapter": 22,
+          "verses": [
+            [
+              30,
+              30
+            ]
+          ],
+          "label": "Luke 22:30"
+        }
+      ]
+    },
+    "rev20-n11": {
+      "marker": "4",
+      "kind": "note",
+      "anchor": "them",
+      "html": "<p><i>They sat upon them.</i> Who? The risen saints immediately after introduced.—C.</p>",
+      "citations": []
+    },
+    "rev20-n12": {
+      "marker": "i",
+      "kind": "ref",
+      "anchor": "the",
+      "html": "<p class=\"note-refs\">ch. 6. 9; 13. 4, 12, 15–17; 15. 2.</p>",
+      "citations": [
+        {
+          "book": "REV",
+          "chapter": 6,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Revelation 6:9"
+        },
+        {
+          "book": "REV",
+          "chapter": 13,
+          "verses": [
+            [
+              4,
+              4
+            ],
+            [
+              12,
+              12
+            ],
+            [
+              15,
+              17
+            ]
+          ],
+          "label": "Revelation 13:4, 12, 15–17"
+        },
+        {
+          "book": "REV",
+          "chapter": 15,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Revelation 15:2"
+        }
+      ]
+    },
+    "rev20-n13": {
+      "marker": "j",
+      "kind": "ref",
+      "anchor": "they",
+      "html": "<p class=\"note-refs\">1 Pe. 2. 9. ch. 11. 11, 15. Ro. 11. 15. Da. 2. 44; 7. 18, 22, 27. Ps. lxxii. cxlix. Is. xii. xxv. xxxv. xlix. lx.–lxvi. Je. xxxi. xxxiii. Eze. xxxiv. xxxvi. xxxvii. xl.–xlviii. Mi. iv. v. Ho. 1. 10, 11; ii. iii. Am. 9. 11–15. Joel 3. 17–21. Obad. 20, 21. Zep. iii. Zec. ii. x. xii. xiv. Ro. 11. 2–32. ch. 5. 10; 1. 6; ver. 6; ch. xxi. xxii.</p>",
+      "citations": [
+        {
+          "book": "1PE",
+          "chapter": 2,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "1 Peter 2:9"
+        },
+        {
+          "book": "REV",
+          "chapter": 11,
+          "verses": [
+            [
+              11,
+              11
+            ],
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Revelation 11:11, 15"
+        },
+        {
+          "book": "ROM",
+          "chapter": 11,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Romans 11:15"
+        },
+        {
+          "book": "DAN",
+          "chapter": 2,
+          "verses": [
+            [
+              44,
+              44
+            ]
+          ],
+          "label": "Daniel 2:44"
+        },
+        {
+          "book": "DAN",
+          "chapter": 7,
+          "verses": [
+            [
+              18,
+              18
+            ],
+            [
+              22,
+              22
+            ],
+            [
+              27,
+              27
+            ]
+          ],
+          "label": "Daniel 7:18, 22, 27"
+        },
+        {
+          "book": "PSA",
+          "chapter": 72,
+          "verses": [
+            [
+              1,
+              20
+            ]
+          ],
+          "whole": true,
+          "label": "Psalms 72"
+        },
+        {
+          "book": "ISA",
+          "chapter": 12,
+          "verses": [
+            [
+              1,
+              6
+            ]
+          ],
+          "whole": true,
+          "label": "Isaiah 12"
+        },
+        {
+          "book": "JER",
+          "chapter": 31,
+          "verses": [
+            [
+              1,
+              40
+            ]
+          ],
+          "whole": true,
+          "label": "Jeremiah 31"
+        },
+        {
+          "book": "EZK",
+          "chapter": 34,
+          "verses": [
+            [
+              1,
+              31
+            ]
+          ],
+          "whole": true,
+          "label": "Ezekiel 34"
+        },
+        {
+          "book": "MIC",
+          "chapter": 4,
+          "verses": [
+            [
+              1,
+              13
+            ]
+          ],
+          "whole": true,
+          "label": "Micah 4"
+        },
+        {
+          "book": "HOS",
+          "chapter": 1,
+          "verses": [
+            [
+              10,
+              10
+            ],
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Hosea 1:10, 11"
+        },
+        {
+          "book": "AMO",
+          "chapter": 9,
+          "verses": [
+            [
+              11,
+              15
+            ]
+          ],
+          "label": "Amos 9:11–15"
+        },
+        {
+          "book": "JOL",
+          "chapter": 3,
+          "verses": [
+            [
+              17,
+              21
+            ]
+          ],
+          "label": "Joel 3:17–21"
+        },
+        {
+          "book": "OBA",
+          "chapter": 1,
+          "verses": [
+            [
+              20,
+              20
+            ],
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "Obadiah 1:20, 21"
+        },
+        {
+          "book": "ZEP",
+          "chapter": 3,
+          "verses": [
+            [
+              1,
+              20
+            ]
+          ],
+          "whole": true,
+          "label": "Zephaniah 3"
+        },
+        {
+          "book": "ZEC",
+          "chapter": 2,
+          "verses": [
+            [
+              1,
+              13
+            ]
+          ],
+          "whole": true,
+          "label": "Zechariah 2"
+        },
+        {
+          "book": "ROM",
+          "chapter": 11,
+          "verses": [
+            [
+              2,
+              32
+            ]
+          ],
+          "label": "Romans 11:2–32"
+        },
+        {
+          "book": "REV",
+          "chapter": 5,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Revelation 5:10"
+        },
+        {
+          "book": "REV",
+          "chapter": 1,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Revelation 1:6"
+        },
+        {
+          "book": "REV",
+          "chapter": 20,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Revelation 20:6"
+        },
+        {
+          "book": "REV",
+          "chapter": 21,
+          "verses": [
+            [
+              1,
+              27
+            ]
+          ],
+          "whole": true,
+          "label": "Revelation 21"
+        }
+      ]
+    },
+    "rev20-n14": {
+      "marker": "k",
+      "kind": "ref",
+      "anchor": "the",
+      "html": "<p class=\"note-refs\">See ver. 8, 9.</p>",
+      "citations": [
+        {
+          "book": "REV",
+          "chapter": 20,
+          "verses": [
+            [
+              8,
+              8
+            ],
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Revelation 20:8, 9"
+        }
+      ]
+    },
+    "rev20-n15": {
+      "marker": "l",
+      "kind": "ref",
+      "anchor": "first",
+      "html": "<p class=\"note-refs\">ch. 11. 11, 15. Ro. 11. 15. Eze. 37. 2–14. Col. 3. 1. Jn. 5. 25; 11. 25. Ep. 2. 6; 5. 14.</p>",
+      "citations": [
+        {
+          "book": "REV",
+          "chapter": 11,
+          "verses": [
+            [
+              11,
+              11
+            ],
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Revelation 11:11, 15"
+        },
+        {
+          "book": "ROM",
+          "chapter": 11,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Romans 11:15"
+        },
+        {
+          "book": "EZK",
+          "chapter": 37,
+          "verses": [
+            [
+              2,
+              14
+            ]
+          ],
+          "label": "Ezekiel 37:2–14"
+        },
+        {
+          "book": "COL",
+          "chapter": 3,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Colossians 3:1"
+        },
+        {
+          "book": "JHN",
+          "chapter": 5,
+          "verses": [
+            [
+              25,
+              25
+            ]
+          ],
+          "label": "John 5:25"
+        },
+        {
+          "book": "JHN",
+          "chapter": 11,
+          "verses": [
+            [
+              25,
+              25
+            ]
+          ],
+          "label": "John 11:25"
+        },
+        {
+          "book": "EPH",
+          "chapter": 2,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Ephesians 2:6"
+        },
+        {
+          "book": "EPH",
+          "chapter": 5,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Ephesians 5:14"
+        }
+      ]
+    },
+    "rev20-n16": {
+      "marker": "n",
+      "kind": "ref",
+      "anchor": "Blessed",
+      "html": "<p class=\"note-refs\">Da. 12. 12. Is. 4. 3. ch. 2. 11; 21. 8; ver. 14.</p>",
+      "citations": [
+        {
+          "book": "DAN",
+          "chapter": 12,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Daniel 12:12"
+        },
+        {
+          "book": "ISA",
+          "chapter": 4,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Isaiah 4:3"
+        },
+        {
+          "book": "REV",
+          "chapter": 2,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Revelation 2:11"
+        },
+        {
+          "book": "REV",
+          "chapter": 21,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Revelation 21:8"
+        },
+        {
+          "book": "REV",
+          "chapter": 20,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Revelation 20:14"
+        }
+      ]
+    },
+    "rev20-n17": {
+      "marker": "o",
+      "kind": "ref",
+      "anchor": "they",
+      "html": "<p class=\"note-refs\">Is. 61. 6. 1 Pe. 2. 9. Ro. 8. 17. 2 Ti. 2. 12. ch. 1. 6; 5. 10; 6. 9–11.</p>",
+      "citations": [
+        {
+          "book": "ISA",
+          "chapter": 61,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Isaiah 61:6"
+        },
+        {
+          "book": "1PE",
+          "chapter": 2,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "1 Peter 2:9"
+        },
+        {
+          "book": "ROM",
+          "chapter": 8,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Romans 8:17"
+        },
+        {
+          "book": "2TI",
+          "chapter": 2,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "2 Timothy 2:12"
+        },
+        {
+          "book": "REV",
+          "chapter": 1,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Revelation 1:6"
+        },
+        {
+          "book": "REV",
+          "chapter": 5,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Revelation 5:10"
+        },
+        {
+          "book": "REV",
+          "chapter": 6,
+          "verses": [
+            [
+              9,
+              11
+            ]
+          ],
+          "label": "Revelation 6:9–11"
+        }
+      ]
+    },
+    "rev20-n18": {
+      "marker": "p",
+      "kind": "ref",
+      "anchor": "go",
+      "html": "<p class=\"note-refs\">Job 1. 7. 1 Pe. 5. 8. ver. 3, 10.</p>",
+      "citations": [
+        {
+          "book": "JOB",
+          "chapter": 1,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Job 1:7"
+        },
+        {
+          "book": "1PE",
+          "chapter": 5,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "1 Peter 5:8"
+        },
+        {
+          "book": "REV",
+          "chapter": 20,
+          "verses": [
+            [
+              3,
+              3
+            ],
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Revelation 20:3, 10"
+        }
+      ]
+    },
+    "rev20-n19": {
+      "marker": "q",
+      "kind": "ref",
+      "anchor": "which",
+      "html": "<p class=\"note-refs\">With Eze. xxxviii. xxxix. ch. 16. 14; 11. 17; 12. 17.</p>",
+      "citations": [
+        {
+          "book": "EZK",
+          "chapter": 38,
+          "verses": [
+            [
+              1,
+              23
+            ]
+          ],
+          "whole": true,
+          "label": "Ezekiel 38"
+        },
+        {
+          "book": "REV",
+          "chapter": 16,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Revelation 16:14"
+        },
+        {
+          "book": "REV",
+          "chapter": 11,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Revelation 11:17"
+        },
+        {
+          "book": "REV",
+          "chapter": 12,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Revelation 12:17"
+        }
+      ]
+    },
+    "rev20-n20": {
+      "marker": "r",
+      "kind": "ref",
+      "anchor": "And",
+      "html": "<p class=\"note-refs\">With Is. 8. 8. Eze. 38. 9, 16. Hab. 1. 6.</p>",
+      "citations": [
+        {
+          "book": "ISA",
+          "chapter": 8,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Isaiah 8:8"
+        },
+        {
+          "book": "EZK",
+          "chapter": 38,
+          "verses": [
+            [
+              9,
+              9
+            ],
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Ezekiel 38:9, 16"
+        },
+        {
+          "book": "HAB",
+          "chapter": 1,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Habakkuk 1:6"
+        }
+      ]
+    },
+    "rev20-n21": {
+      "marker": "s",
+      "kind": "ref",
+      "anchor": "the",
+      "html": "<p class=\"note-refs\">Mat. 16. 16. ch. 2. 3. Mi. 2. 13. Eze. 48. 35. ch. xxi.</p>",
+      "citations": [
+        {
+          "book": "MAT",
+          "chapter": 16,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Matthew 16:16"
+        },
+        {
+          "book": "REV",
+          "chapter": 2,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Revelation 2:3"
+        },
+        {
+          "book": "MIC",
+          "chapter": 2,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "Micah 2:13"
+        },
+        {
+          "book": "EZK",
+          "chapter": 48,
+          "verses": [
+            [
+              35,
+              35
+            ]
+          ],
+          "label": "Ezekiel 48:35"
+        },
+        {
+          "book": "REV",
+          "chapter": 21,
+          "verses": [
+            [
+              1,
+              27
+            ]
+          ],
+          "whole": true,
+          "label": "Revelation 21"
+        }
+      ]
+    },
+    "rev20-n22": {
+      "marker": "t",
+      "kind": "ref",
+      "anchor": "fire",
+      "html": "<p class=\"note-refs\">With Is. 30. 33; 37. 36. Eze. 38. 22; 39. 6, 9, 10. 2 Th. 1. 8. Jude 1, 7.</p>",
+      "citations": [
+        {
+          "book": "ISA",
+          "chapter": 30,
+          "verses": [
+            [
+              33,
+              33
+            ]
+          ],
+          "label": "Isaiah 30:33"
+        },
+        {
+          "book": "ISA",
+          "chapter": 37,
+          "verses": [
+            [
+              36,
+              36
+            ]
+          ],
+          "label": "Isaiah 37:36"
+        },
+        {
+          "book": "EZK",
+          "chapter": 38,
+          "verses": [
+            [
+              22,
+              22
+            ]
+          ],
+          "label": "Ezekiel 38:22"
+        },
+        {
+          "book": "EZK",
+          "chapter": 39,
+          "verses": [
+            [
+              6,
+              6
+            ],
+            [
+              9,
+              9
+            ],
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Ezekiel 39:6, 9, 10"
+        },
+        {
+          "book": "2TH",
+          "chapter": 1,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "2 Thessalonians 1:8"
+        },
+        {
+          "book": "JUD",
+          "chapter": 1,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Jude 1:1, 7"
+        }
+      ]
+    },
+    "rev20-n23": {
+      "marker": "u",
+      "kind": "ref",
+      "anchor": "And",
+      "html": "<p class=\"note-refs\">Ge. 19. 20, 24, 25. Mat. 25. 41. Da. 7. 11. ch. 14. 10, 11; 19. 20; ver. 15.</p>",
+      "citations": [
+        {
+          "book": "GEN",
+          "chapter": 19,
+          "verses": [
+            [
+              20,
+              20
+            ],
+            [
+              24,
+              24
+            ],
+            [
+              25,
+              25
+            ]
+          ],
+          "label": "Genesis 19:20, 24, 25"
+        },
+        {
+          "book": "MAT",
+          "chapter": 25,
+          "verses": [
+            [
+              41,
+              41
+            ]
+          ],
+          "label": "Matthew 25:41"
+        },
+        {
+          "book": "DAN",
+          "chapter": 7,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Daniel 7:11"
+        },
+        {
+          "book": "REV",
+          "chapter": 14,
+          "verses": [
+            [
+              10,
+              10
+            ],
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Revelation 14:10, 11"
+        },
+        {
+          "book": "REV",
+          "chapter": 19,
+          "verses": [
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Revelation 19:20"
+        },
+        {
+          "book": "REV",
+          "chapter": 20,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Revelation 20:15"
+        }
+      ]
+    },
+    "rev20-n24": {
+      "marker": "v",
+      "kind": "ref",
+      "anchor": "And",
+      "html": "<p class=\"note-refs\">Mat. 25. 31. Ac. 17. 30, 31. Jn. 16. 11. Ps. 89. 14; 97. 2.</p>",
+      "citations": [
+        {
+          "book": "MAT",
+          "chapter": 25,
+          "verses": [
+            [
+              31,
+              31
+            ]
+          ],
+          "label": "Matthew 25:31"
+        },
+        {
+          "book": "ACT",
+          "chapter": 17,
+          "verses": [
+            [
+              30,
+              30
+            ],
+            [
+              31,
+              31
+            ]
+          ],
+          "label": "Acts 17:30, 31"
+        },
+        {
+          "book": "JHN",
+          "chapter": 16,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "John 16:11"
+        },
+        {
+          "book": "PSA",
+          "chapter": 89,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Psalms 89:14"
+        },
+        {
+          "book": "PSA",
+          "chapter": 97,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Psalms 97:2"
+        }
+      ]
+    },
+    "rev20-n25": {
+      "marker": "x",
+      "kind": "ref",
+      "anchor": "from",
+      "html": "<p class=\"note-refs\">Da. 2. 35. 2 Pe. 3. 7–12. ch. 6. 14; 16. 20.</p>",
+      "citations": [
+        {
+          "book": "DAN",
+          "chapter": 2,
+          "verses": [
+            [
+              35,
+              35
+            ]
+          ],
+          "label": "Daniel 2:35"
+        },
+        {
+          "book": "2PE",
+          "chapter": 3,
+          "verses": [
+            [
+              7,
+              12
+            ]
+          ],
+          "label": "2 Peter 3:7–12"
+        },
+        {
+          "book": "REV",
+          "chapter": 6,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Revelation 6:14"
+        },
+        {
+          "book": "REV",
+          "chapter": 16,
+          "verses": [
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Revelation 16:20"
+        }
+      ]
+    },
+    "rev20-n26": {
+      "marker": "y",
+      "kind": "ref",
+      "anchor": "And",
+      "html": "<p class=\"note-refs\">Jn. 5. 22. 1 Th. 4. 15–17. Ro. 14. 12. 2 Co. 5. 10. Da. 7. 10. He. 4. 13. Je. 17. 10; 32. 19. Mal. 3. 16.</p>",
+      "citations": [
+        {
+          "book": "JHN",
+          "chapter": 5,
+          "verses": [
+            [
+              22,
+              22
+            ]
+          ],
+          "label": "John 5:22"
+        },
+        {
+          "book": "1TH",
+          "chapter": 4,
+          "verses": [
+            [
+              15,
+              17
+            ]
+          ],
+          "label": "1 Thessalonians 4:15–17"
+        },
+        {
+          "book": "ROM",
+          "chapter": 14,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Romans 14:12"
+        },
+        {
+          "book": "2CO",
+          "chapter": 5,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "2 Corinthians 5:10"
+        },
+        {
+          "book": "DAN",
+          "chapter": 7,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Daniel 7:10"
+        },
+        {
+          "book": "HEB",
+          "chapter": 4,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "Hebrews 4:13"
+        },
+        {
+          "book": "JER",
+          "chapter": 17,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Jeremiah 17:10"
+        },
+        {
+          "book": "JER",
+          "chapter": 32,
+          "verses": [
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Jeremiah 32:19"
+        },
+        {
+          "book": "MAL",
+          "chapter": 3,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Malachi 3:16"
+        }
+      ]
+    },
+    "rev20-n27": {
+      "marker": "z",
+      "kind": "ref",
+      "anchor": "another",
+      "html": "<p class=\"note-refs\">Da. 12. 1. ch. 3. 5; 13. 8; 17. 8; 21. 27. Phi. 4. 3.</p>",
+      "citations": [
+        {
+          "book": "DAN",
+          "chapter": 12,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Daniel 12:1"
+        },
+        {
+          "book": "REV",
+          "chapter": 3,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Revelation 3:5"
+        },
+        {
+          "book": "REV",
+          "chapter": 13,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Revelation 13:8"
+        },
+        {
+          "book": "REV",
+          "chapter": 17,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Revelation 17:8"
+        },
+        {
+          "book": "REV",
+          "chapter": 21,
+          "verses": [
+            [
+              27,
+              27
+            ]
+          ],
+          "label": "Revelation 21:27"
+        },
+        {
+          "book": "PHP",
+          "chapter": 4,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Philippians 4:3"
+        }
+      ]
+    },
+    "rev20-n28": {
+      "marker": "a",
+      "kind": "ref",
+      "anchor": "according",
+      "html": "<p class=\"note-refs\">Ec. 12. 14. Je. 17. 10; 32. 19. Mat. 16. 27. ch. 2. 23; 22. 12. Ro. 2. 6. See ver. 13.</p>",
+      "citations": [
+        {
+          "book": "ECC",
+          "chapter": 12,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Ecclesiastes 12:14"
+        },
+        {
+          "book": "JER",
+          "chapter": 17,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Jeremiah 17:10"
+        },
+        {
+          "book": "JER",
+          "chapter": 32,
+          "verses": [
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Jeremiah 32:19"
+        },
+        {
+          "book": "MAT",
+          "chapter": 16,
+          "verses": [
+            [
+              27,
+              27
+            ]
+          ],
+          "label": "Matthew 16:27"
+        },
+        {
+          "book": "REV",
+          "chapter": 2,
+          "verses": [
+            [
+              23,
+              23
+            ]
+          ],
+          "label": "Revelation 2:23"
+        },
+        {
+          "book": "REV",
+          "chapter": 22,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Revelation 22:12"
+        },
+        {
+          "book": "ROM",
+          "chapter": 2,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Romans 2:6"
+        },
+        {
+          "book": "REV",
+          "chapter": 20,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "Revelation 20:13"
+        }
+      ]
+    },
+    "rev20-n29": {
+      "marker": "b",
+      "kind": "ref",
+      "anchor": "And",
+      "html": "<p class=\"note-refs\">1 Co. 15. 51, 52. 1 Th. 4. 15, 17. ch. 6. 8. Jn. 5. 28, 29.</p>",
+      "citations": [
+        {
+          "book": "1CO",
+          "chapter": 15,
+          "verses": [
+            [
+              51,
+              51
+            ],
+            [
+              52,
+              52
+            ]
+          ],
+          "label": "1 Corinthians 15:51, 52"
+        },
+        {
+          "book": "1TH",
+          "chapter": 4,
+          "verses": [
+            [
+              15,
+              15
+            ],
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "1 Thessalonians 4:15, 17"
+        },
+        {
+          "book": "REV",
+          "chapter": 6,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Revelation 6:8"
+        },
+        {
+          "book": "JHN",
+          "chapter": 5,
+          "verses": [
+            [
+              28,
+              28
+            ],
+            [
+              29,
+              29
+            ]
+          ],
+          "label": "John 5:28, 29"
+        }
+      ]
+    },
+    "rev20-n30": {
+      "marker": "5",
+      "kind": "reading",
+      "anchor": "hell",
+      "html": "<p>Or, <i>the grave</i>.</p>",
+      "citations": []
+    },
+    "rev20-n31": {
+      "marker": "6",
+      "kind": "note",
+      "anchor": "hell",
+      "html": "<p><i>Death and hell.</i> Rather, ‘death and hades’—the visible and invisible places of the dead—the one rendering up the bodies, the other the spirits.—C.</p>",
+      "citations": []
+    },
+    "rev20-n32": {
+      "marker": "c",
+      "kind": "ref",
+      "anchor": "they",
+      "html": "<p class=\"note-refs\">Mat. 25. 31–46; 16. 17. Je. 32. 19. See ver. 12.</p>",
+      "citations": [
+        {
+          "book": "MAT",
+          "chapter": 25,
+          "verses": [
+            [
+              31,
+              46
+            ]
+          ],
+          "label": "Matthew 25:31–46"
+        },
+        {
+          "book": "MAT",
+          "chapter": 16,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Matthew 16:17"
+        },
+        {
+          "book": "JER",
+          "chapter": 32,
+          "verses": [
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Jeremiah 32:19"
+        },
+        {
+          "book": "REV",
+          "chapter": 20,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Revelation 20:12"
+        }
+      ]
+    },
+    "rev20-n33": {
+      "marker": "d",
+      "kind": "ref",
+      "anchor": "And",
+      "html": "<p class=\"note-refs\">Ho. 13. 14. 1 Co. 15. 26, 54, 55, with ch. 2. 11; 21. 8; ver. 6.</p>",
+      "citations": [
+        {
+          "book": "HOS",
+          "chapter": 13,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Hosea 13:14"
+        },
+        {
+          "book": "1CO",
+          "chapter": 15,
+          "verses": [
+            [
+              26,
+              26
+            ],
+            [
+              54,
+              54
+            ],
+            [
+              55,
+              55
+            ]
+          ],
+          "label": "1 Corinthians 15:26, 54, 55"
+        },
+        {
+          "book": "REV",
+          "chapter": 2,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Revelation 2:11"
+        },
+        {
+          "book": "REV",
+          "chapter": 21,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Revelation 21:8"
+        },
+        {
+          "book": "REV",
+          "chapter": 20,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Revelation 20:6"
+        }
+      ]
+    },
+    "rev20-n34": {
+      "marker": "7",
+      "kind": "note",
+      "anchor": "fire",
+      "html": "<p>‘Death and hades’ are here put for ‘him that hath the power of death, with all his principalities’ (He. 2. 14. Ep. 6. 12), even as a king or people are often called by the name of a kingdom or country.—C.</p>",
+      "citations": [
+        {
+          "book": "HEB",
+          "chapter": 2,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Hebrews 2:14"
+        },
+        {
+          "book": "EPH",
+          "chapter": 6,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Ephesians 6:12"
+        }
+      ]
+    },
+    "rev20-n35": {
+      "marker": "e",
+      "kind": "ref",
+      "anchor": "And",
+      "html": "<p class=\"note-refs\">ch. 21. 8; 22. 15; 19. 20. Mat. 25. 41, 46; 3. 12. Mar. 9. 43, 48.</p>",
+      "citations": [
+        {
+          "book": "REV",
+          "chapter": 21,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Revelation 21:8"
+        },
+        {
+          "book": "REV",
+          "chapter": 22,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Revelation 22:15"
+        },
+        {
+          "book": "REV",
+          "chapter": 19,
+          "verses": [
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Revelation 19:20"
+        },
+        {
+          "book": "MAT",
+          "chapter": 25,
+          "verses": [
+            [
+              41,
+              41
+            ],
+            [
+              46,
+              46
+            ]
+          ],
+          "label": "Matthew 25:41, 46"
+        },
+        {
+          "book": "MAT",
+          "chapter": 3,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Matthew 3:12"
+        },
+        {
+          "book": "MRK",
+          "chapter": 9,
+          "verses": [
+            [
+              43,
+              43
+            ],
+            [
+              48,
+              48
+            ]
+          ],
+          "label": "Mark 9:43, 48"
+        }
+      ]
+    }
+  },
+  "reflections": {
+    "title": "Chapter XX. Reflections.",
+    "paragraphs": [
+      "Glorious is the period of light, life, liberty, love, peace, purity, joy, and triumph which the church of true believers shall enjoy even on earth, after a long, long night of darkness, trouble, and oppression. When Satan is restrained by Christ, and the Holy Ghost poured out, with what power, spirituality, and splendour shall the cause of Christ revive! They who in evil times had faithfully adhered to the truth shall, in their persons, or in the numerous multitudes of their converted successors, live and reign under the protection and smiles of their Redeemer. But no happiness on earth is unmovable or everlasting. Satan and his wicked instruments will always disturb the beloved saints and city of the Lord to their utmost; but quickly shall their most furious and joint attacks issue in their universal and everlasting destruction. In what a public and awful manner the general resurrection and last judgment will shut up the scenes of time! How great and glorious the Judge! how tremendous the tribunal! how numerous and serious the panels! how exact the trial! Just, but awful and irrevocable, shall be the decisions, and infinitely important and lasting the execution."
+    ],
+    "continues": false
+  },
+  "prev": 19,
+  "next": 21,
+  "source": {
+    "pages": "536-537"
+  },
+  "verseCommentary": {
+    "title": "CHAPTER XX.",
+    "items": [
+      {
+        "heading": "Ver. 2–14.",
+        "paragraphs": [
+          "Ver. 2–7. Whether the millennium or THOUSAND YEARS here mentioned denotes precisely a thousand of our years, or only many years, as the term thousand is taken, De. 1. 11; 7. 9; 32. 30; Ps. 90. 4; 91. 7; 105. 8; Ec. 6. 6; Is. 30. 17; 60. 22; 2 Pe. 3. 8, I cannot determine. The glory and happiness of this thousand years’ reign of the saints is to be understood, not literally, but spiritually and figuratively, according to the common style of the book. It could not consist with the happiness of the saints to leave the heavenly mansions and live in bodies needing meat and drink; nor, if their bodies were raised spiritual and incorruptible, would they need any such thing; and in vain would Satan instigate the wicked to war against and cut off spiritual and incorruptible bodies. The dead in Christ are also represented as all rising together at the last day. And a proper resurrection is never in Scripture represented as a reviving or living again of the soul, but of the body. The resurrection of the martyrs’ and confessors’ souls here spoken of must therefore mean, not the resurrection of these deceased persons, but the remarkable reformation, deliverance, comfort, and activity of the church in their successors, Ro. 11. 15; Eze. 37. 1–14; Ps. 85. 6; Ho. 6. 2, 3; Zec. 10. 1.—And as Elijah is represented as living in John Baptist, Mat. 11. 14; 17. 12; Lu. 1. 17, and antichristian Rome is called in this book Sodom, Egypt, and Babylon, on account of her likeness to them in luxury, cruelty, pride, and idolatry, ch. 11. 8; 14. 8; 16. 19; 17. 5; 18. 2, 21, so the ancient martyrs will live in the Christians of this period, being united to the same head, members of the same body, and of the same temper, faith, patience, zeal, and fortitude, and professing the same gospel truths. And this restoration of the church to this peaceable and glorious state, after a long death under the reign of Antichrist, in which multitudes of Jews and Gentiles shall be converted to Christ, and shall enjoy much spiritual, delightful, and honourable fellowship with Christ and with one another, and have the governing power in the earth, is called the first resurrection, as it is a figure and pledge of the general resurrection of the saints to eternal life at the last day. The wicked will not live again till the end of the thousand years; that is, they will be reduced to the same condition in which Christ’s slain witnesses were a little before, ch. 11. 7–9, having no authority, power, or activity to make head against Christ and his cause. 8–10. Perhaps Gog and Magog may here include the wicked everywhere in the world, instigated by Satan to embolden their spirits, and combine in a furious and desperate attack upon the church, which shall issue in a manner no less dreadful than the last efforts of Antichrist. 11. The opening of the books, and judging men according to them, denotes that, in the last judgment, the infinite and all-observing knowledge and exact remembrance of God, the extensive notice and exact recording of men’s own consciences, and the whole contents of God’s revelations and purposes, will be clearly manifested, and all men righteously judged exactly answerable thereto. 13, 14. By hell may be understood the state of separate spirits; and death and hell are cast into the lake of fire, when the bodies and souls of all the wicked are shut up in hell, and there is no vestige of sin or misery left anywhere else in the creation of God."
+        ]
+      },
+      {
+        "heading": "Ver. 4.",
+        "paragraphs": [
+          "A thousand years. Are these thousand years literal or prophetic? In the midst of such an array of unquestionable emblems, it seems impossible, by any rule of interpretation, to understand them as literally ‘a thousand;’ but, taken prophetically, and according to the wont of this book—a day for a year—they represent 360,000 years, a period which some deem so long as to appear inadmissible. Let it, however, be recollected, that from Adam to Christ was but 75 generations, Lu. 3. 23–38; that, calculating generations, not by antediluvian, but by Abrahamic life, 78 years must yet run before 42 generations can be added, making in all 117 generations since the creation. Then, let it be recollected, that Jehovah is described (Ex. 20. 6) as ‘keeping mercy for thousands,’ even for thousands of generations; that he has ‘commanded his Word to a thousand generations,’ Ps. 105. 8; ‘and the Scripture cannot be broken,’ Jn. 10. 35; neither does the Spirit of truth speak in vain and boastful hyperboles; and the length of time thus allotted to the happy condition of the church will appear in no-wise disproportionate to the announcement of other scriptures. C."
+        ]
+      }
+    ]
+  }
+}

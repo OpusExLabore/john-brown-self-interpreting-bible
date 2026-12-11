@@ -1,0 +1,684 @@
+{
+  "book": "Psalms",
+  "bookCode": "PSA",
+  "chapter": 114,
+  "chapterLabel": "CXIV",
+  "title": "Psalms 114",
+  "summary": "The miracles of God’s power, when he brought his people out of Egypt, are a just ground of fearing him.",
+  "verses": [
+    {
+      "n": 1,
+      "html": "When Israel[[psa114-n01]] went out of Egypt, the house of Jacob from a people of [[psa114-n02]]strange language;[[psa114-n03]]"
+    },
+    {
+      "n": 2,
+      "html": "Judah[[psa114-n04]] was his sanctuary,[[psa114-n05]] <em class=\"supplied\">and</em> Israel[[psa114-n06]] his dominion."
+    },
+    {
+      "n": 3,
+      "html": "The[[psa114-n07]] sea saw <em class=\"supplied\">it</em>, and fled: Jordan was driven back."
+    },
+    {
+      "n": 4,
+      "html": "The[[psa114-n08]] mountains skipped like rams, <em class=\"supplied\">and</em> the little hills like lambs."
+    },
+    {
+      "n": 5,
+      "html": "What[[psa114-n09]] <em class=\"supplied\">ailed</em> thee, O thou sea, that thou fleddest? thou Jordan, <em class=\"supplied\">that</em> thou wast driven back?"
+    },
+    {
+      "n": 6,
+      "html": "Ye mountains, <em class=\"supplied\">that</em> ye skipped like rams; <em class=\"supplied\">and</em> ye little hills, like lambs?"
+    },
+    {
+      "n": 7,
+      "html": "Tremble,[[psa114-n10]] thou earth, at the presence of the Lord, at the presence of the God of Jacob;"
+    },
+    {
+      "n": 8,
+      "html": "Which[[psa114-n11]] turned the rock <em class=\"supplied\">into</em> a standing water, the flint[[psa114-n12]] <em class=\"supplied\">into</em> a fountain of waters."
+    }
+  ],
+  "notes": {
+    "psa114-n01": {
+      "marker": "a",
+      "kind": "ref",
+      "anchor": "Israel",
+      "html": "<p class=\"note-refs\">Ex. 13. 3; 12. 31, 41, 42. De. 16. 1; 26. 8.</p>",
+      "citations": [
+        {
+          "book": "EXO",
+          "chapter": 13,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Exodus 13:3"
+        },
+        {
+          "book": "EXO",
+          "chapter": 12,
+          "verses": [
+            [
+              31,
+              31
+            ],
+            [
+              41,
+              41
+            ],
+            [
+              42,
+              42
+            ]
+          ],
+          "label": "Exodus 12:31, 41, 42"
+        },
+        {
+          "book": "DEU",
+          "chapter": 16,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Deuteronomy 16:1"
+        },
+        {
+          "book": "DEU",
+          "chapter": 26,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Deuteronomy 26:8"
+        }
+      ]
+    },
+    "psa114-n02": {
+      "marker": "b",
+      "kind": "ref",
+      "anchor": "strange",
+      "html": "<p class=\"note-refs\">Ps. 81. 5. Ge. 42. 23.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 81,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Psalms 81:5"
+        },
+        {
+          "book": "GEN",
+          "chapter": 42,
+          "verses": [
+            [
+              23,
+              23
+            ]
+          ],
+          "label": "Genesis 42:23"
+        }
+      ]
+    },
+    "psa114-n03": {
+      "marker": "1",
+      "kind": "note",
+      "anchor": "language",
+      "html": "<p><i>Strange language</i>—‘A tyrannous people.’—<i>Horsley</i>.</p>",
+      "citations": []
+    },
+    "psa114-n04": {
+      "marker": "c",
+      "kind": "ref",
+      "anchor": "Judah",
+      "html": "<p class=\"note-refs\">Ex. 19. 5, 6; 6. 7; 25. 8. De. 27. 9, 12; 32. 9.</p>",
+      "citations": [
+        {
+          "book": "EXO",
+          "chapter": 19,
+          "verses": [
+            [
+              5,
+              5
+            ],
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Exodus 19:5, 6"
+        },
+        {
+          "book": "EXO",
+          "chapter": 6,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Exodus 6:7"
+        },
+        {
+          "book": "EXO",
+          "chapter": 25,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Exodus 25:8"
+        },
+        {
+          "book": "DEU",
+          "chapter": 27,
+          "verses": [
+            [
+              9,
+              9
+            ],
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Deuteronomy 27:9, 12"
+        },
+        {
+          "book": "DEU",
+          "chapter": 32,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Deuteronomy 32:9"
+        }
+      ]
+    },
+    "psa114-n05": {
+      "marker": "2",
+      "kind": "note",
+      "anchor": "sanctuary",
+      "html": "<p><i>Sanctuary</i>—his separated people, to bear the foremost standard of the camp. C.—Reference appears to be made to the choice of Jerusalem, the capital of the tribe of Judah, as the place of God’s permanent abode. There the temple was built, and there God ruled as a visible—visible in the <i>Shekinah</i>—as well as an omnipotent Monarch.—P.</p>",
+      "citations": []
+    },
+    "psa114-n06": {
+      "marker": "3",
+      "kind": "note",
+      "anchor": "Israel",
+      "html": "<p><i>Israel</i>. All the tribes, his dominion in which to display ‘the goodness and severity’ of his government.—C.</p>",
+      "citations": []
+    },
+    "psa114-n07": {
+      "marker": "d",
+      "kind": "ref",
+      "anchor": "The",
+      "html": "<p class=\"note-refs\">Ex. 14. 21. Ps. 77. 16; 66. 6; 74. 15; 106. 9. Jos. 3. 13, 15, 16. Is. 63. 12–14.</p>",
+      "citations": [
+        {
+          "book": "EXO",
+          "chapter": 14,
+          "verses": [
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "Exodus 14:21"
+        },
+        {
+          "book": "PSA",
+          "chapter": 77,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Psalms 77:16"
+        },
+        {
+          "book": "PSA",
+          "chapter": 66,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Psalms 66:6"
+        },
+        {
+          "book": "PSA",
+          "chapter": 74,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Psalms 74:15"
+        },
+        {
+          "book": "PSA",
+          "chapter": 106,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Psalms 106:9"
+        },
+        {
+          "book": "JOS",
+          "chapter": 3,
+          "verses": [
+            [
+              13,
+              13
+            ],
+            [
+              15,
+              15
+            ],
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Joshua 3:13, 15, 16"
+        },
+        {
+          "book": "ISA",
+          "chapter": 63,
+          "verses": [
+            [
+              12,
+              14
+            ]
+          ],
+          "label": "Isaiah 63:12–14"
+        }
+      ]
+    },
+    "psa114-n08": {
+      "marker": "e",
+      "kind": "ref",
+      "anchor": "The",
+      "html": "<p class=\"note-refs\">Ex. 19. 18. Ps. 68. 8; 29. 6. Hab. 3. 6, 8, 10. Ju. 5. 4, 5.</p>",
+      "citations": [
+        {
+          "book": "EXO",
+          "chapter": 19,
+          "verses": [
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Exodus 19:18"
+        },
+        {
+          "book": "PSA",
+          "chapter": 68,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Psalms 68:8"
+        },
+        {
+          "book": "PSA",
+          "chapter": 29,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Psalms 29:6"
+        },
+        {
+          "book": "HAB",
+          "chapter": 3,
+          "verses": [
+            [
+              6,
+              6
+            ],
+            [
+              8,
+              8
+            ],
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Habakkuk 3:6, 8, 10"
+        },
+        {
+          "book": "JDG",
+          "chapter": 5,
+          "verses": [
+            [
+              4,
+              4
+            ],
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Judges 5:4, 5"
+        }
+      ]
+    },
+    "psa114-n09": {
+      "marker": "g",
+      "kind": "ref",
+      "anchor": "What",
+      "html": "<p class=\"note-refs\">Hab. 3. 8.</p>",
+      "citations": [
+        {
+          "book": "HAB",
+          "chapter": 3,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Habakkuk 3:8"
+        }
+      ]
+    },
+    "psa114-n10": {
+      "marker": "h",
+      "kind": "ref",
+      "anchor": "Tremble",
+      "html": "<p class=\"note-refs\">Mi. 6. 1, 2. Ps. 97. 4, 5; 77. 18; 144. 5; 18. 7–15; 104. 32; 68. 8. Hab. 3. 6. Je. 10. 10; 4. 23–26. Is. 64. 3.</p>",
+      "citations": [
+        {
+          "book": "MIC",
+          "chapter": 6,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Micah 6:1, 2"
+        },
+        {
+          "book": "PSA",
+          "chapter": 97,
+          "verses": [
+            [
+              4,
+              4
+            ],
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Psalms 97:4, 5"
+        },
+        {
+          "book": "PSA",
+          "chapter": 77,
+          "verses": [
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Psalms 77:18"
+        },
+        {
+          "book": "PSA",
+          "chapter": 144,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Psalms 144:5"
+        },
+        {
+          "book": "PSA",
+          "chapter": 18,
+          "verses": [
+            [
+              7,
+              15
+            ]
+          ],
+          "label": "Psalms 18:7–15"
+        },
+        {
+          "book": "PSA",
+          "chapter": 104,
+          "verses": [
+            [
+              32,
+              32
+            ]
+          ],
+          "label": "Psalms 104:32"
+        },
+        {
+          "book": "PSA",
+          "chapter": 68,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Psalms 68:8"
+        },
+        {
+          "book": "HAB",
+          "chapter": 3,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Habakkuk 3:6"
+        },
+        {
+          "book": "JER",
+          "chapter": 10,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Jeremiah 10:10"
+        },
+        {
+          "book": "JER",
+          "chapter": 4,
+          "verses": [
+            [
+              23,
+              26
+            ]
+          ],
+          "label": "Jeremiah 4:23–26"
+        },
+        {
+          "book": "ISA",
+          "chapter": 64,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Isaiah 64:3"
+        }
+      ]
+    },
+    "psa114-n11": {
+      "marker": "i",
+      "kind": "ref",
+      "anchor": "Which",
+      "html": "<p class=\"note-refs\">Ex. 17. 6. Nu. 20. 11. De. 8. 15. Ps. 74. 15; 78. 15, 16; 105. 41; 107. 35. Ne. 9. 15. Is. 48. 21.</p>",
+      "citations": [
+        {
+          "book": "EXO",
+          "chapter": 17,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Exodus 17:6"
+        },
+        {
+          "book": "NUM",
+          "chapter": 20,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Numbers 20:11"
+        },
+        {
+          "book": "DEU",
+          "chapter": 8,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Deuteronomy 8:15"
+        },
+        {
+          "book": "PSA",
+          "chapter": 74,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Psalms 74:15"
+        },
+        {
+          "book": "PSA",
+          "chapter": 78,
+          "verses": [
+            [
+              15,
+              15
+            ],
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Psalms 78:15, 16"
+        },
+        {
+          "book": "PSA",
+          "chapter": 105,
+          "verses": [
+            [
+              41,
+              41
+            ]
+          ],
+          "label": "Psalms 105:41"
+        },
+        {
+          "book": "PSA",
+          "chapter": 107,
+          "verses": [
+            [
+              35,
+              35
+            ]
+          ],
+          "label": "Psalms 107:35"
+        },
+        {
+          "book": "NEH",
+          "chapter": 9,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Nehemiah 9:15"
+        },
+        {
+          "book": "ISA",
+          "chapter": 48,
+          "verses": [
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "Isaiah 48:21"
+        }
+      ]
+    },
+    "psa114-n12": {
+      "marker": "4",
+      "kind": "note",
+      "anchor": "flint",
+      "html": "<p>The kind of stone is not specified by the original. It merely signifies any very hard stone.—C.</p>",
+      "citations": []
+    }
+  },
+  "verseCommentary": {
+    "title": "PSALM CXIV.",
+    "items": []
+  },
+  "reflections": {
+    "title": "Chapter CXIV. Reflections.",
+    "paragraphs": [
+      "In infinite tenderness God chooses all who accept Christ to be his peculiar people, and to be blessed with the Spirit’s witness, and gracious influences. And nothing can detain his people in their spiritual bondage if they are faithful. Nothing, no not seas of tribulation, nor mountains of unbelief and corruption, can stop their passage to the heavenly Canaan. Nor while Jesus, our smitten Rock of ages, continues a fountain open, shall they want refreshment by the way. Tremble then, my carnal heart, at the presence of a God in Christ as my own. And let all my hardened powers be melted by his love."
+    ],
+    "continues": false
+  },
+  "prev": 113,
+  "next": 115,
+  "source": {
+    "pages": "1061"
+  }
+}

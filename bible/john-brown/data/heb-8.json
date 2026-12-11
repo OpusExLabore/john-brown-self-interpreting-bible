@@ -1,0 +1,1941 @@
+{
+  "book": "Hebrews",
+  "bookCode": "HEB",
+  "chapter": 8,
+  "chapterLabel": "VIII",
+  "title": "Hebrews 8",
+  "summary": "<b>1</b> By the eternal priesthood of Christ the Levitical priesthood of Aaron is abolished. <b>7</b> And the temporal covenant with the fathers, by the eternal covenant of the gospel.",
+  "verses": [
+    {
+      "n": 1,
+      "html": "Now of the things which we have spoken <em class=\"supplied\">this is</em> the sum: [[heb8-n01]]We have such an high priest, who is set on the right hand of the throne of the Majesty in the heavens;"
+    },
+    {
+      "n": 2,
+      "html": "A[[heb8-n02]] minister of the sanctuary,[[heb8-n03]] and of [[heb8-n04]]the true tabernacle, which the Lord pitched, and not man."
+    },
+    {
+      "n": 3,
+      "html": "For[[heb8-n05]] every high priest is ordained to offer gifts and sacrifices: wherefore <em class=\"supplied\">it is</em> of necessity that this man have somewhat also to offer."
+    },
+    {
+      "n": 4,
+      "html": "For [[heb8-n06]]if he were on earth, he should not be a priest, seeing that there are priests that offer gifts according to the law:"
+    },
+    {
+      "n": 5,
+      "html": "Who serve [[heb8-n07]]unto the example and shadow of heavenly things, as Moses was admonished of God when he was about to make the tabernacle: [[heb8-n08]]for, See, saith he, <em class=\"supplied\">that</em> thou make all things according to the pattern shewed to thee in the mount."
+    },
+    {
+      "n": 6,
+      "html": "But[[heb8-n09]] now hath he obtained a more excellent ministry, by how much also he is the mediator of a better covenant,[[heb8-n10]] which was established upon better promises.[[heb8-n11]]"
+    },
+    {
+      "n": 7,
+      "html": "For[[heb8-n12]] if that first <em class=\"supplied\">covenant</em> had been faultless, then should no place have been sought for the second."
+    },
+    {
+      "n": 8,
+      "html": "For finding fault with them,[[heb8-n13]] he saith, Behold,[[heb8-n14]] the days come, saith the Lord, when I will make a new covenant with the house of Israel and with the house of Judah:"
+    },
+    {
+      "n": 9,
+      "html": "Not[[heb8-n15]] according to the covenant [[heb8-n16]]that I made with their fathers in the day when I took them by the hand to lead them out of the land of Egypt; [[heb8-n17]]because[[heb8-n18]] they continued not in my covenant, and I regarded them not, saith the Lord."
+    },
+    {
+      "n": 10,
+      "html": "For this <em class=\"supplied\">is</em> the covenant that I will make with the house of Israel[[heb8-n19]] after those days, saith the Lord; I will [[heb8-n20]]put[[heb8-n21]] my laws into their mind, and write them in[[heb8-n22]] their hearts: and [[heb8-n23]]I will be to them a God, and they shall be to me a people:"
+    },
+    {
+      "n": 11,
+      "html": "And they shall not teach every man his neighbour, and every man his brother, saying, [[heb8-n24]]Know the Lord: for all shall know me, from the least to the greatest."
+    },
+    {
+      "n": 12,
+      "html": "For[[heb8-n25]] I will be merciful to their unrighteousness, and their sins and their iniquities will I remember no more."
+    },
+    {
+      "n": 13,
+      "html": "In that he saith, [[heb8-n26]]A new <em class=\"supplied\">covenant</em>, he hath made the first old. [[heb8-n27]]Now that which decayeth and waxeth old <em class=\"supplied\">is</em> ready to vanish away."
+    }
+  ],
+  "notes": {
+    "heb8-n01": {
+      "marker": "a",
+      "kind": "ref",
+      "anchor": "We",
+      "html": "<p class=\"note-refs\">ch. 1. 3, 13; 3. 1; 4. 14; 5. 6, 10; 6. 20; 7. 3, 11, 17, 21, 26, 28; 9. 11, 24; 10. 12; 12. 2. Col. 3. 1. Ep. 1. 20. 1 Pe. 3. 22. Ps. 110. 1, 4, 5, 7.</p>",
+      "citations": [
+        {
+          "book": "HEB",
+          "chapter": 1,
+          "verses": [
+            [
+              3,
+              3
+            ],
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "Hebrews 1:3, 13"
+        },
+        {
+          "book": "HEB",
+          "chapter": 3,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Hebrews 3:1"
+        },
+        {
+          "book": "HEB",
+          "chapter": 4,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Hebrews 4:14"
+        },
+        {
+          "book": "HEB",
+          "chapter": 5,
+          "verses": [
+            [
+              6,
+              6
+            ],
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Hebrews 5:6, 10"
+        },
+        {
+          "book": "HEB",
+          "chapter": 6,
+          "verses": [
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Hebrews 6:20"
+        },
+        {
+          "book": "HEB",
+          "chapter": 7,
+          "verses": [
+            [
+              3,
+              3
+            ],
+            [
+              11,
+              11
+            ],
+            [
+              17,
+              17
+            ],
+            [
+              21,
+              21
+            ],
+            [
+              26,
+              26
+            ],
+            [
+              28,
+              28
+            ]
+          ],
+          "label": "Hebrews 7:3, 11, 17, 21, 26, 28"
+        },
+        {
+          "book": "HEB",
+          "chapter": 9,
+          "verses": [
+            [
+              11,
+              11
+            ],
+            [
+              24,
+              24
+            ]
+          ],
+          "label": "Hebrews 9:11, 24"
+        },
+        {
+          "book": "HEB",
+          "chapter": 10,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Hebrews 10:12"
+        },
+        {
+          "book": "HEB",
+          "chapter": 12,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Hebrews 12:2"
+        },
+        {
+          "book": "COL",
+          "chapter": 3,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Colossians 3:1"
+        },
+        {
+          "book": "EPH",
+          "chapter": 1,
+          "verses": [
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Ephesians 1:20"
+        },
+        {
+          "book": "1PE",
+          "chapter": 3,
+          "verses": [
+            [
+              22,
+              22
+            ]
+          ],
+          "label": "1 Peter 3:22"
+        },
+        {
+          "book": "PSA",
+          "chapter": 110,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              4,
+              4
+            ],
+            [
+              5,
+              5
+            ],
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Psalms 110:1, 4, 5, 7"
+        }
+      ]
+    },
+    "heb8-n02": {
+      "marker": "b",
+      "kind": "ref",
+      "anchor": "A",
+      "html": "<p class=\"note-refs\">Ex. 30. 10. Le. 16. 15. ch. 9. 8, 11, 12, 24; 10. 21. Ro. 15. 8.</p>",
+      "citations": [
+        {
+          "book": "EXO",
+          "chapter": 30,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Exodus 30:10"
+        },
+        {
+          "book": "LEV",
+          "chapter": 16,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Leviticus 16:15"
+        },
+        {
+          "book": "HEB",
+          "chapter": 9,
+          "verses": [
+            [
+              8,
+              8
+            ],
+            [
+              11,
+              11
+            ],
+            [
+              12,
+              12
+            ],
+            [
+              24,
+              24
+            ]
+          ],
+          "label": "Hebrews 9:8, 11, 12, 24"
+        },
+        {
+          "book": "HEB",
+          "chapter": 10,
+          "verses": [
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "Hebrews 10:21"
+        },
+        {
+          "book": "ROM",
+          "chapter": 15,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Romans 15:8"
+        }
+      ]
+    },
+    "heb8-n03": {
+      "marker": "1",
+      "kind": "reading",
+      "anchor": "sanctuary",
+      "html": "<p>Or, <i>of holy things</i>.</p>",
+      "citations": []
+    },
+    "heb8-n04": {
+      "marker": "c",
+      "kind": "ref",
+      "anchor": "the",
+      "html": "<p class=\"note-refs\">ch. 9. 11. Jn. 1. 14. Mat. 1. 20. Lu. 1. 35.</p>",
+      "citations": [
+        {
+          "book": "HEB",
+          "chapter": 9,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Hebrews 9:11"
+        },
+        {
+          "book": "JHN",
+          "chapter": 1,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "John 1:14"
+        },
+        {
+          "book": "MAT",
+          "chapter": 1,
+          "verses": [
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Matthew 1:20"
+        },
+        {
+          "book": "LUK",
+          "chapter": 1,
+          "verses": [
+            [
+              35,
+              35
+            ]
+          ],
+          "label": "Luke 1:35"
+        }
+      ]
+    },
+    "heb8-n05": {
+      "marker": "d",
+      "kind": "ref",
+      "anchor": "For",
+      "html": "<p class=\"note-refs\">Ex. xxviii. xxix. Le. xvi., with ch. 5. 1; 7. 27; 9. 14; 10. 11. Ep. 5. 2, 25. Tit. 2. 14. Mat. 20. 28. 1 Ti. 2. 6.</p>",
+      "citations": [
+        {
+          "book": "EXO",
+          "chapter": 28,
+          "verses": [
+            [
+              1,
+              43
+            ]
+          ],
+          "whole": true,
+          "label": "Exodus 28"
+        },
+        {
+          "book": "LEV",
+          "chapter": 16,
+          "verses": [
+            [
+              1,
+              34
+            ]
+          ],
+          "whole": true,
+          "label": "Leviticus 16"
+        },
+        {
+          "book": "HEB",
+          "chapter": 5,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Hebrews 5:1"
+        },
+        {
+          "book": "HEB",
+          "chapter": 7,
+          "verses": [
+            [
+              27,
+              27
+            ]
+          ],
+          "label": "Hebrews 7:27"
+        },
+        {
+          "book": "HEB",
+          "chapter": 9,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Hebrews 9:14"
+        },
+        {
+          "book": "HEB",
+          "chapter": 10,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Hebrews 10:11"
+        },
+        {
+          "book": "EPH",
+          "chapter": 5,
+          "verses": [
+            [
+              2,
+              2
+            ],
+            [
+              25,
+              25
+            ]
+          ],
+          "label": "Ephesians 5:2, 25"
+        },
+        {
+          "book": "TIT",
+          "chapter": 2,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Titus 2:14"
+        },
+        {
+          "book": "MAT",
+          "chapter": 20,
+          "verses": [
+            [
+              28,
+              28
+            ]
+          ],
+          "label": "Matthew 20:28"
+        },
+        {
+          "book": "1TI",
+          "chapter": 2,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "1 Timothy 2:6"
+        }
+      ]
+    },
+    "heb8-n06": {
+      "marker": "e",
+      "kind": "ref",
+      "anchor": "if",
+      "html": "<p class=\"note-refs\">ch. 7. 11; 12. 25; 1. 3, with Le. i.–xvi. 1 Ch. xxiv.</p>",
+      "citations": [
+        {
+          "book": "HEB",
+          "chapter": 7,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Hebrews 7:11"
+        },
+        {
+          "book": "HEB",
+          "chapter": 12,
+          "verses": [
+            [
+              25,
+              25
+            ]
+          ],
+          "label": "Hebrews 12:25"
+        },
+        {
+          "book": "HEB",
+          "chapter": 1,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Hebrews 1:3"
+        },
+        {
+          "book": "LEV",
+          "chapter": 1,
+          "verses": [
+            [
+              1,
+              17
+            ]
+          ],
+          "whole": true,
+          "label": "Leviticus 1"
+        },
+        {
+          "book": "1CH",
+          "chapter": 24,
+          "verses": [
+            [
+              1,
+              31
+            ]
+          ],
+          "whole": true,
+          "label": "1 Chronicles 24"
+        }
+      ]
+    },
+    "heb8-n07": {
+      "marker": "g",
+      "kind": "ref",
+      "anchor": "unto",
+      "html": "<p class=\"note-refs\">Col. 2. 17. ch. 9. 9, 23; 10. 1.</p>",
+      "citations": [
+        {
+          "book": "COL",
+          "chapter": 2,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Colossians 2:17"
+        },
+        {
+          "book": "HEB",
+          "chapter": 9,
+          "verses": [
+            [
+              9,
+              9
+            ],
+            [
+              23,
+              23
+            ]
+          ],
+          "label": "Hebrews 9:9, 23"
+        },
+        {
+          "book": "HEB",
+          "chapter": 10,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Hebrews 10:1"
+        }
+      ]
+    },
+    "heb8-n08": {
+      "marker": "h",
+      "kind": "ref",
+      "anchor": "for",
+      "html": "<p class=\"note-refs\">Ex. 25. 40; 26. 30; 27. 8. Nu. 8. 4. Ac. 7. 44. 1 Ch. 28. 19.</p>",
+      "citations": [
+        {
+          "book": "EXO",
+          "chapter": 25,
+          "verses": [
+            [
+              40,
+              40
+            ]
+          ],
+          "label": "Exodus 25:40"
+        },
+        {
+          "book": "EXO",
+          "chapter": 26,
+          "verses": [
+            [
+              30,
+              30
+            ]
+          ],
+          "label": "Exodus 26:30"
+        },
+        {
+          "book": "EXO",
+          "chapter": 27,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Exodus 27:8"
+        },
+        {
+          "book": "NUM",
+          "chapter": 8,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Numbers 8:4"
+        },
+        {
+          "book": "ACT",
+          "chapter": 7,
+          "verses": [
+            [
+              44,
+              44
+            ]
+          ],
+          "label": "Acts 7:44"
+        },
+        {
+          "book": "1CH",
+          "chapter": 28,
+          "verses": [
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "1 Chronicles 28:19"
+        }
+      ]
+    },
+    "heb8-n09": {
+      "marker": "i",
+      "kind": "ref",
+      "anchor": "But",
+      "html": "<p class=\"note-refs\">2 Co. 3. 6–11. Ga. 3. 10–29. ch. 7. 16, 22; 9. 15.</p>",
+      "citations": [
+        {
+          "book": "2CO",
+          "chapter": 3,
+          "verses": [
+            [
+              6,
+              11
+            ]
+          ],
+          "label": "2 Corinthians 3:6–11"
+        },
+        {
+          "book": "GAL",
+          "chapter": 3,
+          "verses": [
+            [
+              10,
+              29
+            ]
+          ],
+          "label": "Galatians 3:10–29"
+        },
+        {
+          "book": "HEB",
+          "chapter": 7,
+          "verses": [
+            [
+              16,
+              16
+            ],
+            [
+              22,
+              22
+            ]
+          ],
+          "label": "Hebrews 7:16, 22"
+        },
+        {
+          "book": "HEB",
+          "chapter": 9,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Hebrews 9:15"
+        }
+      ]
+    },
+    "heb8-n10": {
+      "marker": "2",
+      "kind": "reading",
+      "anchor": "covenant",
+      "html": "<p>Or, <i>testament</i>.</p>",
+      "citations": []
+    },
+    "heb8-n11": {
+      "marker": "3",
+      "kind": "note",
+      "anchor": "promises",
+      "html": "<p><i>Better promises</i>. Greater, more spiritual, more precious, as developed in ver. 8–13.—C.</p>",
+      "citations": [
+        {
+          "book": "HEB",
+          "chapter": 8,
+          "verses": [
+            [
+              8,
+              13
+            ]
+          ],
+          "label": "Hebrews 8:8–13"
+        }
+      ]
+    },
+    "heb8-n12": {
+      "marker": "j",
+      "kind": "ref",
+      "anchor": "For",
+      "html": "<p class=\"note-refs\">ch. 7. 11–18. Ro. 8. 3. Ga. 3. 21.</p>",
+      "citations": [
+        {
+          "book": "HEB",
+          "chapter": 7,
+          "verses": [
+            [
+              11,
+              18
+            ]
+          ],
+          "label": "Hebrews 7:11–18"
+        },
+        {
+          "book": "ROM",
+          "chapter": 8,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Romans 8:3"
+        },
+        {
+          "book": "GAL",
+          "chapter": 3,
+          "verses": [
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "Galatians 3:21"
+        }
+      ]
+    },
+    "heb8-n13": {
+      "marker": "4",
+      "kind": "note",
+      "anchor": "them",
+      "html": "<p><i>Finding fault with them</i>. * Both with the covenant and the people who continued not in it (<i>Gill</i>). It seems better to understand it merely of the houses of Judah and Israel, as the phrase ‘their fathers’ (ver. 9) seems to require.—C.</p>",
+      "citations": [
+        {
+          "book": "HEB",
+          "chapter": 8,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Hebrews 8:9"
+        }
+      ]
+    },
+    "heb8-n14": {
+      "marker": "k",
+      "kind": "ref",
+      "anchor": "Behold",
+      "html": "<p class=\"note-refs\">Je. 31. 31–34; 33. 14; 32. 40. Eze. 37. 26. Is. 55. 3, 7. ch. 10. 16. Ac. 3. 26; 13. 46. 1 Jn. 2. 7, 8.</p>",
+      "citations": [
+        {
+          "book": "JER",
+          "chapter": 31,
+          "verses": [
+            [
+              31,
+              34
+            ]
+          ],
+          "label": "Jeremiah 31:31–34"
+        },
+        {
+          "book": "JER",
+          "chapter": 33,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Jeremiah 33:14"
+        },
+        {
+          "book": "JER",
+          "chapter": 32,
+          "verses": [
+            [
+              40,
+              40
+            ]
+          ],
+          "label": "Jeremiah 32:40"
+        },
+        {
+          "book": "EZK",
+          "chapter": 37,
+          "verses": [
+            [
+              26,
+              26
+            ]
+          ],
+          "label": "Ezekiel 37:26"
+        },
+        {
+          "book": "ISA",
+          "chapter": 55,
+          "verses": [
+            [
+              3,
+              3
+            ],
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Isaiah 55:3, 7"
+        },
+        {
+          "book": "HEB",
+          "chapter": 10,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Hebrews 10:16"
+        },
+        {
+          "book": "ACT",
+          "chapter": 3,
+          "verses": [
+            [
+              26,
+              26
+            ]
+          ],
+          "label": "Acts 3:26"
+        },
+        {
+          "book": "ACT",
+          "chapter": 13,
+          "verses": [
+            [
+              46,
+              46
+            ]
+          ],
+          "label": "Acts 13:46"
+        },
+        {
+          "book": "1JN",
+          "chapter": 2,
+          "verses": [
+            [
+              7,
+              7
+            ],
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "1 John 2:7, 8"
+        }
+      ]
+    },
+    "heb8-n15": {
+      "marker": "l",
+      "kind": "ref",
+      "anchor": "Not",
+      "html": "<p class=\"note-refs\">Jn. 1. 17. 2 Co. 3. 6–11.</p>",
+      "citations": [
+        {
+          "book": "JHN",
+          "chapter": 1,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "John 1:17"
+        },
+        {
+          "book": "2CO",
+          "chapter": 3,
+          "verses": [
+            [
+              6,
+              11
+            ]
+          ],
+          "label": "2 Corinthians 3:6–11"
+        }
+      ]
+    },
+    "heb8-n16": {
+      "marker": "n",
+      "kind": "ref",
+      "anchor": "that",
+      "html": "<p class=\"note-refs\">Ex. xii.–xiv. xix. De. 1. 31. Ho. 11. 1, 3. De. 5. 2, 3; 24. 1.</p>",
+      "citations": [
+        {
+          "book": "EXO",
+          "chapter": 12,
+          "verses": [
+            [
+              1,
+              51
+            ]
+          ],
+          "whole": true,
+          "label": "Exodus 12"
+        },
+        {
+          "book": "DEU",
+          "chapter": 1,
+          "verses": [
+            [
+              31,
+              31
+            ]
+          ],
+          "label": "Deuteronomy 1:31"
+        },
+        {
+          "book": "HOS",
+          "chapter": 11,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Hosea 11:1, 3"
+        },
+        {
+          "book": "DEU",
+          "chapter": 5,
+          "verses": [
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Deuteronomy 5:2, 3"
+        },
+        {
+          "book": "DEU",
+          "chapter": 24,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Deuteronomy 24:1"
+        }
+      ]
+    },
+    "heb8-n17": {
+      "marker": "o",
+      "kind": "ref",
+      "anchor": "because",
+      "html": "<p class=\"note-refs\">Je. 11. 7, 8; 22. 9. De. 29. 25; 32. 15. Ju. 2. 11. 2 Ki. 17. 15–20. Ne. 9. 26, 27. Ps. 78. 10, 57.</p>",
+      "citations": [
+        {
+          "book": "JER",
+          "chapter": 11,
+          "verses": [
+            [
+              7,
+              7
+            ],
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Jeremiah 11:7, 8"
+        },
+        {
+          "book": "JER",
+          "chapter": 22,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Jeremiah 22:9"
+        },
+        {
+          "book": "DEU",
+          "chapter": 29,
+          "verses": [
+            [
+              25,
+              25
+            ]
+          ],
+          "label": "Deuteronomy 29:25"
+        },
+        {
+          "book": "DEU",
+          "chapter": 32,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Deuteronomy 32:15"
+        },
+        {
+          "book": "JDG",
+          "chapter": 2,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Judges 2:11"
+        },
+        {
+          "book": "2KI",
+          "chapter": 17,
+          "verses": [
+            [
+              15,
+              20
+            ]
+          ],
+          "label": "2 Kings 17:15–20"
+        },
+        {
+          "book": "NEH",
+          "chapter": 9,
+          "verses": [
+            [
+              26,
+              26
+            ],
+            [
+              27,
+              27
+            ]
+          ],
+          "label": "Nehemiah 9:26, 27"
+        },
+        {
+          "book": "PSA",
+          "chapter": 78,
+          "verses": [
+            [
+              10,
+              10
+            ],
+            [
+              57,
+              57
+            ]
+          ],
+          "label": "Psalms 78:10, 57"
+        }
+      ]
+    },
+    "heb8-n18": {
+      "marker": "5",
+      "kind": "note",
+      "anchor": "because",
+      "html": "<p>See note * below.</p><p>* How merciful and gracious is our God, who in the sins of the fathers does not, as in justice he might, find occasion utterly to cast off their rebellious race, but to make with their children a new covenant of oblivion for past transgression, and of grace and salvation for all time to come!—C.</p>",
+      "citations": []
+    },
+    "heb8-n19": {
+      "marker": "6",
+      "kind": "note",
+      "anchor": "Israel",
+      "html": "<p>That this promise applies to all the spiritual Israel — the Christian church—is undoubted; but that it has a special and primary reference to the natural Israel cannot well be doubted or disputed.—C.</p>",
+      "citations": []
+    },
+    "heb8-n20": {
+      "marker": "p",
+      "kind": "ref",
+      "anchor": "put",
+      "html": "<p class=\"note-refs\">De. 30. 6. Je. 31. 33; 32. 40. Eze. 11. 19, 20; 36. 26, 27. 2 Co. 3. 3; 5. 17. Ps. 40. 8. Ja. 1. 18, 21. 1 Pe. 1. 23.</p>",
+      "citations": [
+        {
+          "book": "DEU",
+          "chapter": 30,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Deuteronomy 30:6"
+        },
+        {
+          "book": "JER",
+          "chapter": 31,
+          "verses": [
+            [
+              33,
+              33
+            ]
+          ],
+          "label": "Jeremiah 31:33"
+        },
+        {
+          "book": "JER",
+          "chapter": 32,
+          "verses": [
+            [
+              40,
+              40
+            ]
+          ],
+          "label": "Jeremiah 32:40"
+        },
+        {
+          "book": "EZK",
+          "chapter": 11,
+          "verses": [
+            [
+              19,
+              19
+            ],
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Ezekiel 11:19, 20"
+        },
+        {
+          "book": "EZK",
+          "chapter": 36,
+          "verses": [
+            [
+              26,
+              26
+            ],
+            [
+              27,
+              27
+            ]
+          ],
+          "label": "Ezekiel 36:26, 27"
+        },
+        {
+          "book": "2CO",
+          "chapter": 3,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "2 Corinthians 3:3"
+        },
+        {
+          "book": "2CO",
+          "chapter": 5,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "2 Corinthians 5:17"
+        },
+        {
+          "book": "PSA",
+          "chapter": 40,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Psalms 40:8"
+        },
+        {
+          "book": "JAS",
+          "chapter": 1,
+          "verses": [
+            [
+              18,
+              18
+            ],
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "James 1:18, 21"
+        },
+        {
+          "book": "1PE",
+          "chapter": 1,
+          "verses": [
+            [
+              23,
+              23
+            ]
+          ],
+          "label": "1 Peter 1:23"
+        }
+      ]
+    },
+    "heb8-n21": {
+      "marker": "7",
+      "kind": "reading",
+      "anchor": "put",
+      "html": "<p>Gr. <i>give</i>.</p>",
+      "citations": []
+    },
+    "heb8-n22": {
+      "marker": "8",
+      "kind": "reading",
+      "anchor": "in",
+      "html": "<p>Or, <i>upon</i>.</p>",
+      "citations": []
+    },
+    "heb8-n23": {
+      "marker": "q",
+      "kind": "ref",
+      "anchor": "I",
+      "html": "<p class=\"note-refs\">Ex. 19. 5, 6. Ps. 50. 7; 81. 8, 10. Je. 24. 7; 30. 22; 32. 38, 40. Eze. 11. 20; 37. 27; 36. 28. Ho. 1. 10; 2. 23. Zec. 8. 8; 13. 9.</p>",
+      "citations": [
+        {
+          "book": "EXO",
+          "chapter": 19,
+          "verses": [
+            [
+              5,
+              5
+            ],
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Exodus 19:5, 6"
+        },
+        {
+          "book": "PSA",
+          "chapter": 50,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Psalms 50:7"
+        },
+        {
+          "book": "PSA",
+          "chapter": 81,
+          "verses": [
+            [
+              8,
+              8
+            ],
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Psalms 81:8, 10"
+        },
+        {
+          "book": "JER",
+          "chapter": 24,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Jeremiah 24:7"
+        },
+        {
+          "book": "JER",
+          "chapter": 30,
+          "verses": [
+            [
+              22,
+              22
+            ]
+          ],
+          "label": "Jeremiah 30:22"
+        },
+        {
+          "book": "JER",
+          "chapter": 32,
+          "verses": [
+            [
+              38,
+              38
+            ],
+            [
+              40,
+              40
+            ]
+          ],
+          "label": "Jeremiah 32:38, 40"
+        },
+        {
+          "book": "EZK",
+          "chapter": 11,
+          "verses": [
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Ezekiel 11:20"
+        },
+        {
+          "book": "EZK",
+          "chapter": 37,
+          "verses": [
+            [
+              27,
+              27
+            ]
+          ],
+          "label": "Ezekiel 37:27"
+        },
+        {
+          "book": "EZK",
+          "chapter": 36,
+          "verses": [
+            [
+              28,
+              28
+            ]
+          ],
+          "label": "Ezekiel 36:28"
+        },
+        {
+          "book": "HOS",
+          "chapter": 1,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Hosea 1:10"
+        },
+        {
+          "book": "HOS",
+          "chapter": 2,
+          "verses": [
+            [
+              23,
+              23
+            ]
+          ],
+          "label": "Hosea 2:23"
+        },
+        {
+          "book": "ZEC",
+          "chapter": 8,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Zechariah 8:8"
+        },
+        {
+          "book": "ZEC",
+          "chapter": 13,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Zechariah 13:9"
+        }
+      ]
+    },
+    "heb8-n24": {
+      "marker": "r",
+      "kind": "ref",
+      "anchor": "Know",
+      "html": "<p class=\"note-refs\">Je. 31. 24. Is. 54. 13. Eze. 28. 26; 34. 30; 39. 28. Jn. 6. 45. 1 Co. 2. 10. 1 Jn. 2. 20, 27; 5. 20; 2. 13, 14. Joel 2. 28. Jn. 7. 39.</p>",
+      "citations": [
+        {
+          "book": "JER",
+          "chapter": 31,
+          "verses": [
+            [
+              24,
+              24
+            ]
+          ],
+          "label": "Jeremiah 31:24"
+        },
+        {
+          "book": "ISA",
+          "chapter": 54,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "Isaiah 54:13"
+        },
+        {
+          "book": "EZK",
+          "chapter": 28,
+          "verses": [
+            [
+              26,
+              26
+            ]
+          ],
+          "label": "Ezekiel 28:26"
+        },
+        {
+          "book": "EZK",
+          "chapter": 34,
+          "verses": [
+            [
+              30,
+              30
+            ]
+          ],
+          "label": "Ezekiel 34:30"
+        },
+        {
+          "book": "EZK",
+          "chapter": 39,
+          "verses": [
+            [
+              28,
+              28
+            ]
+          ],
+          "label": "Ezekiel 39:28"
+        },
+        {
+          "book": "JHN",
+          "chapter": 6,
+          "verses": [
+            [
+              45,
+              45
+            ]
+          ],
+          "label": "John 6:45"
+        },
+        {
+          "book": "1CO",
+          "chapter": 2,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "1 Corinthians 2:10"
+        },
+        {
+          "book": "1JN",
+          "chapter": 2,
+          "verses": [
+            [
+              20,
+              20
+            ],
+            [
+              27,
+              27
+            ]
+          ],
+          "label": "1 John 2:20, 27"
+        },
+        {
+          "book": "1JN",
+          "chapter": 5,
+          "verses": [
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "1 John 5:20"
+        },
+        {
+          "book": "1JN",
+          "chapter": 2,
+          "verses": [
+            [
+              13,
+              13
+            ],
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "1 John 2:13, 14"
+        },
+        {
+          "book": "JOL",
+          "chapter": 2,
+          "verses": [
+            [
+              28,
+              28
+            ]
+          ],
+          "label": "Joel 2:28"
+        },
+        {
+          "book": "JHN",
+          "chapter": 7,
+          "verses": [
+            [
+              39,
+              39
+            ]
+          ],
+          "label": "John 7:39"
+        }
+      ]
+    },
+    "heb8-n25": {
+      "marker": "s",
+      "kind": "ref",
+      "anchor": "For",
+      "html": "<p class=\"note-refs\">Je. 31. 34; 33. 8; 50. 20. Is. 1. 18; 43. 25; 44. 22. Mi. 7. 18, 19. Ac. 10. 43; 13. 39. Ro. 11. 27. Ep. 1. 7. Col. 1. 14. ch. 10. 16, 17. Re. 1. 5. 1 Jn. 1. 3, 7, 9; 2. 1, 2.</p>",
+      "citations": [
+        {
+          "book": "JER",
+          "chapter": 31,
+          "verses": [
+            [
+              34,
+              34
+            ]
+          ],
+          "label": "Jeremiah 31:34"
+        },
+        {
+          "book": "JER",
+          "chapter": 33,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Jeremiah 33:8"
+        },
+        {
+          "book": "JER",
+          "chapter": 50,
+          "verses": [
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Jeremiah 50:20"
+        },
+        {
+          "book": "ISA",
+          "chapter": 1,
+          "verses": [
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Isaiah 1:18"
+        },
+        {
+          "book": "ISA",
+          "chapter": 43,
+          "verses": [
+            [
+              25,
+              25
+            ]
+          ],
+          "label": "Isaiah 43:25"
+        },
+        {
+          "book": "ISA",
+          "chapter": 44,
+          "verses": [
+            [
+              22,
+              22
+            ]
+          ],
+          "label": "Isaiah 44:22"
+        },
+        {
+          "book": "MIC",
+          "chapter": 7,
+          "verses": [
+            [
+              18,
+              18
+            ],
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Micah 7:18, 19"
+        },
+        {
+          "book": "ACT",
+          "chapter": 10,
+          "verses": [
+            [
+              43,
+              43
+            ]
+          ],
+          "label": "Acts 10:43"
+        },
+        {
+          "book": "ACT",
+          "chapter": 13,
+          "verses": [
+            [
+              39,
+              39
+            ]
+          ],
+          "label": "Acts 13:39"
+        },
+        {
+          "book": "ROM",
+          "chapter": 11,
+          "verses": [
+            [
+              27,
+              27
+            ]
+          ],
+          "label": "Romans 11:27"
+        },
+        {
+          "book": "EPH",
+          "chapter": 1,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Ephesians 1:7"
+        },
+        {
+          "book": "COL",
+          "chapter": 1,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Colossians 1:14"
+        },
+        {
+          "book": "HEB",
+          "chapter": 10,
+          "verses": [
+            [
+              16,
+              16
+            ],
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Hebrews 10:16, 17"
+        },
+        {
+          "book": "REV",
+          "chapter": 1,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Revelation 1:5"
+        },
+        {
+          "book": "1JN",
+          "chapter": 1,
+          "verses": [
+            [
+              3,
+              3
+            ],
+            [
+              7,
+              7
+            ],
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "1 John 1:3, 7, 9"
+        },
+        {
+          "book": "1JN",
+          "chapter": 2,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "1 John 2:1, 2"
+        }
+      ]
+    },
+    "heb8-n26": {
+      "marker": "t",
+      "kind": "ref",
+      "anchor": "A",
+      "html": "<p class=\"note-refs\">2 Co. 5. 17.</p>",
+      "citations": [
+        {
+          "book": "2CO",
+          "chapter": 5,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "2 Corinthians 5:17"
+        }
+      ]
+    },
+    "heb8-n27": {
+      "marker": "u",
+      "kind": "ref",
+      "anchor": "Now",
+      "html": "<p class=\"note-refs\">ch. 7. 11, 12, 18, 19; 9. 9, 10.</p>",
+      "citations": [
+        {
+          "book": "HEB",
+          "chapter": 7,
+          "verses": [
+            [
+              11,
+              11
+            ],
+            [
+              12,
+              12
+            ],
+            [
+              18,
+              18
+            ],
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Hebrews 7:11, 12, 18, 19"
+        },
+        {
+          "book": "HEB",
+          "chapter": 9,
+          "verses": [
+            [
+              9,
+              9
+            ],
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Hebrews 9:9, 10"
+        }
+      ]
+    }
+  },
+  "reflections": {
+    "title": "Chapter VIII. Reflections.",
+    "paragraphs": [
+      "Contemplate, O my soul, in what an exalted and blessed manner Jesus my High-priest has ascended to his Father’s right hand, and, in my nature, continually intercedes for men—for me—upon the footing of his own great sacrifice. In a most delightful manner the shadowy priests and offerings are now abolished by him and his righteousness and intercession; and firmly hath he established his blessed promise of grace and gospel dispensation, in which God binds himself to give all necessary instruction, renovation, and forgiveness, and is himself ALL in ALL. Unchangeable and lasting are its blessings, and issuing in the eternal happiness of all who accept Christ by faith."
+    ],
+    "continues": false
+  },
+  "prev": 7,
+  "next": 9,
+  "source": {
+    "pages": "465-466"
+  },
+  "verseCommentary": {
+    "title": "CHAPTER VIII.",
+    "items": [
+      {
+        "heading": "Ver. 1–13.",
+        "paragraphs": [
+          "Ver. 1. Now all that I have said, in comparing Christ to Melchisedec and the Aaronic priests, may be summed up in this—that in him we have a transcendentally more glorious High-priest, who, after offering himself as a sacrifice of infinite value and efficacy, is, in virtue thereof, advanced to the most glorious state of rest, dignity, power, and authority in heaven; 2. That there, in the heavenly sanctuary, and in the tabernacle of his own manhood, both of which were framed, not by human influence, but by the immediate operation of God himself, he may for ever carry on the intercessory work of his priesthood for the gracious promoting and securing of our eternal salvation. 3. For the special business of every high-priest, for which he is appointed and authorized of God, is to present oblations and sacrifices of atonement, which must be slain and offered before he carry the blood into the most holy place, and in order to his carrying it in: it was therefore absolutely necessary that Jesus, our great gospel High-priest, should have a sacrifice to offer answerable to the dignity of his person and the glory of his exalted state in heaven, where it must be presented before the throne of God. 4. For if Christ had continued still upon earth, he could not have executed that most glorious part of his priestly work which was to be performed in the sanctuary; since, according to the Jewish law, none could be admitted to present oblations in their holy of holies but the Aaronic high-priests; 5. Who, as ministers thereof, perform the whole service of that tabernacle and sanctuary, which were intended but as a typical draught of that true sanctuary and tabernacle in which our Lord Jesus now officiates as our interceding High-priest—as was obscurely intimated in God’s giving Moses a heavenly model of it, and charging him to form everything, even the most minute, exactly according to that model. 6. But now our blessed Lord, in his exalted state, is, by virtue of his Father’s compassion, actually engaged in a far more excellent, honourable, and beneficial ministration than ever any was before him—in proportion to the incomparably greater excellency and advantage of the spiritual dispensation, of which he is the only Mediator; for, taking away all differences between God and the people, and securing all its spiritual and eternal blessings for them, by his sacrifice of himself, and ratifying and securing to them all its promises and blessings, and helping them to accept of it, and yield up themselves to God, according to the tenor of it. And this covenant was authoritatively established upon more spiritual, advantageous, heavenly, and absolute promises, than were contained in the law or legal dispensation appointed at Sinai. 7. For if God’s covenant of peculiar relation to the Israelites, or the legal dispensation of the covenant of grace which they there received, had been every way sufficient in light, grace, and efficacy, for perfecting the state of the church on earth or in heaven, there had never been any ground for God to contrive or establish, or his people to desire, another more spiritual and complete administration of the covenant of grace on earth, as it is plain there was. 8. For after accusing and reproving the Jews for their breaches of that covenant under which they were, and which did not secure their obedience, in a most solemn manner he promises irrevocably to establish, with all his true people, Jews or Gentiles, a new-covenant dispensation of free and absolute promises; 9. Which should be inexpressibly more gracious, spiritual, effectual, and lasting than that covenant of peculiar relation which he had made with the Israelites, after he had, by almighty influences and unnumbered miracles, delivered them from their miserable bondage in Egypt; or than the legal dispensation of the covenant of grace to which they were subjected—both of which, through the treachery of their own hearts and the temptations of Satan and the world, they had despised and violated, and had thereby provoked God justly to reject them from being his peculiar people, and to cast them out of his land. 10. In which new covenant, made with his spiritual Israel of all nations, God promises to send the Lord Jesus Christ to save them and help them savingly to discern the laws, doctrines, and promises of his Word; and, by his Holy Spirit, to impress also upon their conscience, will, and affections, the duty of repentance; and to be a God to them, being all to them, and doing all for them that is necessary to their temporal, spiritual, and eternal happiness; and by his grace to enable and assist them to believe in, love, and devote themselves to him, and own and serve him, as persons redeemed through faith in him; 11. And thus to give such experimental, believing, affectionate, and practical knowledge of his own perfections, counsels, and will, and of the way of salvation through the Messiah to all of them, that few or none of them shall need to be taught the fundamental principles of religion: 12. And for preventing all obstruction of the saving benefits promised, to give them a full, free, and glorious pardon of all their sins, original or actual, through faith in the Son of God. 13. Now this very promise of a more gracious, spiritual, and efficacious dispensation of the covenant of grace under the gospel, plainly intimates the weakness and unprofitableness of the Mosaic dispensation; and that it was to be set aside and disannulled as a thing out of date; and, indeed, being already almost useless, it will, with all its rites, ceremonies, and institutions, be quickly and utterly abolished, in the destruction of your temple and the dispersion of your nation."
+        ]
+      },
+      {
+        "heading": "Ver. 4.",
+        "paragraphs": [
+          "Ver. 4. Some consider Christ to have been a priest on earth when ‘he once offered up himself a sacrifice;’ others think he did not become a priest till he presented himself in heaven. The preference of either view does not seem a matter of much importance to those who sincerely hold that ‘he was delivered for our offences, and raised for our justification.’ It is obvious, however, that on earth he could not have been a Levitical priest, ch. 7. 14; and as the Melchisedecan priesthood with which he was invested was to endure ‘for ever,’ and be ‘unchangeable,’ ch. 7. 24, 25, it would seem necessary that he should have risen from the dead, and passed the boundaries of change, before he could properly be said to have entered upon his peculiar priestly office. C."
+        ]
+      },
+      {
+        "heading": "Ver. 11.",
+        "paragraphs": [
+          "Ver. 11. These words render it certain that, until this blessed time arrives, every Christian man is authorized and bound to teach his neighbour to know the Lord. Note, ‘They shall not teach,’ that is, be required, as now, to teach men negligent, averse, obstinately ignorant; but ‘all shall know,’ because all, even from childhood, shall be found willing learners of the Word, 2 Ti. 3. 15. C."
+        ]
+      }
+    ]
+  }
+}

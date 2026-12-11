@@ -1,0 +1,2072 @@
+{
+  "book": "Hosea",
+  "bookCode": "HOS",
+  "chapter": 10,
+  "chapterLabel": "X",
+  "title": "Hosea 10",
+  "summary": "Israel is reproved and threatened for their impiety and idolatry, and exhorted to repentance.",
+  "verses": [
+    {
+      "n": 1,
+      "html": "Israel <em class=\"supplied\">is</em>[[hos10-n01]] an empty vine,[[hos10-n02]] he bringeth forth fruit [[hos10-n03]]unto himself: [[hos10-n04]]according to the multitude of his fruit he hath increased the altars; according to the goodness of his land they have made goodly images.[[hos10-n05]]"
+    },
+    {
+      "n": 2,
+      "html": "Their[[hos10-n06]] heart [[hos10-n07]]<em class=\"supplied\">is</em> divided;[[hos10-n08]] now shall they be found faulty: [[hos10-n09]]he shall break down[[hos10-n10]] their altars, he shall spoil their images."
+    },
+    {
+      "n": 3,
+      "html": "For now they shall say, [[hos10-n11]]We have no king, because we feared not the LORD; what then should a king do to us?[[hos10-n12]]"
+    },
+    {
+      "n": 4,
+      "html": "They have spoken words, swearing falsely in[[hos10-n13]] making a covenant: thus [[hos10-n14]]judgment springeth up as hemlock[[hos10-n15]] in the furrows of the field."
+    },
+    {
+      "n": 5,
+      "html": "The inhabitants of Samaria shall fear [[hos10-n16]]because of the calves of Beth-aven: for the people thereof shall mourn over it, and the priests[[hos10-n17]] thereof [[hos10-n18]]<em class=\"supplied\">that</em> rejoiced on it, for the glory thereof, because it is departed from it."
+    },
+    {
+      "n": 6,
+      "html": "It[[hos10-n19]] shall be also carried unto Assyria <em class=\"supplied\">for</em> a present to king Jareb:[[hos10-n20]] Ephraim [[hos10-n21]]shall receive shame, and Israel shall be ashamed of his own counsel."
+    },
+    {
+      "n": 7,
+      "html": "<em class=\"supplied\">As for</em> Samaria, [[hos10-n22]]her king is cut off as the foam upon the water.[[hos10-n23]]"
+    },
+    {
+      "n": 8,
+      "html": "The high places also of Aven,[[hos10-n24]] the sin of Israel, shall be destroyed: the thorn and the thistle shall come up on their altars; [[hos10-n25]]and they shall say to the mountains, Cover us; and to the hills, Fall on us."
+    },
+    {
+      "n": 9,
+      "html": "O Israel, [[hos10-n26]]thou hast sinned from the days of Gibeah: there they stood: [[hos10-n27]]the battle in Gibeah against the children of iniquity did not overtake them."
+    },
+    {
+      "n": 10,
+      "html": "<em class=\"supplied\">It[[hos10-n28]] is</em> in my desire that I should chastise them; [[hos10-n29]]and the people shall be gathered against them, [[hos10-n30]]when they shall bind themselves in their two furrows.[[hos10-n31]]"
+    },
+    {
+      "n": 11,
+      "html": "And Ephraim <em class=\"supplied\">is as</em> [[hos10-n32]]an heifer <em class=\"supplied\">that is</em> taught, <em class=\"supplied\">and</em> loveth to [[hos10-n33]]tread out <em class=\"supplied\">the corn;</em> [[hos10-n34]]but I passed over upon [[hos10-n35]]her fair neck:[[hos10-n36]] I will make Ephraim to ride; [[hos10-n37]]Judah shall plow, <em class=\"supplied\">and</em> Jacob shall break his clods."
+    },
+    {
+      "n": 12,
+      "html": "Sow[[hos10-n38]] to yourselves in righteousness, reap in mercy; break up your fallow ground: for [[hos10-n39]]<em class=\"supplied\">it is</em> time to seek the LORD, till he come and [[hos10-n40]]rain righteousness upon you."
+    },
+    {
+      "n": 13,
+      "html": "Ye[[hos10-n41]] have plowed wickedness, ye have reaped iniquity; ye have eaten the fruit of lies: because thou [[hos10-n42]]didst trust in thy way, in the multitude of thy mighty men."
+    },
+    {
+      "n": 14,
+      "html": "Therefore shall [[hos10-n43]]a tumult arise among thy people, and [[hos10-n44]]all thy fortresses shall be spoiled, as Shalman spoiled [[hos10-n45]]Beth-arbel in the day of battle:[[hos10-n46]] the mother [[hos10-n47]]<em class=\"supplied\">was</em> dashed in pieces upon <em class=\"supplied\">her</em> children."
+    },
+    {
+      "n": 15,
+      "html": "So[[hos10-n48]] shall Beth-el do unto you[[hos10-n49]] because of your great wickedness:[[hos10-n50]] in[[hos10-n51]] a morning shall the king of Israel utterly be cut off."
+    }
+  ],
+  "notes": {
+    "hos10-n01": {
+      "marker": "a",
+      "kind": "ref",
+      "anchor": "is",
+      "html": "<p class=\"note-refs\">Na. 2. 2. Eze. 15. 1–5. Lu. 13. 6–9.</p>",
+      "citations": [
+        {
+          "book": "NAM",
+          "chapter": 2,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Nahum 2:2"
+        },
+        {
+          "book": "EZK",
+          "chapter": 15,
+          "verses": [
+            [
+              1,
+              5
+            ]
+          ],
+          "label": "Ezekiel 15:1–5"
+        },
+        {
+          "book": "LUK",
+          "chapter": 13,
+          "verses": [
+            [
+              6,
+              9
+            ]
+          ],
+          "label": "Luke 13:6–9"
+        }
+      ]
+    },
+    "hos10-n02": {
+      "marker": "1",
+      "kind": "reading",
+      "anchor": "vine",
+      "html": "<p>Or, <i>a vine emptying the fruit which it giveth</i>.</p>",
+      "citations": []
+    },
+    "hos10-n03": {
+      "marker": "b",
+      "kind": "ref",
+      "anchor": "unto",
+      "html": "<p class=\"note-refs\">Lu. 12. 21. Zec. 7. 5, 6. Phi. 2. 21.</p>",
+      "citations": [
+        {
+          "book": "LUK",
+          "chapter": 12,
+          "verses": [
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "Luke 12:21"
+        },
+        {
+          "book": "ZEC",
+          "chapter": 7,
+          "verses": [
+            [
+              5,
+              5
+            ],
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Zechariah 7:5, 6"
+        },
+        {
+          "book": "PHP",
+          "chapter": 2,
+          "verses": [
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "Philippians 2:21"
+        }
+      ]
+    },
+    "hos10-n04": {
+      "marker": "c",
+      "kind": "ref",
+      "anchor": "according",
+      "html": "<p class=\"note-refs\">ch. 2. 8; 8. 4, 11; 12. 11. Je. 2. 28.</p>",
+      "citations": [
+        {
+          "book": "HOS",
+          "chapter": 2,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Hosea 2:8"
+        },
+        {
+          "book": "HOS",
+          "chapter": 8,
+          "verses": [
+            [
+              4,
+              4
+            ],
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Hosea 8:4, 11"
+        },
+        {
+          "book": "HOS",
+          "chapter": 12,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Hosea 12:11"
+        },
+        {
+          "book": "JER",
+          "chapter": 2,
+          "verses": [
+            [
+              28,
+              28
+            ]
+          ],
+          "label": "Jeremiah 2:28"
+        }
+      ]
+    },
+    "hos10-n05": {
+      "marker": "2",
+      "kind": "reading",
+      "anchor": "images",
+      "html": "<p>Heb. <i>statues or standing images</i>.</p>",
+      "citations": []
+    },
+    "hos10-n06": {
+      "marker": "3",
+      "kind": "reading",
+      "anchor": "Their",
+      "html": "<p>Or, <i>He hath divided their heart</i>.</p>",
+      "citations": []
+    },
+    "hos10-n07": {
+      "marker": "d",
+      "kind": "ref",
+      "anchor": "is",
+      "html": "<p class=\"note-refs\">1 Ki. 18. 21. ch. 7. 8.</p>",
+      "citations": [
+        {
+          "book": "1KI",
+          "chapter": 18,
+          "verses": [
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "1 Kings 18:21"
+        },
+        {
+          "book": "HOS",
+          "chapter": 7,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Hosea 7:8"
+        }
+      ]
+    },
+    "hos10-n08": {
+      "marker": "4",
+      "kind": "note",
+      "anchor": "divided",
+      "html": "<p>Between JEHOVAH and idols.—C.</p>",
+      "citations": []
+    },
+    "hos10-n09": {
+      "marker": "e",
+      "kind": "ref",
+      "anchor": "he",
+      "html": "<p class=\"note-refs\">ver. 5–8. Je. 43. 12, 13. ch. 8. 5, 6.</p>",
+      "citations": [
+        {
+          "book": "HOS",
+          "chapter": 10,
+          "verses": [
+            [
+              5,
+              8
+            ]
+          ],
+          "label": "Hosea 10:5–8"
+        },
+        {
+          "book": "JER",
+          "chapter": 43,
+          "verses": [
+            [
+              12,
+              12
+            ],
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "Jeremiah 43:12, 13"
+        },
+        {
+          "book": "HOS",
+          "chapter": 8,
+          "verses": [
+            [
+              5,
+              5
+            ],
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Hosea 8:5, 6"
+        }
+      ]
+    },
+    "hos10-n10": {
+      "marker": "5",
+      "kind": "reading",
+      "anchor": "down",
+      "html": "<p>Heb. <i>behead</i>.</p>",
+      "citations": []
+    },
+    "hos10-n11": {
+      "marker": "g",
+      "kind": "ref",
+      "anchor": "We",
+      "html": "<p class=\"note-refs\">ver. 7, 15; ch. 3. 4; 11. 5; 13. 11. Mi. 4. 9.</p>",
+      "citations": [
+        {
+          "book": "HOS",
+          "chapter": 10,
+          "verses": [
+            [
+              7,
+              7
+            ],
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Hosea 10:7, 15"
+        },
+        {
+          "book": "HOS",
+          "chapter": 3,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Hosea 3:4"
+        },
+        {
+          "book": "HOS",
+          "chapter": 11,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Hosea 11:5"
+        },
+        {
+          "book": "HOS",
+          "chapter": 13,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Hosea 13:11"
+        },
+        {
+          "book": "MIC",
+          "chapter": 4,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Micah 4:9"
+        }
+      ]
+    },
+    "hos10-n12": {
+      "marker": "6",
+      "kind": "note",
+      "anchor": "us",
+      "html": "<p>To <i>us</i>—for <i>us</i>.—Horsley.</p>",
+      "citations": []
+    },
+    "hos10-n13": {
+      "marker": "h",
+      "kind": "ref",
+      "anchor": "in",
+      "html": "<p class=\"note-refs\">ch. 6. 7; 5. 7. Is. 24. 5, or 2 Ki. 15. 10, 14, 25, 30; 17. 3, 4.</p>",
+      "citations": [
+        {
+          "book": "HOS",
+          "chapter": 6,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Hosea 6:7"
+        },
+        {
+          "book": "HOS",
+          "chapter": 5,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Hosea 5:7"
+        },
+        {
+          "book": "ISA",
+          "chapter": 24,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Isaiah 24:5"
+        },
+        {
+          "book": "2KI",
+          "chapter": 15,
+          "verses": [
+            [
+              10,
+              10
+            ],
+            [
+              14,
+              14
+            ],
+            [
+              25,
+              25
+            ],
+            [
+              30,
+              30
+            ]
+          ],
+          "label": "2 Kings 15:10, 14, 25, 30"
+        },
+        {
+          "book": "2KI",
+          "chapter": 17,
+          "verses": [
+            [
+              3,
+              3
+            ],
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "2 Kings 17:3, 4"
+        }
+      ]
+    },
+    "hos10-n14": {
+      "marker": "i",
+      "kind": "ref",
+      "anchor": "judgment",
+      "html": "<p class=\"note-refs\">Am. 5. 7; 6. 12. Is. 5. 7; 1. 23; 59. 13–15. De. 29. 18. Ac. 8. 23. He. 12. 15.</p>",
+      "citations": [
+        {
+          "book": "AMO",
+          "chapter": 5,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Amos 5:7"
+        },
+        {
+          "book": "AMO",
+          "chapter": 6,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Amos 6:12"
+        },
+        {
+          "book": "ISA",
+          "chapter": 5,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Isaiah 5:7"
+        },
+        {
+          "book": "ISA",
+          "chapter": 1,
+          "verses": [
+            [
+              23,
+              23
+            ]
+          ],
+          "label": "Isaiah 1:23"
+        },
+        {
+          "book": "ISA",
+          "chapter": 59,
+          "verses": [
+            [
+              13,
+              15
+            ]
+          ],
+          "label": "Isaiah 59:13–15"
+        },
+        {
+          "book": "DEU",
+          "chapter": 29,
+          "verses": [
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Deuteronomy 29:18"
+        },
+        {
+          "book": "ACT",
+          "chapter": 8,
+          "verses": [
+            [
+              23,
+              23
+            ]
+          ],
+          "label": "Acts 8:23"
+        },
+        {
+          "book": "HEB",
+          "chapter": 12,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Hebrews 12:15"
+        }
+      ]
+    },
+    "hos10-n15": {
+      "marker": "7",
+      "kind": "note",
+      "anchor": "hemlock",
+      "html": "<p>Hemlock. The meaning is, the corrupt administration of the law (ch. 4. 8; 5. 10) was to society as hemlock, which, though food to some animals (as oppression was food to the oppressors), was death to others, as oppression was ruin to the oppressed.—C.</p>",
+      "citations": [
+        {
+          "book": "HOS",
+          "chapter": 4,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Hosea 4:8"
+        },
+        {
+          "book": "HOS",
+          "chapter": 5,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Hosea 5:10"
+        }
+      ]
+    },
+    "hos10-n16": {
+      "marker": "j",
+      "kind": "ref",
+      "anchor": "because",
+      "html": "<p class=\"note-refs\">ch. 8. 5, 6; 4. 15; ver. 6. 2 Ki. 17. 6; 18. 10.</p>",
+      "citations": [
+        {
+          "book": "HOS",
+          "chapter": 8,
+          "verses": [
+            [
+              5,
+              5
+            ],
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Hosea 8:5, 6"
+        },
+        {
+          "book": "HOS",
+          "chapter": 4,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Hosea 4:15"
+        },
+        {
+          "book": "HOS",
+          "chapter": 10,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Hosea 10:6"
+        },
+        {
+          "book": "2KI",
+          "chapter": 17,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "2 Kings 17:6"
+        },
+        {
+          "book": "2KI",
+          "chapter": 18,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "2 Kings 18:10"
+        }
+      ]
+    },
+    "hos10-n17": {
+      "marker": "8",
+      "kind": "reading",
+      "anchor": "priests",
+      "html": "<p>Or, <i>Chemarim</i>, Zep. 1. 4. 2 Ki. 23. 5.</p>",
+      "citations": [
+        {
+          "book": "ZEP",
+          "chapter": 1,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Zephaniah 1:4"
+        },
+        {
+          "book": "2KI",
+          "chapter": 23,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "2 Kings 23:5"
+        }
+      ]
+    },
+    "hos10-n18": {
+      "marker": "9",
+      "kind": "reading",
+      "anchor": "that",
+      "html": "<p>Or, <i>shall sorrow over</i>, ver. 6. Ju. 18. 24, with 1 Sa. 4. 21, 22.</p>",
+      "citations": [
+        {
+          "book": "HOS",
+          "chapter": 10,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Hosea 10:6"
+        },
+        {
+          "book": "JDG",
+          "chapter": 18,
+          "verses": [
+            [
+              24,
+              24
+            ]
+          ],
+          "label": "Judges 18:24"
+        },
+        {
+          "book": "1SA",
+          "chapter": 4,
+          "verses": [
+            [
+              21,
+              21
+            ],
+            [
+              22,
+              22
+            ]
+          ],
+          "label": "1 Samuel 4:21, 22"
+        }
+      ]
+    },
+    "hos10-n19": {
+      "marker": "k",
+      "kind": "ref",
+      "anchor": "It",
+      "html": "<p class=\"note-refs\">ch. 5. 13. Is. 46. 1, 2.</p>",
+      "citations": [
+        {
+          "book": "HOS",
+          "chapter": 5,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "Hosea 5:13"
+        },
+        {
+          "book": "ISA",
+          "chapter": 46,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Isaiah 46:1, 2"
+        }
+      ]
+    },
+    "hos10-n20": {
+      "marker": "1",
+      "kind": "note",
+      "anchor": "Jareb",
+      "html": "<p><i>Jareb</i>—a revenger. An Hebrew name for the king of Assyria—as the providential avenger of God’s outraged laws.—C.</p>",
+      "citations": []
+    },
+    "hos10-n21": {
+      "marker": "l",
+      "kind": "ref",
+      "anchor": "shall",
+      "html": "<p class=\"note-refs\">ch. 11. 6. Je. 48. 13; 2. 26, 27, 37; 3. 24, 25. Is. 1. 29; 44. 9, 11. ch. 4. 19.</p>",
+      "citations": [
+        {
+          "book": "HOS",
+          "chapter": 11,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Hosea 11:6"
+        },
+        {
+          "book": "JER",
+          "chapter": 48,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "Jeremiah 48:13"
+        },
+        {
+          "book": "JER",
+          "chapter": 2,
+          "verses": [
+            [
+              26,
+              26
+            ],
+            [
+              27,
+              27
+            ],
+            [
+              37,
+              37
+            ]
+          ],
+          "label": "Jeremiah 2:26, 27, 37"
+        },
+        {
+          "book": "JER",
+          "chapter": 3,
+          "verses": [
+            [
+              24,
+              24
+            ],
+            [
+              25,
+              25
+            ]
+          ],
+          "label": "Jeremiah 3:24, 25"
+        },
+        {
+          "book": "ISA",
+          "chapter": 1,
+          "verses": [
+            [
+              29,
+              29
+            ]
+          ],
+          "label": "Isaiah 1:29"
+        },
+        {
+          "book": "ISA",
+          "chapter": 44,
+          "verses": [
+            [
+              9,
+              9
+            ],
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Isaiah 44:9, 11"
+        },
+        {
+          "book": "HOS",
+          "chapter": 4,
+          "verses": [
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Hosea 4:19"
+        }
+      ]
+    },
+    "hos10-n22": {
+      "marker": "n",
+      "kind": "ref",
+      "anchor": "her",
+      "html": "<p class=\"note-refs\">ver. 3, 15. 1 Ki. 21. 1, 2. 2 Ki. 1. 3; 17. 4.</p>",
+      "citations": [
+        {
+          "book": "HOS",
+          "chapter": 10,
+          "verses": [
+            [
+              3,
+              3
+            ],
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Hosea 10:3, 15"
+        },
+        {
+          "book": "1KI",
+          "chapter": 21,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "1 Kings 21:1, 2"
+        },
+        {
+          "book": "2KI",
+          "chapter": 1,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "2 Kings 1:3"
+        },
+        {
+          "book": "2KI",
+          "chapter": 17,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "2 Kings 17:4"
+        }
+      ]
+    },
+    "hos10-n23": {
+      "marker": "2",
+      "kind": "reading",
+      "anchor": "water",
+      "html": "<p>Heb. <i>the face of the waters</i>.</p>",
+      "citations": []
+    },
+    "hos10-n24": {
+      "marker": "3",
+      "kind": "note",
+      "anchor": "Aven",
+      "html": "<p>Beth-aven or Beth-el, ver. 5; ch. 4. 15; 5. 8. 1 Ki. 12. 30; 13. 34, with De. 9. 21.</p>",
+      "citations": [
+        {
+          "book": "HOS",
+          "chapter": 10,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Hosea 10:5"
+        },
+        {
+          "book": "HOS",
+          "chapter": 4,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Hosea 4:15"
+        },
+        {
+          "book": "HOS",
+          "chapter": 5,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Hosea 5:8"
+        },
+        {
+          "book": "1KI",
+          "chapter": 12,
+          "verses": [
+            [
+              30,
+              30
+            ]
+          ],
+          "label": "1 Kings 12:30"
+        },
+        {
+          "book": "1KI",
+          "chapter": 13,
+          "verses": [
+            [
+              34,
+              34
+            ]
+          ],
+          "label": "1 Kings 13:34"
+        },
+        {
+          "book": "DEU",
+          "chapter": 9,
+          "verses": [
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "Deuteronomy 9:21"
+        }
+      ]
+    },
+    "hos10-n25": {
+      "marker": "o",
+      "kind": "ref",
+      "anchor": "and",
+      "html": "<p class=\"note-refs\">Is. 2. 19. Lu. 23. 30. Re. 6. 16; 9. 6.</p>",
+      "citations": [
+        {
+          "book": "ISA",
+          "chapter": 2,
+          "verses": [
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Isaiah 2:19"
+        },
+        {
+          "book": "LUK",
+          "chapter": 23,
+          "verses": [
+            [
+              30,
+              30
+            ]
+          ],
+          "label": "Luke 23:30"
+        },
+        {
+          "book": "REV",
+          "chapter": 6,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Revelation 6:16"
+        },
+        {
+          "book": "REV",
+          "chapter": 9,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Revelation 9:6"
+        }
+      ]
+    },
+    "hos10-n26": {
+      "marker": "p",
+      "kind": "ref",
+      "anchor": "thou",
+      "html": "<p class=\"note-refs\">ch. 9. 9. Ju. 19. 22–25.</p>",
+      "citations": [
+        {
+          "book": "HOS",
+          "chapter": 9,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Hosea 9:9"
+        },
+        {
+          "book": "JDG",
+          "chapter": 19,
+          "verses": [
+            [
+              22,
+              25
+            ]
+          ],
+          "label": "Judges 19:22–25"
+        }
+      ]
+    },
+    "hos10-n27": {
+      "marker": "q",
+      "kind": "ref",
+      "anchor": "the",
+      "html": "<p class=\"note-refs\">Ju. 20. 13–25, though 35–48. Zep. 3. 6, 7.</p>",
+      "citations": [
+        {
+          "book": "JDG",
+          "chapter": 20,
+          "verses": [
+            [
+              13,
+              25
+            ]
+          ],
+          "label": "Judges 20:13–25"
+        },
+        {
+          "book": "ZEP",
+          "chapter": 3,
+          "verses": [
+            [
+              6,
+              6
+            ],
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Zephaniah 3:6, 7"
+        }
+      ]
+    },
+    "hos10-n28": {
+      "marker": "r",
+      "kind": "ref",
+      "anchor": "It",
+      "html": "<p class=\"note-refs\">De. 28. 63. Is. 1. 24.</p>",
+      "citations": [
+        {
+          "book": "DEU",
+          "chapter": 28,
+          "verses": [
+            [
+              63,
+              63
+            ]
+          ],
+          "label": "Deuteronomy 28:63"
+        },
+        {
+          "book": "ISA",
+          "chapter": 1,
+          "verses": [
+            [
+              24,
+              24
+            ]
+          ],
+          "label": "Isaiah 1:24"
+        }
+      ]
+    },
+    "hos10-n29": {
+      "marker": "s",
+      "kind": "ref",
+      "anchor": "and",
+      "html": "<p class=\"note-refs\">Eze. 23. 9, 10; 16. 37. ch. 8. 1. Is. 8. 7, 8. Je. 21. 13; 16. 16.</p>",
+      "citations": [
+        {
+          "book": "EZK",
+          "chapter": 23,
+          "verses": [
+            [
+              9,
+              9
+            ],
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Ezekiel 23:9, 10"
+        },
+        {
+          "book": "EZK",
+          "chapter": 16,
+          "verses": [
+            [
+              37,
+              37
+            ]
+          ],
+          "label": "Ezekiel 16:37"
+        },
+        {
+          "book": "HOS",
+          "chapter": 8,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Hosea 8:1"
+        },
+        {
+          "book": "ISA",
+          "chapter": 8,
+          "verses": [
+            [
+              7,
+              7
+            ],
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Isaiah 8:7, 8"
+        },
+        {
+          "book": "JER",
+          "chapter": 21,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "Jeremiah 21:13"
+        },
+        {
+          "book": "JER",
+          "chapter": 16,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Jeremiah 16:16"
+        }
+      ]
+    },
+    "hos10-n30": {
+      "marker": "4",
+      "kind": "reading",
+      "anchor": "when",
+      "html": "<p>Or, <i>when I shall bind them for their two transgressions, or in their two habitations</i>.</p>",
+      "citations": []
+    },
+    "hos10-n31": {
+      "marker": "5",
+      "kind": "note",
+      "anchor": "furrows",
+      "html": "<p><i>Two furrows</i>.—The two forms of sin in Benjamin and the other tribes, ver. 9; or the sin of Israel and the sin of Judah, each yoked in the cause of idolatry—each ‘sowing the wind, and reaping the whirlwind.’—C.</p>",
+      "citations": [
+        {
+          "book": "HOS",
+          "chapter": 10,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Hosea 10:9"
+        }
+      ]
+    },
+    "hos10-n32": {
+      "marker": "t",
+      "kind": "ref",
+      "anchor": "an",
+      "html": "<p class=\"note-refs\">Je. 46. 20. ch. 4. 16.</p>",
+      "citations": [
+        {
+          "book": "JER",
+          "chapter": 46,
+          "verses": [
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Jeremiah 46:20"
+        },
+        {
+          "book": "HOS",
+          "chapter": 4,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Hosea 4:16"
+        }
+      ]
+    },
+    "hos10-n33": {
+      "marker": "u",
+      "kind": "ref",
+      "anchor": "tread",
+      "html": "<p class=\"note-refs\">De. 25. 4. Phi. 2. 21.</p>",
+      "citations": [
+        {
+          "book": "DEU",
+          "chapter": 25,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Deuteronomy 25:4"
+        },
+        {
+          "book": "PHP",
+          "chapter": 2,
+          "verses": [
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "Philippians 2:21"
+        }
+      ]
+    },
+    "hos10-n34": {
+      "marker": "v",
+      "kind": "ref",
+      "anchor": "but",
+      "html": "<p class=\"note-refs\">ch. 11. 4, or ch. 9. 10–17; 5. 14.</p>",
+      "citations": [
+        {
+          "book": "HOS",
+          "chapter": 11,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Hosea 11:4"
+        },
+        {
+          "book": "HOS",
+          "chapter": 9,
+          "verses": [
+            [
+              10,
+              17
+            ]
+          ],
+          "label": "Hosea 9:10–17"
+        },
+        {
+          "book": "HOS",
+          "chapter": 5,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Hosea 5:14"
+        }
+      ]
+    },
+    "hos10-n35": {
+      "marker": "6",
+      "kind": "reading",
+      "anchor": "her",
+      "html": "<p>Heb. <i>the beauty of her neck</i>.</p>",
+      "citations": []
+    },
+    "hos10-n36": {
+      "marker": "7",
+      "kind": "note",
+      "anchor": "I",
+      "html": "<p>‘I shall pass the yoke (of captivity) upon her fair neck.’—C.</p>",
+      "citations": []
+    },
+    "hos10-n37": {
+      "marker": "x",
+      "kind": "ref",
+      "anchor": "Judah",
+      "html": "<p class=\"note-refs\">2 Ch. 28. 6, 8. Mi. 4. 10.</p>",
+      "citations": [
+        {
+          "book": "2CH",
+          "chapter": 28,
+          "verses": [
+            [
+              6,
+              6
+            ],
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "2 Chronicles 28:6, 8"
+        },
+        {
+          "book": "MIC",
+          "chapter": 4,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Micah 4:10"
+        }
+      ]
+    },
+    "hos10-n38": {
+      "marker": "y",
+      "kind": "ref",
+      "anchor": "Sow",
+      "html": "<p class=\"note-refs\">Pr. 11. 18. 1 Co. 15. 58. Je. 4. 3, 4. Ga. 6. 7, 8.</p>",
+      "citations": [
+        {
+          "book": "PRO",
+          "chapter": 11,
+          "verses": [
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Proverbs 11:18"
+        },
+        {
+          "book": "1CO",
+          "chapter": 15,
+          "verses": [
+            [
+              58,
+              58
+            ]
+          ],
+          "label": "1 Corinthians 15:58"
+        },
+        {
+          "book": "JER",
+          "chapter": 4,
+          "verses": [
+            [
+              3,
+              3
+            ],
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Jeremiah 4:3, 4"
+        },
+        {
+          "book": "GAL",
+          "chapter": 6,
+          "verses": [
+            [
+              7,
+              7
+            ],
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Galatians 6:7, 8"
+        }
+      ]
+    },
+    "hos10-n39": {
+      "marker": "z",
+      "kind": "ref",
+      "anchor": "it",
+      "html": "<p class=\"note-refs\">1 Pe. 4. 3. 2 Co. 6. 2. Is. 31. 1; 55. 6. Ps. 32. 6. Am. 5. 4–6, 8, 14, 15.</p>",
+      "citations": [
+        {
+          "book": "1PE",
+          "chapter": 4,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "1 Peter 4:3"
+        },
+        {
+          "book": "2CO",
+          "chapter": 6,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "2 Corinthians 6:2"
+        },
+        {
+          "book": "ISA",
+          "chapter": 31,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Isaiah 31:1"
+        },
+        {
+          "book": "ISA",
+          "chapter": 55,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Isaiah 55:6"
+        },
+        {
+          "book": "PSA",
+          "chapter": 32,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Psalms 32:6"
+        },
+        {
+          "book": "AMO",
+          "chapter": 5,
+          "verses": [
+            [
+              4,
+              6
+            ],
+            [
+              8,
+              8
+            ],
+            [
+              14,
+              14
+            ],
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Amos 5:4–6, 8, 14, 15"
+        }
+      ]
+    },
+    "hos10-n40": {
+      "marker": "a",
+      "kind": "ref",
+      "anchor": "rain",
+      "html": "<p class=\"note-refs\">ch. 6. 3. Ps. 72. 6. Is. 45. 8. Tit. 2. 11–14.</p>",
+      "citations": [
+        {
+          "book": "HOS",
+          "chapter": 6,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Hosea 6:3"
+        },
+        {
+          "book": "PSA",
+          "chapter": 72,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Psalms 72:6"
+        },
+        {
+          "book": "ISA",
+          "chapter": 45,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Isaiah 45:8"
+        },
+        {
+          "book": "TIT",
+          "chapter": 2,
+          "verses": [
+            [
+              11,
+              14
+            ]
+          ],
+          "label": "Titus 2:11–14"
+        }
+      ]
+    },
+    "hos10-n41": {
+      "marker": "b",
+      "kind": "ref",
+      "anchor": "Ye",
+      "html": "<p class=\"note-refs\">ch. 8. 7; 7. 3. Job 4. 8. Pr. 22. 8. Ga. 6. 7, 8.</p>",
+      "citations": [
+        {
+          "book": "HOS",
+          "chapter": 8,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Hosea 8:7"
+        },
+        {
+          "book": "HOS",
+          "chapter": 7,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Hosea 7:3"
+        },
+        {
+          "book": "JOB",
+          "chapter": 4,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Job 4:8"
+        },
+        {
+          "book": "PRO",
+          "chapter": 22,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Proverbs 22:8"
+        },
+        {
+          "book": "GAL",
+          "chapter": 6,
+          "verses": [
+            [
+              7,
+              7
+            ],
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Galatians 6:7, 8"
+        }
+      ]
+    },
+    "hos10-n42": {
+      "marker": "c",
+      "kind": "ref",
+      "anchor": "didst",
+      "html": "<p class=\"note-refs\">Ps. 52. 7; 62. 9, 10; 33. 16; 146. 3. Je. 17. 5. ch. 9. 11; 13. 15.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 52,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Psalms 52:7"
+        },
+        {
+          "book": "PSA",
+          "chapter": 62,
+          "verses": [
+            [
+              9,
+              9
+            ],
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Psalms 62:9, 10"
+        },
+        {
+          "book": "PSA",
+          "chapter": 33,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Psalms 33:16"
+        },
+        {
+          "book": "PSA",
+          "chapter": 146,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Psalms 146:3"
+        },
+        {
+          "book": "JER",
+          "chapter": 17,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Jeremiah 17:5"
+        },
+        {
+          "book": "HOS",
+          "chapter": 9,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Hosea 9:11"
+        },
+        {
+          "book": "HOS",
+          "chapter": 13,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Hosea 13:15"
+        }
+      ]
+    },
+    "hos10-n43": {
+      "marker": "d",
+      "kind": "ref",
+      "anchor": "a",
+      "html": "<p class=\"note-refs\">Is. 22. 1–4; 33. 14.</p>",
+      "citations": [
+        {
+          "book": "ISA",
+          "chapter": 22,
+          "verses": [
+            [
+              1,
+              4
+            ]
+          ],
+          "label": "Isaiah 22:1–4"
+        },
+        {
+          "book": "ISA",
+          "chapter": 33,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Isaiah 33:14"
+        }
+      ]
+    },
+    "hos10-n44": {
+      "marker": "e",
+      "kind": "ref",
+      "anchor": "all",
+      "html": "<p class=\"note-refs\">ch. 13. 16. 2 Ki. 17. 6.</p>",
+      "citations": [
+        {
+          "book": "HOS",
+          "chapter": 13,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Hosea 13:16"
+        },
+        {
+          "book": "2KI",
+          "chapter": 17,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "2 Kings 17:6"
+        }
+      ]
+    },
+    "hos10-n45": {
+      "marker": "g",
+      "kind": "ref",
+      "anchor": "Beth-arbel",
+      "html": "<p class=\"note-refs\">2 Ki. 18. 34; 19. 11–13.</p>",
+      "citations": [
+        {
+          "book": "2KI",
+          "chapter": 18,
+          "verses": [
+            [
+              34,
+              34
+            ]
+          ],
+          "label": "2 Kings 18:34"
+        },
+        {
+          "book": "2KI",
+          "chapter": 19,
+          "verses": [
+            [
+              11,
+              13
+            ]
+          ],
+          "label": "2 Kings 19:11–13"
+        }
+      ]
+    },
+    "hos10-n46": {
+      "marker": "8",
+      "kind": "note",
+      "anchor": "battle",
+      "html": "<p>Shalman appears to be identical with Shalmaneser king of Assyria; and Beth-arbel is the same as Arbel, or Arbela, of Upper Galilee, which was taken with other cities when the Assyrian army under Tiglath-pileser invaded the country.—P.</p>",
+      "citations": []
+    },
+    "hos10-n47": {
+      "marker": "h",
+      "kind": "ref",
+      "anchor": "was",
+      "html": "<p class=\"note-refs\">ch. 13. 16. Ge. 32. 11. Je. 13. 14.</p>",
+      "citations": [
+        {
+          "book": "HOS",
+          "chapter": 13,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Hosea 13:16"
+        },
+        {
+          "book": "GEN",
+          "chapter": 32,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Genesis 32:11"
+        },
+        {
+          "book": "JER",
+          "chapter": 13,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Jeremiah 13:14"
+        }
+      ]
+    },
+    "hos10-n48": {
+      "marker": "i",
+      "kind": "ref",
+      "anchor": "So",
+      "html": "<p class=\"note-refs\">ver. 5; ch. 9. 15; 13. 1–3.</p>",
+      "citations": [
+        {
+          "book": "HOS",
+          "chapter": 10,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Hosea 10:5"
+        },
+        {
+          "book": "HOS",
+          "chapter": 9,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Hosea 9:15"
+        },
+        {
+          "book": "HOS",
+          "chapter": 13,
+          "verses": [
+            [
+              1,
+              3
+            ]
+          ],
+          "label": "Hosea 13:1–3"
+        }
+      ]
+    },
+    "hos10-n49": {
+      "marker": "9",
+      "kind": "note",
+      "anchor": "you",
+      "html": "<p>‘So will he do unto thee, Beth-el.’—C.</p>",
+      "citations": []
+    },
+    "hos10-n50": {
+      "marker": "1",
+      "kind": "reading",
+      "anchor": "wickedness",
+      "html": "<p>Heb. <i>the evil of your evil</i>, Ro. 7. 13.</p>",
+      "citations": [
+        {
+          "book": "ROM",
+          "chapter": 7,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "Romans 7:13"
+        }
+      ]
+    },
+    "hos10-n51": {
+      "marker": "j",
+      "kind": "ref",
+      "anchor": "in",
+      "html": "<p class=\"note-refs\">ver. 3, 7. 2 Ki. 17. 4, 6. ch. 3. 4.</p>",
+      "citations": [
+        {
+          "book": "HOS",
+          "chapter": 10,
+          "verses": [
+            [
+              3,
+              3
+            ],
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Hosea 10:3, 7"
+        },
+        {
+          "book": "2KI",
+          "chapter": 17,
+          "verses": [
+            [
+              4,
+              4
+            ],
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "2 Kings 17:4, 6"
+        },
+        {
+          "book": "HOS",
+          "chapter": 3,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Hosea 3:4"
+        }
+      ]
+    }
+  },
+  "verseCommentary": {
+    "title": "CHAPTER X.",
+    "items": [
+      {
+        "heading": "Ver. 1–15.",
+        "paragraphs": [
+          "Ver. 1. The Israelites, destitute of true goodness, have done nothing for my glory, but have been intent only upon gratifying their own lusts; and the more their wealth increased the more they multiplied their idolatries. 2. Their heart is divided between me and their idols, and mutual contentions rage among them; but their guilt shall quickly issue in their desolation, and the Assyrians shall destroy their altars and images. 3. Their contempt of my authority shall issue in their having no government of their own that can do them any good in their distressed circumstances. 4. They quite disregard their vows to God and oaths to the Assyrians or to one another; and instead of just judgments, injustice, oppression, and violence overspread the whole land. 5, 6. Dreadfully shall the worshippers mourn, and especially the priests, who lived merrily on their incomes, when their golden calves at Beth-el shall be disgracefully seized by the Assyrians, and sent as a present to their king, and themselves exposed to shame, for their obstinate worshipping of an insignificant idol which cannot protect itself. 7. Their king, in whom they also trusted, shall be quickly and easily murdered. 8. Their high places of Beth-el, where they have committed so much wickedness, and their altars, shall be turned into heaps of rubbish; and their worshippers shall earnestly wish the mountains and hills, on which they had worshipped their idols, to fall on and crush them to death. 9. From the war against the Benjamites, who protected the miscreants of Gibeah, to the present time, ye have sinned in a like or in a more notorious manner. There your fathers were preserved, and became conquerors over the wicked Benjamites. Nay, there the wicked Benjamites stood in their own defence, and gained two battles over your slothful and inactive ancestors. 10. But now I intend effectually to punish you by the Assyrian armies for your attachment to your calves of Dan and Beth-el, and for your revolting from my worship and allegiance to the family of David. 11. And since, notwithstanding all my pains to instruct and engage you to keep my laws, ye love only your own ease, pleasure, and profit, and since lesser judgments do not avail to reform you, I will make you the miserable slaves of the Assyrians; and even the Jews shall be terribly harassed by them, and afterwards more so by the Chaldeans—though both shall issue in a harvest of joyful deliverances. 12. Applying the imparted righteousness of the Messiah, in his strength, live soberly, righteously, and godly, that in due time ye may enjoy the gracious reward of eternal life. Study to have your hearts convinced and renewed. It is high time now, when troubles are so near, to cry mightily to God for the gracious bestowal of his righteousness and grace. 13. Ye have, with great pains, laboured in wickedness, and thereby ripened yourselves for destructions and disappointments, because ye trusted in your idols and heathen alliances, and in your carnal projects and numerous armies. 14. Therefore shall your intestine divisions, and the invasion of the Assyrian army, throw you into the most terrible perplexity; and all your forts shall be taken and cruelly destroyed, as at the taking of Beth-arbel, where even the women and children were inhumanly butchered. 15. Your idolatry committed at Beth-el shall draw down the like vengeance upon you. Suddenly, and while ye expect quite other things, shall Hoshea your king be deprived of his authority, and imprisoned or murdered, and your whole civil constitution broken in pieces."
+        ]
+      },
+      {
+        "heading": "Ver. 9.",
+        "paragraphs": [
+          "Gibeah. The scene of the war with Benjamin on account of the infamous outrage on the Levite’s concubine; in which case Benjamin doubly sinned—first, in committing the sin, then in protecting the guilty; and then all Israel sinned—first, in exterminating revenge, and, secondly, in a passionate and unbrotherly oath. C."
+        ]
+      }
+    ]
+  },
+  "reflections": {
+    "title": "Chapter X. Reflections.",
+    "paragraphs": [
+      "A selfish spirit defrauds God of his due honours. Nothing can be more criminal than to multiply our sins as God increases his favours; and nothing more just than for God to deprive us of that which we employ in the service of Satan. No inward treachery or dissimulation escapes his notice; highly he detests all deceit in oaths, covenants, and vows, and all injustice in civil dealings or judgments.—If we make creatures our idols it but hastens their destruction. And if God’s grace destroy not the love of sin in us, his providence will destroy the fuel of sinful lusts around us. It is kind in God to chastise men that he may not destroy them. He often punishes with hardships those who have indulged themselves in luxurious pleasures. And men’s rewards or punishments are framed answerably to their virtue or vice. But, alas, what barbarous work, what dreadful and unexpected calamities, hath sin introduced!"
+    ],
+    "continues": false
+  },
+  "prev": 9,
+  "next": 11,
+  "source": {
+    "pages": "1420, 1422"
+  }
+}

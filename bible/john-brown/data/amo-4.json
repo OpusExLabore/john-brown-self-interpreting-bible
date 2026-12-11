@@ -1,0 +1,2436 @@
+{
+  "book": "Amos",
+  "bookCode": "AMO",
+  "chapter": 4,
+  "chapterLabel": "IV",
+  "title": "Amos 4",
+  "summary": "<b>1</b> He reproveth Israel for oppression, for idolatry, <b>6</b> and for their incorrigibleness.",
+  "verses": [
+    {
+      "n": 1,
+      "html": "Hear this word, ye [[amo4-n01]]kine of Bashan, that <em class=\"supplied\">are</em> in the [[amo4-n02]]mountain of Samaria, which [[amo4-n03]]oppress the poor, which crush the needy, which [[amo4-n04]]say to their masters, Bring, and let us drink."
+    },
+    {
+      "n": 2,
+      "html": "The Lord God [[amo4-n05]]hath sworn by his holiness, that, lo, the days shall come upon you, that he [[amo4-n06]]will take you away with hooks, and your posterity with fishhooks."
+    },
+    {
+      "n": 3,
+      "html": "And ye shall go out [[amo4-n07]]at the breaches, every <em class=\"supplied\">cow at that which is</em> before her; and ye shall cast <em class=\"supplied\">them</em> into[[amo4-n08]] the palace, saith the [[amo4-n09]]LORD.[[amo4-n10]]"
+    },
+    {
+      "n": 4,
+      "html": "Come[[amo4-n11]] to Beth-el, and transgress; at Gilgal multiply transgression; and [[amo4-n12]]bring your sacrifices every morning, <em class=\"supplied\">and</em> your tithes after three years;[[amo4-n13]]"
+    },
+    {
+      "n": 5,
+      "html": "And offer a sacrifice[[amo4-n14]] of thanksgiving [[amo4-n15]]with leaven, and [[amo4-n16]]proclaim <em class=\"supplied\">and</em> publish the free offerings; for [[amo4-n17]]this liketh you, O ye children of Israel, saith the Lord God."
+    },
+    {
+      "n": 6,
+      "html": "And I also have given you [[amo4-n18]]cleanness of teeth in all your cities, and want of bread in all your places; [[amo4-n19]]yet have ye not returned unto me, saith the LORD."
+    },
+    {
+      "n": 7,
+      "html": "And also [[amo4-n20]]I have withholden the rain from you, when <em class=\"supplied\">there were</em> yet three months to the harvest:[[amo4-n21]] and [[amo4-n22]]I caused it to rain upon one city, and caused it not to rain upon another city: one piece was rained upon, and the piece whereupon it rained not withered."
+    },
+    {
+      "n": 8,
+      "html": "So[[amo4-n23]] two <em class=\"supplied\">or</em> three cities wandered unto one city, to drink water; [[amo4-n24]]but they were not satisfied: [[amo4-n25]]yet have ye not returned unto me, saith the LORD."
+    },
+    {
+      "n": 9,
+      "html": "I[[amo4-n26]] have smitten you with blasting and mildew: [[amo4-n27]]when your gardens and your vineyards and your fig trees and your olive trees increased, [[amo4-n28]]the palmerworm devoured <em class=\"supplied\">them:</em> [[amo4-n29]]yet have ye not returned unto me, saith the LORD."
+    },
+    {
+      "n": 10,
+      "html": "I[[amo4-n30]] have sent among you the pestilence after the manner[[amo4-n31]] of Egypt: [[amo4-n32]]your young men have I slain with the sword, and have taken away your horses;[[amo4-n33]] and [[amo4-n34]]I have made the stink of your camps to come up unto your nostrils: yet have ye not returned unto me, saith the LORD."
+    },
+    {
+      "n": 11,
+      "html": "I have overthrown <em class=\"supplied\">some</em> of you, as God overthrew [[amo4-n35]]Sodom and Gomorrah, and ye were as[[amo4-n36]] a firebrand plucked out of the burning: yet[[amo4-n37]] have ye not returned unto me, saith the LORD."
+    },
+    {
+      "n": 12,
+      "html": "Therefore [[amo4-n38]]thus will I do unto thee, O Israel: <em class=\"supplied\">and</em> because I will do this unto thee, prepare[[amo4-n39]] to meet thy God, O Israel.[[amo4-n40]]"
+    },
+    {
+      "n": 13,
+      "html": "For, lo, [[amo4-n41]]he that formeth the mountains, and createth the wind,[[amo4-n42]] and [[amo4-n43]]declareth unto man what <em class=\"supplied\">is</em> his thought, that maketh the morning [[amo4-n44]]darkness,[[amo4-n45]] and [[amo4-n46]]treadeth upon the high places of the earth, the LORD, the [[amo4-n47]]God of hosts, <em class=\"supplied\">is</em> his name."
+    }
+  ],
+  "notes": {
+    "amo4-n01": {
+      "marker": "a",
+      "kind": "ref",
+      "anchor": "kine",
+      "html": "<p class=\"note-refs\">Ho. 4. 16; 10. 11. Ps. 22. 12; 68. 30. ch. 6. 3, 4, with Eze. 39. 18. Nu. 32. 4. De. 32. 14.</p>",
+      "citations": [
+        {
+          "book": "HOS",
+          "chapter": 4,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Hosea 4:16"
+        },
+        {
+          "book": "HOS",
+          "chapter": 10,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Hosea 10:11"
+        },
+        {
+          "book": "PSA",
+          "chapter": 22,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Psalms 22:12"
+        },
+        {
+          "book": "PSA",
+          "chapter": 68,
+          "verses": [
+            [
+              30,
+              30
+            ]
+          ],
+          "label": "Psalms 68:30"
+        },
+        {
+          "book": "AMO",
+          "chapter": 6,
+          "verses": [
+            [
+              3,
+              3
+            ],
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Amos 6:3, 4"
+        },
+        {
+          "book": "EZK",
+          "chapter": 39,
+          "verses": [
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Ezekiel 39:18"
+        },
+        {
+          "book": "NUM",
+          "chapter": 32,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Numbers 32:4"
+        },
+        {
+          "book": "DEU",
+          "chapter": 32,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Deuteronomy 32:14"
+        }
+      ]
+    },
+    "amo4-n02": {
+      "marker": "b",
+      "kind": "ref",
+      "anchor": "mountain",
+      "html": "<p class=\"note-refs\">ch. 6. 1. 1 Ki. 16. 24.</p>",
+      "citations": [
+        {
+          "book": "AMO",
+          "chapter": 6,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Amos 6:1"
+        },
+        {
+          "book": "1KI",
+          "chapter": 16,
+          "verses": [
+            [
+              24,
+              24
+            ]
+          ],
+          "label": "1 Kings 16:24"
+        }
+      ]
+    },
+    "amo4-n03": {
+      "marker": "c",
+      "kind": "ref",
+      "anchor": "oppress",
+      "html": "<p class=\"note-refs\">ch. 3. 9, 10; 2. 6, 7; 5. 11. Mi. 3. 2, 3. Ps. 12. 5.</p>",
+      "citations": [
+        {
+          "book": "AMO",
+          "chapter": 3,
+          "verses": [
+            [
+              9,
+              9
+            ],
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Amos 3:9, 10"
+        },
+        {
+          "book": "AMO",
+          "chapter": 2,
+          "verses": [
+            [
+              6,
+              6
+            ],
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Amos 2:6, 7"
+        },
+        {
+          "book": "AMO",
+          "chapter": 5,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Amos 5:11"
+        },
+        {
+          "book": "MIC",
+          "chapter": 3,
+          "verses": [
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Micah 3:2, 3"
+        },
+        {
+          "book": "PSA",
+          "chapter": 12,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Psalms 12:5"
+        }
+      ]
+    },
+    "amo4-n04": {
+      "marker": "d",
+      "kind": "ref",
+      "anchor": "say",
+      "html": "<p class=\"note-refs\">Joel 3. 3. ch. 2. 6.</p>",
+      "citations": [
+        {
+          "book": "JOL",
+          "chapter": 3,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Joel 3:3"
+        },
+        {
+          "book": "AMO",
+          "chapter": 2,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Amos 2:6"
+        }
+      ]
+    },
+    "amo4-n05": {
+      "marker": "e",
+      "kind": "ref",
+      "anchor": "hath",
+      "html": "<p class=\"note-refs\">ch. 6. 8; 8. 7. Je. 51. 14. Ps. 89. 35.</p>",
+      "citations": [
+        {
+          "book": "AMO",
+          "chapter": 6,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Amos 6:8"
+        },
+        {
+          "book": "AMO",
+          "chapter": 8,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Amos 8:7"
+        },
+        {
+          "book": "JER",
+          "chapter": 51,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Jeremiah 51:14"
+        },
+        {
+          "book": "PSA",
+          "chapter": 89,
+          "verses": [
+            [
+              35,
+              35
+            ]
+          ],
+          "label": "Psalms 89:35"
+        }
+      ]
+    },
+    "amo4-n06": {
+      "marker": "g",
+      "kind": "ref",
+      "anchor": "will",
+      "html": "<p class=\"note-refs\">Je. 16. 16. Hab. 1. 15. 2 Ki. 15. 29; 17. 6. Is. 9. 12; 8. 4.</p>",
+      "citations": [
+        {
+          "book": "JER",
+          "chapter": 16,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Jeremiah 16:16"
+        },
+        {
+          "book": "HAB",
+          "chapter": 1,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Habakkuk 1:15"
+        },
+        {
+          "book": "2KI",
+          "chapter": 15,
+          "verses": [
+            [
+              29,
+              29
+            ]
+          ],
+          "label": "2 Kings 15:29"
+        },
+        {
+          "book": "2KI",
+          "chapter": 17,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "2 Kings 17:6"
+        },
+        {
+          "book": "ISA",
+          "chapter": 9,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Isaiah 9:12"
+        },
+        {
+          "book": "ISA",
+          "chapter": 8,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Isaiah 8:4"
+        }
+      ]
+    },
+    "amo4-n07": {
+      "marker": "h",
+      "kind": "ref",
+      "anchor": "at",
+      "html": "<p class=\"note-refs\">De. 28. 66. Eze. 12. 5, 12. 2 Ki. 25. 4.</p>",
+      "citations": [
+        {
+          "book": "DEU",
+          "chapter": 28,
+          "verses": [
+            [
+              66,
+              66
+            ]
+          ],
+          "label": "Deuteronomy 28:66"
+        },
+        {
+          "book": "EZK",
+          "chapter": 12,
+          "verses": [
+            [
+              5,
+              5
+            ],
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Ezekiel 12:5, 12"
+        },
+        {
+          "book": "2KI",
+          "chapter": 25,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "2 Kings 25:4"
+        }
+      ]
+    },
+    "amo4-n08": {
+      "marker": "1",
+      "kind": "reading",
+      "anchor": "into",
+      "html": "<p>Or, <i>cast away the things of</i>, 2 Ki. 7. 7, 15.</p>",
+      "citations": [
+        {
+          "book": "2KI",
+          "chapter": 7,
+          "verses": [
+            [
+              7,
+              7
+            ],
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "2 Kings 7:7, 15"
+        }
+      ]
+    },
+    "amo4-n09": {
+      "marker": "2",
+      "kind": "note",
+      "anchor": "LORD",
+      "html": "<p>‘I will cast it forth and utterly destroy it, saith JEHOVAH.’—Newcome.</p>",
+      "citations": []
+    },
+    "amo4-n10": {
+      "marker": "3",
+      "kind": "note",
+      "anchor": "LORD",
+      "html": "<p>The sense of this verse is obscure. Probably the meaning may be as follows:—‘Ye shall escape through breaches in the wall (made by the enemy)—every one in his and her haste rushing out of the nearest opening; ye shall be driven (or cast) away to <i>Harmon</i>,’ <i>i.e.</i> to some country or place so called, where they would find a refuge.—P.</p>",
+      "citations": []
+    },
+    "amo4-n11": {
+      "marker": "i",
+      "kind": "ref",
+      "anchor": "Come",
+      "html": "<p class=\"note-refs\">ch. 3. 14. Ec. 11. 9. Mat. 23. 32. Eze. 20. 39. Ho. 4. 15; 9. 15; 12. 11, with ch. 5. 5.</p>",
+      "citations": [
+        {
+          "book": "AMO",
+          "chapter": 3,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Amos 3:14"
+        },
+        {
+          "book": "ECC",
+          "chapter": 11,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Ecclesiastes 11:9"
+        },
+        {
+          "book": "MAT",
+          "chapter": 23,
+          "verses": [
+            [
+              32,
+              32
+            ]
+          ],
+          "label": "Matthew 23:32"
+        },
+        {
+          "book": "EZK",
+          "chapter": 20,
+          "verses": [
+            [
+              39,
+              39
+            ]
+          ],
+          "label": "Ezekiel 20:39"
+        },
+        {
+          "book": "HOS",
+          "chapter": 4,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Hosea 4:15"
+        },
+        {
+          "book": "HOS",
+          "chapter": 9,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Hosea 9:15"
+        },
+        {
+          "book": "HOS",
+          "chapter": 12,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Hosea 12:11"
+        },
+        {
+          "book": "AMO",
+          "chapter": 5,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Amos 5:5"
+        }
+      ]
+    },
+    "amo4-n12": {
+      "marker": "j",
+      "kind": "ref",
+      "anchor": "bring",
+      "html": "<p class=\"note-refs\">Ex. 29. 38, 39. Nu. 28. 3, 4. De. 14. 28; 26. 12.</p>",
+      "citations": [
+        {
+          "book": "EXO",
+          "chapter": 29,
+          "verses": [
+            [
+              38,
+              38
+            ],
+            [
+              39,
+              39
+            ]
+          ],
+          "label": "Exodus 29:38, 39"
+        },
+        {
+          "book": "NUM",
+          "chapter": 28,
+          "verses": [
+            [
+              3,
+              3
+            ],
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Numbers 28:3, 4"
+        },
+        {
+          "book": "DEU",
+          "chapter": 14,
+          "verses": [
+            [
+              28,
+              28
+            ]
+          ],
+          "label": "Deuteronomy 14:28"
+        },
+        {
+          "book": "DEU",
+          "chapter": 26,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Deuteronomy 26:12"
+        }
+      ]
+    },
+    "amo4-n13": {
+      "marker": "4",
+      "kind": "reading",
+      "anchor": "years",
+      "html": "<p>Heb. <i>three years of days</i>, De. 14. 28; 26. 12.</p>",
+      "citations": [
+        {
+          "book": "DEU",
+          "chapter": 14,
+          "verses": [
+            [
+              28,
+              28
+            ]
+          ],
+          "label": "Deuteronomy 14:28"
+        },
+        {
+          "book": "DEU",
+          "chapter": 26,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Deuteronomy 26:12"
+        }
+      ]
+    },
+    "amo4-n14": {
+      "marker": "5",
+      "kind": "reading",
+      "anchor": "sacrifice",
+      "html": "<p>Heb. <i>offer by burning</i>.</p>",
+      "citations": []
+    },
+    "amo4-n15": {
+      "marker": "k",
+      "kind": "ref",
+      "anchor": "with",
+      "html": "<p class=\"note-refs\">Le. 7. 12, 13; 23. 17; 2. 4, &amp;c.</p>",
+      "citations": [
+        {
+          "book": "LEV",
+          "chapter": 7,
+          "verses": [
+            [
+              12,
+              12
+            ],
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "Leviticus 7:12, 13"
+        },
+        {
+          "book": "LEV",
+          "chapter": 23,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Leviticus 23:17"
+        },
+        {
+          "book": "LEV",
+          "chapter": 2,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Leviticus 2:4"
+        }
+      ]
+    },
+    "amo4-n16": {
+      "marker": "l",
+      "kind": "ref",
+      "anchor": "proclaim",
+      "html": "<p class=\"note-refs\">Mat. 6. 2. De. 12. 6, 7. Le. 22. 18, 21.</p>",
+      "citations": [
+        {
+          "book": "MAT",
+          "chapter": 6,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Matthew 6:2"
+        },
+        {
+          "book": "DEU",
+          "chapter": 12,
+          "verses": [
+            [
+              6,
+              6
+            ],
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Deuteronomy 12:6, 7"
+        },
+        {
+          "book": "LEV",
+          "chapter": 22,
+          "verses": [
+            [
+              18,
+              18
+            ],
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "Leviticus 22:18, 21"
+        }
+      ]
+    },
+    "amo4-n17": {
+      "marker": "n",
+      "kind": "ref",
+      "anchor": "this",
+      "html": "<p class=\"note-refs\">Heb. <i>so ye love</i>, Mat. 23. 23. Ps. 81. 11. Pr. 9. 17. Mi. 6. 6, 7. Re. 17. 2, 3.</p>",
+      "citations": [
+        {
+          "book": "MAT",
+          "chapter": 23,
+          "verses": [
+            [
+              23,
+              23
+            ]
+          ],
+          "label": "Matthew 23:23"
+        },
+        {
+          "book": "PSA",
+          "chapter": 81,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Psalms 81:11"
+        },
+        {
+          "book": "PRO",
+          "chapter": 9,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Proverbs 9:17"
+        },
+        {
+          "book": "MIC",
+          "chapter": 6,
+          "verses": [
+            [
+              6,
+              6
+            ],
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Micah 6:6, 7"
+        },
+        {
+          "book": "REV",
+          "chapter": 17,
+          "verses": [
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Revelation 17:2, 3"
+        }
+      ]
+    },
+    "amo4-n18": {
+      "marker": "o",
+      "kind": "ref",
+      "anchor": "cleanness",
+      "html": "<p class=\"note-refs\">Le. 26. 26. De. 28. 48. 1 Ki. 17. 1, 8, 9. 2 Ki. 6. 25. Eze. 16. 27.</p>",
+      "citations": [
+        {
+          "book": "LEV",
+          "chapter": 26,
+          "verses": [
+            [
+              26,
+              26
+            ]
+          ],
+          "label": "Leviticus 26:26"
+        },
+        {
+          "book": "DEU",
+          "chapter": 28,
+          "verses": [
+            [
+              48,
+              48
+            ]
+          ],
+          "label": "Deuteronomy 28:48"
+        },
+        {
+          "book": "1KI",
+          "chapter": 17,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              8,
+              8
+            ],
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "1 Kings 17:1, 8, 9"
+        },
+        {
+          "book": "2KI",
+          "chapter": 6,
+          "verses": [
+            [
+              25,
+              25
+            ]
+          ],
+          "label": "2 Kings 6:25"
+        },
+        {
+          "book": "EZK",
+          "chapter": 16,
+          "verses": [
+            [
+              27,
+              27
+            ]
+          ],
+          "label": "Ezekiel 16:27"
+        }
+      ]
+    },
+    "amo4-n19": {
+      "marker": "p",
+      "kind": "ref",
+      "anchor": "yet",
+      "html": "<p class=\"note-refs\">Re. 2. 21; 9. 20, 21. Is. 1. 5. Je. 5. 3. ver. 8–11.</p>",
+      "citations": [
+        {
+          "book": "REV",
+          "chapter": 2,
+          "verses": [
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "Revelation 2:21"
+        },
+        {
+          "book": "REV",
+          "chapter": 9,
+          "verses": [
+            [
+              20,
+              20
+            ],
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "Revelation 9:20, 21"
+        },
+        {
+          "book": "ISA",
+          "chapter": 1,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Isaiah 1:5"
+        },
+        {
+          "book": "JER",
+          "chapter": 5,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Jeremiah 5:3"
+        },
+        {
+          "book": "AMO",
+          "chapter": 4,
+          "verses": [
+            [
+              8,
+              11
+            ]
+          ],
+          "label": "Amos 4:8–11"
+        }
+      ]
+    },
+    "amo4-n20": {
+      "marker": "q",
+      "kind": "ref",
+      "anchor": "I",
+      "html": "<p class=\"note-refs\">Joel 1. 9–12, 19, 20; 2. 23. Je. 3. 3. Le. 26. 19. De. 28. 23, 24.</p>",
+      "citations": [
+        {
+          "book": "JOL",
+          "chapter": 1,
+          "verses": [
+            [
+              9,
+              12
+            ],
+            [
+              19,
+              19
+            ],
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Joel 1:9–12, 19, 20"
+        },
+        {
+          "book": "JOL",
+          "chapter": 2,
+          "verses": [
+            [
+              23,
+              23
+            ]
+          ],
+          "label": "Joel 2:23"
+        },
+        {
+          "book": "JER",
+          "chapter": 3,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Jeremiah 3:3"
+        },
+        {
+          "book": "LEV",
+          "chapter": 26,
+          "verses": [
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Leviticus 26:19"
+        },
+        {
+          "book": "DEU",
+          "chapter": 28,
+          "verses": [
+            [
+              23,
+              23
+            ],
+            [
+              24,
+              24
+            ]
+          ],
+          "label": "Deuteronomy 28:23, 24"
+        }
+      ]
+    },
+    "amo4-n21": {
+      "marker": "6",
+      "kind": "note",
+      "anchor": "harvest",
+      "html": "<p>The harvest commences in April; the middle of May may be looked upon as the middle of the harvest season. To withdraw rain in January or February would entail the loss of the whole fruits of the field. The latter rain prevents the crops from being burned up by drought.—P.</p>",
+      "citations": []
+    },
+    "amo4-n22": {
+      "marker": "r",
+      "kind": "ref",
+      "anchor": "I",
+      "html": "<p class=\"note-refs\">Ex. 8. 22, 23; 9. 4, 26; 10. 23. Ju. 6. 37–40.</p>",
+      "citations": [
+        {
+          "book": "EXO",
+          "chapter": 8,
+          "verses": [
+            [
+              22,
+              22
+            ],
+            [
+              23,
+              23
+            ]
+          ],
+          "label": "Exodus 8:22, 23"
+        },
+        {
+          "book": "EXO",
+          "chapter": 9,
+          "verses": [
+            [
+              4,
+              4
+            ],
+            [
+              26,
+              26
+            ]
+          ],
+          "label": "Exodus 9:4, 26"
+        },
+        {
+          "book": "EXO",
+          "chapter": 10,
+          "verses": [
+            [
+              23,
+              23
+            ]
+          ],
+          "label": "Exodus 10:23"
+        },
+        {
+          "book": "JDG",
+          "chapter": 6,
+          "verses": [
+            [
+              37,
+              40
+            ]
+          ],
+          "label": "Judges 6:37–40"
+        }
+      ]
+    },
+    "amo4-n23": {
+      "marker": "s",
+      "kind": "ref",
+      "anchor": "So",
+      "html": "<p class=\"note-refs\">1 Ki. 18. 5.</p>",
+      "citations": [
+        {
+          "book": "1KI",
+          "chapter": 18,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "1 Kings 18:5"
+        }
+      ]
+    },
+    "amo4-n24": {
+      "marker": "t",
+      "kind": "ref",
+      "anchor": "but",
+      "html": "<p class=\"note-refs\">Le. 26. 26. Mi. 6. 14. Eze. 4. 16, 17. Hag. 1. 11.</p>",
+      "citations": [
+        {
+          "book": "LEV",
+          "chapter": 26,
+          "verses": [
+            [
+              26,
+              26
+            ]
+          ],
+          "label": "Leviticus 26:26"
+        },
+        {
+          "book": "MIC",
+          "chapter": 6,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Micah 6:14"
+        },
+        {
+          "book": "EZK",
+          "chapter": 4,
+          "verses": [
+            [
+              16,
+              16
+            ],
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Ezekiel 4:16, 17"
+        },
+        {
+          "book": "HAG",
+          "chapter": 1,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Haggai 1:11"
+        }
+      ]
+    },
+    "amo4-n25": {
+      "marker": "u",
+      "kind": "ref",
+      "anchor": "yet",
+      "html": "<p class=\"note-refs\">ver. 6, 9–11. Le. 26. 18, 21, 23, 27.</p>",
+      "citations": [
+        {
+          "book": "AMO",
+          "chapter": 4,
+          "verses": [
+            [
+              6,
+              6
+            ],
+            [
+              9,
+              11
+            ]
+          ],
+          "label": "Amos 4:6, 9–11"
+        },
+        {
+          "book": "LEV",
+          "chapter": 26,
+          "verses": [
+            [
+              18,
+              18
+            ],
+            [
+              21,
+              21
+            ],
+            [
+              23,
+              23
+            ],
+            [
+              27,
+              27
+            ]
+          ],
+          "label": "Leviticus 26:18, 21, 23, 27"
+        }
+      ]
+    },
+    "amo4-n26": {
+      "marker": "v",
+      "kind": "ref",
+      "anchor": "I",
+      "html": "<p class=\"note-refs\">Hag. 2. 17.</p>",
+      "citations": [
+        {
+          "book": "HAG",
+          "chapter": 2,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Haggai 2:17"
+        }
+      ]
+    },
+    "amo4-n27": {
+      "marker": "7",
+      "kind": "reading",
+      "anchor": "when",
+      "html": "<p>Or, <i>the multitude of your gardens, &amp;c., did the palmer-worm, &amp;c.</i></p>",
+      "citations": []
+    },
+    "amo4-n28": {
+      "marker": "x",
+      "kind": "ref",
+      "anchor": "the",
+      "html": "<p class=\"note-refs\">Joel 1. 4; 2. 25. De. 28. 42. ch. 7. 1, 2.</p>",
+      "citations": [
+        {
+          "book": "JOL",
+          "chapter": 1,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Joel 1:4"
+        },
+        {
+          "book": "JOL",
+          "chapter": 2,
+          "verses": [
+            [
+              25,
+              25
+            ]
+          ],
+          "label": "Joel 2:25"
+        },
+        {
+          "book": "DEU",
+          "chapter": 28,
+          "verses": [
+            [
+              42,
+              42
+            ]
+          ],
+          "label": "Deuteronomy 28:42"
+        },
+        {
+          "book": "AMO",
+          "chapter": 7,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Amos 7:1, 2"
+        }
+      ]
+    },
+    "amo4-n29": {
+      "marker": "y",
+      "kind": "ref",
+      "anchor": "yet",
+      "html": "<p class=\"note-refs\">Je. 5. 3.</p>",
+      "citations": [
+        {
+          "book": "JER",
+          "chapter": 5,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Jeremiah 5:3"
+        }
+      ]
+    },
+    "amo4-n30": {
+      "marker": "z",
+      "kind": "ref",
+      "anchor": "I",
+      "html": "<p class=\"note-refs\">De. 28. 22, 27, 60. Le. 26. 16, 25. Ex. 9. 3; 12. 29.</p>",
+      "citations": [
+        {
+          "book": "DEU",
+          "chapter": 28,
+          "verses": [
+            [
+              22,
+              22
+            ],
+            [
+              27,
+              27
+            ],
+            [
+              60,
+              60
+            ]
+          ],
+          "label": "Deuteronomy 28:22, 27, 60"
+        },
+        {
+          "book": "LEV",
+          "chapter": 26,
+          "verses": [
+            [
+              16,
+              16
+            ],
+            [
+              25,
+              25
+            ]
+          ],
+          "label": "Leviticus 26:16, 25"
+        },
+        {
+          "book": "EXO",
+          "chapter": 9,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Exodus 9:3"
+        },
+        {
+          "book": "EXO",
+          "chapter": 12,
+          "verses": [
+            [
+              29,
+              29
+            ]
+          ],
+          "label": "Exodus 12:29"
+        }
+      ]
+    },
+    "amo4-n31": {
+      "marker": "8",
+      "kind": "reading",
+      "anchor": "manner",
+      "html": "<p>Or, <i>in the way</i>.</p>",
+      "citations": []
+    },
+    "amo4-n32": {
+      "marker": "a",
+      "kind": "ref",
+      "anchor": "your",
+      "html": "<p class=\"note-refs\">Le. 26. 17, 25. De. 28. 25, 26. 2 Ki. 10. 32; 13. 3, 7.</p>",
+      "citations": [
+        {
+          "book": "LEV",
+          "chapter": 26,
+          "verses": [
+            [
+              17,
+              17
+            ],
+            [
+              25,
+              25
+            ]
+          ],
+          "label": "Leviticus 26:17, 25"
+        },
+        {
+          "book": "DEU",
+          "chapter": 28,
+          "verses": [
+            [
+              25,
+              25
+            ],
+            [
+              26,
+              26
+            ]
+          ],
+          "label": "Deuteronomy 28:25, 26"
+        },
+        {
+          "book": "2KI",
+          "chapter": 10,
+          "verses": [
+            [
+              32,
+              32
+            ]
+          ],
+          "label": "2 Kings 10:32"
+        },
+        {
+          "book": "2KI",
+          "chapter": 13,
+          "verses": [
+            [
+              3,
+              3
+            ],
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "2 Kings 13:3, 7"
+        }
+      ]
+    },
+    "amo4-n33": {
+      "marker": "9",
+      "kind": "reading",
+      "anchor": "horses",
+      "html": "<p>Heb. <i>with the captivity of your horses</i>, 2 Ki. 13. 7, with 1 Ki. 10. 29. Is. 31. 1; 36. 9.</p>",
+      "citations": [
+        {
+          "book": "2KI",
+          "chapter": 13,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "2 Kings 13:7"
+        },
+        {
+          "book": "1KI",
+          "chapter": 10,
+          "verses": [
+            [
+              29,
+              29
+            ]
+          ],
+          "label": "1 Kings 10:29"
+        },
+        {
+          "book": "ISA",
+          "chapter": 31,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Isaiah 31:1"
+        },
+        {
+          "book": "ISA",
+          "chapter": 36,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Isaiah 36:9"
+        }
+      ]
+    },
+    "amo4-n34": {
+      "marker": "b",
+      "kind": "ref",
+      "anchor": "I",
+      "html": "<p class=\"note-refs\">Joel 2. 20. De. 28. 26. Je. 8. 1, 2; 9. 22; 15. 3; 16. 4, with 2 Ki. 13. 25; 14. 28. ch. 8. 3.</p>",
+      "citations": [
+        {
+          "book": "JOL",
+          "chapter": 2,
+          "verses": [
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Joel 2:20"
+        },
+        {
+          "book": "DEU",
+          "chapter": 28,
+          "verses": [
+            [
+              26,
+              26
+            ]
+          ],
+          "label": "Deuteronomy 28:26"
+        },
+        {
+          "book": "JER",
+          "chapter": 8,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Jeremiah 8:1, 2"
+        },
+        {
+          "book": "JER",
+          "chapter": 9,
+          "verses": [
+            [
+              22,
+              22
+            ]
+          ],
+          "label": "Jeremiah 9:22"
+        },
+        {
+          "book": "JER",
+          "chapter": 15,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Jeremiah 15:3"
+        },
+        {
+          "book": "JER",
+          "chapter": 16,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Jeremiah 16:4"
+        },
+        {
+          "book": "2KI",
+          "chapter": 13,
+          "verses": [
+            [
+              25,
+              25
+            ]
+          ],
+          "label": "2 Kings 13:25"
+        },
+        {
+          "book": "2KI",
+          "chapter": 14,
+          "verses": [
+            [
+              28,
+              28
+            ]
+          ],
+          "label": "2 Kings 14:28"
+        },
+        {
+          "book": "AMO",
+          "chapter": 8,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Amos 8:3"
+        }
+      ]
+    },
+    "amo4-n35": {
+      "marker": "c",
+      "kind": "ref",
+      "anchor": "Sodom",
+      "html": "<p class=\"note-refs\">Ge. 19. 24, 25. Je. 49. 18. Is. 1. 9; 13. 19.</p>",
+      "citations": [
+        {
+          "book": "GEN",
+          "chapter": 19,
+          "verses": [
+            [
+              24,
+              24
+            ],
+            [
+              25,
+              25
+            ]
+          ],
+          "label": "Genesis 19:24, 25"
+        },
+        {
+          "book": "JER",
+          "chapter": 49,
+          "verses": [
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Jeremiah 49:18"
+        },
+        {
+          "book": "ISA",
+          "chapter": 1,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Isaiah 1:9"
+        },
+        {
+          "book": "ISA",
+          "chapter": 13,
+          "verses": [
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Isaiah 13:19"
+        }
+      ]
+    },
+    "amo4-n36": {
+      "marker": "d",
+      "kind": "ref",
+      "anchor": "as",
+      "html": "<p class=\"note-refs\">Zec. 3. 2. 1 Co. 3. 15. Jude 23.</p>",
+      "citations": [
+        {
+          "book": "ZEC",
+          "chapter": 3,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Zechariah 3:2"
+        },
+        {
+          "book": "1CO",
+          "chapter": 3,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "1 Corinthians 3:15"
+        },
+        {
+          "book": "JUD",
+          "chapter": 1,
+          "verses": [
+            [
+              23,
+              23
+            ]
+          ],
+          "label": "Jude 1:23"
+        }
+      ]
+    },
+    "amo4-n37": {
+      "marker": "e",
+      "kind": "ref",
+      "anchor": "yet",
+      "html": "<p class=\"note-refs\">ver. 6, 8–10. Is. 26. 10, 11. Je. 5. 3. Is. 1. 5. 2 Ch. 28. 22. Re. 2. 21; 9. 20.</p>",
+      "citations": [
+        {
+          "book": "AMO",
+          "chapter": 4,
+          "verses": [
+            [
+              6,
+              6
+            ],
+            [
+              8,
+              10
+            ]
+          ],
+          "label": "Amos 4:6, 8–10"
+        },
+        {
+          "book": "ISA",
+          "chapter": 26,
+          "verses": [
+            [
+              10,
+              10
+            ],
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Isaiah 26:10, 11"
+        },
+        {
+          "book": "JER",
+          "chapter": 5,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Jeremiah 5:3"
+        },
+        {
+          "book": "ISA",
+          "chapter": 1,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Isaiah 1:5"
+        },
+        {
+          "book": "2CH",
+          "chapter": 28,
+          "verses": [
+            [
+              22,
+              22
+            ]
+          ],
+          "label": "2 Chronicles 28:22"
+        },
+        {
+          "book": "REV",
+          "chapter": 2,
+          "verses": [
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "Revelation 2:21"
+        },
+        {
+          "book": "REV",
+          "chapter": 9,
+          "verses": [
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Revelation 9:20"
+        }
+      ]
+    },
+    "amo4-n38": {
+      "marker": "g",
+      "kind": "ref",
+      "anchor": "thus",
+      "html": "<p class=\"note-refs\">ver. 2, 3; ch. 2. 14–16; 3. 11–15; 6. 14; 7. 11; 8. 3; 9. 1–4.</p>",
+      "citations": [
+        {
+          "book": "AMO",
+          "chapter": 4,
+          "verses": [
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Amos 4:2, 3"
+        },
+        {
+          "book": "AMO",
+          "chapter": 2,
+          "verses": [
+            [
+              14,
+              16
+            ]
+          ],
+          "label": "Amos 2:14–16"
+        },
+        {
+          "book": "AMO",
+          "chapter": 3,
+          "verses": [
+            [
+              11,
+              15
+            ]
+          ],
+          "label": "Amos 3:11–15"
+        },
+        {
+          "book": "AMO",
+          "chapter": 6,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Amos 6:14"
+        },
+        {
+          "book": "AMO",
+          "chapter": 7,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Amos 7:11"
+        },
+        {
+          "book": "AMO",
+          "chapter": 8,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Amos 8:3"
+        },
+        {
+          "book": "AMO",
+          "chapter": 9,
+          "verses": [
+            [
+              1,
+              4
+            ]
+          ],
+          "label": "Amos 9:1–4"
+        }
+      ]
+    },
+    "amo4-n39": {
+      "marker": "h",
+      "kind": "ref",
+      "anchor": "prepare",
+      "html": "<p class=\"note-refs\">Lu. 14. 31, 32. Mat. 5. 25; 25. 13. ch. 5. 4–15; 7. 2–6. Ja. 4. 8, 9. Eze. 13. 5; 22. 30.</p>",
+      "citations": [
+        {
+          "book": "LUK",
+          "chapter": 14,
+          "verses": [
+            [
+              31,
+              31
+            ],
+            [
+              32,
+              32
+            ]
+          ],
+          "label": "Luke 14:31, 32"
+        },
+        {
+          "book": "MAT",
+          "chapter": 5,
+          "verses": [
+            [
+              25,
+              25
+            ]
+          ],
+          "label": "Matthew 5:25"
+        },
+        {
+          "book": "MAT",
+          "chapter": 25,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "Matthew 25:13"
+        },
+        {
+          "book": "AMO",
+          "chapter": 5,
+          "verses": [
+            [
+              4,
+              15
+            ]
+          ],
+          "label": "Amos 5:4–15"
+        },
+        {
+          "book": "AMO",
+          "chapter": 7,
+          "verses": [
+            [
+              2,
+              6
+            ]
+          ],
+          "label": "Amos 7:2–6"
+        },
+        {
+          "book": "JAS",
+          "chapter": 4,
+          "verses": [
+            [
+              8,
+              8
+            ],
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "James 4:8, 9"
+        },
+        {
+          "book": "EZK",
+          "chapter": 13,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Ezekiel 13:5"
+        },
+        {
+          "book": "EZK",
+          "chapter": 22,
+          "verses": [
+            [
+              30,
+              30
+            ]
+          ],
+          "label": "Ezekiel 22:30"
+        }
+      ]
+    },
+    "amo4-n40": {
+      "marker": "1",
+      "kind": "note",
+      "anchor": "Israel",
+      "html": "<p>The threatened judgment is all the more impressive here that its nature is not indicated. God, as it were, lifts his hand to strike. While it is uplifted he exclaims, ‘Therefore thus will I do unto thee:’—What? He is silent, so that Israel in terrible suspense may tremble and repent. Then he adds with dread emphasis:—‘And because I will do this’—because I will inflict this unknown and fearful judgment—‘<i>prepare to meet thy God, O Israel.</i>’ Prepare to meet him in wrath, in judgment. It was a most solemn warning.—P.</p>",
+      "citations": []
+    },
+    "amo4-n41": {
+      "marker": "i",
+      "kind": "ref",
+      "anchor": "he",
+      "html": "<p class=\"note-refs\">Zec. 12. 1. Is. 40. 28; 42. 5. Je. 32. 17. Ne. 9. 6.</p>",
+      "citations": [
+        {
+          "book": "ZEC",
+          "chapter": 12,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Zechariah 12:1"
+        },
+        {
+          "book": "ISA",
+          "chapter": 40,
+          "verses": [
+            [
+              28,
+              28
+            ]
+          ],
+          "label": "Isaiah 40:28"
+        },
+        {
+          "book": "ISA",
+          "chapter": 42,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Isaiah 42:5"
+        },
+        {
+          "book": "JER",
+          "chapter": 32,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Jeremiah 32:17"
+        },
+        {
+          "book": "NEH",
+          "chapter": 9,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Nehemiah 9:6"
+        }
+      ]
+    },
+    "amo4-n42": {
+      "marker": "2",
+      "kind": "reading",
+      "anchor": "wind",
+      "html": "<p>Or, <i>spirit</i>.</p>",
+      "citations": []
+    },
+    "amo4-n43": {
+      "marker": "j",
+      "kind": "ref",
+      "anchor": "declareth",
+      "html": "<p class=\"note-refs\">Da. 2. 28. Ps. 139. 2.</p>",
+      "citations": [
+        {
+          "book": "DAN",
+          "chapter": 2,
+          "verses": [
+            [
+              28,
+              28
+            ]
+          ],
+          "label": "Daniel 2:28"
+        },
+        {
+          "book": "PSA",
+          "chapter": 139,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Psalms 139:2"
+        }
+      ]
+    },
+    "amo4-n44": {
+      "marker": "k",
+      "kind": "ref",
+      "anchor": "darkness",
+      "html": "<p class=\"note-refs\">ch. 5. 8, 18, 19; 8. 9. Ex. 10. 22. Mat. 27. 45. Is. 5. 30; 8. 22. Job 22. 11.</p>",
+      "citations": [
+        {
+          "book": "AMO",
+          "chapter": 5,
+          "verses": [
+            [
+              8,
+              8
+            ],
+            [
+              18,
+              18
+            ],
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Amos 5:8, 18, 19"
+        },
+        {
+          "book": "AMO",
+          "chapter": 8,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Amos 8:9"
+        },
+        {
+          "book": "EXO",
+          "chapter": 10,
+          "verses": [
+            [
+              22,
+              22
+            ]
+          ],
+          "label": "Exodus 10:22"
+        },
+        {
+          "book": "MAT",
+          "chapter": 27,
+          "verses": [
+            [
+              45,
+              45
+            ]
+          ],
+          "label": "Matthew 27:45"
+        },
+        {
+          "book": "ISA",
+          "chapter": 5,
+          "verses": [
+            [
+              30,
+              30
+            ]
+          ],
+          "label": "Isaiah 5:30"
+        },
+        {
+          "book": "ISA",
+          "chapter": 8,
+          "verses": [
+            [
+              22,
+              22
+            ]
+          ],
+          "label": "Isaiah 8:22"
+        },
+        {
+          "book": "JOB",
+          "chapter": 22,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Job 22:11"
+        }
+      ]
+    },
+    "amo4-n45": {
+      "marker": "3",
+      "kind": "note",
+      "anchor": "darkness",
+      "html": "<p>‘<i>The morning and darkness</i>’ (<i>Boothroyd</i>, following the Septuagint and Arabic).—C.</p>",
+      "citations": []
+    },
+    "amo4-n46": {
+      "marker": "l",
+      "kind": "ref",
+      "anchor": "treadeth",
+      "html": "<p class=\"note-refs\">Mi. 1. 3. De. 32. 13; 33. 29. Is. 2. 14. Na. 1. 4.</p>",
+      "citations": [
+        {
+          "book": "MIC",
+          "chapter": 1,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Micah 1:3"
+        },
+        {
+          "book": "DEU",
+          "chapter": 32,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "Deuteronomy 32:13"
+        },
+        {
+          "book": "DEU",
+          "chapter": 33,
+          "verses": [
+            [
+              29,
+              29
+            ]
+          ],
+          "label": "Deuteronomy 33:29"
+        },
+        {
+          "book": "ISA",
+          "chapter": 2,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Isaiah 2:14"
+        },
+        {
+          "book": "NAM",
+          "chapter": 1,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Nahum 1:4"
+        }
+      ]
+    },
+    "amo4-n47": {
+      "marker": "n",
+      "kind": "ref",
+      "anchor": "God",
+      "html": "<p class=\"note-refs\">ch. 5. 8; 6. 8. 1 Sa. 4. 4. Ps. cxviii. cxlviii.</p>",
+      "citations": [
+        {
+          "book": "AMO",
+          "chapter": 5,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Amos 5:8"
+        },
+        {
+          "book": "AMO",
+          "chapter": 6,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Amos 6:8"
+        },
+        {
+          "book": "1SA",
+          "chapter": 4,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "1 Samuel 4:4"
+        },
+        {
+          "book": "PSA",
+          "chapter": 118,
+          "verses": [
+            [
+              1,
+              29
+            ]
+          ],
+          "whole": true,
+          "label": "Psalms 118"
+        }
+      ]
+    }
+  },
+  "verseCommentary": {
+    "title": "CHAPTER IV.",
+    "items": [
+      {
+        "heading": "Ver. 1–13.",
+        "paragraphs": [
+          "Ver. 1–3. Hear, ye wealthy and potent rulers of Israel dwelling in Samaria, the capital, who oppress the poor, and sell them for slaves, or determine the cause against them, that ye may feast on the price; therefore God hath irrevocably determined that the Assyrians shall murder and carry you into captivity, like so many small fish; and the walls of your city being broken down, part of you shall flee to the mountains, or shut up yourselves in the palace, but all to no purpose. The fugitives shall be pursued, and the high fortress laid low. 4, 5. And since you are so addicted to your idolatrous worship at Beth-el and Gilgal, pursue it in all its branches, devoting that to idols which is due to me, till ye have ripened yourselves for the most fearful and inevitable destruction. 12, 13. Some have been destroyed by fire from heaven or some terrible judgment; and you who remain were saved with great difficulty, and are still in danger.—Therefore, whether I bring on you some more terrible judgment, or introduce the promised Messiah, prepare for the event by faith and repentance.—In vain ye will dare to contemn or oppose me, who am the Almighty Creator, the omniscient beholder of hearts and every subtle contrivance; and able to turn the most flourishing prosperity into misery, and to tread down the proudest opposers."
+        ]
+      },
+      {
+        "heading": "Ver. 1.",
+        "paragraphs": [
+          "Kine of Bashan. Bashan was famous for its flocks and herds, De. 32. 14; and its oppressive rulers are called ‘kine,’ because irrational and cruel. See Ps. 22. 12. C."
+        ]
+      },
+      {
+        "heading": "Ver. 2.",
+        "paragraphs": [
+          "Fish-hooks—fishing instruments (Newcome). The allusion is most probably to inclosures of wicker-work, into which the fish are conducted by the stream, and then easily caught. C."
+        ]
+      },
+      {
+        "heading": "Ver. 3.",
+        "paragraphs": [
+          "Breaches—openings (Newcome): certain apertures in the wicker-work leading into traps.—Cow. The word to be supplied cannot be ‘cow,’ but rather ‘fish;’ as the reference is entirely to fishing.—Her, it (Newcome)."
+        ]
+      },
+      {
+        "heading": "Ver. 4.",
+        "paragraphs": [
+          "This is neither a permission, a command (see ch. 5. 5), nor an irony, but a judgment; of which this is the meaning—‘Seeing you do not like to retain God in your knowledge,’ by worshipping him at Jerusalem, as he has commanded, therefore I adjudge you to be ‘given over to your own reprobate mind, to do those things which are not convenient,’ Ro. 1. 28. C."
+        ]
+      },
+      {
+        "heading": "Ver. 5.",
+        "paragraphs": [
+          "With leaven. The use of leaven in sacrifice of thanksgiving was not contrary to law, though in other cases it was forbidden; comp. Le. 2. 11 with 7. 13. The meaning of the whole passage seems to be this:—‘However accurately and minutely you imitate the law in worship, yet, as you reject my authority as to the place, Jerusalem—the object, the true God; and the end, holiness—your service must be rejected.’ C."
+        ]
+      },
+      {
+        "heading": "Ver. 10.",
+        "paragraphs": [
+          "Pestilence, after the manner of Egypt. Most probably either the plague or ophthalmia—the two diseases, the latter especially, that seem characteristic of Egypt, De. 7. 15. C."
+        ]
+      },
+      {
+        "heading": "Ver. 12.",
+        "paragraphs": [
+          "This will I do unto thee—that is, as he proceeds to describe in the succeeding chapter. C."
+        ]
+      }
+    ]
+  },
+  "reflections": {
+    "title": "Chapter IV. Reflections.",
+    "paragraphs": [
+      "God always in the end appears the patron of the injured. Great men often take infernal pleasure to render their inferiors miserable. And what they get by extortion is ordinarily expended on intemperance and luxury. But what is obtained by wickedness strangely perishes, and God turns men out of those rich enjoyments which they abuse to his dishonour, or renders them their plague; and nothing is more awful than his giving them up to their own hearts’ lusts. In diversified forms, increasingly dreadful, God can punish and destroy his obstinate adversaries; and he can wonderfully distinguish men in his mercies or judgments. Whether therefore he add to his justice, or power, meet me in mercy, let me prepare for his coming, all awed by his greatness and his glory!"
+    ],
+    "continues": false
+  },
+  "prev": 3,
+  "next": 5,
+  "source": {
+    "pages": "1437-1439"
+  }
+}

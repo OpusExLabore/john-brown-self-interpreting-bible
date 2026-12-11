@@ -1,0 +1,700 @@
+{
+  "book": "Psalms",
+  "bookCode": "PSA",
+  "chapter": 12,
+  "chapterLabel": "XII",
+  "title": "Psalms 12",
+  "summary": "<b>1</b> David, destitute of human comfort, craveth help of God. <b>3</b> He comforteth himself in the assurance of God’s judgments on the wicked, <b>6</b> and in the faithfulness of his promises.",
+  "verses": [
+    {
+      "n": 1,
+      "html": "Help,[[psa12-n01]] LORD; for [[psa12-n02]]the godly man ceaseth; for the faithful fail from among the children of men."
+    },
+    {
+      "n": 2,
+      "html": "They[[psa12-n03]] speak vanity every one with his neighbour: <em class=\"supplied\">with</em> flattering lips <em class=\"supplied\">and</em> with a double heart[[psa12-n04]] do they speak."
+    },
+    {
+      "n": 3,
+      "html": "The[[psa12-n05]] LORD shall cut off all flattering lips, <em class=\"supplied\">and</em> the tongue that speaketh proud things:[[psa12-n06]]"
+    },
+    {
+      "n": 4,
+      "html": "Who[[psa12-n07]] have said, With our tongue will we prevail; our lips <em class=\"supplied\">are</em> our own:[[psa12-n08]] who <em class=\"supplied\">is</em> lord over us?"
+    },
+    {
+      "n": 5,
+      "html": "For[[psa12-n09]] the oppression of the poor, for the sighing of the needy, now will I arise, saith the LORD; I will set <em class=\"supplied\">him</em> in safety <em class=\"supplied\">from him that</em> puffeth at him.[[psa12-n10]]"
+    },
+    {
+      "n": 6,
+      "html": "The[[psa12-n11]] words of the LORD <em class=\"supplied\">are</em> pure words: <em class=\"supplied\">as</em> silver tried in a furnace of earth, purified seven times."
+    },
+    {
+      "n": 7,
+      "html": "Thou[[psa12-n12]] shalt keep them, O LORD, thou shalt preserve them[[psa12-n13]] from this generation for ever."
+    },
+    {
+      "n": 8,
+      "html": "The[[psa12-n14]] wicked walk on every side, when the vilest men are exalted.[[psa12-n15]]"
+    }
+  ],
+  "notes": {
+    "psa12-n01": {
+      "marker": "1",
+      "kind": "reading",
+      "anchor": "Help",
+      "html": "<p>Or, <i>save</i>.</p>",
+      "citations": []
+    },
+    "psa12-n02": {
+      "marker": "b",
+      "kind": "ref",
+      "anchor": "the",
+      "html": "<p class=\"note-refs\">Is. 57. 1. Mi. 7. 1, 2. Ge. 6. 12. Ps. 14. 1–4; 4. 2.</p>",
+      "citations": [
+        {
+          "book": "ISA",
+          "chapter": 57,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Isaiah 57:1"
+        },
+        {
+          "book": "MIC",
+          "chapter": 7,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Micah 7:1, 2"
+        },
+        {
+          "book": "GEN",
+          "chapter": 6,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Genesis 6:12"
+        },
+        {
+          "book": "PSA",
+          "chapter": 14,
+          "verses": [
+            [
+              1,
+              4
+            ]
+          ],
+          "label": "Psalms 14:1–4"
+        },
+        {
+          "book": "PSA",
+          "chapter": 4,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Psalms 4:2"
+        }
+      ]
+    },
+    "psa12-n03": {
+      "marker": "c",
+      "kind": "ref",
+      "anchor": "They",
+      "html": "<p class=\"note-refs\">Ps. 10. 7; 5. 9; 36. 1–4; 28. 3. Je. 9. 3–6.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 10,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Psalms 10:7"
+        },
+        {
+          "book": "PSA",
+          "chapter": 5,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Psalms 5:9"
+        },
+        {
+          "book": "PSA",
+          "chapter": 36,
+          "verses": [
+            [
+              1,
+              4
+            ]
+          ],
+          "label": "Psalms 36:1–4"
+        },
+        {
+          "book": "PSA",
+          "chapter": 28,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Psalms 28:3"
+        },
+        {
+          "book": "JER",
+          "chapter": 9,
+          "verses": [
+            [
+              3,
+              6
+            ]
+          ],
+          "label": "Jeremiah 9:3–6"
+        }
+      ]
+    },
+    "psa12-n04": {
+      "marker": "2",
+      "kind": "reading",
+      "anchor": "heart",
+      "html": "<p>Heb. <i>an heart and an heart</i>.</p>",
+      "citations": []
+    },
+    "psa12-n05": {
+      "marker": "d",
+      "kind": "ref",
+      "anchor": "The",
+      "html": "<p class=\"note-refs\">1 Sa. 2. 3. Job 32. 22. Da. 8. 25; 7. 8, 25. Pr. 6. 16–19. Is. xxxvi. xxxvii.; 54. 17. Jude 15, 16.</p>",
+      "citations": [
+        {
+          "book": "1SA",
+          "chapter": 2,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "1 Samuel 2:3"
+        },
+        {
+          "book": "JOB",
+          "chapter": 32,
+          "verses": [
+            [
+              22,
+              22
+            ]
+          ],
+          "label": "Job 32:22"
+        },
+        {
+          "book": "DAN",
+          "chapter": 8,
+          "verses": [
+            [
+              25,
+              25
+            ]
+          ],
+          "label": "Daniel 8:25"
+        },
+        {
+          "book": "DAN",
+          "chapter": 7,
+          "verses": [
+            [
+              8,
+              8
+            ],
+            [
+              25,
+              25
+            ]
+          ],
+          "label": "Daniel 7:8, 25"
+        },
+        {
+          "book": "PRO",
+          "chapter": 6,
+          "verses": [
+            [
+              16,
+              19
+            ]
+          ],
+          "label": "Proverbs 6:16–19"
+        },
+        {
+          "book": "ISA",
+          "chapter": 36,
+          "verses": [
+            [
+              1,
+              22
+            ]
+          ],
+          "whole": true,
+          "label": "Isaiah 36"
+        },
+        {
+          "book": "ISA",
+          "chapter": 54,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Isaiah 54:17"
+        },
+        {
+          "book": "JUD",
+          "chapter": 1,
+          "verses": [
+            [
+              15,
+              15
+            ],
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Jude 1:15, 16"
+        }
+      ]
+    },
+    "psa12-n06": {
+      "marker": "3",
+      "kind": "reading",
+      "anchor": "things",
+      "html": "<p>Heb. <i>great things</i>.</p>",
+      "citations": []
+    },
+    "psa12-n07": {
+      "marker": "e",
+      "kind": "ref",
+      "anchor": "Who",
+      "html": "<p class=\"note-refs\">Ex. 15. 2; 5. 2. Ps. 73. 8, 9. Je. 2. 31.</p>",
+      "citations": [
+        {
+          "book": "EXO",
+          "chapter": 15,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Exodus 15:2"
+        },
+        {
+          "book": "EXO",
+          "chapter": 5,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Exodus 5:2"
+        },
+        {
+          "book": "PSA",
+          "chapter": 73,
+          "verses": [
+            [
+              8,
+              8
+            ],
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Psalms 73:8, 9"
+        },
+        {
+          "book": "JER",
+          "chapter": 2,
+          "verses": [
+            [
+              31,
+              31
+            ]
+          ],
+          "label": "Jeremiah 2:31"
+        }
+      ]
+    },
+    "psa12-n08": {
+      "marker": "4",
+      "kind": "reading",
+      "anchor": "own",
+      "html": "<p>Heb. <i>are with us</i>.</p>",
+      "citations": []
+    },
+    "psa12-n09": {
+      "marker": "g",
+      "kind": "ref",
+      "anchor": "For",
+      "html": "<p class=\"note-refs\">Ex. 2. 23–25; 3. 7, 8. Ps. 125. 3. Is. 33. 10; 25. 4. Lu. 18. 7, 8. Mi. 7. 9, 10.</p>",
+      "citations": [
+        {
+          "book": "EXO",
+          "chapter": 2,
+          "verses": [
+            [
+              23,
+              25
+            ]
+          ],
+          "label": "Exodus 2:23–25"
+        },
+        {
+          "book": "EXO",
+          "chapter": 3,
+          "verses": [
+            [
+              7,
+              7
+            ],
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Exodus 3:7, 8"
+        },
+        {
+          "book": "PSA",
+          "chapter": 125,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Psalms 125:3"
+        },
+        {
+          "book": "ISA",
+          "chapter": 33,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Isaiah 33:10"
+        },
+        {
+          "book": "ISA",
+          "chapter": 25,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Isaiah 25:4"
+        },
+        {
+          "book": "LUK",
+          "chapter": 18,
+          "verses": [
+            [
+              7,
+              7
+            ],
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Luke 18:7, 8"
+        },
+        {
+          "book": "MIC",
+          "chapter": 7,
+          "verses": [
+            [
+              9,
+              9
+            ],
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Micah 7:9, 10"
+        }
+      ]
+    },
+    "psa12-n10": {
+      "marker": "5",
+      "kind": "reading",
+      "anchor": "him",
+      "html": "<p>Or, <i>would ensnare him</i>.</p>",
+      "citations": []
+    },
+    "psa12-n11": {
+      "marker": "h",
+      "kind": "ref",
+      "anchor": "The",
+      "html": "<p class=\"note-refs\">2 Sa. 22. 31. Ps. 19. 9; 18. 30; 119. 140. Pr. 30. 5.</p>",
+      "citations": [
+        {
+          "book": "2SA",
+          "chapter": 22,
+          "verses": [
+            [
+              31,
+              31
+            ]
+          ],
+          "label": "2 Samuel 22:31"
+        },
+        {
+          "book": "PSA",
+          "chapter": 19,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Psalms 19:9"
+        },
+        {
+          "book": "PSA",
+          "chapter": 18,
+          "verses": [
+            [
+              30,
+              30
+            ]
+          ],
+          "label": "Psalms 18:30"
+        },
+        {
+          "book": "PSA",
+          "chapter": 119,
+          "verses": [
+            [
+              140,
+              140
+            ]
+          ],
+          "label": "Psalms 119:140"
+        },
+        {
+          "book": "PRO",
+          "chapter": 30,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Proverbs 30:5"
+        }
+      ]
+    },
+    "psa12-n12": {
+      "marker": "i",
+      "kind": "ref",
+      "anchor": "Thou",
+      "html": "<p class=\"note-refs\">Ps. 16. 1; 121. 7, 8. Is. 27. 3. 1 Pe. 1. 5. Jude 1.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 16,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Psalms 16:1"
+        },
+        {
+          "book": "PSA",
+          "chapter": 121,
+          "verses": [
+            [
+              7,
+              7
+            ],
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Psalms 121:7, 8"
+        },
+        {
+          "book": "ISA",
+          "chapter": 27,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Isaiah 27:3"
+        },
+        {
+          "book": "1PE",
+          "chapter": 1,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "1 Peter 1:5"
+        },
+        {
+          "book": "JUD",
+          "chapter": 1,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Jude 1:1"
+        }
+      ]
+    },
+    "psa12-n13": {
+      "marker": "6",
+      "kind": "reading",
+      "anchor": "them",
+      "html": "<p>Heb. <i>him</i>, that is, <i>every one of them</i>.</p>",
+      "citations": []
+    },
+    "psa12-n14": {
+      "marker": "j",
+      "kind": "ref",
+      "anchor": "The",
+      "html": "<p class=\"note-refs\">Ho. 5. 11. Mi. 6. 16. Pr. 29. 2, 12. Mal. 3. 15, 16.</p>",
+      "citations": [
+        {
+          "book": "HOS",
+          "chapter": 5,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Hosea 5:11"
+        },
+        {
+          "book": "MIC",
+          "chapter": 6,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Micah 6:16"
+        },
+        {
+          "book": "PRO",
+          "chapter": 29,
+          "verses": [
+            [
+              2,
+              2
+            ],
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Proverbs 29:2, 12"
+        },
+        {
+          "book": "MAL",
+          "chapter": 3,
+          "verses": [
+            [
+              15,
+              15
+            ],
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Malachi 3:15, 16"
+        }
+      ]
+    },
+    "psa12-n15": {
+      "marker": "7",
+      "kind": "reading",
+      "anchor": "exalted",
+      "html": "<p>Heb. <i>the vilest of the sons of men are exalted</i>.</p>",
+      "citations": []
+    }
+  },
+  "verseCommentary": {
+    "title": "PSALM XII.",
+    "items": [
+      {
+        "heading": "Ver. 1.",
+        "paragraphs": [
+          "The speaker here is ‘poor and needy,’ ver. 5. Now to find who he is, consult, first, Ps. 40. 17, then ver. 6–8, and compare He. 10. 7, 9; and thus finding that ‘the poor and needy’ is Christ, there will be no difficulty in discovering that this psalm is a prayer of Christ. C."
+        ]
+      },
+      {
+        "heading": "Ver. 6.",
+        "paragraphs": [
+          "Seven being the amount of a perfect week, is the emblem of anything perfected by successive acts or exhibitions; so silver is refined from the alloy of baser metals by successive exposures to the fire; and so is the word of God separated from all the alloy of human misconceptions and errors, till it stands forth unadulterated truth—‘the truth as it is in Jesus.’ C."
+        ]
+      }
+    ]
+  },
+  "reflections": {
+    "title": "Chapter XII. Reflections.",
+    "paragraphs": [
+      "It is fearfully ominous when those distinguished saints, who support nations or churches, are removed by death, while none are raised up to fill their room. Perilous are the times when piety towards God and integrity towards men cease—when all men seek their own, not the things of Jesus Christ—when hypocrites by fair speeches deceive the simple! But pride must have a fall, either before the throne of grace, or into the depths of hell! And though God for a time may seemingly overlook his people, he will never forget, disregard, or cast them off. He best knows when to deliver; and if we have but faith he will never fail. When the saints’ night of trouble is at the darkest, and their prayer fervent, their deliverance is near. While God’s pure and precious promises stand fast in Christ, no increase, activity, or malice of wicked men shall ever be able utterly to destroy or deceive his people."
+    ],
+    "continues": false
+  },
+  "prev": 11,
+  "next": 13,
+  "source": {
+    "pages": "993-994"
+  }
+}

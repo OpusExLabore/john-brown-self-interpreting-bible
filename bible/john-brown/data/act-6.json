@@ -1,0 +1,1413 @@
+{
+  "book": "Acts",
+  "bookCode": "ACT",
+  "chapter": 6,
+  "chapterLabel": "VI",
+  "title": "Acts 6",
+  "summary": "<b>1</b> The apostles, desirous to have the poor regarded for their bodily sustenance, as also careful themselves to dispense the word of God, the food of the soul, <b>3</b> appoint the office of deaconship to seven chosen men. <b>5</b> Of whom Stephen, a man full of faith, and of the Holy Ghost, is one. <b>12</b> Who is taken of those, whom he confounded in disputing, <b>13</b> and afterwards falsely accused of blasphemy against the law and the temple.",
+  "verses": [
+    {
+      "n": 1,
+      "html": "And in those days, [[act6-n01]]when the number of the disciples was multiplied, there [[act6-n02]]arose a murmuring of the Grecians[[act6-n03]] against the Hebrews, [[act6-n04]]because their widows were neglected in the daily ministration."
+    },
+    {
+      "n": 2,
+      "html": "Then the twelve called the multitude of the disciples <em class=\"supplied\">unto them</em>, and said, [[act6-n05]]It is not reason that we should leave the word of God, and serve tables.[[act6-n06]]"
+    },
+    {
+      "n": 3,
+      "html": "Wherefore, brethren, [[act6-n07]]look ye out among you[[act6-n08]] seven men of honest report, full of the Holy Ghost and wisdom, whom we may appoint over this business."
+    },
+    {
+      "n": 4,
+      "html": "But[[act6-n09]] we will give ourselves continually to prayer, and to the ministry of the word."
+    },
+    {
+      "n": 5,
+      "html": "And the saying pleased the whole multitude: and they chose [[act6-n10]]Stephen, a man full of faith and of the Holy Ghost, and [[act6-n11]]Philip, and Prochorus, and Nicanor, and Timon, and Parmenas, and [[act6-n12]]Nicolas a proselyte of Antioch:"
+    },
+    {
+      "n": 6,
+      "html": "Whom they set before the apostles: and when[[act6-n13]] they had prayed, they laid <em class=\"supplied\">their</em> hands on them.[[act6-n14]]"
+    },
+    {
+      "n": 7,
+      "html": "And[[act6-n15]] the word of God increased; and the number of the disciples multiplied in Jerusalem greatly; and a great company of the priests were obedient[[act6-n16]] to the faith."
+    },
+    {
+      "n": 8,
+      "html": "And[[act6-n17]] Stephen, full of faith and power, did great wonders and miracles among the people."
+    },
+    {
+      "n": 9,
+      "html": "Then[[act6-n18]] there arose certain of the synagogue, which is called <em class=\"supplied\">the synagogue</em> of the Libertines,[[act6-n19]] and Cyrenians, and Alexandrians, and of them of Cilicia and of Asia, disputing with Stephen."
+    },
+    {
+      "n": 10,
+      "html": "And[[act6-n20]] they were not able to resist the wisdom and the spirit by which he spake."
+    },
+    {
+      "n": 11,
+      "html": "Then[[act6-n21]] they suborned men, which said, We have heard him speak blasphemous words[[act6-n22]] against Moses, and <em class=\"supplied\">against</em> God."
+    },
+    {
+      "n": 12,
+      "html": "And[[act6-n23]] they stirred up the people, and the elders, and the scribes, and came upon <em class=\"supplied\">him</em>, and caught him, and brought <em class=\"supplied\">him</em> to the council,"
+    },
+    {
+      "n": 13,
+      "html": "And[[act6-n24]] set up false witnesses, which said, This man ceaseth not to speak blasphemous words against this holy place, and the law:"
+    },
+    {
+      "n": 14,
+      "html": "For[[act6-n25]] we have heard him say, that this Jesus of Nazareth shall destroy this place, and shall change the customs[[act6-n26]] which Moses delivered us."
+    },
+    {
+      "n": 15,
+      "html": "And all that sat in the council, looking stedfastly on him, [[act6-n27]]saw his face as it had been the face of an angel.[[act6-n28]]"
+    }
+  ],
+  "notes": {
+    "act6-n01": {
+      "marker": "a",
+      "kind": "ref",
+      "anchor": "when",
+      "html": "<p class=\"note-refs\">Ex. 1. 12. Mat. 13. 31, 32. Ps. 72. 16. ch. 2. 41, 45, 47; 4. 4, 34; 5. 14, 28.</p>",
+      "citations": [
+        {
+          "book": "EXO",
+          "chapter": 1,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Exodus 1:12"
+        },
+        {
+          "book": "MAT",
+          "chapter": 13,
+          "verses": [
+            [
+              31,
+              31
+            ],
+            [
+              32,
+              32
+            ]
+          ],
+          "label": "Matthew 13:31, 32"
+        },
+        {
+          "book": "PSA",
+          "chapter": 72,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Psalms 72:16"
+        },
+        {
+          "book": "ACT",
+          "chapter": 2,
+          "verses": [
+            [
+              41,
+              41
+            ],
+            [
+              45,
+              45
+            ],
+            [
+              47,
+              47
+            ]
+          ],
+          "label": "Acts 2:41, 45, 47"
+        },
+        {
+          "book": "ACT",
+          "chapter": 4,
+          "verses": [
+            [
+              4,
+              4
+            ],
+            [
+              34,
+              34
+            ]
+          ],
+          "label": "Acts 4:4, 34"
+        },
+        {
+          "book": "ACT",
+          "chapter": 5,
+          "verses": [
+            [
+              14,
+              14
+            ],
+            [
+              28,
+              28
+            ]
+          ],
+          "label": "Acts 5:14, 28"
+        }
+      ]
+    },
+    "act6-n02": {
+      "marker": "b",
+      "kind": "ref",
+      "anchor": "arose",
+      "html": "<p class=\"note-refs\">1 Co. 1. 10. He. 13. 1.</p>",
+      "citations": [
+        {
+          "book": "1CO",
+          "chapter": 1,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "1 Corinthians 1:10"
+        },
+        {
+          "book": "HEB",
+          "chapter": 13,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Hebrews 13:1"
+        }
+      ]
+    },
+    "act6-n03": {
+      "marker": "1",
+      "kind": "note",
+      "anchor": "Grecians",
+      "html": "<p>Jews who lived among the Greeks, and spoke the Greek tongue, ch. 9. 29; 11. 20. [The <i>Grecians</i> were Jews or proselytes from the Greek cities,—the <i>Hebrews</i>, the Jews of Palestine or Jerusalem converted to Christianity; and the parties were, most probably, distinguished by speaking different languages—the one, the Greek; the other, the Syriac.—C.]</p>",
+      "citations": [
+        {
+          "book": "ACT",
+          "chapter": 9,
+          "verses": [
+            [
+              29,
+              29
+            ]
+          ],
+          "label": "Acts 9:29"
+        },
+        {
+          "book": "ACT",
+          "chapter": 11,
+          "verses": [
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Acts 11:20"
+        }
+      ]
+    },
+    "act6-n04": {
+      "marker": "c",
+      "kind": "ref",
+      "anchor": "because",
+      "html": "<p class=\"note-refs\">Ja. 1. 27. 1 Ti. 5. 3–5, 16. ch. 4. 35.</p>",
+      "citations": [
+        {
+          "book": "JAS",
+          "chapter": 1,
+          "verses": [
+            [
+              27,
+              27
+            ]
+          ],
+          "label": "James 1:27"
+        },
+        {
+          "book": "1TI",
+          "chapter": 5,
+          "verses": [
+            [
+              3,
+              5
+            ],
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "1 Timothy 5:3–5, 16"
+        },
+        {
+          "book": "ACT",
+          "chapter": 4,
+          "verses": [
+            [
+              35,
+              35
+            ]
+          ],
+          "label": "Acts 4:35"
+        }
+      ]
+    },
+    "act6-n05": {
+      "marker": "d",
+      "kind": "ref",
+      "anchor": "It",
+      "html": "<p class=\"note-refs\">Ex. 18. 17–26. 1 Co. 9. 16. 2 Ti. 2. 4. ch. 4. 35.</p>",
+      "citations": [
+        {
+          "book": "EXO",
+          "chapter": 18,
+          "verses": [
+            [
+              17,
+              26
+            ]
+          ],
+          "label": "Exodus 18:17–26"
+        },
+        {
+          "book": "1CO",
+          "chapter": 9,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "1 Corinthians 9:16"
+        },
+        {
+          "book": "2TI",
+          "chapter": 2,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "2 Timothy 2:4"
+        },
+        {
+          "book": "ACT",
+          "chapter": 4,
+          "verses": [
+            [
+              35,
+              35
+            ]
+          ],
+          "label": "Acts 4:35"
+        }
+      ]
+    },
+    "act6-n06": {
+      "marker": "2",
+      "kind": "note",
+      "anchor": "tables",
+      "html": "<p>It does not signify to serve out food at tables, but to attend to the tables where collections and distributions of money were made.—C.</p>",
+      "citations": []
+    },
+    "act6-n07": {
+      "marker": "e",
+      "kind": "ref",
+      "anchor": "look",
+      "html": "<p class=\"note-refs\">De. 1. 13. ch. 16. 2; 14. 23; 1. 21. 1 Ti. 3. 7, 8, 10. ver. 8.</p>",
+      "citations": [
+        {
+          "book": "DEU",
+          "chapter": 1,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "Deuteronomy 1:13"
+        },
+        {
+          "book": "ACT",
+          "chapter": 16,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Acts 16:2"
+        },
+        {
+          "book": "ACT",
+          "chapter": 14,
+          "verses": [
+            [
+              23,
+              23
+            ]
+          ],
+          "label": "Acts 14:23"
+        },
+        {
+          "book": "ACT",
+          "chapter": 1,
+          "verses": [
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "Acts 1:21"
+        },
+        {
+          "book": "1TI",
+          "chapter": 3,
+          "verses": [
+            [
+              7,
+              7
+            ],
+            [
+              8,
+              8
+            ],
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "1 Timothy 3:7, 8, 10"
+        },
+        {
+          "book": "ACT",
+          "chapter": 6,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Acts 6:8"
+        }
+      ]
+    },
+    "act6-n08": {
+      "marker": "3",
+      "kind": "note",
+      "anchor": "you",
+      "html": "<p><i>Among you.</i> Either the entire body of believers, or the complaining Hellenists—most probably the latter, as the names are all Greek.—C.</p>",
+      "citations": []
+    },
+    "act6-n09": {
+      "marker": "g",
+      "kind": "ref",
+      "anchor": "But",
+      "html": "<p class=\"note-refs\">1 Ti. 4. 13–16. 2 Ti. 4. 2. 1 Co. 9. 16; 4. 2. ch. 2. 42; 20. 31.</p>",
+      "citations": [
+        {
+          "book": "1TI",
+          "chapter": 4,
+          "verses": [
+            [
+              13,
+              16
+            ]
+          ],
+          "label": "1 Timothy 4:13–16"
+        },
+        {
+          "book": "2TI",
+          "chapter": 4,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "2 Timothy 4:2"
+        },
+        {
+          "book": "1CO",
+          "chapter": 9,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "1 Corinthians 9:16"
+        },
+        {
+          "book": "1CO",
+          "chapter": 4,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "1 Corinthians 4:2"
+        },
+        {
+          "book": "ACT",
+          "chapter": 2,
+          "verses": [
+            [
+              42,
+              42
+            ]
+          ],
+          "label": "Acts 2:42"
+        },
+        {
+          "book": "ACT",
+          "chapter": 20,
+          "verses": [
+            [
+              31,
+              31
+            ]
+          ],
+          "label": "Acts 20:31"
+        }
+      ]
+    },
+    "act6-n10": {
+      "marker": "h",
+      "kind": "ref",
+      "anchor": "Stephen",
+      "html": "<p class=\"note-refs\">ch. vii.; 22. 20; 11. 24.</p>",
+      "citations": [
+        {
+          "book": "ACT",
+          "chapter": 7,
+          "verses": [
+            [
+              1,
+              60
+            ]
+          ],
+          "whole": true,
+          "label": "Acts 7"
+        },
+        {
+          "book": "ACT",
+          "chapter": 22,
+          "verses": [
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Acts 22:20"
+        },
+        {
+          "book": "ACT",
+          "chapter": 11,
+          "verses": [
+            [
+              24,
+              24
+            ]
+          ],
+          "label": "Acts 11:24"
+        }
+      ]
+    },
+    "act6-n11": {
+      "marker": "i",
+      "kind": "ref",
+      "anchor": "Philip",
+      "html": "<p class=\"note-refs\">ch. 8. 5, 26; 21. 8.</p>",
+      "citations": [
+        {
+          "book": "ACT",
+          "chapter": 8,
+          "verses": [
+            [
+              5,
+              5
+            ],
+            [
+              26,
+              26
+            ]
+          ],
+          "label": "Acts 8:5, 26"
+        },
+        {
+          "book": "ACT",
+          "chapter": 21,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Acts 21:8"
+        }
+      ]
+    },
+    "act6-n12": {
+      "marker": "j",
+      "kind": "ref",
+      "anchor": "Nicolas",
+      "html": "<p class=\"note-refs\">Re. 2. 6, 15.</p>",
+      "citations": [
+        {
+          "book": "REV",
+          "chapter": 2,
+          "verses": [
+            [
+              6,
+              6
+            ],
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Revelation 2:6, 15"
+        }
+      ]
+    },
+    "act6-n13": {
+      "marker": "k",
+      "kind": "ref",
+      "anchor": "when",
+      "html": "<p class=\"note-refs\">ch. 1. 24; 13. 3; 8. 17; 14. 23. 1 Ti. 4. 14; 5. 22. 2 Ti. 1. 6. Mat. 19. 13.</p>",
+      "citations": [
+        {
+          "book": "ACT",
+          "chapter": 1,
+          "verses": [
+            [
+              24,
+              24
+            ]
+          ],
+          "label": "Acts 1:24"
+        },
+        {
+          "book": "ACT",
+          "chapter": 13,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Acts 13:3"
+        },
+        {
+          "book": "ACT",
+          "chapter": 8,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Acts 8:17"
+        },
+        {
+          "book": "ACT",
+          "chapter": 14,
+          "verses": [
+            [
+              23,
+              23
+            ]
+          ],
+          "label": "Acts 14:23"
+        },
+        {
+          "book": "1TI",
+          "chapter": 4,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "1 Timothy 4:14"
+        },
+        {
+          "book": "1TI",
+          "chapter": 5,
+          "verses": [
+            [
+              22,
+              22
+            ]
+          ],
+          "label": "1 Timothy 5:22"
+        },
+        {
+          "book": "2TI",
+          "chapter": 1,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "2 Timothy 1:6"
+        },
+        {
+          "book": "MAT",
+          "chapter": 19,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "Matthew 19:13"
+        }
+      ]
+    },
+    "act6-n14": {
+      "marker": "4",
+      "kind": "note",
+      "anchor": "them",
+      "html": "<p>In token of approbation, and witness of appointment, not for conferring the gift of the Holy Ghost; for to persons already filled with his gifts the electors were confined. C.—The laying on of hands was the Jewish symbolical form observed when bestowing a blessing (Ge. 48. 14) or designating to office (Nu. 27. 18). The apostles here, doubtless by divine authority, followed the Jewish order, which has ever since been observed in the church in the ordination of its office-bearers.—P.</p>",
+      "citations": [
+        {
+          "book": "GEN",
+          "chapter": 48,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Genesis 48:14"
+        },
+        {
+          "book": "NUM",
+          "chapter": 27,
+          "verses": [
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Numbers 27:18"
+        }
+      ]
+    },
+    "act6-n15": {
+      "marker": "l",
+      "kind": "ref",
+      "anchor": "And",
+      "html": "<p class=\"note-refs\">2 Th. 3. 1. ch. 12. 24; 19. 20. Is. 55. 11. Col. 1. 6. ver. 1.</p>",
+      "citations": [
+        {
+          "book": "2TH",
+          "chapter": 3,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "2 Thessalonians 3:1"
+        },
+        {
+          "book": "ACT",
+          "chapter": 12,
+          "verses": [
+            [
+              24,
+              24
+            ]
+          ],
+          "label": "Acts 12:24"
+        },
+        {
+          "book": "ACT",
+          "chapter": 19,
+          "verses": [
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Acts 19:20"
+        },
+        {
+          "book": "ISA",
+          "chapter": 55,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Isaiah 55:11"
+        },
+        {
+          "book": "COL",
+          "chapter": 1,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Colossians 1:6"
+        },
+        {
+          "book": "ACT",
+          "chapter": 6,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Acts 6:1"
+        }
+      ]
+    },
+    "act6-n16": {
+      "marker": "n",
+      "kind": "ref",
+      "anchor": "obedient",
+      "html": "<p class=\"note-refs\">Ro. 1. 5; 16. 26. 2 Th. 1. 8. Ps. 132. 9, 16. Jn. 12. 42.</p>",
+      "citations": [
+        {
+          "book": "ROM",
+          "chapter": 1,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Romans 1:5"
+        },
+        {
+          "book": "ROM",
+          "chapter": 16,
+          "verses": [
+            [
+              26,
+              26
+            ]
+          ],
+          "label": "Romans 16:26"
+        },
+        {
+          "book": "2TH",
+          "chapter": 1,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "2 Thessalonians 1:8"
+        },
+        {
+          "book": "PSA",
+          "chapter": 132,
+          "verses": [
+            [
+              9,
+              9
+            ],
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Psalms 132:9, 16"
+        },
+        {
+          "book": "JHN",
+          "chapter": 12,
+          "verses": [
+            [
+              42,
+              42
+            ]
+          ],
+          "label": "John 12:42"
+        }
+      ]
+    },
+    "act6-n17": {
+      "marker": "o",
+      "kind": "ref",
+      "anchor": "And",
+      "html": "<p class=\"note-refs\">1 Co. xii. Ep. 4. 11. ver. 3, 5, 10, 15; ch. 7. 55.</p>",
+      "citations": [
+        {
+          "book": "1CO",
+          "chapter": 12,
+          "verses": [
+            [
+              1,
+              31
+            ]
+          ],
+          "whole": true,
+          "label": "1 Corinthians 12"
+        },
+        {
+          "book": "EPH",
+          "chapter": 4,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Ephesians 4:11"
+        },
+        {
+          "book": "ACT",
+          "chapter": 6,
+          "verses": [
+            [
+              3,
+              3
+            ],
+            [
+              5,
+              5
+            ],
+            [
+              10,
+              10
+            ],
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Acts 6:3, 5, 10, 15"
+        },
+        {
+          "book": "ACT",
+          "chapter": 7,
+          "verses": [
+            [
+              55,
+              55
+            ]
+          ],
+          "label": "Acts 7:55"
+        }
+      ]
+    },
+    "act6-n18": {
+      "marker": "p",
+      "kind": "ref",
+      "anchor": "Then",
+      "html": "<p class=\"note-refs\">ch. 13. 45; 17. 18. Ec. 4. 4. Pr. 18. 6, 7.</p>",
+      "citations": [
+        {
+          "book": "ACT",
+          "chapter": 13,
+          "verses": [
+            [
+              45,
+              45
+            ]
+          ],
+          "label": "Acts 13:45"
+        },
+        {
+          "book": "ACT",
+          "chapter": 17,
+          "verses": [
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Acts 17:18"
+        },
+        {
+          "book": "ECC",
+          "chapter": 4,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Ecclesiastes 4:4"
+        },
+        {
+          "book": "PRO",
+          "chapter": 18,
+          "verses": [
+            [
+              6,
+              6
+            ],
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Proverbs 18:6, 7"
+        }
+      ]
+    },
+    "act6-n19": {
+      "marker": "5",
+      "kind": "note",
+      "anchor": "Libertines",
+      "html": "<p><i>Libertines</i>. This title may signify persons who had been slaves, and who had obtained the freedom of the city of Rome. But as, without any word of exposition, it is connected with names derived from places, it is most probable that ‘the Libertines’ had been natives of the city Libertus or Libertina, in Africa, and who now resided, and had a synagogue, at Jerusalem.—C.</p>",
+      "citations": []
+    },
+    "act6-n20": {
+      "marker": "q",
+      "kind": "ref",
+      "anchor": "And",
+      "html": "<p class=\"note-refs\">Mat. 10. 19, 20. Lu. 21. 15. ch. 7. 51. Ex. 4. 12. Is. 54. 17. ver. 5, 8, 15. Je. 1. 9, 18.</p>",
+      "citations": [
+        {
+          "book": "MAT",
+          "chapter": 10,
+          "verses": [
+            [
+              19,
+              19
+            ],
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Matthew 10:19, 20"
+        },
+        {
+          "book": "LUK",
+          "chapter": 21,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Luke 21:15"
+        },
+        {
+          "book": "ACT",
+          "chapter": 7,
+          "verses": [
+            [
+              51,
+              51
+            ]
+          ],
+          "label": "Acts 7:51"
+        },
+        {
+          "book": "EXO",
+          "chapter": 4,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Exodus 4:12"
+        },
+        {
+          "book": "ISA",
+          "chapter": 54,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Isaiah 54:17"
+        },
+        {
+          "book": "ACT",
+          "chapter": 6,
+          "verses": [
+            [
+              5,
+              5
+            ],
+            [
+              8,
+              8
+            ],
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Acts 6:5, 8, 15"
+        },
+        {
+          "book": "JER",
+          "chapter": 1,
+          "verses": [
+            [
+              9,
+              9
+            ],
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Jeremiah 1:9, 18"
+        }
+      ]
+    },
+    "act6-n21": {
+      "marker": "r",
+      "kind": "ref",
+      "anchor": "Then",
+      "html": "<p class=\"note-refs\">Mat. 26. 59, 60. 1 Ki. 21. 10, 13.</p>",
+      "citations": [
+        {
+          "book": "MAT",
+          "chapter": 26,
+          "verses": [
+            [
+              59,
+              59
+            ],
+            [
+              60,
+              60
+            ]
+          ],
+          "label": "Matthew 26:59, 60"
+        },
+        {
+          "book": "1KI",
+          "chapter": 21,
+          "verses": [
+            [
+              10,
+              10
+            ],
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "1 Kings 21:10, 13"
+        }
+      ]
+    },
+    "act6-n22": {
+      "marker": "6",
+      "kind": "note",
+      "anchor": "words",
+      "html": "<p>The blasphemy against Moses would be, the assertion of his inferiority to Christ; the blasphemy against God, the assertion of the co-equality of the Son.—C.</p>",
+      "citations": []
+    },
+    "act6-n23": {
+      "marker": "s",
+      "kind": "ref",
+      "anchor": "And",
+      "html": "<p class=\"note-refs\">ch. 13. 50; 14. 2; 17. 5, 13. Mar. 15. 11.</p>",
+      "citations": [
+        {
+          "book": "ACT",
+          "chapter": 13,
+          "verses": [
+            [
+              50,
+              50
+            ]
+          ],
+          "label": "Acts 13:50"
+        },
+        {
+          "book": "ACT",
+          "chapter": 14,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Acts 14:2"
+        },
+        {
+          "book": "ACT",
+          "chapter": 17,
+          "verses": [
+            [
+              5,
+              5
+            ],
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "Acts 17:5, 13"
+        },
+        {
+          "book": "MRK",
+          "chapter": 15,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Mark 15:11"
+        }
+      ]
+    },
+    "act6-n24": {
+      "marker": "t",
+      "kind": "ref",
+      "anchor": "And",
+      "html": "<p class=\"note-refs\">1 Ki. 21. 10, 13. Ps. 27. 12; 35. 11. ch. 21. 21.</p>",
+      "citations": [
+        {
+          "book": "1KI",
+          "chapter": 21,
+          "verses": [
+            [
+              10,
+              10
+            ],
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "1 Kings 21:10, 13"
+        },
+        {
+          "book": "PSA",
+          "chapter": 27,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Psalms 27:12"
+        },
+        {
+          "book": "PSA",
+          "chapter": 35,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Psalms 35:11"
+        },
+        {
+          "book": "ACT",
+          "chapter": 21,
+          "verses": [
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "Acts 21:21"
+        }
+      ]
+    },
+    "act6-n25": {
+      "marker": "u",
+      "kind": "ref",
+      "anchor": "For",
+      "html": "<p class=\"note-refs\">Ps. 56. 5. Lu. 19. 43, 44. Da. 9. 26. ch. 7. 37, 48; 25. 8. Mal. 1. 11. Mat. 24. 2; 26. 61.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 56,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Psalms 56:5"
+        },
+        {
+          "book": "LUK",
+          "chapter": 19,
+          "verses": [
+            [
+              43,
+              43
+            ],
+            [
+              44,
+              44
+            ]
+          ],
+          "label": "Luke 19:43, 44"
+        },
+        {
+          "book": "DAN",
+          "chapter": 9,
+          "verses": [
+            [
+              26,
+              26
+            ]
+          ],
+          "label": "Daniel 9:26"
+        },
+        {
+          "book": "ACT",
+          "chapter": 7,
+          "verses": [
+            [
+              37,
+              37
+            ],
+            [
+              48,
+              48
+            ]
+          ],
+          "label": "Acts 7:37, 48"
+        },
+        {
+          "book": "ACT",
+          "chapter": 25,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Acts 25:8"
+        },
+        {
+          "book": "MAL",
+          "chapter": 1,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Malachi 1:11"
+        },
+        {
+          "book": "MAT",
+          "chapter": 24,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Matthew 24:2"
+        },
+        {
+          "book": "MAT",
+          "chapter": 26,
+          "verses": [
+            [
+              61,
+              61
+            ]
+          ],
+          "label": "Matthew 26:61"
+        }
+      ]
+    },
+    "act6-n26": {
+      "marker": "7",
+      "kind": "reading",
+      "anchor": "customs",
+      "html": "<p>Or, <i>rites</i>.</p>",
+      "citations": []
+    },
+    "act6-n27": {
+      "marker": "v",
+      "kind": "ref",
+      "anchor": "saw",
+      "html": "<p class=\"note-refs\">Ex. 34. 30, 35. Mat. 28. 3.</p>",
+      "citations": [
+        {
+          "book": "EXO",
+          "chapter": 34,
+          "verses": [
+            [
+              30,
+              30
+            ],
+            [
+              35,
+              35
+            ]
+          ],
+          "label": "Exodus 34:30, 35"
+        },
+        {
+          "book": "MAT",
+          "chapter": 28,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Matthew 28:3"
+        }
+      ]
+    },
+    "act6-n28": {
+      "marker": "8",
+      "kind": "note",
+      "anchor": "angel",
+      "html": "<p>Beauty, benevolence, composure, and dignity are most probably the chief qualities intended.—C.</p>",
+      "citations": []
+    }
+  },
+  "reflections": {
+    "title": "Chapter VI. Reflections.",
+    "paragraphs": [
+      "It is hard to manage much business without much inconvenience, and even some reflections. But it is shameful that money matters should occasion discontents among church-members, who are otherwise of one heart and soul.—And to prevent this, it becomes us to use the strictest impartiality in the management of the money, and all other matters of churches or states. It is a great sin and reproach to many Christian congregations that the office of deacon, so clearly appointed in Scripture, should be so much contemned. And it is necessary that every church-officer be intelligent, pious, and prudent; and that church-members be always required to choose their own officers, small or great. No patrons or presbyteries can pretend more fitness to choose for others than the inspired apostles, who refused it. It is dangerous and awful when ministers give themselves to idle chat, unprofitable reading, unnecessary sleep, or civil business, instead of their important ministrations and fervent prayer. But when gospel ministers are faithful and diligent, God often works by them miracles of grace in the conversion of sinners, even of profane clergymen, whose spiritual case is peculiarly desperate. But, alas! how maliciously carnal men set themselves against Christ and his gospel, and readily charge its peculiar doctrines with blasphemy! And none are apt to be more inveterate enemies of truth than empty professors. No spirit of wisdom, no miracles, can move those who, instead of Scripture and reason, fly to calumny and violence, and who can falsely witness, or suborn others so to do, against those whom God signally owns and honours."
+    ],
+    "continues": false
+  },
+  "prev": 5,
+  "next": 7,
+  "source": {
+    "pages": "261-262"
+  },
+  "verseCommentary": {
+    "title": "CHAPTER VI.",
+    "items": []
+  }
+}

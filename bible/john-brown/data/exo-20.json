@@ -1,0 +1,3105 @@
+{
+  "book": "Exodus",
+  "bookCode": "EXO",
+  "chapter": 20,
+  "chapterLabel": "XX",
+  "title": "Exodus 20",
+  "summary": "<b>1</b> The ten commandments. <b>3</b> The first table. <b>12</b> The second table. <b>18</b> The people are afraid. <b>20</b> Moses comforteth them. <b>22</b> Idolatry is forbidden. <b>24</b> Of what sort the altar should be.",
+  "verses": [
+    {
+      "n": 1,
+      "html": "And God [[ex20-n01]]spake all these words, saying,"
+    },
+    {
+      "n": 2,
+      "html": "I[[ex20-n02]] <em class=\"supplied\">am</em> the LORD thy God, which have brought thee out of the land of Egypt, out of the house of bondage."
+    },
+    {
+      "n": 3,
+      "html": "Thou[[ex20-n03]] shalt have no other gods before me."
+    },
+    {
+      "n": 4,
+      "html": "Thou[[ex20-n04]] shalt not make unto thee any graven image, or any likeness <em class=\"supplied\">of any thing</em> that <em class=\"supplied\">is</em> in heaven above, or that <em class=\"supplied\">is</em> in the earth beneath, or that <em class=\"supplied\">is</em> in the water under the earth."
+    },
+    {
+      "n": 5,
+      "html": "Thou shalt not bow down thyself to them, nor serve them: for I the LORD thy God <em class=\"supplied\">am</em> a [[ex20-n05]]jealous God,[[ex20-n06]] visiting[[ex20-n07]] the iniquity of the fathers upon the children unto the third and fourth <em class=\"supplied\">generation</em> of them that hate me;[[ex20-n08]]"
+    },
+    {
+      "n": 6,
+      "html": "And [[ex20-n09]]shewing mercy unto thousands of them that love me, and keep my commandments."
+    },
+    {
+      "n": 7,
+      "html": "Thou[[ex20-n10]] shalt not take the name of the LORD thy God in vain: for the LORD will not hold him guiltless that taketh his name in vain."
+    },
+    {
+      "n": 8,
+      "html": "Remember[[ex20-n11]] the sabbath day, to keep it holy."
+    },
+    {
+      "n": 9,
+      "html": "Six days shalt thou labour, and do all thy work:"
+    },
+    {
+      "n": 10,
+      "html": "But the seventh day <em class=\"supplied\">is</em> the sabbath of the LORD thy God: <em class=\"supplied\">in it</em> thou shalt not do any work, thou, nor thy son, nor thy daughter, thy manservant, nor thy maidservant, nor thy cattle, nor thy stranger that <em class=\"supplied\">is</em> within thy gates:"
+    },
+    {
+      "n": 11,
+      "html": "For [[ex20-n12]]<em class=\"supplied\">in</em> six days the LORD made heaven and earth, the sea, and all that in them <em class=\"supplied\">is</em>, and rested the seventh day: wherefore the LORD blessed the sabbath day, and hallowed it."
+    },
+    {
+      "n": 12,
+      "html": "Honour[[ex20-n13]] thy father and thy mother: that thy days may be long upon the land which the LORD thy God giveth thee."
+    },
+    {
+      "n": 13,
+      "html": "Thou[[ex20-n14]] shalt not kill."
+    },
+    {
+      "n": 14,
+      "html": "Thou[[ex20-n15]] shalt not commit adultery."
+    },
+    {
+      "n": 15,
+      "html": "Thou[[ex20-n16]] shalt not steal."
+    },
+    {
+      "n": 16,
+      "html": "Thou[[ex20-n17]] shalt not bear false witness against thy neighbour."
+    },
+    {
+      "n": 17,
+      "html": "Thou[[ex20-n18]] shalt not covet thy neighbour’s house, thou shalt not covet thy neighbour’s wife, nor his manservant, nor his maidservant, nor his ox, nor his ass, nor any thing that <em class=\"supplied\">is</em> thy neighbour’s."
+    },
+    {
+      "n": 18,
+      "html": "And[[ex20-n19]] all the people saw[[ex20-n20]] the thunderings, and the lightnings, and the noise of the trumpet, and the mountain smoking: and when the people saw <em class=\"supplied\">it</em>, they removed, and stood afar off."
+    },
+    {
+      "n": 19,
+      "html": "And they said unto Moses, [[ex20-n21]]Speak thou with us, and we will hear: but let not God speak with us, lest we die."
+    },
+    {
+      "n": 20,
+      "html": "And Moses said unto the people, [[ex20-n22]]Fear not: for God is come to [[ex20-n23]]prove you, and that his [[ex20-n24]]fear may be before your faces, that ye sin not."
+    },
+    {
+      "n": 21,
+      "html": "And the [[ex20-n25]]people stood afar off, and Moses drew near[[ex20-n26]] unto the thick darkness where God <em class=\"supplied\">was</em>."
+    },
+    {
+      "n": 22,
+      "html": "And the LORD said unto Moses, Thus thou shalt say unto the children of Israel, Ye have seen that I have [[ex20-n27]]talked with you from heaven."
+    },
+    {
+      "n": 23,
+      "html": "Ye[[ex20-n28]] shall not make with me gods of silver, neither shall ye make unto you gods of gold."
+    },
+    {
+      "n": 24,
+      "html": "An [[ex20-n29]]altar of earth thou shalt [[ex20-n30]]make unto me, and shalt sacrifice thereon thy burnt offerings, and thy peace offerings, thy sheep, and thine oxen: in all places where I [[ex20-n31]]record my name I will come unto thee, and I will bless[[ex20-n32]] thee."
+    },
+    {
+      "n": 25,
+      "html": "And [[ex20-n33]]if thou wilt make me an altar of stone, thou shalt not build it of hewn stone: for if thou lift up [[ex20-n34]]thy tool upon it, thou hast polluted it.[[ex20-n35]]"
+    },
+    {
+      "n": 26,
+      "html": "Neither shalt thou go up by steps unto mine altar, that [[ex20-n36]]thy nakedness be not discovered thereon."
+    }
+  ],
+  "notes": {
+    "ex20-n01": {
+      "marker": "a",
+      "kind": "ref",
+      "anchor": "spake",
+      "html": "<p class=\"note-refs\">De. 5. 22. Ac. 7. 38, 53.</p>",
+      "citations": [
+        {
+          "book": "DEU",
+          "chapter": 5,
+          "verses": [
+            [
+              22,
+              22
+            ]
+          ],
+          "label": "Deuteronomy 5:22"
+        },
+        {
+          "book": "ACT",
+          "chapter": 7,
+          "verses": [
+            [
+              38,
+              38
+            ],
+            [
+              53,
+              53
+            ]
+          ],
+          "label": "Acts 7:38, 53"
+        }
+      ]
+    },
+    "ex20-n02": {
+      "marker": "b",
+      "kind": "ref",
+      "anchor": "I",
+      "html": "<p class=\"note-refs\">De. 5. 6. Ps. 81. 10; 50. 7; 116. 16; 119. 32. Je. 31. 33; 30. 22. Zec. 13. 9. Ge. 17. 7. Ro. 3. 29. Lu. 1. 74, 75.</p>",
+      "citations": [
+        {
+          "book": "DEU",
+          "chapter": 5,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Deuteronomy 5:6"
+        },
+        {
+          "book": "PSA",
+          "chapter": 81,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Psalms 81:10"
+        },
+        {
+          "book": "PSA",
+          "chapter": 50,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Psalms 50:7"
+        },
+        {
+          "book": "PSA",
+          "chapter": 116,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Psalms 116:16"
+        },
+        {
+          "book": "PSA",
+          "chapter": 119,
+          "verses": [
+            [
+              32,
+              32
+            ]
+          ],
+          "label": "Psalms 119:32"
+        },
+        {
+          "book": "JER",
+          "chapter": 31,
+          "verses": [
+            [
+              33,
+              33
+            ]
+          ],
+          "label": "Jeremiah 31:33"
+        },
+        {
+          "book": "JER",
+          "chapter": 30,
+          "verses": [
+            [
+              22,
+              22
+            ]
+          ],
+          "label": "Jeremiah 30:22"
+        },
+        {
+          "book": "ZEC",
+          "chapter": 13,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Zechariah 13:9"
+        },
+        {
+          "book": "GEN",
+          "chapter": 17,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Genesis 17:7"
+        },
+        {
+          "book": "ROM",
+          "chapter": 3,
+          "verses": [
+            [
+              29,
+              29
+            ]
+          ],
+          "label": "Romans 3:29"
+        },
+        {
+          "book": "LUK",
+          "chapter": 1,
+          "verses": [
+            [
+              74,
+              74
+            ],
+            [
+              75,
+              75
+            ]
+          ],
+          "label": "Luke 1:74, 75"
+        }
+      ]
+    },
+    "ex20-n03": {
+      "marker": "c",
+      "kind": "ref",
+      "anchor": "Thou",
+      "html": "<p class=\"note-refs\">Ps. 29. 2; 81. 9; 95. 6, 7; 63. 6; 71. 19; 35. 10; 73. 25; 130. 7; 37. 4; 32. 11. 1 Jn. 5. 21. 1 Co. 8. 4, 5. 1 Ch. 28. 9. De. 6. 5; 26. 17. Is. 43. 10; 45. 23; 26. 4, 8; 8. 13. Je. 14. 22; 7. 23. Mat. 4. 10. Mal. 1. 6; 3. 16. Ec. 12. 1. ch. 15. 11; 14. 31. Jos. 24. 15–24. Phi. 4. 4, 6. Nu. 25. 11. Ja. 4. 7.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 29,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Psalms 29:2"
+        },
+        {
+          "book": "PSA",
+          "chapter": 81,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Psalms 81:9"
+        },
+        {
+          "book": "PSA",
+          "chapter": 95,
+          "verses": [
+            [
+              6,
+              6
+            ],
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Psalms 95:6, 7"
+        },
+        {
+          "book": "PSA",
+          "chapter": 63,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Psalms 63:6"
+        },
+        {
+          "book": "PSA",
+          "chapter": 71,
+          "verses": [
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Psalms 71:19"
+        },
+        {
+          "book": "PSA",
+          "chapter": 35,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Psalms 35:10"
+        },
+        {
+          "book": "PSA",
+          "chapter": 73,
+          "verses": [
+            [
+              25,
+              25
+            ]
+          ],
+          "label": "Psalms 73:25"
+        },
+        {
+          "book": "PSA",
+          "chapter": 130,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Psalms 130:7"
+        },
+        {
+          "book": "PSA",
+          "chapter": 37,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Psalms 37:4"
+        },
+        {
+          "book": "PSA",
+          "chapter": 32,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Psalms 32:11"
+        },
+        {
+          "book": "1JN",
+          "chapter": 5,
+          "verses": [
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "1 John 5:21"
+        },
+        {
+          "book": "1CO",
+          "chapter": 8,
+          "verses": [
+            [
+              4,
+              4
+            ],
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "1 Corinthians 8:4, 5"
+        },
+        {
+          "book": "1CH",
+          "chapter": 28,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "1 Chronicles 28:9"
+        },
+        {
+          "book": "DEU",
+          "chapter": 6,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Deuteronomy 6:5"
+        },
+        {
+          "book": "DEU",
+          "chapter": 26,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Deuteronomy 26:17"
+        },
+        {
+          "book": "ISA",
+          "chapter": 43,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Isaiah 43:10"
+        },
+        {
+          "book": "ISA",
+          "chapter": 45,
+          "verses": [
+            [
+              23,
+              23
+            ]
+          ],
+          "label": "Isaiah 45:23"
+        },
+        {
+          "book": "ISA",
+          "chapter": 26,
+          "verses": [
+            [
+              4,
+              4
+            ],
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Isaiah 26:4, 8"
+        },
+        {
+          "book": "ISA",
+          "chapter": 8,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "Isaiah 8:13"
+        },
+        {
+          "book": "JER",
+          "chapter": 14,
+          "verses": [
+            [
+              22,
+              22
+            ]
+          ],
+          "label": "Jeremiah 14:22"
+        },
+        {
+          "book": "JER",
+          "chapter": 7,
+          "verses": [
+            [
+              23,
+              23
+            ]
+          ],
+          "label": "Jeremiah 7:23"
+        },
+        {
+          "book": "MAT",
+          "chapter": 4,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Matthew 4:10"
+        },
+        {
+          "book": "MAL",
+          "chapter": 1,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Malachi 1:6"
+        },
+        {
+          "book": "MAL",
+          "chapter": 3,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Malachi 3:16"
+        },
+        {
+          "book": "ECC",
+          "chapter": 12,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Ecclesiastes 12:1"
+        },
+        {
+          "book": "EXO",
+          "chapter": 15,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Exodus 15:11"
+        },
+        {
+          "book": "EXO",
+          "chapter": 14,
+          "verses": [
+            [
+              31,
+              31
+            ]
+          ],
+          "label": "Exodus 14:31"
+        },
+        {
+          "book": "JOS",
+          "chapter": 24,
+          "verses": [
+            [
+              15,
+              24
+            ]
+          ],
+          "label": "Joshua 24:15–24"
+        },
+        {
+          "book": "PHP",
+          "chapter": 4,
+          "verses": [
+            [
+              4,
+              4
+            ],
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Philippians 4:4, 6"
+        },
+        {
+          "book": "NUM",
+          "chapter": 25,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Numbers 25:11"
+        },
+        {
+          "book": "JAS",
+          "chapter": 4,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "James 4:7"
+        }
+      ]
+    },
+    "ex20-n04": {
+      "marker": "d",
+      "kind": "ref",
+      "anchor": "Thou",
+      "html": "<p class=\"note-refs\">Le. 26. 1. Ps. 97. 7. Ac. 17. 29. Ro. 1. 22, 23. De. 4. 15. 2 Ch. 25. 14. 1 Ki. 12. 28.</p>",
+      "citations": [
+        {
+          "book": "LEV",
+          "chapter": 26,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Leviticus 26:1"
+        },
+        {
+          "book": "PSA",
+          "chapter": 97,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Psalms 97:7"
+        },
+        {
+          "book": "ACT",
+          "chapter": 17,
+          "verses": [
+            [
+              29,
+              29
+            ]
+          ],
+          "label": "Acts 17:29"
+        },
+        {
+          "book": "ROM",
+          "chapter": 1,
+          "verses": [
+            [
+              22,
+              22
+            ],
+            [
+              23,
+              23
+            ]
+          ],
+          "label": "Romans 1:22, 23"
+        },
+        {
+          "book": "DEU",
+          "chapter": 4,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Deuteronomy 4:15"
+        },
+        {
+          "book": "2CH",
+          "chapter": 25,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "2 Chronicles 25:14"
+        },
+        {
+          "book": "1KI",
+          "chapter": 12,
+          "verses": [
+            [
+              28,
+              28
+            ]
+          ],
+          "label": "1 Kings 12:28"
+        }
+      ]
+    },
+    "ex20-n05": {
+      "marker": "e",
+      "kind": "ref",
+      "anchor": "jealous",
+      "html": "<p class=\"note-refs\">ch. 34. 14. De. 6. 15. Jos. 24. 19. Ne. 1. 2. Is. 48. 11. He. 12. 29.</p>",
+      "citations": [
+        {
+          "book": "EXO",
+          "chapter": 34,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Exodus 34:14"
+        },
+        {
+          "book": "DEU",
+          "chapter": 6,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Deuteronomy 6:15"
+        },
+        {
+          "book": "JOS",
+          "chapter": 24,
+          "verses": [
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Joshua 24:19"
+        },
+        {
+          "book": "NEH",
+          "chapter": 1,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Nehemiah 1:2"
+        },
+        {
+          "book": "ISA",
+          "chapter": 48,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Isaiah 48:11"
+        },
+        {
+          "book": "HEB",
+          "chapter": 12,
+          "verses": [
+            [
+              29,
+              29
+            ]
+          ],
+          "label": "Hebrews 12:29"
+        }
+      ]
+    },
+    "ex20-n06": {
+      "marker": "7",
+      "kind": "note",
+      "anchor": "God",
+      "html": "<p>Paul, 2 Co. 11. 2, 3, says, ‘I am <i>jealous</i> over you with a godly jealousy; I fear lest by any means, as the serpent <i>beguiled</i> Eve, so your minds should be corrupted.’ It is thus God is <i>jealous</i>, lest his people should be corrupted to idolatry.—C.</p>",
+      "citations": [
+        {
+          "book": "2CO",
+          "chapter": 11,
+          "verses": [
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "2 Corinthians 11:2, 3"
+        }
+      ]
+    },
+    "ex20-n07": {
+      "marker": "f",
+      "kind": "ref",
+      "anchor": "visiting",
+      "html": "<p class=\"note-refs\">ch. 34. 7. Nu. 14. 18, 33. 1 Sa. 15. 3. 1 Ki. 21. 29. Job 5. 3, 4; 21. 19. Is. 14. 20, 21; 65. 6, 7. Je. 2. 9; 32. 18. Mat. 23. 34, 35. Le. 20. 5; 26. 39, 40. Ps. 79. 8; 109. 13, 14.</p>",
+      "citations": [
+        {
+          "book": "EXO",
+          "chapter": 34,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Exodus 34:7"
+        },
+        {
+          "book": "NUM",
+          "chapter": 14,
+          "verses": [
+            [
+              18,
+              18
+            ],
+            [
+              33,
+              33
+            ]
+          ],
+          "label": "Numbers 14:18, 33"
+        },
+        {
+          "book": "1SA",
+          "chapter": 15,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "1 Samuel 15:3"
+        },
+        {
+          "book": "1KI",
+          "chapter": 21,
+          "verses": [
+            [
+              29,
+              29
+            ]
+          ],
+          "label": "1 Kings 21:29"
+        },
+        {
+          "book": "JOB",
+          "chapter": 5,
+          "verses": [
+            [
+              3,
+              3
+            ],
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Job 5:3, 4"
+        },
+        {
+          "book": "JOB",
+          "chapter": 21,
+          "verses": [
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Job 21:19"
+        },
+        {
+          "book": "ISA",
+          "chapter": 14,
+          "verses": [
+            [
+              20,
+              20
+            ],
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "Isaiah 14:20, 21"
+        },
+        {
+          "book": "ISA",
+          "chapter": 65,
+          "verses": [
+            [
+              6,
+              6
+            ],
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Isaiah 65:6, 7"
+        },
+        {
+          "book": "JER",
+          "chapter": 2,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Jeremiah 2:9"
+        },
+        {
+          "book": "JER",
+          "chapter": 32,
+          "verses": [
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Jeremiah 32:18"
+        },
+        {
+          "book": "MAT",
+          "chapter": 23,
+          "verses": [
+            [
+              34,
+              34
+            ],
+            [
+              35,
+              35
+            ]
+          ],
+          "label": "Matthew 23:34, 35"
+        },
+        {
+          "book": "LEV",
+          "chapter": 20,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Leviticus 20:5"
+        },
+        {
+          "book": "LEV",
+          "chapter": 26,
+          "verses": [
+            [
+              39,
+              39
+            ],
+            [
+              40,
+              40
+            ]
+          ],
+          "label": "Leviticus 26:39, 40"
+        },
+        {
+          "book": "PSA",
+          "chapter": 79,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Psalms 79:8"
+        },
+        {
+          "book": "PSA",
+          "chapter": 109,
+          "verses": [
+            [
+              13,
+              13
+            ],
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Psalms 109:13, 14"
+        }
+      ]
+    },
+    "ex20-n08": {
+      "marker": "8",
+      "kind": "note",
+      "anchor": "me",
+      "html": "<p><i>i.e.</i> of them that <i>continue</i> to hate me, see Eze. 18. 3, an event the most probable, as <i>three</i> generations are generally, and four frequently, all alive at the same time. It is also a merciful warning, as parents are often more moved by a regard to their children than to themselves.—C.</p>",
+      "citations": [
+        {
+          "book": "EZK",
+          "chapter": 18,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Ezekiel 18:3"
+        }
+      ]
+    },
+    "ex20-n09": {
+      "marker": "g",
+      "kind": "ref",
+      "anchor": "shewing",
+      "html": "<p class=\"note-refs\">De. 4. 19; 5. 29. Ps. 89. 34; 103. 17.</p>",
+      "citations": [
+        {
+          "book": "DEU",
+          "chapter": 4,
+          "verses": [
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Deuteronomy 4:19"
+        },
+        {
+          "book": "DEU",
+          "chapter": 5,
+          "verses": [
+            [
+              29,
+              29
+            ]
+          ],
+          "label": "Deuteronomy 5:29"
+        },
+        {
+          "book": "PSA",
+          "chapter": 89,
+          "verses": [
+            [
+              34,
+              34
+            ]
+          ],
+          "label": "Psalms 89:34"
+        },
+        {
+          "book": "PSA",
+          "chapter": 103,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Psalms 103:17"
+        }
+      ]
+    },
+    "ex20-n10": {
+      "marker": "h",
+      "kind": "ref",
+      "anchor": "Thou",
+      "html": "<p class=\"note-refs\">Le. 19. 12. De. 5. 11; 6. 13. Mat. 5. 33. Ja. 5. 12. Ps. 15. 4; 50. 16, 17. Je. 4. 2; 7. 4, 9, 10, 14. Ac. 17. 23. Mal. 1. 6, 7, 12; 3. 14. 1 Sa. 4. 3–5. 2 Ki. 18. 30, 35.</p>",
+      "citations": [
+        {
+          "book": "LEV",
+          "chapter": 19,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Leviticus 19:12"
+        },
+        {
+          "book": "DEU",
+          "chapter": 5,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Deuteronomy 5:11"
+        },
+        {
+          "book": "DEU",
+          "chapter": 6,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "Deuteronomy 6:13"
+        },
+        {
+          "book": "MAT",
+          "chapter": 5,
+          "verses": [
+            [
+              33,
+              33
+            ]
+          ],
+          "label": "Matthew 5:33"
+        },
+        {
+          "book": "JAS",
+          "chapter": 5,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "James 5:12"
+        },
+        {
+          "book": "PSA",
+          "chapter": 15,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Psalms 15:4"
+        },
+        {
+          "book": "PSA",
+          "chapter": 50,
+          "verses": [
+            [
+              16,
+              16
+            ],
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Psalms 50:16, 17"
+        },
+        {
+          "book": "JER",
+          "chapter": 4,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Jeremiah 4:2"
+        },
+        {
+          "book": "JER",
+          "chapter": 7,
+          "verses": [
+            [
+              4,
+              4
+            ],
+            [
+              9,
+              9
+            ],
+            [
+              10,
+              10
+            ],
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Jeremiah 7:4, 9, 10, 14"
+        },
+        {
+          "book": "ACT",
+          "chapter": 17,
+          "verses": [
+            [
+              23,
+              23
+            ]
+          ],
+          "label": "Acts 17:23"
+        },
+        {
+          "book": "MAL",
+          "chapter": 1,
+          "verses": [
+            [
+              6,
+              6
+            ],
+            [
+              7,
+              7
+            ],
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Malachi 1:6, 7, 12"
+        },
+        {
+          "book": "MAL",
+          "chapter": 3,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Malachi 3:14"
+        },
+        {
+          "book": "1SA",
+          "chapter": 4,
+          "verses": [
+            [
+              3,
+              5
+            ]
+          ],
+          "label": "1 Samuel 4:3–5"
+        },
+        {
+          "book": "2KI",
+          "chapter": 18,
+          "verses": [
+            [
+              30,
+              30
+            ],
+            [
+              35,
+              35
+            ]
+          ],
+          "label": "2 Kings 18:30, 35"
+        }
+      ]
+    },
+    "ex20-n11": {
+      "marker": "i",
+      "kind": "ref",
+      "anchor": "Remember",
+      "html": "<p class=\"note-refs\">ch. 24. 12, 14; 31. 14, 15; 34. 21; 35. 2, 3. Le. 23. 3, 7. Nu. 28. 18; 15. 32–36. De. 5. 12. Is. 58. 13. Je. 17. 21–27. Eze. 20. 12. Lu. 13. 14.</p>",
+      "citations": [
+        {
+          "book": "EXO",
+          "chapter": 24,
+          "verses": [
+            [
+              12,
+              12
+            ],
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Exodus 24:12, 14"
+        },
+        {
+          "book": "EXO",
+          "chapter": 31,
+          "verses": [
+            [
+              14,
+              14
+            ],
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Exodus 31:14, 15"
+        },
+        {
+          "book": "EXO",
+          "chapter": 34,
+          "verses": [
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "Exodus 34:21"
+        },
+        {
+          "book": "EXO",
+          "chapter": 35,
+          "verses": [
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Exodus 35:2, 3"
+        },
+        {
+          "book": "LEV",
+          "chapter": 23,
+          "verses": [
+            [
+              3,
+              3
+            ],
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Leviticus 23:3, 7"
+        },
+        {
+          "book": "NUM",
+          "chapter": 28,
+          "verses": [
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Numbers 28:18"
+        },
+        {
+          "book": "NUM",
+          "chapter": 15,
+          "verses": [
+            [
+              32,
+              36
+            ]
+          ],
+          "label": "Numbers 15:32–36"
+        },
+        {
+          "book": "DEU",
+          "chapter": 5,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Deuteronomy 5:12"
+        },
+        {
+          "book": "ISA",
+          "chapter": 58,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "Isaiah 58:13"
+        },
+        {
+          "book": "JER",
+          "chapter": 17,
+          "verses": [
+            [
+              21,
+              27
+            ]
+          ],
+          "label": "Jeremiah 17:21–27"
+        },
+        {
+          "book": "EZK",
+          "chapter": 20,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Ezekiel 20:12"
+        },
+        {
+          "book": "LUK",
+          "chapter": 13,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Luke 13:14"
+        }
+      ]
+    },
+    "ex20-n12": {
+      "marker": "k",
+      "kind": "ref",
+      "anchor": "in",
+      "html": "<p class=\"note-refs\">ch. 31. 17. Ge. 2. 1, 2.</p>",
+      "citations": [
+        {
+          "book": "EXO",
+          "chapter": 31,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Exodus 31:17"
+        },
+        {
+          "book": "GEN",
+          "chapter": 2,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Genesis 2:1, 2"
+        }
+      ]
+    },
+    "ex20-n13": {
+      "marker": "l",
+      "kind": "ref",
+      "anchor": "Honour",
+      "html": "<p class=\"note-refs\">De. 5. 16; 27. 16. Mat. 15. 4. Ep. 6. 1–3. Le. 19. 3, 32. Ro. 13. 5, 9. 1 Ki. 2. 19; 8. 25. Pr. 6. 20. Mar. 7. 10–13; 10. 19. 1 Ti. 5. 1, 2, 4. Ge. 9. 21, 22; 14. 20–22; 45. 8. 2 Ki. 5. 13; 2. 12; 13. 14. Ga. 4. 19. Is. 49. 23. 2 Ch. 4. 16. 1 Co. 11. 1. He. 13. 7. Je. 35. 6–19.</p>",
+      "citations": [
+        {
+          "book": "DEU",
+          "chapter": 5,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Deuteronomy 5:16"
+        },
+        {
+          "book": "DEU",
+          "chapter": 27,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Deuteronomy 27:16"
+        },
+        {
+          "book": "MAT",
+          "chapter": 15,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Matthew 15:4"
+        },
+        {
+          "book": "EPH",
+          "chapter": 6,
+          "verses": [
+            [
+              1,
+              3
+            ]
+          ],
+          "label": "Ephesians 6:1–3"
+        },
+        {
+          "book": "LEV",
+          "chapter": 19,
+          "verses": [
+            [
+              3,
+              3
+            ],
+            [
+              32,
+              32
+            ]
+          ],
+          "label": "Leviticus 19:3, 32"
+        },
+        {
+          "book": "ROM",
+          "chapter": 13,
+          "verses": [
+            [
+              5,
+              5
+            ],
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Romans 13:5, 9"
+        },
+        {
+          "book": "1KI",
+          "chapter": 2,
+          "verses": [
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "1 Kings 2:19"
+        },
+        {
+          "book": "1KI",
+          "chapter": 8,
+          "verses": [
+            [
+              25,
+              25
+            ]
+          ],
+          "label": "1 Kings 8:25"
+        },
+        {
+          "book": "PRO",
+          "chapter": 6,
+          "verses": [
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Proverbs 6:20"
+        },
+        {
+          "book": "MRK",
+          "chapter": 7,
+          "verses": [
+            [
+              10,
+              13
+            ]
+          ],
+          "label": "Mark 7:10–13"
+        },
+        {
+          "book": "MRK",
+          "chapter": 10,
+          "verses": [
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Mark 10:19"
+        },
+        {
+          "book": "1TI",
+          "chapter": 5,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "1 Timothy 5:1, 2, 4"
+        },
+        {
+          "book": "GEN",
+          "chapter": 9,
+          "verses": [
+            [
+              21,
+              21
+            ],
+            [
+              22,
+              22
+            ]
+          ],
+          "label": "Genesis 9:21, 22"
+        },
+        {
+          "book": "GEN",
+          "chapter": 14,
+          "verses": [
+            [
+              20,
+              22
+            ]
+          ],
+          "label": "Genesis 14:20–22"
+        },
+        {
+          "book": "GEN",
+          "chapter": 45,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Genesis 45:8"
+        },
+        {
+          "book": "2KI",
+          "chapter": 5,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "2 Kings 5:13"
+        },
+        {
+          "book": "2KI",
+          "chapter": 2,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "2 Kings 2:12"
+        },
+        {
+          "book": "2KI",
+          "chapter": 13,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "2 Kings 13:14"
+        },
+        {
+          "book": "GAL",
+          "chapter": 4,
+          "verses": [
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Galatians 4:19"
+        },
+        {
+          "book": "ISA",
+          "chapter": 49,
+          "verses": [
+            [
+              23,
+              23
+            ]
+          ],
+          "label": "Isaiah 49:23"
+        },
+        {
+          "book": "2CH",
+          "chapter": 4,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "2 Chronicles 4:16"
+        },
+        {
+          "book": "1CO",
+          "chapter": 11,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "1 Corinthians 11:1"
+        },
+        {
+          "book": "HEB",
+          "chapter": 13,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Hebrews 13:7"
+        },
+        {
+          "book": "JER",
+          "chapter": 35,
+          "verses": [
+            [
+              6,
+              19
+            ]
+          ],
+          "label": "Jeremiah 35:6–19"
+        }
+      ]
+    },
+    "ex20-n14": {
+      "marker": "m",
+      "kind": "ref",
+      "anchor": "Thou",
+      "html": "<p class=\"note-refs\">Mat. 5. 21, 22; 19. 18. 1 Jn. 3. 15. Ep. 4. 31, 32. Ro. 12. 15; 13. 9. Ja. 2. 11. Re. 13. 10.</p>",
+      "citations": [
+        {
+          "book": "MAT",
+          "chapter": 5,
+          "verses": [
+            [
+              21,
+              21
+            ],
+            [
+              22,
+              22
+            ]
+          ],
+          "label": "Matthew 5:21, 22"
+        },
+        {
+          "book": "MAT",
+          "chapter": 19,
+          "verses": [
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Matthew 19:18"
+        },
+        {
+          "book": "1JN",
+          "chapter": 3,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "1 John 3:15"
+        },
+        {
+          "book": "EPH",
+          "chapter": 4,
+          "verses": [
+            [
+              31,
+              31
+            ],
+            [
+              32,
+              32
+            ]
+          ],
+          "label": "Ephesians 4:31, 32"
+        },
+        {
+          "book": "ROM",
+          "chapter": 12,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Romans 12:15"
+        },
+        {
+          "book": "ROM",
+          "chapter": 13,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Romans 13:9"
+        },
+        {
+          "book": "JAS",
+          "chapter": 2,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "James 2:11"
+        },
+        {
+          "book": "REV",
+          "chapter": 13,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Revelation 13:10"
+        }
+      ]
+    },
+    "ex20-n15": {
+      "marker": "n",
+      "kind": "ref",
+      "anchor": "Thou",
+      "html": "<p class=\"note-refs\">Ep. 5. 3. Col. 3. 5. 1 Th. 4. 3, 4. Job 31. 1. Mat. 5. 27, 28. 2 Pe. 2. 14. Is. 3. 16. Pr. 5. 8. 1 Ti. 2. 9, 10. 1 Pe. 2. 11.</p>",
+      "citations": [
+        {
+          "book": "EPH",
+          "chapter": 5,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Ephesians 5:3"
+        },
+        {
+          "book": "COL",
+          "chapter": 3,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Colossians 3:5"
+        },
+        {
+          "book": "1TH",
+          "chapter": 4,
+          "verses": [
+            [
+              3,
+              3
+            ],
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "1 Thessalonians 4:3, 4"
+        },
+        {
+          "book": "JOB",
+          "chapter": 31,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Job 31:1"
+        },
+        {
+          "book": "MAT",
+          "chapter": 5,
+          "verses": [
+            [
+              27,
+              27
+            ],
+            [
+              28,
+              28
+            ]
+          ],
+          "label": "Matthew 5:27, 28"
+        },
+        {
+          "book": "2PE",
+          "chapter": 2,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "2 Peter 2:14"
+        },
+        {
+          "book": "ISA",
+          "chapter": 3,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Isaiah 3:16"
+        },
+        {
+          "book": "PRO",
+          "chapter": 5,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Proverbs 5:8"
+        },
+        {
+          "book": "1TI",
+          "chapter": 2,
+          "verses": [
+            [
+              9,
+              9
+            ],
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "1 Timothy 2:9, 10"
+        },
+        {
+          "book": "1PE",
+          "chapter": 2,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "1 Peter 2:11"
+        }
+      ]
+    },
+    "ex20-n16": {
+      "marker": "o",
+      "kind": "ref",
+      "anchor": "Thou",
+      "html": "<p class=\"note-refs\">1 Th. 4. 6. Ep. 4. 28. Ro. 13. 7–9. Mat. 7. 12. Phi. 4. 8. Mi. 6. 8. Ps. 15. 2–5.</p>",
+      "citations": [
+        {
+          "book": "1TH",
+          "chapter": 4,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "1 Thessalonians 4:6"
+        },
+        {
+          "book": "EPH",
+          "chapter": 4,
+          "verses": [
+            [
+              28,
+              28
+            ]
+          ],
+          "label": "Ephesians 4:28"
+        },
+        {
+          "book": "ROM",
+          "chapter": 13,
+          "verses": [
+            [
+              7,
+              9
+            ]
+          ],
+          "label": "Romans 13:7–9"
+        },
+        {
+          "book": "MAT",
+          "chapter": 7,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Matthew 7:12"
+        },
+        {
+          "book": "PHP",
+          "chapter": 4,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Philippians 4:8"
+        },
+        {
+          "book": "MIC",
+          "chapter": 6,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Micah 6:8"
+        },
+        {
+          "book": "PSA",
+          "chapter": 15,
+          "verses": [
+            [
+              2,
+              5
+            ]
+          ],
+          "label": "Psalms 15:2–5"
+        }
+      ]
+    },
+    "ex20-n17": {
+      "marker": "p",
+      "kind": "ref",
+      "anchor": "Thou",
+      "html": "<p class=\"note-refs\">Le. 5. 1. De. 5. 20; 19. 16. Mat. 19. 18. Pr. 19. 5, 9.</p>",
+      "citations": [
+        {
+          "book": "LEV",
+          "chapter": 5,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Leviticus 5:1"
+        },
+        {
+          "book": "DEU",
+          "chapter": 5,
+          "verses": [
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Deuteronomy 5:20"
+        },
+        {
+          "book": "DEU",
+          "chapter": 19,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Deuteronomy 19:16"
+        },
+        {
+          "book": "MAT",
+          "chapter": 19,
+          "verses": [
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Matthew 19:18"
+        },
+        {
+          "book": "PRO",
+          "chapter": 19,
+          "verses": [
+            [
+              5,
+              5
+            ],
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Proverbs 19:5, 9"
+        }
+      ]
+    },
+    "ex20-n18": {
+      "marker": "q",
+      "kind": "ref",
+      "anchor": "Thou",
+      "html": "<p class=\"note-refs\">Ro. 7. 7. De. 5. 21. Ac. 20. 33. He. 13. 5. Col. 3. 5. 1 Co. 5. 11; 6. 10. Job 31. 9.</p>",
+      "citations": [
+        {
+          "book": "ROM",
+          "chapter": 7,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Romans 7:7"
+        },
+        {
+          "book": "DEU",
+          "chapter": 5,
+          "verses": [
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "Deuteronomy 5:21"
+        },
+        {
+          "book": "ACT",
+          "chapter": 20,
+          "verses": [
+            [
+              33,
+              33
+            ]
+          ],
+          "label": "Acts 20:33"
+        },
+        {
+          "book": "HEB",
+          "chapter": 13,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Hebrews 13:5"
+        },
+        {
+          "book": "COL",
+          "chapter": 3,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Colossians 3:5"
+        },
+        {
+          "book": "1CO",
+          "chapter": 5,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "1 Corinthians 5:11"
+        },
+        {
+          "book": "1CO",
+          "chapter": 6,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "1 Corinthians 6:10"
+        },
+        {
+          "book": "JOB",
+          "chapter": 31,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Job 31:9"
+        }
+      ]
+    },
+    "ex20-n19": {
+      "marker": "r",
+      "kind": "ref",
+      "anchor": "And",
+      "html": "<p class=\"note-refs\">He. 12. 18, 19. ch. 19. 16, 18. Re. 1. 10, 12, 15, 17.</p>",
+      "citations": [
+        {
+          "book": "HEB",
+          "chapter": 12,
+          "verses": [
+            [
+              18,
+              18
+            ],
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Hebrews 12:18, 19"
+        },
+        {
+          "book": "EXO",
+          "chapter": 19,
+          "verses": [
+            [
+              16,
+              16
+            ],
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Exodus 19:16, 18"
+        },
+        {
+          "book": "REV",
+          "chapter": 1,
+          "verses": [
+            [
+              10,
+              10
+            ],
+            [
+              12,
+              12
+            ],
+            [
+              15,
+              15
+            ],
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Revelation 1:10, 12, 15, 17"
+        }
+      ]
+    },
+    "ex20-n20": {
+      "marker": "9",
+      "kind": "reading",
+      "anchor": "saw",
+      "html": "<p>Or, <i>witnessed</i>.—P.</p>",
+      "citations": []
+    },
+    "ex20-n21": {
+      "marker": "s",
+      "kind": "ref",
+      "anchor": "Speak",
+      "html": "<p class=\"note-refs\">De. 5. 23–27; 18. 16. ch. 19. 16, 19. Ga. 3. 19, 20.</p>",
+      "citations": [
+        {
+          "book": "DEU",
+          "chapter": 5,
+          "verses": [
+            [
+              23,
+              27
+            ]
+          ],
+          "label": "Deuteronomy 5:23–27"
+        },
+        {
+          "book": "DEU",
+          "chapter": 18,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Deuteronomy 18:16"
+        },
+        {
+          "book": "EXO",
+          "chapter": 19,
+          "verses": [
+            [
+              16,
+              16
+            ],
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Exodus 19:16, 19"
+        },
+        {
+          "book": "GAL",
+          "chapter": 3,
+          "verses": [
+            [
+              19,
+              19
+            ],
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Galatians 3:19, 20"
+        }
+      ]
+    },
+    "ex20-n22": {
+      "marker": "t",
+      "kind": "ref",
+      "anchor": "Fear",
+      "html": "<p class=\"note-refs\">Ge. 15. 1.</p>",
+      "citations": [
+        {
+          "book": "GEN",
+          "chapter": 15,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Genesis 15:1"
+        }
+      ]
+    },
+    "ex20-n23": {
+      "marker": "u",
+      "kind": "ref",
+      "anchor": "prove",
+      "html": "<p class=\"note-refs\">Ge. 22. 1. ch. 15. 25. De. 8. 2; 13. 2.</p>",
+      "citations": [
+        {
+          "book": "GEN",
+          "chapter": 22,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Genesis 22:1"
+        },
+        {
+          "book": "EXO",
+          "chapter": 15,
+          "verses": [
+            [
+              25,
+              25
+            ]
+          ],
+          "label": "Exodus 15:25"
+        },
+        {
+          "book": "DEU",
+          "chapter": 8,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Deuteronomy 8:2"
+        },
+        {
+          "book": "DEU",
+          "chapter": 13,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Deuteronomy 13:2"
+        }
+      ]
+    },
+    "ex20-n24": {
+      "marker": "x",
+      "kind": "ref",
+      "anchor": "fear",
+      "html": "<p class=\"note-refs\">Mat. 10. 28. Ga. 3. 19. Ge. 20. 11.</p>",
+      "citations": [
+        {
+          "book": "MAT",
+          "chapter": 10,
+          "verses": [
+            [
+              28,
+              28
+            ]
+          ],
+          "label": "Matthew 10:28"
+        },
+        {
+          "book": "GAL",
+          "chapter": 3,
+          "verses": [
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Galatians 3:19"
+        },
+        {
+          "book": "GEN",
+          "chapter": 20,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Genesis 20:11"
+        }
+      ]
+    },
+    "ex20-n25": {
+      "marker": "y",
+      "kind": "ref",
+      "anchor": "people",
+      "html": "<p class=\"note-refs\">ch. 19. 16. He. 12. 18. 1 Ki. 8. 12. De. 5. 5.</p>",
+      "citations": [
+        {
+          "book": "EXO",
+          "chapter": 19,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Exodus 19:16"
+        },
+        {
+          "book": "HEB",
+          "chapter": 12,
+          "verses": [
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Hebrews 12:18"
+        },
+        {
+          "book": "1KI",
+          "chapter": 8,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "1 Kings 8:12"
+        },
+        {
+          "book": "DEU",
+          "chapter": 5,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Deuteronomy 5:5"
+        }
+      ]
+    },
+    "ex20-n26": {
+      "marker": "1",
+      "kind": "note",
+      "anchor": "near",
+      "html": "<p>Infidels and Neologists have represented Moses as taking advantage of an earthquake and volcanic eruption, see ch. 19. 18–20, to persuade an ignorant people that God spake to him, that thus he might induce them to accept his laws. His <i>drawing nigh unto the thick darkness</i>, and afterwards, ch. 24. 18, <i>going into the midst of the cloud</i>—independently of Moses’ miracles, prophecies, and character for veracity—afford a sufficient exposure of this impious imagination; as the sulphurous vapours of a volcano would have instantly destroyed life.—C.</p>",
+      "citations": [
+        {
+          "book": "EXO",
+          "chapter": 19,
+          "verses": [
+            [
+              18,
+              20
+            ]
+          ],
+          "label": "Exodus 19:18–20"
+        },
+        {
+          "book": "EXO",
+          "chapter": 24,
+          "verses": [
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Exodus 24:18"
+        }
+      ]
+    },
+    "ex20-n27": {
+      "marker": "z",
+      "kind": "ref",
+      "anchor": "talked",
+      "html": "<p class=\"note-refs\">De. 4. 36. Ne. 9. 13.</p>",
+      "citations": [
+        {
+          "book": "DEU",
+          "chapter": 4,
+          "verses": [
+            [
+              36,
+              36
+            ]
+          ],
+          "label": "Deuteronomy 4:36"
+        },
+        {
+          "book": "NEH",
+          "chapter": 9,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "Nehemiah 9:13"
+        }
+      ]
+    },
+    "ex20-n28": {
+      "marker": "a",
+      "kind": "ref",
+      "anchor": "Ye",
+      "html": "<p class=\"note-refs\">ver. 3–5. 2 Sa. 5. 21. 2 Ki. 17. 33. Eze. 23. 17, 20, 39; 43. 8. Zep. 1. 4, 5. 2 Co. 6. 14–16.</p>",
+      "citations": [
+        {
+          "book": "EXO",
+          "chapter": 20,
+          "verses": [
+            [
+              3,
+              5
+            ]
+          ],
+          "label": "Exodus 20:3–5"
+        },
+        {
+          "book": "2SA",
+          "chapter": 5,
+          "verses": [
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "2 Samuel 5:21"
+        },
+        {
+          "book": "2KI",
+          "chapter": 17,
+          "verses": [
+            [
+              33,
+              33
+            ]
+          ],
+          "label": "2 Kings 17:33"
+        },
+        {
+          "book": "EZK",
+          "chapter": 23,
+          "verses": [
+            [
+              17,
+              17
+            ],
+            [
+              20,
+              20
+            ],
+            [
+              39,
+              39
+            ]
+          ],
+          "label": "Ezekiel 23:17, 20, 39"
+        },
+        {
+          "book": "EZK",
+          "chapter": 43,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Ezekiel 43:8"
+        },
+        {
+          "book": "ZEP",
+          "chapter": 1,
+          "verses": [
+            [
+              4,
+              4
+            ],
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Zephaniah 1:4, 5"
+        },
+        {
+          "book": "2CO",
+          "chapter": 6,
+          "verses": [
+            [
+              14,
+              16
+            ]
+          ],
+          "label": "2 Corinthians 6:14–16"
+        }
+      ]
+    },
+    "ex20-n29": {
+      "marker": "b",
+      "kind": "ref",
+      "anchor": "altar",
+      "html": "<p class=\"note-refs\">Is. 4. 2. Je. 31. 22. Ro. 8. 3; 9. 5. He. 2. 14.</p>",
+      "citations": [
+        {
+          "book": "ISA",
+          "chapter": 4,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Isaiah 4:2"
+        },
+        {
+          "book": "JER",
+          "chapter": 31,
+          "verses": [
+            [
+              22,
+              22
+            ]
+          ],
+          "label": "Jeremiah 31:22"
+        },
+        {
+          "book": "ROM",
+          "chapter": 8,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Romans 8:3"
+        },
+        {
+          "book": "ROM",
+          "chapter": 9,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Romans 9:5"
+        },
+        {
+          "book": "HEB",
+          "chapter": 2,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Hebrews 2:14"
+        }
+      ]
+    },
+    "ex20-n30": {
+      "marker": "2",
+      "kind": "note",
+      "anchor": "make",
+      "html": "<p>Altars of earth or unhewn stone were well suited to the unsettled state of the church in the wilderness, as they could be easily raised and obliterated; so that superstitious attachment to places might be prevented, and the unity of worship sustained as the best preservative against surrounding idolatry.—C.</p>",
+      "citations": []
+    },
+    "ex20-n31": {
+      "marker": "c",
+      "kind": "ref",
+      "anchor": "record",
+      "html": "<p class=\"note-refs\">De. 12. 5, 11. 1 Ki. 8. 29. Mat. 18. 20. Ro. 15. 8–19.</p>",
+      "citations": [
+        {
+          "book": "DEU",
+          "chapter": 12,
+          "verses": [
+            [
+              5,
+              5
+            ],
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Deuteronomy 12:5, 11"
+        },
+        {
+          "book": "1KI",
+          "chapter": 8,
+          "verses": [
+            [
+              29,
+              29
+            ]
+          ],
+          "label": "1 Kings 8:29"
+        },
+        {
+          "book": "MAT",
+          "chapter": 18,
+          "verses": [
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Matthew 18:20"
+        },
+        {
+          "book": "ROM",
+          "chapter": 15,
+          "verses": [
+            [
+              8,
+              19
+            ]
+          ],
+          "label": "Romans 15:8–19"
+        }
+      ]
+    },
+    "ex20-n32": {
+      "marker": "d",
+      "kind": "ref",
+      "anchor": "bless",
+      "html": "<p class=\"note-refs\">Ps. 134. 3; 147. 13; 72. 17. Ep. 1. 3. 2 Sa. 6. 12.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 134,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Psalms 134:3"
+        },
+        {
+          "book": "PSA",
+          "chapter": 147,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "Psalms 147:13"
+        },
+        {
+          "book": "PSA",
+          "chapter": 72,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Psalms 72:17"
+        },
+        {
+          "book": "EPH",
+          "chapter": 1,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Ephesians 1:3"
+        },
+        {
+          "book": "2SA",
+          "chapter": 6,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "2 Samuel 6:12"
+        }
+      ]
+    },
+    "ex20-n33": {
+      "marker": "e",
+      "kind": "ref",
+      "anchor": "if",
+      "html": "<p class=\"note-refs\">De. 27. 5. Jos. 8. 31.</p>",
+      "citations": [
+        {
+          "book": "DEU",
+          "chapter": 27,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Deuteronomy 27:5"
+        },
+        {
+          "book": "JOS",
+          "chapter": 8,
+          "verses": [
+            [
+              31,
+              31
+            ]
+          ],
+          "label": "Joshua 8:31"
+        }
+      ]
+    },
+    "ex20-n34": {
+      "marker": "f",
+      "kind": "ref",
+      "anchor": "thy",
+      "html": "<p class=\"note-refs\">1 Co. 1. 17; 2. 4, 5, 13, 14. De. 12. 32. Re. 22. 18, 19.</p>",
+      "citations": [
+        {
+          "book": "1CO",
+          "chapter": 1,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "1 Corinthians 1:17"
+        },
+        {
+          "book": "1CO",
+          "chapter": 2,
+          "verses": [
+            [
+              4,
+              4
+            ],
+            [
+              5,
+              5
+            ],
+            [
+              13,
+              13
+            ],
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "1 Corinthians 2:4, 5, 13, 14"
+        },
+        {
+          "book": "DEU",
+          "chapter": 12,
+          "verses": [
+            [
+              32,
+              32
+            ]
+          ],
+          "label": "Deuteronomy 12:32"
+        },
+        {
+          "book": "REV",
+          "chapter": 22,
+          "verses": [
+            [
+              18,
+              18
+            ],
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Revelation 22:18, 19"
+        }
+      ]
+    },
+    "ex20-n35": {
+      "marker": "3",
+      "kind": "note",
+      "anchor": "it",
+      "html": "<p>The reason of this command is obvious. The altars of the heathen were elaborately sculptured. Images of their gods were placed upon them. When sacrifices were offered the tendency of the popular mind was to consider them as offered to the images, and the result was gross idolatry.—P.</p>",
+      "citations": []
+    },
+    "ex20-n36": {
+      "marker": "g",
+      "kind": "ref",
+      "anchor": "thy",
+      "html": "<p class=\"note-refs\">Ec. 5. 1. 1 Th. 5. 22. He. 10. 22; 12. 28.</p>",
+      "citations": [
+        {
+          "book": "ECC",
+          "chapter": 5,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Ecclesiastes 5:1"
+        },
+        {
+          "book": "1TH",
+          "chapter": 5,
+          "verses": [
+            [
+              22,
+              22
+            ]
+          ],
+          "label": "1 Thessalonians 5:22"
+        },
+        {
+          "book": "HEB",
+          "chapter": 10,
+          "verses": [
+            [
+              22,
+              22
+            ]
+          ],
+          "label": "Hebrews 10:22"
+        },
+        {
+          "book": "HEB",
+          "chapter": 12,
+          "verses": [
+            [
+              28,
+              28
+            ]
+          ],
+          "label": "Hebrews 12:28"
+        }
+      ]
+    }
+  },
+  "plates": [
+    {
+      "sourcePdf": "vol1",
+      "pdfPage": 346,
+      "caption": "ENGLISH ORPHANAGE, NAZARETH—AN INSTITUTION EXPRESSING CHRIST'S SPIRIT STANDING IN THE TOWN WHERE CHRIST GREW UP. [Exodus, xx.]—The twentieth chapter of Exodus contains the ten commandments. We put this picture of the English Orphanage at Nazareth to illustrate it, because in Christ the whole law was summed up and fulfilled, and the beautiful view we give above was taken in the city where Christ grew up. The English Orphanage at Nazareth is a school under the direction of the Established Church of England. It is conducted by consecrated women, and has been the means of accomplishing a great deal of good for the poor orphans in Palestine. No institution could more fittingly stand as a concrete illustration of what Christ has done and is doing for childhood. This school is an embodiment of His own love as expressed through the words: “Suffer little children to come unto me, and forbid them not, for of such is the kingdom of Heaven.”",
+      "ref": "Exodus 20",
+      "image": "plates/vol1-p346.jpg"
+    }
+  ],
+  "reflections": {
+    "title": "Chapter XX. Reflections.",
+    "paragraphs": [
+      "Now, my soul, let my religious principles, and my whole practice, follow the order of this divine sermon. Let the leading articles of my knowledge and belief be, that God, as in Christ, giveth himself to me, in the gospel-promise, for my God, my Redeemer, and my ALL IN ALL: and let my leading exercise be to receive him as such. Let his being JEHOVAH, my God and Redeemer, be the foundation, the great reason and motive, of all that I do. Influenced by this, let me renounce and detest every idol which robs him of his honour, or me of my enjoyment of him. Let me embrace every instituted ordinance as coming from my God, and observe it in the nearest fellowship with him. Having received JEHOVAH as my God, let me have grace from him to serve him with reverence and godly fear. Copying after his pattern, and desiring the enjoyment of him as my chief good, let me observe the appointed seasons of intercourse with him. Let me regard relations and property among men as the constitutions of my God: and in all my dealings with them, let me act as a possessor of God, that needs nothing in an unlawful manner, and as a cordial imitator of God, who is gracious and merciful, long-suffering, and abundant in holiness, righteousness, goodness, and truth. But having tasted the terrors of a broken law and an angry God, let me rejoice that, without my request, I have one Mediator between God and me, the man Christ Jesus. Detesting every species of false worship, let me rejoice that Jesus, the fruit of the earth, Jesus, the chosen stone, is my all-sanctifying altar, on which I must present all my services before God; and my unfailing security for the presence of God in ordinances: and God forbid that I should disgrace him with any light, licentious, or injurious behaviour."
+    ],
+    "continues": false
+  },
+  "prev": 19,
+  "next": 21,
+  "source": {
+    "pages": "329-330"
+  },
+  "verseCommentary": {
+    "title": "CHAPTER XX.",
+    "items": [
+      {
+        "heading": "Ver. 1–17.",
+        "paragraphs": [
+          "Concerning this law it is evident, (1) That it was immediately published by God himself in the hearing of all Israel. (2) That every command is delivered in the singular number, that every one may take it home to himself: (3) And to mark that God’s grant of himself to men, as their God and Redeemer, is the foundation of all gospel-obedience: it is frequently repeated, ver. 7, 10, 12, 25; and in Le. xviii. xix. it is connected with almost every particular command. The rules for the right understanding of these commandments, and the particular duties required and sins forbidden in each, being so REFLECTIONS.—Infinitely gracious and tender are the favours of God to men. But peculiarly sufficient to refer to these."
+        ]
+      },
+      {
+        "heading": "[Ver. 17.",
+        "paragraphs": [
+          "It has been well said by Kalisch that these verses ‘contain the primary basis of revelation, and the fundamental laws of the whole Mosaic legislation. They have, therefore, become the starting-point of all religious systems and of all true civilization, and from their promulgation only dates the diffusion of a genuine monotheism, a purely internal morality, and a sound enlightenment. They form a decisive epoch in the history of the human race, and are therefore perhaps the greatest and most important event in universal history. In a simple and condensed, yet extremely emphatical form, equally impressive for every degree and manner of intellectual culture, a complete system of duties is comprised, which man owes to his Creator and his fellowman; and so comprehensive is the purport of these words, that from the earliest times the whole sum of the divine precepts has been considered to be included in them as in embryo.’ P.]"
+        ]
+      },
+      {
+        "heading": "Ver. 20.",
+        "paragraphs": [
+          "Let not slavish fear make you neglect your duty, for God is come to prove whether you be sincere or hypocritical."
+        ]
+      },
+      {
+        "heading": "Ver. 24, 25.",
+        "paragraphs": [
+          "These altars of turf and stone were only to be used for the present, before that of brass was made, or on extraordinary occasions; and were always to be most simple, and unlike to those of the heathens."
+        ]
+      }
+    ]
+  }
+}

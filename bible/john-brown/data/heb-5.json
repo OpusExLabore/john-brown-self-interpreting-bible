@@ -1,0 +1,1628 @@
+{
+  "book": "Hebrews",
+  "bookCode": "HEB",
+  "chapter": 5,
+  "chapterLabel": "V",
+  "title": "Hebrews 5",
+  "summary": "<b>1</b> The authority and honour of our Saviour’s priesthood. <b>11</b> Negligence in the knowledge thereof is reproved.",
+  "verses": [
+    {
+      "n": 1,
+      "html": "For every[[heb5-n01]] high priest taken from among men is ordained for men in things <em class=\"supplied\">pertaining</em> to God, that he may offer both gifts and sacrifices for sins:"
+    },
+    {
+      "n": 2,
+      "html": "Who[[heb5-n02]] can have compassion on[[heb5-n03]] the ignorant, and on them that are out of the way; for that he himself also is compassed with infirmity."
+    },
+    {
+      "n": 3,
+      "html": "And[[heb5-n04]] by reason hereof he ought, as for the people, so also for himself, to offer for sins."
+    },
+    {
+      "n": 4,
+      "html": "And[[heb5-n05]] no man taketh this honour unto himself, but he that is called of God, as <em class=\"supplied\">was</em> Aaron."
+    },
+    {
+      "n": 5,
+      "html": "So also [[heb5-n06]]Christ glorified not himself to be made an high priest; but he that said unto him, Thou art my Son, to day have I begotten thee."
+    },
+    {
+      "n": 6,
+      "html": "As he saith also in another <em class=\"supplied\">place</em>, [[heb5-n07]]Thou <em class=\"supplied\">art</em> a priest for ever after the order of Melchisedec."
+    },
+    {
+      "n": 7,
+      "html": "Who in the days of his [[heb5-n08]]flesh, when [[heb5-n09]]he had offered up prayers and supplications with strong crying and tears[[heb5-n10]] unto him that was able to save him from death,[[heb5-n11]] and [[heb5-n12]]was heard in[[heb5-n13]] that he feared;[[heb5-n14]]"
+    },
+    {
+      "n": 8,
+      "html": "Though[[heb5-n15]] he were a Son, yet learned he obedience by the things which he suffered;"
+    },
+    {
+      "n": 9,
+      "html": "And [[heb5-n16]]being made perfect, he became [[heb5-n17]]the author of eternal salvation unto all them [[heb5-n18]]that obey him;"
+    },
+    {
+      "n": 10,
+      "html": "Called[[heb5-n19]] of God an high priest after the order of Melchisedec."
+    },
+    {
+      "n": 11,
+      "html": "Of[[heb5-n20]] whom we have many things to say, and hard to be uttered,[[heb5-n21]] seeing ye are dull of hearing."
+    },
+    {
+      "n": 12,
+      "html": "For[[heb5-n22]] when for the time ye ought to be teachers, ye have need that one teach you again which <em class=\"supplied\">be</em> the first principles of the oracles of God; and are become such as have need of milk, and not of strong meat."
+    },
+    {
+      "n": 13,
+      "html": "For every one that useth milk <em class=\"supplied\">is</em> unskilful[[heb5-n23]] in the [[heb5-n24]]word of righteousness: for he is [[heb5-n25]]a babe."
+    },
+    {
+      "n": 14,
+      "html": "But strong meat belongeth to them that are of full age,[[heb5-n26]] <em class=\"supplied\">even</em> those who by reason of use[[heb5-n27]] have[[heb5-n28]] their senses exercised to discern both good and evil."
+    }
+  ],
+  "notes": {
+    "heb5-n01": {
+      "marker": "a",
+      "kind": "ref",
+      "anchor": "every",
+      "html": "<p class=\"note-refs\">ch. 2. 17; 8. 3, 4; 7. 27; 9. 9; 10. 11; 4. 14, with Ex. xxviii. Le. i.–xxvi.</p>",
+      "citations": [
+        {
+          "book": "HEB",
+          "chapter": 2,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Hebrews 2:17"
+        },
+        {
+          "book": "HEB",
+          "chapter": 8,
+          "verses": [
+            [
+              3,
+              3
+            ],
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Hebrews 8:3, 4"
+        },
+        {
+          "book": "HEB",
+          "chapter": 7,
+          "verses": [
+            [
+              27,
+              27
+            ]
+          ],
+          "label": "Hebrews 7:27"
+        },
+        {
+          "book": "HEB",
+          "chapter": 9,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Hebrews 9:9"
+        },
+        {
+          "book": "HEB",
+          "chapter": 10,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Hebrews 10:11"
+        },
+        {
+          "book": "HEB",
+          "chapter": 4,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Hebrews 4:14"
+        },
+        {
+          "book": "EXO",
+          "chapter": 28,
+          "verses": [
+            [
+              1,
+              43
+            ]
+          ],
+          "whole": true,
+          "label": "Exodus 28"
+        },
+        {
+          "book": "LEV",
+          "chapter": 1,
+          "verses": [
+            [
+              1,
+              17
+            ]
+          ],
+          "whole": true,
+          "label": "Leviticus 1"
+        }
+      ]
+    },
+    "heb5-n02": {
+      "marker": "b",
+      "kind": "ref",
+      "anchor": "Who",
+      "html": "<p class=\"note-refs\">ch. 2. 18; 4. 15, with Nu. 15. 22–29. ch. 7. 28.</p>",
+      "citations": [
+        {
+          "book": "HEB",
+          "chapter": 2,
+          "verses": [
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Hebrews 2:18"
+        },
+        {
+          "book": "HEB",
+          "chapter": 4,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Hebrews 4:15"
+        },
+        {
+          "book": "NUM",
+          "chapter": 15,
+          "verses": [
+            [
+              22,
+              29
+            ]
+          ],
+          "label": "Numbers 15:22–29"
+        },
+        {
+          "book": "HEB",
+          "chapter": 7,
+          "verses": [
+            [
+              28,
+              28
+            ]
+          ],
+          "label": "Hebrews 7:28"
+        }
+      ]
+    },
+    "heb5-n03": {
+      "marker": "1",
+      "kind": "reading",
+      "anchor": "on",
+      "html": "<p>Or, <i>can reasonably bear with</i>.</p>",
+      "citations": []
+    },
+    "heb5-n04": {
+      "marker": "c",
+      "kind": "ref",
+      "anchor": "And",
+      "html": "<p class=\"note-refs\">Le. 4. 3; 9. 7; 16. 6, 17. ch. 7. 27.</p>",
+      "citations": [
+        {
+          "book": "LEV",
+          "chapter": 4,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Leviticus 4:3"
+        },
+        {
+          "book": "LEV",
+          "chapter": 9,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Leviticus 9:7"
+        },
+        {
+          "book": "LEV",
+          "chapter": 16,
+          "verses": [
+            [
+              6,
+              6
+            ],
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Leviticus 16:6, 17"
+        },
+        {
+          "book": "HEB",
+          "chapter": 7,
+          "verses": [
+            [
+              27,
+              27
+            ]
+          ],
+          "label": "Hebrews 7:27"
+        }
+      ]
+    },
+    "heb5-n05": {
+      "marker": "d",
+      "kind": "ref",
+      "anchor": "And",
+      "html": "<p class=\"note-refs\">2 Ch. 26. 16, 18. 1 Sa. 13. 9. 2 Sa. 6. 6, 7, with Ex. 28. 1. Nu. 16. 40. 1 Ch. 23. 13. Je. 23. 32.</p>",
+      "citations": [
+        {
+          "book": "2CH",
+          "chapter": 26,
+          "verses": [
+            [
+              16,
+              16
+            ],
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "2 Chronicles 26:16, 18"
+        },
+        {
+          "book": "1SA",
+          "chapter": 13,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "1 Samuel 13:9"
+        },
+        {
+          "book": "2SA",
+          "chapter": 6,
+          "verses": [
+            [
+              6,
+              6
+            ],
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "2 Samuel 6:6, 7"
+        },
+        {
+          "book": "EXO",
+          "chapter": 28,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Exodus 28:1"
+        },
+        {
+          "book": "NUM",
+          "chapter": 16,
+          "verses": [
+            [
+              40,
+              40
+            ]
+          ],
+          "label": "Numbers 16:40"
+        },
+        {
+          "book": "1CH",
+          "chapter": 23,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "1 Chronicles 23:13"
+        },
+        {
+          "book": "JER",
+          "chapter": 23,
+          "verses": [
+            [
+              32,
+              32
+            ]
+          ],
+          "label": "Jeremiah 23:32"
+        }
+      ]
+    },
+    "heb5-n06": {
+      "marker": "e",
+      "kind": "ref",
+      "anchor": "Christ",
+      "html": "<p class=\"note-refs\">Jn. 8. 54, with Ps. 2. 7. ch. 1. 5. Ac. 13. 33. Pr. 8. 23–31. Mi. 5. 2. Jn. 1. 14; 3. 16. Ro. 8. 3.</p>",
+      "citations": [
+        {
+          "book": "JHN",
+          "chapter": 8,
+          "verses": [
+            [
+              54,
+              54
+            ]
+          ],
+          "label": "John 8:54"
+        },
+        {
+          "book": "PSA",
+          "chapter": 2,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Psalms 2:7"
+        },
+        {
+          "book": "HEB",
+          "chapter": 1,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Hebrews 1:5"
+        },
+        {
+          "book": "ACT",
+          "chapter": 13,
+          "verses": [
+            [
+              33,
+              33
+            ]
+          ],
+          "label": "Acts 13:33"
+        },
+        {
+          "book": "PRO",
+          "chapter": 8,
+          "verses": [
+            [
+              23,
+              31
+            ]
+          ],
+          "label": "Proverbs 8:23–31"
+        },
+        {
+          "book": "MIC",
+          "chapter": 5,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Micah 5:2"
+        },
+        {
+          "book": "JHN",
+          "chapter": 1,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "John 1:14"
+        },
+        {
+          "book": "JHN",
+          "chapter": 3,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "John 3:16"
+        },
+        {
+          "book": "ROM",
+          "chapter": 8,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Romans 8:3"
+        }
+      ]
+    },
+    "heb5-n07": {
+      "marker": "g",
+      "kind": "ref",
+      "anchor": "Thou",
+      "html": "<p class=\"note-refs\">Ps. 2. 7; 110. 4. ch. 6. 20; 7. 3, 15, 17. ver. 10.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 2,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Psalms 2:7"
+        },
+        {
+          "book": "PSA",
+          "chapter": 110,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Psalms 110:4"
+        },
+        {
+          "book": "HEB",
+          "chapter": 6,
+          "verses": [
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Hebrews 6:20"
+        },
+        {
+          "book": "HEB",
+          "chapter": 7,
+          "verses": [
+            [
+              3,
+              3
+            ],
+            [
+              15,
+              15
+            ],
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Hebrews 7:3, 15, 17"
+        },
+        {
+          "book": "HEB",
+          "chapter": 5,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Hebrews 5:10"
+        }
+      ]
+    },
+    "heb5-n08": {
+      "marker": "h",
+      "kind": "ref",
+      "anchor": "flesh",
+      "html": "<p class=\"note-refs\">Ro. 8. 3. Ga. 4. 4. Mat. 8. 20. 2 Co. 8. 9.</p>",
+      "citations": [
+        {
+          "book": "ROM",
+          "chapter": 8,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Romans 8:3"
+        },
+        {
+          "book": "GAL",
+          "chapter": 4,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Galatians 4:4"
+        },
+        {
+          "book": "MAT",
+          "chapter": 8,
+          "verses": [
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Matthew 8:20"
+        },
+        {
+          "book": "2CO",
+          "chapter": 8,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "2 Corinthians 8:9"
+        }
+      ]
+    },
+    "heb5-n09": {
+      "marker": "i",
+      "kind": "ref",
+      "anchor": "he",
+      "html": "<p class=\"note-refs\">Ps. xxii. lxix. Mat. 26. 38–44, 53; 27. 46, 50. Jn. 17. 1; 12. 27.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 22,
+          "verses": [
+            [
+              1,
+              31
+            ]
+          ],
+          "whole": true,
+          "label": "Psalms 22"
+        },
+        {
+          "book": "MAT",
+          "chapter": 26,
+          "verses": [
+            [
+              38,
+              44
+            ],
+            [
+              53,
+              53
+            ]
+          ],
+          "label": "Matthew 26:38–44, 53"
+        },
+        {
+          "book": "MAT",
+          "chapter": 27,
+          "verses": [
+            [
+              46,
+              46
+            ],
+            [
+              50,
+              50
+            ]
+          ],
+          "label": "Matthew 27:46, 50"
+        },
+        {
+          "book": "JHN",
+          "chapter": 17,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "John 17:1"
+        },
+        {
+          "book": "JHN",
+          "chapter": 12,
+          "verses": [
+            [
+              27,
+              27
+            ]
+          ],
+          "label": "John 12:27"
+        }
+      ]
+    },
+    "heb5-n10": {
+      "marker": "2",
+      "kind": "note",
+      "anchor": "tears",
+      "html": "<p>The cause of the ‘prayers,’ ‘supplications,’ ‘strong crying and tears’ of the incarnate Lord cannot be understood unless he is viewed as ‘bearing our sins in his own body;’ and the fuller description of his spiritual agonies may be found prophetically set forth throughout the book of Psalms. See Lu. 22. 42, 43. Ps. xxii., &amp;c.—C.</p>",
+      "citations": [
+        {
+          "book": "LUK",
+          "chapter": 22,
+          "verses": [
+            [
+              42,
+              42
+            ],
+            [
+              43,
+              43
+            ]
+          ],
+          "label": "Luke 22:42, 43"
+        },
+        {
+          "book": "PSA",
+          "chapter": 22,
+          "verses": [
+            [
+              1,
+              31
+            ]
+          ],
+          "whole": true,
+          "label": "Psalms 22"
+        }
+      ]
+    },
+    "heb5-n11": {
+      "marker": "3",
+      "kind": "note",
+      "anchor": "death",
+      "html": "<p><i>‘To save him from death’</i> does not signify to save him from the fear, but from the power of death, which earnest anxiety of our Lord was not simply personal, but included the deliverance of his whole church.—C.</p>",
+      "citations": []
+    },
+    "heb5-n12": {
+      "marker": "j",
+      "kind": "ref",
+      "anchor": "was",
+      "html": "<p class=\"note-refs\">Lu. 22. 43. Ps. 22. 21. Jn. 11. 42. Mat. 27. 47.</p>",
+      "citations": [
+        {
+          "book": "LUK",
+          "chapter": 22,
+          "verses": [
+            [
+              43,
+              43
+            ]
+          ],
+          "label": "Luke 22:43"
+        },
+        {
+          "book": "PSA",
+          "chapter": 22,
+          "verses": [
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "Psalms 22:21"
+        },
+        {
+          "book": "JHN",
+          "chapter": 11,
+          "verses": [
+            [
+              42,
+              42
+            ]
+          ],
+          "label": "John 11:42"
+        },
+        {
+          "book": "MAT",
+          "chapter": 27,
+          "verses": [
+            [
+              47,
+              47
+            ]
+          ],
+          "label": "Matthew 27:47"
+        }
+      ]
+    },
+    "heb5-n13": {
+      "marker": "4",
+      "kind": "reading",
+      "anchor": "in",
+      "html": "<p>Or, <i>for his piety</i>.</p>",
+      "citations": []
+    },
+    "heb5-n14": {
+      "marker": "5",
+      "kind": "note",
+      "anchor": "feared",
+      "html": "<p><i>He feared</i>—not as a sinner, not as a slave, but reverenced as an obedient Son. Such ‘fear of the Lord is the beginning of wisdom.’—C.</p>",
+      "citations": []
+    },
+    "heb5-n15": {
+      "marker": "k",
+      "kind": "ref",
+      "anchor": "Though",
+      "html": "<p class=\"note-refs\">Phi. 2. 6–8. ch. 1. 5, 8; 3. 6; 2. 10. Zec. 13. 7. Mat. 3. 15, 17; 5. 17.</p>",
+      "citations": [
+        {
+          "book": "PHP",
+          "chapter": 2,
+          "verses": [
+            [
+              6,
+              8
+            ]
+          ],
+          "label": "Philippians 2:6–8"
+        },
+        {
+          "book": "HEB",
+          "chapter": 1,
+          "verses": [
+            [
+              5,
+              5
+            ],
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Hebrews 1:5, 8"
+        },
+        {
+          "book": "HEB",
+          "chapter": 3,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Hebrews 3:6"
+        },
+        {
+          "book": "HEB",
+          "chapter": 2,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Hebrews 2:10"
+        },
+        {
+          "book": "ZEC",
+          "chapter": 13,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Zechariah 13:7"
+        },
+        {
+          "book": "MAT",
+          "chapter": 3,
+          "verses": [
+            [
+              15,
+              15
+            ],
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Matthew 3:15, 17"
+        },
+        {
+          "book": "MAT",
+          "chapter": 5,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Matthew 5:17"
+        }
+      ]
+    },
+    "heb5-n16": {
+      "marker": "l",
+      "kind": "ref",
+      "anchor": "being",
+      "html": "<p class=\"note-refs\">Lu. 13. 32. ch. 2. 10. Da. 9. 24. Jn. 17. 4.</p>",
+      "citations": [
+        {
+          "book": "LUK",
+          "chapter": 13,
+          "verses": [
+            [
+              32,
+              32
+            ]
+          ],
+          "label": "Luke 13:32"
+        },
+        {
+          "book": "HEB",
+          "chapter": 2,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Hebrews 2:10"
+        },
+        {
+          "book": "DAN",
+          "chapter": 9,
+          "verses": [
+            [
+              24,
+              24
+            ]
+          ],
+          "label": "Daniel 9:24"
+        },
+        {
+          "book": "JHN",
+          "chapter": 17,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "John 17:4"
+        }
+      ]
+    },
+    "heb5-n17": {
+      "marker": "n",
+      "kind": "ref",
+      "anchor": "the",
+      "html": "<p class=\"note-refs\">ch. 12. 2. Ps. 68. 18. Is. 45. 17, 22, 24, 25; 55. 4; 49. 6. Mat. 1. 21. 1 Ti. 1. 10. Ps. 72. 17. Jn. 10. 28. ch. 9. 12; 10. 10, 14.</p>",
+      "citations": [
+        {
+          "book": "HEB",
+          "chapter": 12,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Hebrews 12:2"
+        },
+        {
+          "book": "PSA",
+          "chapter": 68,
+          "verses": [
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Psalms 68:18"
+        },
+        {
+          "book": "ISA",
+          "chapter": 45,
+          "verses": [
+            [
+              17,
+              17
+            ],
+            [
+              22,
+              22
+            ],
+            [
+              24,
+              24
+            ],
+            [
+              25,
+              25
+            ]
+          ],
+          "label": "Isaiah 45:17, 22, 24, 25"
+        },
+        {
+          "book": "ISA",
+          "chapter": 55,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Isaiah 55:4"
+        },
+        {
+          "book": "ISA",
+          "chapter": 49,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Isaiah 49:6"
+        },
+        {
+          "book": "MAT",
+          "chapter": 1,
+          "verses": [
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "Matthew 1:21"
+        },
+        {
+          "book": "1TI",
+          "chapter": 1,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "1 Timothy 1:10"
+        },
+        {
+          "book": "PSA",
+          "chapter": 72,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Psalms 72:17"
+        },
+        {
+          "book": "JHN",
+          "chapter": 10,
+          "verses": [
+            [
+              28,
+              28
+            ]
+          ],
+          "label": "John 10:28"
+        },
+        {
+          "book": "HEB",
+          "chapter": 9,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Hebrews 9:12"
+        },
+        {
+          "book": "HEB",
+          "chapter": 10,
+          "verses": [
+            [
+              10,
+              10
+            ],
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Hebrews 10:10, 14"
+        }
+      ]
+    },
+    "heb5-n18": {
+      "marker": "o",
+      "kind": "ref",
+      "anchor": "that",
+      "html": "<p class=\"note-refs\">Is. 1. 19; 55. 3. Zec. 6. 15. Is. 62. 12. Lu. 1. 74, 75. Tit. 2. 14.</p>",
+      "citations": [
+        {
+          "book": "ISA",
+          "chapter": 1,
+          "verses": [
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Isaiah 1:19"
+        },
+        {
+          "book": "ISA",
+          "chapter": 55,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Isaiah 55:3"
+        },
+        {
+          "book": "ZEC",
+          "chapter": 6,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Zechariah 6:15"
+        },
+        {
+          "book": "ISA",
+          "chapter": 62,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Isaiah 62:12"
+        },
+        {
+          "book": "LUK",
+          "chapter": 1,
+          "verses": [
+            [
+              74,
+              74
+            ],
+            [
+              75,
+              75
+            ]
+          ],
+          "label": "Luke 1:74, 75"
+        },
+        {
+          "book": "TIT",
+          "chapter": 2,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Titus 2:14"
+        }
+      ]
+    },
+    "heb5-n19": {
+      "marker": "p",
+      "kind": "ref",
+      "anchor": "Called",
+      "html": "<p class=\"note-refs\">ver. 6; ch. 6. 20; 7. 15, 17, 3. Ps. 110. 4.</p>",
+      "citations": [
+        {
+          "book": "HEB",
+          "chapter": 5,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Hebrews 5:6"
+        },
+        {
+          "book": "HEB",
+          "chapter": 6,
+          "verses": [
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Hebrews 6:20"
+        },
+        {
+          "book": "HEB",
+          "chapter": 7,
+          "verses": [
+            [
+              15,
+              15
+            ],
+            [
+              17,
+              17
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Hebrews 7:15, 17, 3"
+        },
+        {
+          "book": "PSA",
+          "chapter": 110,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Psalms 110:4"
+        }
+      ]
+    },
+    "heb5-n20": {
+      "marker": "q",
+      "kind": "ref",
+      "anchor": "Of",
+      "html": "<p class=\"note-refs\">Mat. 13. 15. Jn. 16. 12. 1 Co. 3. 1, 2. 2 Pe. 3. 16.</p>",
+      "citations": [
+        {
+          "book": "MAT",
+          "chapter": 13,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Matthew 13:15"
+        },
+        {
+          "book": "JHN",
+          "chapter": 16,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "John 16:12"
+        },
+        {
+          "book": "1CO",
+          "chapter": 3,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "1 Corinthians 3:1, 2"
+        },
+        {
+          "book": "2PE",
+          "chapter": 3,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "2 Peter 3:16"
+        }
+      ]
+    },
+    "heb5-n21": {
+      "marker": "6",
+      "kind": "note",
+      "anchor": "uttered",
+      "html": "<p><i>Hard to be uttered</i>. Hard to be explained; not on account of any special difficulty in themselves, but because of your dulness of hearing when we expound the Old Testament types of our Lord.—C.</p>",
+      "citations": []
+    },
+    "heb5-n22": {
+      "marker": "r",
+      "kind": "ref",
+      "anchor": "For",
+      "html": "<p class=\"note-refs\">1 Co. 3. 1–3. ch. 6. 1; 10. 32. 1 Pe. 2. 1, 2, 9. 1 Ti. 3. 16. 2 Co. 5. 18–21.</p>",
+      "citations": [
+        {
+          "book": "1CO",
+          "chapter": 3,
+          "verses": [
+            [
+              1,
+              3
+            ]
+          ],
+          "label": "1 Corinthians 3:1–3"
+        },
+        {
+          "book": "HEB",
+          "chapter": 6,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Hebrews 6:1"
+        },
+        {
+          "book": "HEB",
+          "chapter": 10,
+          "verses": [
+            [
+              32,
+              32
+            ]
+          ],
+          "label": "Hebrews 10:32"
+        },
+        {
+          "book": "1PE",
+          "chapter": 2,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "1 Peter 2:1, 2, 9"
+        },
+        {
+          "book": "1TI",
+          "chapter": 3,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "1 Timothy 3:16"
+        },
+        {
+          "book": "2CO",
+          "chapter": 5,
+          "verses": [
+            [
+              18,
+              21
+            ]
+          ],
+          "label": "2 Corinthians 5:18–21"
+        }
+      ]
+    },
+    "heb5-n23": {
+      "marker": "7",
+      "kind": "reading",
+      "anchor": "unskilful",
+      "html": "<p>Gr. <i>hath no experience</i>.</p>",
+      "citations": []
+    },
+    "heb5-n24": {
+      "marker": "s",
+      "kind": "ref",
+      "anchor": "word",
+      "html": "<p class=\"note-refs\">Ro. 1. 16, 17; 3. 21. 2 Co. 3. 9; 5. 18–21. Ep. 1. 13. Tit. 2. 11–14.</p>",
+      "citations": [
+        {
+          "book": "ROM",
+          "chapter": 1,
+          "verses": [
+            [
+              16,
+              16
+            ],
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Romans 1:16, 17"
+        },
+        {
+          "book": "ROM",
+          "chapter": 3,
+          "verses": [
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "Romans 3:21"
+        },
+        {
+          "book": "2CO",
+          "chapter": 3,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "2 Corinthians 3:9"
+        },
+        {
+          "book": "2CO",
+          "chapter": 5,
+          "verses": [
+            [
+              18,
+              21
+            ]
+          ],
+          "label": "2 Corinthians 5:18–21"
+        },
+        {
+          "book": "EPH",
+          "chapter": 1,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "Ephesians 1:13"
+        },
+        {
+          "book": "TIT",
+          "chapter": 2,
+          "verses": [
+            [
+              11,
+              14
+            ]
+          ],
+          "label": "Titus 2:11–14"
+        }
+      ]
+    },
+    "heb5-n25": {
+      "marker": "t",
+      "kind": "ref",
+      "anchor": "a",
+      "html": "<p class=\"note-refs\">1 Co. 3. 1, 2; 14. 20. Ep. 4. 14. 1 Co. 13. 11.</p>",
+      "citations": [
+        {
+          "book": "1CO",
+          "chapter": 3,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "1 Corinthians 3:1, 2"
+        },
+        {
+          "book": "1CO",
+          "chapter": 14,
+          "verses": [
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "1 Corinthians 14:20"
+        },
+        {
+          "book": "EPH",
+          "chapter": 4,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Ephesians 4:14"
+        },
+        {
+          "book": "1CO",
+          "chapter": 13,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "1 Corinthians 13:11"
+        }
+      ]
+    },
+    "heb5-n26": {
+      "marker": "8",
+      "kind": "reading",
+      "anchor": "age",
+      "html": "<p>Or, <i>perfect</i>.</p>",
+      "citations": []
+    },
+    "heb5-n27": {
+      "marker": "9",
+      "kind": "reading",
+      "anchor": "use",
+      "html": "<p>Or, <i>of an habit or perfection</i>.</p>",
+      "citations": []
+    },
+    "heb5-n28": {
+      "marker": "u",
+      "kind": "ref",
+      "anchor": "have",
+      "html": "<p class=\"note-refs\">1 Co. 2. 6, 15; 3. 1; 13. 11. Ep. 4. 13, 14. Phile. 15.</p>",
+      "citations": [
+        {
+          "book": "1CO",
+          "chapter": 2,
+          "verses": [
+            [
+              6,
+              6
+            ],
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "1 Corinthians 2:6, 15"
+        },
+        {
+          "book": "1CO",
+          "chapter": 3,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "1 Corinthians 3:1"
+        },
+        {
+          "book": "1CO",
+          "chapter": 13,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "1 Corinthians 13:11"
+        },
+        {
+          "book": "EPH",
+          "chapter": 4,
+          "verses": [
+            [
+              13,
+              13
+            ],
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Ephesians 4:13, 14"
+        },
+        {
+          "book": "PHM",
+          "chapter": 1,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Philemon 1:15"
+        }
+      ]
+    }
+  },
+  "verseCommentary": {
+    "title": "CHAPTER V.",
+    "items": [
+      {
+        "heading": "Ver. 1–14.",
+        "paragraphs": [
+          "Ver. 1. To encourage us to improve the grace and power of our glorious and ascended, but affectionate and sympathizing High-priest, in such holy reverence and confidence in approaching to God, let us consider that, even under the typical dispensation, every high-priest was sanctified and set apart to his office from among the children of Israel, as one who partook of the same nature with themselves, and was appointed to represent and transact for men with God—that in their name and stead, and for their benefit, he might present to him all their legal offerings and sacrifices, animate or inanimate. 2. And thus the multitude of infirmities, sinful or natural, with which he was compassed about, did require, and, as it were, qualify him to bear with and readily atone for the sins of others, which had been committed through ignorance or mistake: 3. On account of which infirmities he was required to offer up sacrifices for his own sins, as well as for the sins of the people.—4. And it was further necessary that no man should assume to himself the office of priesthood till he had a most plain and manifest call from God to it, as Aaron and his sons had. 5, 6. In like manner Jesus Christ—who in our nature made atonement for our sins by the sacrifice of himself, that our persons and prayers might be accepted of God, as presented by and through him, and who, in his state of humiliation, experienced every sinless infirmity and temptation, that he might manifest the greatest forbearance and compassion to ignorant and wandering sinners; and who, having no sin, had no occasion to offer up any sacrifice for himself, but only for his people—did not, in his incarnate state, by any private act of his own, assume to himself the honour of the gospel high-priesthood; but was from eternity called and appointed to it by his Father, by whom he was from eternity begotten, and by whom, in his resurrection from the dead, he was attested as his only necessary and essential Son; and who, in the most solemn manner, declared him an eternal Priest, without predecessor or successor, after the high order of Melchisedec, and not after the inferior order of Aaron; 7. Which glorious High-priest, while in our world, compassed about with the sinless infirmities of human nature, and overwhelmed with the most fearful pressures of divine work on our account—did, in the most fervent, humble, and pathetic manner, present his addresses and entreaties to God his almighty Father, who, if willing, could have delivered him from the terrors of death; and, on account of his holy reverence, had his prayers accepted; and, in answer to them, obtained proper assistance under, seasonable deliverance from, and the happy issue of, his sufferings in the glory of God, and the redemption of his church.—8. Though he was the eternal Son of God, the same in nature and perfections with the Father, and infinitely dear to him, yet, having condescended to the office of High-priesthood, and assumed our nature, that he might therein execute it, such was his zeal for the glory of God, and love to all men, that he submitted, in the exercise of faith, patience, self-denial, resignation, humility, and readiness of mind, practically to learn what and how good it is to obey his Father’s commands, even unto the death of the cross; yea, to learn, by severe experience, what difficulties and distresses, and yet rich advantages, attend obedience; and how to sympathize with us in our sufferings. 9, 10. And having completed his whole obedience and suffering, and being thereupon fully consecrated to the high intercessory work of his Priesthood, he became the procuring and efficient cause of eternal salvation from everything sinful or miserable, and to everything holy and happy, to all such as diligently hearken and yield up themselves to him as the Captain of their salvation—whom God has represented and styled a Priest, not constituted after the order of Aaron, but after the superior order of Melchisedec: 11. Concerning whom, in his kingly, but especially in his priestly office, in which he typified our Redeemer, we gospel preachers have many important things to deliver, which, on account of your remaining sloth, ignorance, and rigid attachment to the ceremonial law, can scarcely be yet rendered plain to your minds. 12. For—when considering the great advantages for instruction which have been afforded you, and the time ye have enjoyed the gospel dispensation, ye ought to have been capable of instructing others in the knowledge of Christ—ye have made so little proficiency, that ye need to be taught over again the plain fundamental principles of the Christian faith, revealed in the infallible dictates of the Old and New Testaments; and some of you have so declined in knowledge, that no instructions can suit your capacity but the most easy and familiar articles of Christianity, being unable to understand the more mysterious points, how all the ancient types are accomplished in the person and offices of Christ. 13. For every one who has no appetite for or ability to understand anything but the first principles of the doctrines of Christ, is very inexpert at understanding, receiving, and improving the great truths of the gospel—in which the righteousness of God is revealed from faith to faith, and Christ is represented as the end of the law, moral and ceremonial, for righteousness to every one that believes, and in which we are taught to live in the practice of righteousness, as persons united to and justified in Christ. 14. But the more sublime doctrines are most fit for the nourishment of those believers who are far advanced in the knowledge of the truth, and who, by much consideration and experience, and by much reading, hearing, meditation, and prayer, have their spiritual senses qualified to discern and distinguish between what is good or bad, true or false, beneficial or pernicious, and know how to choose and embrace the one and refuse the other."
+        ]
+      },
+      {
+        "heading": "Ver. 4.",
+        "paragraphs": [
+          "Honour—that is, ‘office,’ as the Greek word is often used.—Note, This text can never be tortured into the service of the papal succession; for the question is merely concerning the appointment of a Jewish high-priest, who was superseded by Christ; and Christ, no doubt, has many ambassadors, but can have no successor, because ‘he is a priest for ever,’ ver. 6; ch. 7. 17, 24. C."
+        ]
+      },
+      {
+        "heading": "Ver. 8.",
+        "paragraphs": [
+          "Had the ‘obedience’ of Christ in his human nature been without learning and suffering, he had neither been an example nor a sacrifice for men in a state of learning and suffering. C."
+        ]
+      },
+      {
+        "heading": "Ver. 9.",
+        "paragraphs": [
+          "Made perfect. As ‘an example,’ by passing through all the conditions of human nature, yet without sin; as a ‘sacrifice,’ both in the spirit and in the body; and as a ‘Saviour,’ by finishing his appointed course of humiliation, and arising from the dead in power. C."
+        ]
+      }
+    ]
+  },
+  "reflections": {
+    "title": "Chapter V. Reflections.",
+    "paragraphs": [
+      "No sin can be pardoned without an atoning Saviour. And wonderful are the glories of Jesus Christ our great High-priest and atoning sacrifice! How divinely high, holy, and pure; and yet certainly bone of our bone, and flesh of our flesh, and compassed about with all our sinless infirmities! Solemn was his call to his work, and high his order, yet deep his condescension and self-abasement.—Fervent and successful his prayers, great his sufferings, and perfect his obedience. And by all these he becomes the complete Author of eternal salvation to all them that obey them. No true happiness can be had without holiness as an ingredient of it. Alas! that after all the discoveries of him in the gospel, many should have such indistinct conceptions of him, and be so indolent in improving the means of grace offered them! And transcendent is his mercy in providing food for weak as well as for strong Christians in his Word. But how great must be their presumption, their danger, who intrude themselves into the ministerial office, when Christ entered not on his without his Father’s call!"
+    ],
+    "continues": false
+  },
+  "prev": 4,
+  "next": 6,
+  "source": {
+    "pages": "462"
+  }
+}

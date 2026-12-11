@@ -1,0 +1,775 @@
+{
+  "book": "Psalms",
+  "bookCode": "PSA",
+  "chapter": 67,
+  "chapterLabel": "LXVII",
+  "title": "Psalms 67",
+  "summary": "<b>1</b> A prayer for the enlargement of God’s kingdom, <b>3</b> to the joy of the people, <b>6</b> and to the increase of God’s blessings.",
+  "verses": [
+    {
+      "n": 1,
+      "html": "God be[[psa67-n01]] merciful unto us, and bless us; <em class=\"supplied\">and</em> cause his face[[psa67-n02]] to shine upon[[psa67-n03]] us; [[psa67-n04]]Selah."
+    },
+    {
+      "n": 2,
+      "html": "That[[psa67-n05]] thy way[[psa67-n06]] may be known upon earth, thy saving health among all nations."
+    },
+    {
+      "n": 3,
+      "html": "Let[[psa67-n07]] the people praise thee, O God; let all the people praise thee."
+    },
+    {
+      "n": 4,
+      "html": "O let the nations be glad and sing for joy: [[psa67-n08]]for thou shalt judge the people righteously, and govern[[psa67-n09]] the nations upon earth. Selah."
+    },
+    {
+      "n": 5,
+      "html": "Let[[psa67-n10]] the people praise thee, O God; let all the people praise thee."
+    },
+    {
+      "n": 6,
+      "html": "[[psa67-n11]]<em class=\"supplied\">Then</em> shall the earth yield her increase; <em class=\"supplied\">and</em> God, <em class=\"supplied\">even</em> [[psa67-n12]]our own God, shall [[psa67-n13]]bless us."
+    },
+    {
+      "n": 7,
+      "html": "God shall bless us; and all the ends of the earth shall [[psa67-n14]]fear him."
+    }
+  ],
+  "notes": {
+    "psa67-n01": {
+      "marker": "b",
+      "kind": "ref",
+      "anchor": "be",
+      "html": "<p class=\"note-refs\">Ne. 9. 17. Ps. 103. 8; 28. 9; 29. 11. Is. 63. 7. Nu. 6. 24, 25.</p>",
+      "citations": [
+        {
+          "book": "NEH",
+          "chapter": 9,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Nehemiah 9:17"
+        },
+        {
+          "book": "PSA",
+          "chapter": 103,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Psalms 103:8"
+        },
+        {
+          "book": "PSA",
+          "chapter": 28,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Psalms 28:9"
+        },
+        {
+          "book": "PSA",
+          "chapter": 29,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Psalms 29:11"
+        },
+        {
+          "book": "ISA",
+          "chapter": 63,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Isaiah 63:7"
+        },
+        {
+          "book": "NUM",
+          "chapter": 6,
+          "verses": [
+            [
+              24,
+              24
+            ],
+            [
+              25,
+              25
+            ]
+          ],
+          "label": "Numbers 6:24, 25"
+        }
+      ]
+    },
+    "psa67-n02": {
+      "marker": "c",
+      "kind": "ref",
+      "anchor": "face",
+      "html": "<p class=\"note-refs\">Ps. 4. 6; 31. 16; 80. 3, 19. 2 Co. 4. 6.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 4,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Psalms 4:6"
+        },
+        {
+          "book": "PSA",
+          "chapter": 31,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Psalms 31:16"
+        },
+        {
+          "book": "PSA",
+          "chapter": 80,
+          "verses": [
+            [
+              3,
+              3
+            ],
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Psalms 80:3, 19"
+        },
+        {
+          "book": "2CO",
+          "chapter": 4,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "2 Corinthians 4:6"
+        }
+      ]
+    },
+    "psa67-n03": {
+      "marker": "1",
+      "kind": "reading",
+      "anchor": "upon",
+      "html": "<p>Heb. <i>with</i>.</p>",
+      "citations": []
+    },
+    "psa67-n04": {
+      "marker": "2",
+      "kind": "note",
+      "anchor": "Selah",
+      "html": "<p>See note on Ps. 3. 2.—C.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 3,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Psalms 3:2"
+        }
+      ]
+    },
+    "psa67-n05": {
+      "marker": "d",
+      "kind": "ref",
+      "anchor": "That",
+      "html": "<p class=\"note-refs\">Is. 11. 9. Ps. 98. 2, 3. Hab. 2. 14. Zec. 8. 23. Mat. 28. 19.</p>",
+      "citations": [
+        {
+          "book": "ISA",
+          "chapter": 11,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Isaiah 11:9"
+        },
+        {
+          "book": "PSA",
+          "chapter": 98,
+          "verses": [
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Psalms 98:2, 3"
+        },
+        {
+          "book": "HAB",
+          "chapter": 2,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Habakkuk 2:14"
+        },
+        {
+          "book": "ZEC",
+          "chapter": 8,
+          "verses": [
+            [
+              23,
+              23
+            ]
+          ],
+          "label": "Zechariah 8:23"
+        },
+        {
+          "book": "MAT",
+          "chapter": 28,
+          "verses": [
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Matthew 28:19"
+        }
+      ]
+    },
+    "psa67-n06": {
+      "marker": "3",
+      "kind": "note",
+      "anchor": "way",
+      "html": "<p>God’s <i>way</i> in all the movements of creation, providence, and grace, is Jesus Christ, Jn. xiv., and this is a prayer for the universal extension of his truth.—C.</p>",
+      "citations": [
+        {
+          "book": "JHN",
+          "chapter": 14,
+          "verses": [
+            [
+              1,
+              31
+            ]
+          ],
+          "whole": true,
+          "label": "John 14"
+        }
+      ]
+    },
+    "psa67-n07": {
+      "marker": "e",
+      "kind": "ref",
+      "anchor": "Let",
+      "html": "<p class=\"note-refs\">Ps. 100. 1; 47. 1; 117. 1. Is. 24. 15, 16; 42. 10–12. De. 32. 43. Ac. 13. 47, 48.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 100,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Psalms 100:1"
+        },
+        {
+          "book": "PSA",
+          "chapter": 47,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Psalms 47:1"
+        },
+        {
+          "book": "PSA",
+          "chapter": 117,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Psalms 117:1"
+        },
+        {
+          "book": "ISA",
+          "chapter": 24,
+          "verses": [
+            [
+              15,
+              15
+            ],
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Isaiah 24:15, 16"
+        },
+        {
+          "book": "ISA",
+          "chapter": 42,
+          "verses": [
+            [
+              10,
+              12
+            ]
+          ],
+          "label": "Isaiah 42:10–12"
+        },
+        {
+          "book": "DEU",
+          "chapter": 32,
+          "verses": [
+            [
+              43,
+              43
+            ]
+          ],
+          "label": "Deuteronomy 32:43"
+        },
+        {
+          "book": "ACT",
+          "chapter": 13,
+          "verses": [
+            [
+              47,
+              47
+            ],
+            [
+              48,
+              48
+            ]
+          ],
+          "label": "Acts 13:47, 48"
+        }
+      ]
+    },
+    "psa67-n08": {
+      "marker": "g",
+      "kind": "ref",
+      "anchor": "for",
+      "html": "<p class=\"note-refs\">Ps. 96. 13; 98. 9. Re. 11. 15, 17.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 96,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "Psalms 96:13"
+        },
+        {
+          "book": "PSA",
+          "chapter": 98,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Psalms 98:9"
+        },
+        {
+          "book": "REV",
+          "chapter": 11,
+          "verses": [
+            [
+              15,
+              15
+            ],
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Revelation 11:15, 17"
+        }
+      ]
+    },
+    "psa67-n09": {
+      "marker": "4",
+      "kind": "reading",
+      "anchor": "govern",
+      "html": "<p>Heb. <i>lead</i>.</p>",
+      "citations": []
+    },
+    "psa67-n10": {
+      "marker": "h",
+      "kind": "ref",
+      "anchor": "Let",
+      "html": "<p class=\"note-refs\">ver. 3. Lu. 2. 10, 11. Re. 15. 3, 4. Ro. 15. 9–12.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 67,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Psalms 67:3"
+        },
+        {
+          "book": "LUK",
+          "chapter": 2,
+          "verses": [
+            [
+              10,
+              10
+            ],
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Luke 2:10, 11"
+        },
+        {
+          "book": "REV",
+          "chapter": 15,
+          "verses": [
+            [
+              3,
+              3
+            ],
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Revelation 15:3, 4"
+        },
+        {
+          "book": "ROM",
+          "chapter": 15,
+          "verses": [
+            [
+              9,
+              12
+            ]
+          ],
+          "label": "Romans 15:9–12"
+        }
+      ]
+    },
+    "psa67-n11": {
+      "marker": "i",
+      "kind": "ref",
+      "anchor": "Then",
+      "html": "<p class=\"note-refs\">Le. 26. 4. Ps. 85. 12. Is. 1. 19; 35. 1; 32. 15, 16. Eze. 34. 23–27. Ho. 2. 21, 22.</p>",
+      "citations": [
+        {
+          "book": "LEV",
+          "chapter": 26,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Leviticus 26:4"
+        },
+        {
+          "book": "PSA",
+          "chapter": 85,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Psalms 85:12"
+        },
+        {
+          "book": "ISA",
+          "chapter": 1,
+          "verses": [
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Isaiah 1:19"
+        },
+        {
+          "book": "ISA",
+          "chapter": 35,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Isaiah 35:1"
+        },
+        {
+          "book": "ISA",
+          "chapter": 32,
+          "verses": [
+            [
+              15,
+              15
+            ],
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Isaiah 32:15, 16"
+        },
+        {
+          "book": "EZK",
+          "chapter": 34,
+          "verses": [
+            [
+              23,
+              27
+            ]
+          ],
+          "label": "Ezekiel 34:23–27"
+        },
+        {
+          "book": "HOS",
+          "chapter": 2,
+          "verses": [
+            [
+              21,
+              21
+            ],
+            [
+              22,
+              22
+            ]
+          ],
+          "label": "Hosea 2:21, 22"
+        }
+      ]
+    },
+    "psa67-n12": {
+      "marker": "j",
+      "kind": "ref",
+      "anchor": "our",
+      "html": "<p class=\"note-refs\">Ge. 17. 7. Ex. 19. 5, 6.</p>",
+      "citations": [
+        {
+          "book": "GEN",
+          "chapter": 17,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Genesis 17:7"
+        },
+        {
+          "book": "EXO",
+          "chapter": 19,
+          "verses": [
+            [
+              5,
+              5
+            ],
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Exodus 19:5, 6"
+        }
+      ]
+    },
+    "psa67-n13": {
+      "marker": "k",
+      "kind": "ref",
+      "anchor": "bless",
+      "html": "<p class=\"note-refs\">Ps. 28. 9; 29. 11; 72. 17. Ep. 1. 3.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 28,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Psalms 28:9"
+        },
+        {
+          "book": "PSA",
+          "chapter": 29,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Psalms 29:11"
+        },
+        {
+          "book": "PSA",
+          "chapter": 72,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Psalms 72:17"
+        },
+        {
+          "book": "EPH",
+          "chapter": 1,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Ephesians 1:3"
+        }
+      ]
+    },
+    "psa67-n14": {
+      "marker": "l",
+      "kind": "ref",
+      "anchor": "fear",
+      "html": "<p class=\"note-refs\">Ho. 3. 5. Mal. 1. 11. Re. 15. 4; 11. 15. Ps. 22. 27.</p>",
+      "citations": [
+        {
+          "book": "HOS",
+          "chapter": 3,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Hosea 3:5"
+        },
+        {
+          "book": "MAL",
+          "chapter": 1,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Malachi 1:11"
+        },
+        {
+          "book": "REV",
+          "chapter": 15,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Revelation 15:4"
+        },
+        {
+          "book": "REV",
+          "chapter": 11,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Revelation 11:15"
+        },
+        {
+          "book": "PSA",
+          "chapter": 22,
+          "verses": [
+            [
+              27,
+              27
+            ]
+          ],
+          "label": "Psalms 22:27"
+        }
+      ]
+    }
+  },
+  "verseCommentary": {
+    "title": "PSALM LXVII.",
+    "items": [
+      {
+        "heading": "Ver. 1.",
+        "paragraphs": [
+          "The choir of believers, that, in the last portion of the foregoing psalm, have been silently listening to their Lord, here resume their part in the worship of Jehovah, the light of whose glory they desire to behold in the face of Jesus Christ. 2 Co. 4. 6. C."
+        ]
+      },
+      {
+        "heading": "Ver. 2.",
+        "paragraphs": [
+          "Thy saving health among all nations. Literally, ‘thy salvation among all nations.’ It is a prayer for the universal diffusion of the knowledge of God, and especially the knowledge of the way in which he saves sinners. P."
+        ]
+      },
+      {
+        "heading": "Ver. 4.",
+        "paragraphs": [
+          "This psalm is evidently a prophetic preparation for that blessed time when ‘the kingdoms of this world shall have become the kingdoms of our Lord and of his Christ.’ Re. 11. 15. C."
+        ]
+      },
+      {
+        "heading": "Ver. 6.",
+        "paragraphs": [
+          "This psalm sets forth a great principle which people and nations ought never to forget—that true religion can alone secure national blessings—peace, progress, temporal prosperity, and social happiness. P."
+        ]
+      }
+    ]
+  },
+  "reflections": {
+    "title": "Chapter LXVII. Reflections.",
+    "paragraphs": [
+      "God’s mercy is the spring and matter of all the blessings we need. His favour manifested is our whole joy and comfort. And the more kindness he bestows upon any person or church, the more they wish his gospel and kingdom to spread. His method of redeeming and saving men through Christ is health to their soul and marrow to their bones. It is an unspeakable mercy to be judged and governed according to the gospel and promise of grace. The service of Christ is the freedom and happiness of his people; and his government introduces the most inestimable benefits and exalted praises. What a harvest of converted souls the world yields as he pours forth his influences! And blessings innumerable flow from a spiritual relation to God as our God: while reverential love and holy obedience always attend the firm faith thereof."
+    ],
+    "continues": false
+  },
+  "prev": 66,
+  "next": 68,
+  "source": {
+    "pages": "1028-1029"
+  }
+}

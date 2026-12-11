@@ -1,0 +1,1016 @@
+{
+  "book": "Psalms",
+  "bookCode": "PSA",
+  "chapter": 141,
+  "chapterLabel": "CXLI",
+  "title": "Psalms 141",
+  "summary": "<b>1</b> David prayeth that his suit may be acceptable, <b>3</b> his conscience free from guilt, <b>7</b> and his life safe from the snares of the wicked.",
+  "verses": [
+    {
+      "n": 1,
+      "html": "LORD, I[[psa141-n01]] cry unto thee: make haste unto [[psa141-n02]]me; give ear unto my voice, when I cry unto thee."
+    },
+    {
+      "n": 2,
+      "html": "Let my prayer be set forth[[psa141-n03]] before thee [[psa141-n04]]<em class=\"supplied\">as</em> incense; [[psa141-n05]]<em class=\"supplied\">and</em> the lifting up of my hands <em class=\"supplied\">as</em> the evening sacrifice."
+    },
+    {
+      "n": 3,
+      "html": "Set[[psa141-n06]] a watch, O LORD, before my mouth; keep the door of my lips."
+    },
+    {
+      "n": 4,
+      "html": "Incline[[psa141-n07]] not my heart to <em class=\"supplied\">any</em> evil thing, to practise wicked works with men that work iniquity: [[psa141-n08]]and let me not eat of their dainties.[[psa141-n09]]"
+    },
+    {
+      "n": 5,
+      "html": "[[psa141-n10]]Let[[psa141-n11]] the righteous smite me;[[psa141-n12]] <em class=\"supplied\">it shall be</em> a kindness: and let him reprove me; <em class=\"supplied\">it shall be</em> an excellent oil, <em class=\"supplied\">which</em> shall not break my head: for [[psa141-n13]]yet my prayer also <em class=\"supplied\">shall be</em> in their calamities."
+    },
+    {
+      "n": 6,
+      "html": "When[[psa141-n14]] their judges are overthrown in stony places, they shall hear my words; [[psa141-n15]]for they are sweet."
+    },
+    {
+      "n": 7,
+      "html": "Our[[psa141-n16]] bones are scattered at the grave’s mouth,[[psa141-n17]] as when one cutteth and cleaveth <em class=\"supplied\">wood</em> upon the earth."
+    },
+    {
+      "n": 8,
+      "html": "But[[psa141-n18]] mine eyes <em class=\"supplied\">are</em> unto thee, O GOD the Lord: in thee is my trust; leave not my soul destitute.[[psa141-n19]]"
+    },
+    {
+      "n": 9,
+      "html": "Keep me from the [[psa141-n20]]snares <em class=\"supplied\">which</em> they have laid for me, and the gins of the workers of iniquity."
+    },
+    {
+      "n": 10,
+      "html": "Let[[psa141-n21]] the wicked fall into their own nets, whilst that I withal escape.[[psa141-n22]]"
+    }
+  ],
+  "notes": {
+    "psa141-n01": {
+      "marker": "a",
+      "kind": "ref",
+      "anchor": "I",
+      "html": "<p class=\"note-refs\">Ps. 130. 1, 2; 70. 1; 4. 1; 5. 1, 7; 18. 6; 31. 4–6.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 130,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Psalms 130:1, 2"
+        },
+        {
+          "book": "PSA",
+          "chapter": 70,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Psalms 70:1"
+        },
+        {
+          "book": "PSA",
+          "chapter": 4,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Psalms 4:1"
+        },
+        {
+          "book": "PSA",
+          "chapter": 5,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Psalms 5:1, 7"
+        },
+        {
+          "book": "PSA",
+          "chapter": 18,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Psalms 18:6"
+        },
+        {
+          "book": "PSA",
+          "chapter": 31,
+          "verses": [
+            [
+              4,
+              6
+            ]
+          ],
+          "label": "Psalms 31:4–6"
+        }
+      ]
+    },
+    "psa141-n02": {
+      "marker": "1",
+      "kind": "note",
+      "anchor": "me",
+      "html": "<p>This is a sequel to the preceding psalm, wherein Messiah interposes his righteous advocacy in behalf of his afflicted but beloved church, 1 Jn. 2. 1.—C.</p>",
+      "citations": [
+        {
+          "book": "1JN",
+          "chapter": 2,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "1 John 2:1"
+        }
+      ]
+    },
+    "psa141-n03": {
+      "marker": "2",
+      "kind": "reading",
+      "anchor": "forth",
+      "html": "<p>Heb. <i>directed</i></p>",
+      "citations": []
+    },
+    "psa141-n04": {
+      "marker": "b",
+      "kind": "ref",
+      "anchor": "as",
+      "html": "<p class=\"note-refs\">Re. 5. 8; 8. 3, 4. Ex. 30. 7, 8. Lu. 1. 10.</p>",
+      "citations": [
+        {
+          "book": "REV",
+          "chapter": 5,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Revelation 5:8"
+        },
+        {
+          "book": "REV",
+          "chapter": 8,
+          "verses": [
+            [
+              3,
+              3
+            ],
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Revelation 8:3, 4"
+        },
+        {
+          "book": "EXO",
+          "chapter": 30,
+          "verses": [
+            [
+              7,
+              7
+            ],
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Exodus 30:7, 8"
+        },
+        {
+          "book": "LUK",
+          "chapter": 1,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Luke 1:10"
+        }
+      ]
+    },
+    "psa141-n05": {
+      "marker": "c",
+      "kind": "ref",
+      "anchor": "and",
+      "html": "<p class=\"note-refs\">1 Ti. 2. 8. Ps. 28. 2; 63. 4; 134. 2. Ex. 29. 39–42.</p>",
+      "citations": [
+        {
+          "book": "1TI",
+          "chapter": 2,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "1 Timothy 2:8"
+        },
+        {
+          "book": "PSA",
+          "chapter": 28,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Psalms 28:2"
+        },
+        {
+          "book": "PSA",
+          "chapter": 63,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Psalms 63:4"
+        },
+        {
+          "book": "PSA",
+          "chapter": 134,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Psalms 134:2"
+        },
+        {
+          "book": "EXO",
+          "chapter": 29,
+          "verses": [
+            [
+              39,
+              42
+            ]
+          ],
+          "label": "Exodus 29:39–42"
+        }
+      ]
+    },
+    "psa141-n06": {
+      "marker": "d",
+      "kind": "ref",
+      "anchor": "Set",
+      "html": "<p class=\"note-refs\">Ps. 16. 1; 17. 4, 5, 8; 71. 8, with 39. 1. Ja. 1. 26; 3. 2.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 16,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Psalms 16:1"
+        },
+        {
+          "book": "PSA",
+          "chapter": 17,
+          "verses": [
+            [
+              4,
+              4
+            ],
+            [
+              5,
+              5
+            ],
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Psalms 17:4, 5, 8"
+        },
+        {
+          "book": "PSA",
+          "chapter": 71,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Psalms 71:8"
+        },
+        {
+          "book": "PSA",
+          "chapter": 1,
+          "verses": [
+            [
+              1,
+              6
+            ]
+          ],
+          "whole": true,
+          "label": "Psalms 1"
+        },
+        {
+          "book": "JAS",
+          "chapter": 1,
+          "verses": [
+            [
+              26,
+              26
+            ]
+          ],
+          "label": "James 1:26"
+        },
+        {
+          "book": "JAS",
+          "chapter": 3,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "James 3:2"
+        }
+      ]
+    },
+    "psa141-n07": {
+      "marker": "e",
+      "kind": "ref",
+      "anchor": "Incline",
+      "html": "<p class=\"note-refs\">Ps. 119. 36. Mat. 6. 13. Ja. 1. 13.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 119,
+          "verses": [
+            [
+              36,
+              36
+            ]
+          ],
+          "label": "Psalms 119:36"
+        },
+        {
+          "book": "MAT",
+          "chapter": 6,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "Matthew 6:13"
+        },
+        {
+          "book": "JAS",
+          "chapter": 1,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "James 1:13"
+        }
+      ]
+    },
+    "psa141-n08": {
+      "marker": "g",
+      "kind": "ref",
+      "anchor": "and",
+      "html": "<p class=\"note-refs\">Pr. 23. 6; 1. 10–19; 7. 7–23; 9. 17.</p>",
+      "citations": [
+        {
+          "book": "PRO",
+          "chapter": 23,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Proverbs 23:6"
+        },
+        {
+          "book": "PRO",
+          "chapter": 1,
+          "verses": [
+            [
+              10,
+              19
+            ]
+          ],
+          "label": "Proverbs 1:10–19"
+        },
+        {
+          "book": "PRO",
+          "chapter": 7,
+          "verses": [
+            [
+              7,
+              23
+            ]
+          ],
+          "label": "Proverbs 7:7–23"
+        },
+        {
+          "book": "PRO",
+          "chapter": 9,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Proverbs 9:17"
+        }
+      ]
+    },
+    "psa141-n09": {
+      "marker": "3",
+      "kind": "note",
+      "anchor": "dainties",
+      "html": "<p>Christ came ‘eating and drinking’ (Mat. 11. 19), and therefore guards himself by prayer against that temptation of appetite by which Satan made his first attempt against him (Mat. 4. 3), and by which the men of the world still continue to be occupied and seduced, Mat. 6. 32.—C.</p>",
+      "citations": [
+        {
+          "book": "MAT",
+          "chapter": 11,
+          "verses": [
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Matthew 11:19"
+        },
+        {
+          "book": "MAT",
+          "chapter": 4,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Matthew 4:3"
+        },
+        {
+          "book": "MAT",
+          "chapter": 6,
+          "verses": [
+            [
+              32,
+              32
+            ]
+          ],
+          "label": "Matthew 6:32"
+        }
+      ]
+    },
+    "psa141-n10": {
+      "marker": "h",
+      "kind": "ref",
+      "anchor": "Let",
+      "html": "<p class=\"note-refs\">Pr. 9. 8; 19. 25; 25. 12; 27. 6; 6. 23; 15. 5, 32, 33. Ga. 6. 1. Le. 19. 17. Mat. 18. 15.</p>",
+      "citations": [
+        {
+          "book": "PRO",
+          "chapter": 9,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Proverbs 9:8"
+        },
+        {
+          "book": "PRO",
+          "chapter": 19,
+          "verses": [
+            [
+              25,
+              25
+            ]
+          ],
+          "label": "Proverbs 19:25"
+        },
+        {
+          "book": "PRO",
+          "chapter": 25,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Proverbs 25:12"
+        },
+        {
+          "book": "PRO",
+          "chapter": 27,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Proverbs 27:6"
+        },
+        {
+          "book": "PRO",
+          "chapter": 6,
+          "verses": [
+            [
+              23,
+              23
+            ]
+          ],
+          "label": "Proverbs 6:23"
+        },
+        {
+          "book": "PRO",
+          "chapter": 15,
+          "verses": [
+            [
+              5,
+              5
+            ],
+            [
+              32,
+              32
+            ],
+            [
+              33,
+              33
+            ]
+          ],
+          "label": "Proverbs 15:5, 32, 33"
+        },
+        {
+          "book": "GAL",
+          "chapter": 6,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Galatians 6:1"
+        },
+        {
+          "book": "LEV",
+          "chapter": 19,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Leviticus 19:17"
+        },
+        {
+          "book": "MAT",
+          "chapter": 18,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Matthew 18:15"
+        }
+      ]
+    },
+    "psa141-n11": {
+      "marker": "4",
+      "kind": "reading",
+      "anchor": "Let",
+      "html": "<p>Or, <i>Let the righteous smite me kindly and reprove me, let not their precious oil break my head, &amp;c.</i></p>",
+      "citations": []
+    },
+    "psa141-n12": {
+      "marker": "5",
+      "kind": "note",
+      "anchor": "me",
+      "html": "<p>See note * below.</p><p>* Let the righteous (either the righteous God, or the righteous man) out of kindness correct and reprove me; but let not the oil of the impious anoint my head—for my prayer shall ever be against their wicked doings, saying—Let their judges be cast down in stony places, that they may hearken to my words, for they are sweet.—C.</p>",
+      "citations": []
+    },
+    "psa141-n13": {
+      "marker": "i",
+      "kind": "ref",
+      "anchor": "yet",
+      "html": "<p class=\"note-refs\">Ja. 5. 16. Mat. 5. 44.</p>",
+      "citations": [
+        {
+          "book": "JAS",
+          "chapter": 5,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "James 5:16"
+        },
+        {
+          "book": "MAT",
+          "chapter": 5,
+          "verses": [
+            [
+              44,
+              44
+            ]
+          ],
+          "label": "Matthew 5:44"
+        }
+      ]
+    },
+    "psa141-n14": {
+      "marker": "j",
+      "kind": "ref",
+      "anchor": "When",
+      "html": "<p class=\"note-refs\">1 Sa. 31. 1, 8; 24. 9–19; 26. 17–25. 2 Sa. 1. 17–27.</p>",
+      "citations": [
+        {
+          "book": "1SA",
+          "chapter": 31,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "1 Samuel 31:1, 8"
+        },
+        {
+          "book": "1SA",
+          "chapter": 24,
+          "verses": [
+            [
+              9,
+              19
+            ]
+          ],
+          "label": "1 Samuel 24:9–19"
+        },
+        {
+          "book": "1SA",
+          "chapter": 26,
+          "verses": [
+            [
+              17,
+              25
+            ]
+          ],
+          "label": "1 Samuel 26:17–25"
+        },
+        {
+          "book": "2SA",
+          "chapter": 1,
+          "verses": [
+            [
+              17,
+              27
+            ]
+          ],
+          "label": "2 Samuel 1:17–27"
+        }
+      ]
+    },
+    "psa141-n15": {
+      "marker": "k",
+      "kind": "ref",
+      "anchor": "for",
+      "html": "<p class=\"note-refs\">2 Sa. 23. 1.</p>",
+      "citations": [
+        {
+          "book": "2SA",
+          "chapter": 23,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "2 Samuel 23:1"
+        }
+      ]
+    },
+    "psa141-n16": {
+      "marker": "l",
+      "kind": "ref",
+      "anchor": "Our",
+      "html": "<p class=\"note-refs\">1 Sa. 22. 18, 19. Re. 11. 8, 9. Eze. 37. 2, 11.</p>",
+      "citations": [
+        {
+          "book": "1SA",
+          "chapter": 22,
+          "verses": [
+            [
+              18,
+              18
+            ],
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "1 Samuel 22:18, 19"
+        },
+        {
+          "book": "REV",
+          "chapter": 11,
+          "verses": [
+            [
+              8,
+              8
+            ],
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Revelation 11:8, 9"
+        },
+        {
+          "book": "EZK",
+          "chapter": 37,
+          "verses": [
+            [
+              2,
+              2
+            ],
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Ezekiel 37:2, 11"
+        }
+      ]
+    },
+    "psa141-n17": {
+      "marker": "6",
+      "kind": "note",
+      "anchor": "mouth",
+      "html": "<p>Describing the persecution of the apostles and martyrs. See Ro. 8. 36. Thus the bones of Wickliffe, the harbinger of the Reformation, were dug up and burned, and refused even the privilege of a peaceful grave.—C.</p>",
+      "citations": [
+        {
+          "book": "ROM",
+          "chapter": 8,
+          "verses": [
+            [
+              36,
+              36
+            ]
+          ],
+          "label": "Romans 8:36"
+        }
+      ]
+    },
+    "psa141-n18": {
+      "marker": "n",
+      "kind": "ref",
+      "anchor": "But",
+      "html": "<p class=\"note-refs\">2 Ch. 20. 12. Ps. 123. 1, 2; 25. 15.</p>",
+      "citations": [
+        {
+          "book": "2CH",
+          "chapter": 20,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "2 Chronicles 20:12"
+        },
+        {
+          "book": "PSA",
+          "chapter": 123,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Psalms 123:1, 2"
+        },
+        {
+          "book": "PSA",
+          "chapter": 25,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Psalms 25:15"
+        }
+      ]
+    },
+    "psa141-n19": {
+      "marker": "7",
+      "kind": "reading",
+      "anchor": "destitute",
+      "html": "<p>Heb. <i>make not my soul bare</i>, Ps. 102. 17; 71. 9, 18.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 102,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Psalms 102:17"
+        },
+        {
+          "book": "PSA",
+          "chapter": 71,
+          "verses": [
+            [
+              9,
+              9
+            ],
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Psalms 71:9, 18"
+        }
+      ]
+    },
+    "psa141-n20": {
+      "marker": "o",
+      "kind": "ref",
+      "anchor": "snares",
+      "html": "<p class=\"note-refs\">Pr. 13. 14. Ps. 140. 5; 119. 110; 142. 3.</p>",
+      "citations": [
+        {
+          "book": "PRO",
+          "chapter": 13,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Proverbs 13:14"
+        },
+        {
+          "book": "PSA",
+          "chapter": 140,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Psalms 140:5"
+        },
+        {
+          "book": "PSA",
+          "chapter": 119,
+          "verses": [
+            [
+              110,
+              110
+            ]
+          ],
+          "label": "Psalms 119:110"
+        },
+        {
+          "book": "PSA",
+          "chapter": 142,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Psalms 142:3"
+        }
+      ]
+    },
+    "psa141-n21": {
+      "marker": "p",
+      "kind": "ref",
+      "anchor": "Let",
+      "html": "<p class=\"note-refs\">Ps. 35. 8; 7. 16; 91. 2, 3. Pr. 11. 8.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 35,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Psalms 35:8"
+        },
+        {
+          "book": "PSA",
+          "chapter": 7,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Psalms 7:16"
+        },
+        {
+          "book": "PSA",
+          "chapter": 91,
+          "verses": [
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Psalms 91:2, 3"
+        },
+        {
+          "book": "PRO",
+          "chapter": 11,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Proverbs 11:8"
+        }
+      ]
+    },
+    "psa141-n22": {
+      "marker": "8",
+      "kind": "reading",
+      "anchor": "escape",
+      "html": "<p>Heb. <i>pass over</i>.</p>",
+      "citations": []
+    }
+  },
+  "verseCommentary": {
+    "title": "PSALM CXLI.",
+    "items": []
+  },
+  "reflections": {
+    "title": "Chapter CXLI. Reflections.",
+    "paragraphs": [
+      "A deep sense of need will make us importunate in prayer for speedy help, gracious acceptance, direction, preservation, and merciful restraints. Faithful and Christian reproof is a necessary and kind office of friendship. And to love reproof, and be thankful for it, is one of the surest symptoms of a gracious heart. But that reproof will be most effectual which comes from those whose unsuspected piety gives weight to their words, and whose tender manner of applying it renders it soft and penetrating. For men to pray to be put right, and yet to be displeased with rebuke for what is wrong, is base dissimulation. Often people never regard God’s candidates for the magistracy or ministry, till their own be destroyed or shamefully disgraced. But let the case of the church or saints be ever so deplorable, fervent prayers will soon render it hopeful. And if our eyes be fixed on God, our feet shall not slip. But the destruction of the wicked is determined, and their devices to hurt others shall but hasten their own wretchedness."
+    ],
+    "continues": false
+  },
+  "prev": 140,
+  "next": 142,
+  "source": {
+    "pages": "1075-1076"
+  }
+}

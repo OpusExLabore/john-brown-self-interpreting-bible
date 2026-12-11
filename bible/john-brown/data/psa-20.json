@@ -1,0 +1,809 @@
+{
+  "book": "Psalms",
+  "bookCode": "PSA",
+  "chapter": 20,
+  "chapterLabel": "XX",
+  "title": "Psalms 20",
+  "summary": "<b>1</b> The church blesseth the king in his exploits. <b>7</b> Her confidence in God’s succour.",
+  "verses": [
+    {
+      "n": 1,
+      "html": "The LORD[[psa20-n01]] hear thee in the day of trouble;[[psa20-n02]] the [[psa20-n03]]name of the God of Jacob defend thee;[[psa20-n04]]"
+    },
+    {
+      "n": 2,
+      "html": "Send thee help[[psa20-n05]] from [[psa20-n06]]the sanctuary, and strengthen thee[[psa20-n07]] out of Zion;"
+    },
+    {
+      "n": 3,
+      "html": "Remember all thy offerings, and [[psa20-n08]]accept thy burnt sacrifice; Selah.[[psa20-n09]]"
+    },
+    {
+      "n": 4,
+      "html": "Grant[[psa20-n10]] thee according to thine own heart, and fulfil all thy counsel."
+    },
+    {
+      "n": 5,
+      "html": "We will [[psa20-n11]]rejoice in thy salvation, and [[psa20-n12]]in the name of our God we will set up <em class=\"supplied\">our</em> banners: the LORD fulfil all thy petitions."
+    },
+    {
+      "n": 6,
+      "html": "Now know I that [[psa20-n13]]the LORD saveth his anointed; he will hear him from his holy heaven[[psa20-n14]] with the saving strength of his right hand.[[psa20-n15]]"
+    },
+    {
+      "n": 7,
+      "html": "Some[[psa20-n16]] <em class=\"supplied\">trust</em> in chariots, and some in horses: but we will [[psa20-n17]]remember the name[[psa20-n18]] of the LORD our God."
+    },
+    {
+      "n": 8,
+      "html": "They [[psa20-n19]]are brought down and fallen: but we are risen, and stand upright."
+    },
+    {
+      "n": 9,
+      "html": "Save,[[psa20-n20]] LORD: let the king hear us when we call."
+    }
+  ],
+  "notes": {
+    "psa20-n01": {
+      "marker": "a",
+      "kind": "ref",
+      "anchor": "LORD",
+      "html": "<p class=\"note-refs\">Ps. 50. 15; 91. 15. Is. 49. 8; 65. 24; 58. 9.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 50,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Psalms 50:15"
+        },
+        {
+          "book": "PSA",
+          "chapter": 91,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Psalms 91:15"
+        },
+        {
+          "book": "ISA",
+          "chapter": 49,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Isaiah 49:8"
+        },
+        {
+          "book": "ISA",
+          "chapter": 65,
+          "verses": [
+            [
+              24,
+              24
+            ]
+          ],
+          "label": "Isaiah 65:24"
+        },
+        {
+          "book": "ISA",
+          "chapter": 58,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Isaiah 58:9"
+        }
+      ]
+    },
+    "psa20-n02": {
+      "marker": "1",
+      "kind": "note",
+      "anchor": "trouble",
+      "html": "<p>This is a hymn designed to be used before battle. It was customary on such occasions to offer up special sacrifices at the national sanctuary, and to make special supplications. David composed this beautiful and appropriate psalm as part of the special liturgy. It breathes forth a spirit of earnest piety, of confiding faith, and of hope in ultimate victory, even in the face of a powerful foe.—P.</p>",
+      "citations": []
+    },
+    "psa20-n03": {
+      "marker": "b",
+      "kind": "ref",
+      "anchor": "name",
+      "html": "<p class=\"note-refs\">Ps. 118. 10–12. Pr. 18. 10. ver. 5–7. Is. 50. 10; 25. 4.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 118,
+          "verses": [
+            [
+              10,
+              12
+            ]
+          ],
+          "label": "Psalms 118:10–12"
+        },
+        {
+          "book": "PRO",
+          "chapter": 18,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Proverbs 18:10"
+        },
+        {
+          "book": "PSA",
+          "chapter": 20,
+          "verses": [
+            [
+              5,
+              7
+            ]
+          ],
+          "label": "Psalms 20:5–7"
+        },
+        {
+          "book": "ISA",
+          "chapter": 50,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Isaiah 50:10"
+        },
+        {
+          "book": "ISA",
+          "chapter": 25,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Isaiah 25:4"
+        }
+      ]
+    },
+    "psa20-n04": {
+      "marker": "2",
+      "kind": "reading",
+      "anchor": "thee",
+      "html": "<p>Heb. <i>set thee on an high place</i>.</p>",
+      "citations": []
+    },
+    "psa20-n05": {
+      "marker": "3",
+      "kind": "reading",
+      "anchor": "help",
+      "html": "<p>Heb. <i>thy help</i>.</p>",
+      "citations": []
+    },
+    "psa20-n06": {
+      "marker": "c",
+      "kind": "ref",
+      "anchor": "the",
+      "html": "<p class=\"note-refs\">1 Ki. 8. 44, 45.</p>",
+      "citations": [
+        {
+          "book": "1KI",
+          "chapter": 8,
+          "verses": [
+            [
+              44,
+              44
+            ],
+            [
+              45,
+              45
+            ]
+          ],
+          "label": "1 Kings 8:44, 45"
+        }
+      ]
+    },
+    "psa20-n07": {
+      "marker": "4",
+      "kind": "reading",
+      "anchor": "thee",
+      "html": "<p>Heb. <i>support thee</i>.</p>",
+      "citations": []
+    },
+    "psa20-n08": {
+      "marker": "d",
+      "kind": "reading",
+      "anchor": "accept",
+      "html": "<p>Heb. <i>turn to ashes or make fat</i>, Le. 9. 24. 1 Ki. 18. 38. 2 Ch. 7. 1. Is. 60. 7. 1 Pe. 2. 5.</p>",
+      "citations": [
+        {
+          "book": "LEV",
+          "chapter": 9,
+          "verses": [
+            [
+              24,
+              24
+            ]
+          ],
+          "label": "Leviticus 9:24"
+        },
+        {
+          "book": "1KI",
+          "chapter": 18,
+          "verses": [
+            [
+              38,
+              38
+            ]
+          ],
+          "label": "1 Kings 18:38"
+        },
+        {
+          "book": "2CH",
+          "chapter": 7,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "2 Chronicles 7:1"
+        },
+        {
+          "book": "ISA",
+          "chapter": 60,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Isaiah 60:7"
+        },
+        {
+          "book": "1PE",
+          "chapter": 2,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "1 Peter 2:5"
+        }
+      ]
+    },
+    "psa20-n09": {
+      "marker": "5",
+      "kind": "note",
+      "anchor": "Selah",
+      "html": "<p>See note on Ps. 3. 2.—C.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 3,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Psalms 3:2"
+        }
+      ]
+    },
+    "psa20-n10": {
+      "marker": "e",
+      "kind": "ref",
+      "anchor": "Grant",
+      "html": "<p class=\"note-refs\">1 Jn. 5. 14, 15. Ps. 21. 2. Jn. 16. 23. ver. 5.</p>",
+      "citations": [
+        {
+          "book": "1JN",
+          "chapter": 5,
+          "verses": [
+            [
+              14,
+              14
+            ],
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "1 John 5:14, 15"
+        },
+        {
+          "book": "PSA",
+          "chapter": 21,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Psalms 21:2"
+        },
+        {
+          "book": "JHN",
+          "chapter": 16,
+          "verses": [
+            [
+              23,
+              23
+            ]
+          ],
+          "label": "John 16:23"
+        },
+        {
+          "book": "PSA",
+          "chapter": 20,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Psalms 20:5"
+        }
+      ]
+    },
+    "psa20-n11": {
+      "marker": "g",
+      "kind": "ref",
+      "anchor": "rejoice",
+      "html": "<p class=\"note-refs\">Ps. 13. 5; 21. 1. Is. 12. 1, 2; 61. 10.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 13,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Psalms 13:5"
+        },
+        {
+          "book": "PSA",
+          "chapter": 21,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Psalms 21:1"
+        },
+        {
+          "book": "ISA",
+          "chapter": 12,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Isaiah 12:1, 2"
+        },
+        {
+          "book": "ISA",
+          "chapter": 61,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Isaiah 61:10"
+        }
+      ]
+    },
+    "psa20-n12": {
+      "marker": "h",
+      "kind": "ref",
+      "anchor": "in",
+      "html": "<p class=\"note-refs\">1 Sa. 17. 45. Mi. 4. 5. Ex. 17. 15. Je. 50. 2, 34. Ps. 60. 4, 12; 118. 5–16.</p>",
+      "citations": [
+        {
+          "book": "1SA",
+          "chapter": 17,
+          "verses": [
+            [
+              45,
+              45
+            ]
+          ],
+          "label": "1 Samuel 17:45"
+        },
+        {
+          "book": "MIC",
+          "chapter": 4,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Micah 4:5"
+        },
+        {
+          "book": "EXO",
+          "chapter": 17,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Exodus 17:15"
+        },
+        {
+          "book": "JER",
+          "chapter": 50,
+          "verses": [
+            [
+              2,
+              2
+            ],
+            [
+              34,
+              34
+            ]
+          ],
+          "label": "Jeremiah 50:2, 34"
+        },
+        {
+          "book": "PSA",
+          "chapter": 60,
+          "verses": [
+            [
+              4,
+              4
+            ],
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Psalms 60:4, 12"
+        },
+        {
+          "book": "PSA",
+          "chapter": 118,
+          "verses": [
+            [
+              5,
+              16
+            ]
+          ],
+          "label": "Psalms 118:5–16"
+        }
+      ]
+    },
+    "psa20-n13": {
+      "marker": "i",
+      "kind": "ref",
+      "anchor": "the",
+      "html": "<p class=\"note-refs\">Ps. 18. 50; 28. 8. Is. 49. 8. He. 5. 7; 13. 20.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 18,
+          "verses": [
+            [
+              50,
+              50
+            ]
+          ],
+          "label": "Psalms 18:50"
+        },
+        {
+          "book": "PSA",
+          "chapter": 28,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Psalms 28:8"
+        },
+        {
+          "book": "ISA",
+          "chapter": 49,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Isaiah 49:8"
+        },
+        {
+          "book": "HEB",
+          "chapter": 5,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Hebrews 5:7"
+        },
+        {
+          "book": "HEB",
+          "chapter": 13,
+          "verses": [
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Hebrews 13:20"
+        }
+      ]
+    },
+    "psa20-n14": {
+      "marker": "6",
+      "kind": "reading",
+      "anchor": "heaven",
+      "html": "<p>Heb. <i>from the heaven of his holiness</i>.</p>",
+      "citations": []
+    },
+    "psa20-n15": {
+      "marker": "7",
+      "kind": "reading",
+      "anchor": "hand",
+      "html": "<p>Heb. <i>by the strength of the salvation of his right hand</i>.</p>",
+      "citations": []
+    },
+    "psa20-n16": {
+      "marker": "j",
+      "kind": "ref",
+      "anchor": "Some",
+      "html": "<p class=\"note-refs\">Is. 31. 1. Ps. 31. 16. Pr. 21. 31. Je. 17. 5.</p>",
+      "citations": [
+        {
+          "book": "ISA",
+          "chapter": 31,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Isaiah 31:1"
+        },
+        {
+          "book": "PSA",
+          "chapter": 31,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Psalms 31:16"
+        },
+        {
+          "book": "PRO",
+          "chapter": 21,
+          "verses": [
+            [
+              31,
+              31
+            ]
+          ],
+          "label": "Proverbs 21:31"
+        },
+        {
+          "book": "JER",
+          "chapter": 17,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Jeremiah 17:5"
+        }
+      ]
+    },
+    "psa20-n17": {
+      "marker": "k",
+      "kind": "ref",
+      "anchor": "remember",
+      "html": "<p class=\"note-refs\">2 Ch. 14. 11; 20. 12, 20; 32. 8. Is. 50. 10.</p>",
+      "citations": [
+        {
+          "book": "2CH",
+          "chapter": 14,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "2 Chronicles 14:11"
+        },
+        {
+          "book": "2CH",
+          "chapter": 20,
+          "verses": [
+            [
+              12,
+              12
+            ],
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "2 Chronicles 20:12, 20"
+        },
+        {
+          "book": "2CH",
+          "chapter": 32,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "2 Chronicles 32:8"
+        },
+        {
+          "book": "ISA",
+          "chapter": 50,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Isaiah 50:10"
+        }
+      ]
+    },
+    "psa20-n18": {
+      "marker": "8",
+      "kind": "note",
+      "anchor": "name",
+      "html": "<p>Note on Ps. 8. 1.—C.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 8,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Psalms 8:1"
+        }
+      ]
+    },
+    "psa20-n19": {
+      "marker": "l",
+      "kind": "ref",
+      "anchor": "are",
+      "html": "<p class=\"note-refs\">Ju. 5. 31. Ps. 146. 9; 34. 21, 22.</p>",
+      "citations": [
+        {
+          "book": "JDG",
+          "chapter": 5,
+          "verses": [
+            [
+              31,
+              31
+            ]
+          ],
+          "label": "Judges 5:31"
+        },
+        {
+          "book": "PSA",
+          "chapter": 146,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Psalms 146:9"
+        },
+        {
+          "book": "PSA",
+          "chapter": 34,
+          "verses": [
+            [
+              21,
+              21
+            ],
+            [
+              22,
+              22
+            ]
+          ],
+          "label": "Psalms 34:21, 22"
+        }
+      ]
+    },
+    "psa20-n20": {
+      "marker": "n",
+      "kind": "ref",
+      "anchor": "Save",
+      "html": "<p class=\"note-refs\">Ps. 118. 25; 72. 4.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 118,
+          "verses": [
+            [
+              25,
+              25
+            ]
+          ],
+          "label": "Psalms 118:25"
+        },
+        {
+          "book": "PSA",
+          "chapter": 72,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Psalms 72:4"
+        }
+      ]
+    }
+  },
+  "verseCommentary": {
+    "title": "PSALM XX.",
+    "items": [
+      {
+        "heading": "Ver. 1.",
+        "paragraphs": [
+          "God of Jacob. This title implies: 1. The God of him that values his birthright. 2. Of the exile trusting in God. 3. Of the industrious servant. 4. Kind husband and parent. 5. The wrestler in prayer. All which meet conspicuously in Jacob. C."
+        ]
+      },
+      {
+        "heading": "Ver. 9.",
+        "paragraphs": [
+          "Evidently a prayer to Christ the King and Head of his church, and whom men are bound to honour even as they honour the Father, Jn. 5. 23. C."
+        ]
+      }
+    ]
+  },
+  "reflections": {
+    "title": "Chapter XX. Reflections.",
+    "paragraphs": [
+      "Neither piety nor power can exempt men from sore troubles. All then have need for prayer; and even the greatest need this assistance from the meanest. But what an almighty helper, a kind accepter, and a liberal bestower is God in Christ, as the God of his people! Such as make him the object of their trust shall soon have reason to make him the ground of their praise. An assured trust in him is the best way to preferment and establishment. They who renounce all their confidences, and persevere in prayer to him, shall abide in his love, and be assured of his protection."
+    ],
+    "continues": false
+  },
+  "prev": 19,
+  "next": 21,
+  "source": {
+    "pages": "997-998"
+  }
+}

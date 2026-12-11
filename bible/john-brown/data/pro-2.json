@@ -1,0 +1,1866 @@
+{
+  "book": "Proverbs",
+  "bookCode": "PRO",
+  "chapter": 2,
+  "chapterLabel": "II",
+  "title": "Proverbs 2",
+  "summary": "<b>1</b> The study of wisdom tendeth to promote godliness, <b>10</b> and safety from evil company, <b>20</b> and to direct men in good and salutary ways.",
+  "verses": [
+    {
+      "n": 1,
+      "html": "My son, [[pro2-n01]]if thou wilt receive my words, and hide my commandments with thee;"
+    },
+    {
+      "n": 2,
+      "html": "So that [[pro2-n02]]thou incline thine ear unto wisdom, <em class=\"supplied\">and</em> apply thine heart to understanding;"
+    },
+    {
+      "n": 3,
+      "html": "Yea, [[pro2-n03]]if thou criest after knowledge, <em class=\"supplied\">and</em> liftest up thy voice[[pro2-n04]] for understanding;"
+    },
+    {
+      "n": 4,
+      "html": "If[[pro2-n05]] thou seekest her as silver, and searchest for her as <em class=\"supplied\">for</em> hid treasures;"
+    },
+    {
+      "n": 5,
+      "html": "Then[[pro2-n06]] shalt thou understand the fear of the LORD, and find the knowledge of God."
+    },
+    {
+      "n": 6,
+      "html": "For[[pro2-n07]] the LORD giveth wisdom: out of his mouth <em class=\"supplied\">cometh</em> knowledge and understanding."
+    },
+    {
+      "n": 7,
+      "html": "He layeth up [[pro2-n08]]sound wisdom for the righteous: <em class=\"supplied\">he is</em> a [[pro2-n09]]buckler to them that walk uprightly."
+    },
+    {
+      "n": 8,
+      "html": "He [[pro2-n10]]keepeth the paths of judgment, and preserveth the way of his saints."
+    },
+    {
+      "n": 9,
+      "html": "Then[[pro2-n11]] shalt thou understand righteousness, and judgment, and equity; <em class=\"supplied\">yea</em>, every good path.[[pro2-n12]]"
+    },
+    {
+      "n": 10,
+      "html": "When[[pro2-n13]] wisdom entereth into thine heart, and knowledge is pleasant unto thy soul;"
+    },
+    {
+      "n": 11,
+      "html": "Discretion[[pro2-n14]] shall preserve thee, understanding shall keep thee;"
+    },
+    {
+      "n": 12,
+      "html": "To[[pro2-n15]] deliver thee from the way of the evil <em class=\"supplied\">man</em>, from the man that speaketh [[pro2-n16]]froward things;"
+    },
+    {
+      "n": 13,
+      "html": "Who[[pro2-n17]] leave the paths of uprightness, to walk in the ways of darkness;"
+    },
+    {
+      "n": 14,
+      "html": "Who[[pro2-n18]] rejoice to do evil, <em class=\"supplied\">and</em> delight in the frowardness of the wicked;"
+    },
+    {
+      "n": 15,
+      "html": "Whose[[pro2-n19]] ways <em class=\"supplied\">are</em> crooked, and <em class=\"supplied\">they</em> froward in their paths:"
+    },
+    {
+      "n": 16,
+      "html": "To[[pro2-n20]] deliver thee from the strange woman, <em class=\"supplied\">even</em> from the stranger <em class=\"supplied\">which</em> flattereth with her words;"
+    },
+    {
+      "n": 17,
+      "html": "Which[[pro2-n21]] forsaketh the [[pro2-n22]]guide of her youth, and forgetteth [[pro2-n23]]the covenant of her God:"
+    },
+    {
+      "n": 18,
+      "html": "For[[pro2-n24]] her house inclineth unto death, and her paths unto the dead:"
+    },
+    {
+      "n": 19,
+      "html": "None[[pro2-n25]] that go unto her return again, neither take they hold of the paths of life.[[pro2-n26]]"
+    },
+    {
+      "n": 20,
+      "html": "That[[pro2-n27]] thou mayest walk in the way of good <em class=\"supplied\">men</em>, and keep the paths of the righteous."
+    },
+    {
+      "n": 21,
+      "html": "For[[pro2-n28]] the upright shall dwell in the land, and the perfect shall remain in it."
+    },
+    {
+      "n": 22,
+      "html": "But[[pro2-n29]] the wicked shall be cut off from the earth, and the transgressors shall be rooted out of it.[[pro2-n30]]"
+    }
+  ],
+  "notes": {
+    "pro2-n01": {
+      "marker": "a",
+      "kind": "ref",
+      "anchor": "if",
+      "html": "<p class=\"note-refs\">ch. 1. 8; 3. 1; 4. 1, 20, 21; 5. 1, 2, 7; 6. 20, 21; 7. 1–3. Ps. 119. 9, 11, 127, 128.</p>",
+      "citations": [
+        {
+          "book": "PRO",
+          "chapter": 1,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Proverbs 1:8"
+        },
+        {
+          "book": "PRO",
+          "chapter": 3,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Proverbs 3:1"
+        },
+        {
+          "book": "PRO",
+          "chapter": 4,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              20,
+              20
+            ],
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "Proverbs 4:1, 20, 21"
+        },
+        {
+          "book": "PRO",
+          "chapter": 5,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Proverbs 5:1, 2, 7"
+        },
+        {
+          "book": "PRO",
+          "chapter": 6,
+          "verses": [
+            [
+              20,
+              20
+            ],
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "Proverbs 6:20, 21"
+        },
+        {
+          "book": "PRO",
+          "chapter": 7,
+          "verses": [
+            [
+              1,
+              3
+            ]
+          ],
+          "label": "Proverbs 7:1–3"
+        },
+        {
+          "book": "PSA",
+          "chapter": 119,
+          "verses": [
+            [
+              9,
+              9
+            ],
+            [
+              11,
+              11
+            ],
+            [
+              127,
+              127
+            ],
+            [
+              128,
+              128
+            ]
+          ],
+          "label": "Psalms 119:9, 11, 127, 128"
+        }
+      ]
+    },
+    "pro2-n02": {
+      "marker": "b",
+      "kind": "ref",
+      "anchor": "thou",
+      "html": "<p class=\"note-refs\">Is. 55. 3. ver. 3, 4. Ro. 12. 11. Ec. 9. 10. Ac. 17. 11. Jn. 5. 39.</p>",
+      "citations": [
+        {
+          "book": "ISA",
+          "chapter": 55,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Isaiah 55:3"
+        },
+        {
+          "book": "PRO",
+          "chapter": 2,
+          "verses": [
+            [
+              3,
+              3
+            ],
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Proverbs 2:3, 4"
+        },
+        {
+          "book": "ROM",
+          "chapter": 12,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Romans 12:11"
+        },
+        {
+          "book": "ECC",
+          "chapter": 9,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Ecclesiastes 9:10"
+        },
+        {
+          "book": "ACT",
+          "chapter": 17,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Acts 17:11"
+        },
+        {
+          "book": "JHN",
+          "chapter": 5,
+          "verses": [
+            [
+              39,
+              39
+            ]
+          ],
+          "label": "John 5:39"
+        }
+      ]
+    },
+    "pro2-n03": {
+      "marker": "c",
+      "kind": "ref",
+      "anchor": "if",
+      "html": "<p class=\"note-refs\">ch. 8. 17. Ja. 1. 5.</p>",
+      "citations": [
+        {
+          "book": "PRO",
+          "chapter": 8,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Proverbs 8:17"
+        },
+        {
+          "book": "JAS",
+          "chapter": 1,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "James 1:5"
+        }
+      ]
+    },
+    "pro2-n04": {
+      "marker": "1",
+      "kind": "reading",
+      "anchor": "voice",
+      "html": "<p>Heb. <i>givest thy voice</i>.</p>",
+      "citations": []
+    },
+    "pro2-n05": {
+      "marker": "d",
+      "kind": "ref",
+      "anchor": "If",
+      "html": "<p class=\"note-refs\">Mat. 6. 33; 13. 44. ch. 3. 14; 8. 18, 19. Job 28. 12–19. Ps. 119. 72.</p>",
+      "citations": [
+        {
+          "book": "MAT",
+          "chapter": 6,
+          "verses": [
+            [
+              33,
+              33
+            ]
+          ],
+          "label": "Matthew 6:33"
+        },
+        {
+          "book": "MAT",
+          "chapter": 13,
+          "verses": [
+            [
+              44,
+              44
+            ]
+          ],
+          "label": "Matthew 13:44"
+        },
+        {
+          "book": "PRO",
+          "chapter": 3,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Proverbs 3:14"
+        },
+        {
+          "book": "PRO",
+          "chapter": 8,
+          "verses": [
+            [
+              18,
+              18
+            ],
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Proverbs 8:18, 19"
+        },
+        {
+          "book": "JOB",
+          "chapter": 28,
+          "verses": [
+            [
+              12,
+              19
+            ]
+          ],
+          "label": "Job 28:12–19"
+        },
+        {
+          "book": "PSA",
+          "chapter": 119,
+          "verses": [
+            [
+              72,
+              72
+            ]
+          ],
+          "label": "Psalms 119:72"
+        }
+      ]
+    },
+    "pro2-n06": {
+      "marker": "e",
+      "kind": "ref",
+      "anchor": "Then",
+      "html": "<p class=\"note-refs\">Ho. 6. 3. Job 28. 28. Mat. 11. 25; 13. 11. Is. 54. 13; 33. 6. Je. 31. 34.</p>",
+      "citations": [
+        {
+          "book": "HOS",
+          "chapter": 6,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Hosea 6:3"
+        },
+        {
+          "book": "JOB",
+          "chapter": 28,
+          "verses": [
+            [
+              28,
+              28
+            ]
+          ],
+          "label": "Job 28:28"
+        },
+        {
+          "book": "MAT",
+          "chapter": 11,
+          "verses": [
+            [
+              25,
+              25
+            ]
+          ],
+          "label": "Matthew 11:25"
+        },
+        {
+          "book": "MAT",
+          "chapter": 13,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Matthew 13:11"
+        },
+        {
+          "book": "ISA",
+          "chapter": 54,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "Isaiah 54:13"
+        },
+        {
+          "book": "ISA",
+          "chapter": 33,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Isaiah 33:6"
+        },
+        {
+          "book": "JER",
+          "chapter": 31,
+          "verses": [
+            [
+              34,
+              34
+            ]
+          ],
+          "label": "Jeremiah 31:34"
+        }
+      ]
+    },
+    "pro2-n07": {
+      "marker": "g",
+      "kind": "ref",
+      "anchor": "For",
+      "html": "<p class=\"note-refs\">1 Ki. 3. 9, 12. Ja. 1. 5, 17. Is. 48. 17. Ep. 1. 17–19; 3. 18, 19.</p>",
+      "citations": [
+        {
+          "book": "1KI",
+          "chapter": 3,
+          "verses": [
+            [
+              9,
+              9
+            ],
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "1 Kings 3:9, 12"
+        },
+        {
+          "book": "JAS",
+          "chapter": 1,
+          "verses": [
+            [
+              5,
+              5
+            ],
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "James 1:5, 17"
+        },
+        {
+          "book": "ISA",
+          "chapter": 48,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Isaiah 48:17"
+        },
+        {
+          "book": "EPH",
+          "chapter": 1,
+          "verses": [
+            [
+              17,
+              19
+            ]
+          ],
+          "label": "Ephesians 1:17–19"
+        },
+        {
+          "book": "EPH",
+          "chapter": 3,
+          "verses": [
+            [
+              18,
+              18
+            ],
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Ephesians 3:18, 19"
+        }
+      ]
+    },
+    "pro2-n08": {
+      "marker": "h",
+      "kind": "ref",
+      "anchor": "sound",
+      "html": "<p class=\"note-refs\">1 Co. 1. 24; 2. 7. 2 Ti. 3. 15.</p>",
+      "citations": [
+        {
+          "book": "1CO",
+          "chapter": 1,
+          "verses": [
+            [
+              24,
+              24
+            ]
+          ],
+          "label": "1 Corinthians 1:24"
+        },
+        {
+          "book": "1CO",
+          "chapter": 2,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "1 Corinthians 2:7"
+        },
+        {
+          "book": "2TI",
+          "chapter": 3,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "2 Timothy 3:15"
+        }
+      ]
+    },
+    "pro2-n09": {
+      "marker": "i",
+      "kind": "ref",
+      "anchor": "buckler",
+      "html": "<p class=\"note-refs\">Ge. 15. 1. Ps. 84. 11; 5. 12. ch. 30. 5.</p>",
+      "citations": [
+        {
+          "book": "GEN",
+          "chapter": 15,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Genesis 15:1"
+        },
+        {
+          "book": "PSA",
+          "chapter": 84,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Psalms 84:11"
+        },
+        {
+          "book": "PSA",
+          "chapter": 5,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Psalms 5:12"
+        },
+        {
+          "book": "PRO",
+          "chapter": 30,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Proverbs 30:5"
+        }
+      ]
+    },
+    "pro2-n10": {
+      "marker": "j",
+      "kind": "ref",
+      "anchor": "keepeth",
+      "html": "<p class=\"note-refs\">Ps. 5. 8; 25. 9; 23. 3; 121. 3, 8. 1 Sa. 2. 9. Jude 24. Jn. 10. 28, 29. 1 Pe. 1. 5.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 5,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Psalms 5:8"
+        },
+        {
+          "book": "PSA",
+          "chapter": 25,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Psalms 25:9"
+        },
+        {
+          "book": "PSA",
+          "chapter": 23,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Psalms 23:3"
+        },
+        {
+          "book": "PSA",
+          "chapter": 121,
+          "verses": [
+            [
+              3,
+              3
+            ],
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Psalms 121:3, 8"
+        },
+        {
+          "book": "1SA",
+          "chapter": 2,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "1 Samuel 2:9"
+        },
+        {
+          "book": "JUD",
+          "chapter": 1,
+          "verses": [
+            [
+              24,
+              24
+            ]
+          ],
+          "label": "Jude 1:24"
+        },
+        {
+          "book": "JHN",
+          "chapter": 10,
+          "verses": [
+            [
+              28,
+              28
+            ],
+            [
+              29,
+              29
+            ]
+          ],
+          "label": "John 10:28, 29"
+        },
+        {
+          "book": "1PE",
+          "chapter": 1,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "1 Peter 1:5"
+        }
+      ]
+    },
+    "pro2-n11": {
+      "marker": "k",
+      "kind": "ref",
+      "anchor": "Then",
+      "html": "<p class=\"note-refs\">Ps. 119. 99. ver. 5, 6; ch. 1. 2–6. Je. 6. 16.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 119,
+          "verses": [
+            [
+              99,
+              99
+            ]
+          ],
+          "label": "Psalms 119:99"
+        },
+        {
+          "book": "PRO",
+          "chapter": 2,
+          "verses": [
+            [
+              5,
+              5
+            ],
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Proverbs 2:5, 6"
+        },
+        {
+          "book": "PRO",
+          "chapter": 1,
+          "verses": [
+            [
+              2,
+              6
+            ]
+          ],
+          "label": "Proverbs 1:2–6"
+        },
+        {
+          "book": "JER",
+          "chapter": 6,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Jeremiah 6:16"
+        }
+      ]
+    },
+    "pro2-n12": {
+      "marker": "2",
+      "kind": "note",
+      "anchor": "path",
+      "html": "<p>This verse is more immediately connected with ver. 5, and follows, like the latter, as a result of the diligent search after wisdom. Righteousness is that adherence to strict law and justice which characterizes every act of God’s government, and ought to characterize the doings of his people. Judgment embraces those punishments inflicted upon sinners, and those judicial acts done in vindication of the divine character, and in defence and for the promotion of God’s kingdom. Equity embraces the whole scheme of redemption and of grace, with the whole sphere of Christian work and duty.—P.</p>",
+      "citations": [
+        {
+          "book": "PRO",
+          "chapter": 2,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Proverbs 2:5"
+        }
+      ]
+    },
+    "pro2-n13": {
+      "marker": "l",
+      "kind": "ref",
+      "anchor": "When",
+      "html": "<p class=\"note-refs\">Job 32. 12; 23. 12. Ps. 19. 10; 119. 97–99. Je. 15. 10. Col. 3. 16.</p>",
+      "citations": [
+        {
+          "book": "JOB",
+          "chapter": 32,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Job 32:12"
+        },
+        {
+          "book": "JOB",
+          "chapter": 23,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Job 23:12"
+        },
+        {
+          "book": "PSA",
+          "chapter": 19,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Psalms 19:10"
+        },
+        {
+          "book": "PSA",
+          "chapter": 119,
+          "verses": [
+            [
+              97,
+              99
+            ]
+          ],
+          "label": "Psalms 119:97–99"
+        },
+        {
+          "book": "JER",
+          "chapter": 15,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Jeremiah 15:10"
+        },
+        {
+          "book": "COL",
+          "chapter": 3,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Colossians 3:16"
+        }
+      ]
+    },
+    "pro2-n14": {
+      "marker": "n",
+      "kind": "ref",
+      "anchor": "Discretion",
+      "html": "<p class=\"note-refs\">ch. 6. 22, 23. Ps. 119. 5, 7, 9, 11, 34. Ep. 5. 15.</p>",
+      "citations": [
+        {
+          "book": "PRO",
+          "chapter": 6,
+          "verses": [
+            [
+              22,
+              22
+            ],
+            [
+              23,
+              23
+            ]
+          ],
+          "label": "Proverbs 6:22, 23"
+        },
+        {
+          "book": "PSA",
+          "chapter": 119,
+          "verses": [
+            [
+              5,
+              5
+            ],
+            [
+              7,
+              7
+            ],
+            [
+              9,
+              9
+            ],
+            [
+              11,
+              11
+            ],
+            [
+              34,
+              34
+            ]
+          ],
+          "label": "Psalms 119:5, 7, 9, 11, 34"
+        },
+        {
+          "book": "EPH",
+          "chapter": 5,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Ephesians 5:15"
+        }
+      ]
+    },
+    "pro2-n15": {
+      "marker": "o",
+      "kind": "ref",
+      "anchor": "To",
+      "html": "<p class=\"note-refs\">Ps. 17. 4, 5. Ep. 5. 11, 15. ch. 13. 20; 9. 6.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 17,
+          "verses": [
+            [
+              4,
+              4
+            ],
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Psalms 17:4, 5"
+        },
+        {
+          "book": "EPH",
+          "chapter": 5,
+          "verses": [
+            [
+              11,
+              11
+            ],
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Ephesians 5:11, 15"
+        },
+        {
+          "book": "PRO",
+          "chapter": 13,
+          "verses": [
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Proverbs 13:20"
+        },
+        {
+          "book": "PRO",
+          "chapter": 9,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Proverbs 9:6"
+        }
+      ]
+    },
+    "pro2-n16": {
+      "marker": "p",
+      "kind": "ref",
+      "anchor": "froward",
+      "html": "<p class=\"note-refs\">Ac. 20. 30. 1 Co. 15. 32.</p>",
+      "citations": [
+        {
+          "book": "ACT",
+          "chapter": 20,
+          "verses": [
+            [
+              30,
+              30
+            ]
+          ],
+          "label": "Acts 20:30"
+        },
+        {
+          "book": "1CO",
+          "chapter": 15,
+          "verses": [
+            [
+              32,
+              32
+            ]
+          ],
+          "label": "1 Corinthians 15:32"
+        }
+      ]
+    },
+    "pro2-n17": {
+      "marker": "q",
+      "kind": "ref",
+      "anchor": "Who",
+      "html": "<p class=\"note-refs\">Ps. 14. 3. ch. 21. 16. Ep. 4. 18, 19. Jn. 3. 20; 12. 35. Ro. 13. 12; 1. 28, &amp;c.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 14,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Psalms 14:3"
+        },
+        {
+          "book": "PRO",
+          "chapter": 21,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Proverbs 21:16"
+        },
+        {
+          "book": "EPH",
+          "chapter": 4,
+          "verses": [
+            [
+              18,
+              18
+            ],
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Ephesians 4:18, 19"
+        },
+        {
+          "book": "JHN",
+          "chapter": 3,
+          "verses": [
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "John 3:20"
+        },
+        {
+          "book": "JHN",
+          "chapter": 12,
+          "verses": [
+            [
+              35,
+              35
+            ]
+          ],
+          "label": "John 12:35"
+        },
+        {
+          "book": "ROM",
+          "chapter": 13,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Romans 13:12"
+        },
+        {
+          "book": "ROM",
+          "chapter": 1,
+          "verses": [
+            [
+              28,
+              28
+            ]
+          ],
+          "label": "Romans 1:28"
+        }
+      ]
+    },
+    "pro2-n18": {
+      "marker": "r",
+      "kind": "ref",
+      "anchor": "Who",
+      "html": "<p class=\"note-refs\">ch. 10. 23. Je. 11. 15. Ro. 13. 12; 1. 32.</p>",
+      "citations": [
+        {
+          "book": "PRO",
+          "chapter": 10,
+          "verses": [
+            [
+              23,
+              23
+            ]
+          ],
+          "label": "Proverbs 10:23"
+        },
+        {
+          "book": "JER",
+          "chapter": 11,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Jeremiah 11:15"
+        },
+        {
+          "book": "ROM",
+          "chapter": 13,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Romans 13:12"
+        },
+        {
+          "book": "ROM",
+          "chapter": 1,
+          "verses": [
+            [
+              32,
+              32
+            ]
+          ],
+          "label": "Romans 1:32"
+        }
+      ]
+    },
+    "pro2-n19": {
+      "marker": "s",
+      "kind": "ref",
+      "anchor": "Whose",
+      "html": "<p class=\"note-refs\">De. 32. 5. Ps. 125. 5. Is. 59. 8. Ro. 1. 28–32. Tit. 3. 3.</p>",
+      "citations": [
+        {
+          "book": "DEU",
+          "chapter": 32,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Deuteronomy 32:5"
+        },
+        {
+          "book": "PSA",
+          "chapter": 125,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Psalms 125:5"
+        },
+        {
+          "book": "ISA",
+          "chapter": 59,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Isaiah 59:8"
+        },
+        {
+          "book": "ROM",
+          "chapter": 1,
+          "verses": [
+            [
+              28,
+              32
+            ]
+          ],
+          "label": "Romans 1:28–32"
+        },
+        {
+          "book": "TIT",
+          "chapter": 3,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Titus 3:3"
+        }
+      ]
+    },
+    "pro2-n20": {
+      "marker": "t",
+      "kind": "ref",
+      "anchor": "To",
+      "html": "<p class=\"note-refs\">ch. 5. 3, 20; 7. 5; 6. 24; 19. 27; 9. 13–18. Ec. 7. 26. Ro. 16. 18.</p>",
+      "citations": [
+        {
+          "book": "PRO",
+          "chapter": 5,
+          "verses": [
+            [
+              3,
+              3
+            ],
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Proverbs 5:3, 20"
+        },
+        {
+          "book": "PRO",
+          "chapter": 7,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Proverbs 7:5"
+        },
+        {
+          "book": "PRO",
+          "chapter": 6,
+          "verses": [
+            [
+              24,
+              24
+            ]
+          ],
+          "label": "Proverbs 6:24"
+        },
+        {
+          "book": "PRO",
+          "chapter": 19,
+          "verses": [
+            [
+              27,
+              27
+            ]
+          ],
+          "label": "Proverbs 19:27"
+        },
+        {
+          "book": "PRO",
+          "chapter": 9,
+          "verses": [
+            [
+              13,
+              18
+            ]
+          ],
+          "label": "Proverbs 9:13–18"
+        },
+        {
+          "book": "ECC",
+          "chapter": 7,
+          "verses": [
+            [
+              26,
+              26
+            ]
+          ],
+          "label": "Ecclesiastes 7:26"
+        },
+        {
+          "book": "ROM",
+          "chapter": 16,
+          "verses": [
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Romans 16:18"
+        }
+      ]
+    },
+    "pro2-n21": {
+      "marker": "u",
+      "kind": "ref",
+      "anchor": "Which",
+      "html": "<p class=\"note-refs\">1 Co. 6. 16, with Ge. 2. 24.</p>",
+      "citations": [
+        {
+          "book": "1CO",
+          "chapter": 6,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "1 Corinthians 6:16"
+        },
+        {
+          "book": "GEN",
+          "chapter": 2,
+          "verses": [
+            [
+              24,
+              24
+            ]
+          ],
+          "label": "Genesis 2:24"
+        }
+      ]
+    },
+    "pro2-n22": {
+      "marker": "v",
+      "kind": "ref",
+      "anchor": "guide",
+      "html": "<p class=\"note-refs\">1 Co. 11. 3, with Je. 3. 1, 4.</p>",
+      "citations": [
+        {
+          "book": "1CO",
+          "chapter": 11,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "1 Corinthians 11:3"
+        },
+        {
+          "book": "JER",
+          "chapter": 3,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Jeremiah 3:1, 4"
+        }
+      ]
+    },
+    "pro2-n23": {
+      "marker": "x",
+      "kind": "ref",
+      "anchor": "the",
+      "html": "<p class=\"note-refs\">Mal. 2. 14, 15. Ge. 2. 24.</p>",
+      "citations": [
+        {
+          "book": "MAL",
+          "chapter": 2,
+          "verses": [
+            [
+              14,
+              14
+            ],
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Malachi 2:14, 15"
+        },
+        {
+          "book": "GEN",
+          "chapter": 2,
+          "verses": [
+            [
+              24,
+              24
+            ]
+          ],
+          "label": "Genesis 2:24"
+        }
+      ]
+    },
+    "pro2-n24": {
+      "marker": "y",
+      "kind": "ref",
+      "anchor": "For",
+      "html": "<p class=\"note-refs\">ch. 5. 5, 11; 6. 26; 7. 27; 9. 18.</p>",
+      "citations": [
+        {
+          "book": "PRO",
+          "chapter": 5,
+          "verses": [
+            [
+              5,
+              5
+            ],
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Proverbs 5:5, 11"
+        },
+        {
+          "book": "PRO",
+          "chapter": 6,
+          "verses": [
+            [
+              26,
+              26
+            ]
+          ],
+          "label": "Proverbs 6:26"
+        },
+        {
+          "book": "PRO",
+          "chapter": 7,
+          "verses": [
+            [
+              27,
+              27
+            ]
+          ],
+          "label": "Proverbs 7:27"
+        },
+        {
+          "book": "PRO",
+          "chapter": 9,
+          "verses": [
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Proverbs 9:18"
+        }
+      ]
+    },
+    "pro2-n25": {
+      "marker": "z",
+      "kind": "ref",
+      "anchor": "None",
+      "html": "<p class=\"note-refs\">Ec. 7. 26. He. 13. 4. Ho. 4. 11, 14. Re. 22. 11. Ps. 81. 12. Mat. 7. 14.</p>",
+      "citations": [
+        {
+          "book": "ECC",
+          "chapter": 7,
+          "verses": [
+            [
+              26,
+              26
+            ]
+          ],
+          "label": "Ecclesiastes 7:26"
+        },
+        {
+          "book": "HEB",
+          "chapter": 13,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Hebrews 13:4"
+        },
+        {
+          "book": "HOS",
+          "chapter": 4,
+          "verses": [
+            [
+              11,
+              11
+            ],
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Hosea 4:11, 14"
+        },
+        {
+          "book": "REV",
+          "chapter": 22,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Revelation 22:11"
+        },
+        {
+          "book": "PSA",
+          "chapter": 81,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Psalms 81:12"
+        },
+        {
+          "book": "MAT",
+          "chapter": 7,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Matthew 7:14"
+        }
+      ]
+    },
+    "pro2-n26": {
+      "marker": "3",
+      "kind": "note",
+      "anchor": "life",
+      "html": "<p>What profundity of wisdom is requisite to guard the intellect, the heart, and the senses against the various forms of temptation! False philosophy assails us with its insidious but superficial speculations. Malice and envy and slander assail us, trying our tempers, and going far to ruin our influence. Pleasure, wealth, fame assail us, and in their train follow lust and passion. Divine wisdom alone, aided by divine grace, can enable weak mortals to resist and overcome all their enemies.—P.</p>",
+      "citations": []
+    },
+    "pro2-n27": {
+      "marker": "a",
+      "kind": "ref",
+      "anchor": "That",
+      "html": "<p class=\"note-refs\">Ps. 119. 5, 63, 115. He. 6. 12. Je. 6. 16. ch. 13. 20. Ca. 1. 8.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 119,
+          "verses": [
+            [
+              5,
+              5
+            ],
+            [
+              63,
+              63
+            ],
+            [
+              115,
+              115
+            ]
+          ],
+          "label": "Psalms 119:5, 63, 115"
+        },
+        {
+          "book": "HEB",
+          "chapter": 6,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Hebrews 6:12"
+        },
+        {
+          "book": "JER",
+          "chapter": 6,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Jeremiah 6:16"
+        },
+        {
+          "book": "PRO",
+          "chapter": 13,
+          "verses": [
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Proverbs 13:20"
+        },
+        {
+          "book": "SNG",
+          "chapter": 1,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Song of Solomon 1:8"
+        }
+      ]
+    },
+    "pro2-n28": {
+      "marker": "b",
+      "kind": "ref",
+      "anchor": "For",
+      "html": "<p class=\"note-refs\">Ps. 37. 3, 9, 11, 22, 29. Is. 1. 19. Job 1. 3; 42. 12.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 37,
+          "verses": [
+            [
+              3,
+              3
+            ],
+            [
+              9,
+              9
+            ],
+            [
+              11,
+              11
+            ],
+            [
+              22,
+              22
+            ],
+            [
+              29,
+              29
+            ]
+          ],
+          "label": "Psalms 37:3, 9, 11, 22, 29"
+        },
+        {
+          "book": "ISA",
+          "chapter": 1,
+          "verses": [
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Isaiah 1:19"
+        },
+        {
+          "book": "JOB",
+          "chapter": 1,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Job 1:3"
+        },
+        {
+          "book": "JOB",
+          "chapter": 42,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Job 42:12"
+        }
+      ]
+    },
+    "pro2-n29": {
+      "marker": "c",
+      "kind": "ref",
+      "anchor": "But",
+      "html": "<p class=\"note-refs\">Job 18. 17. Ps. 104. 35; 37. 22; 52. 5; 10. 16. Mal. 4. 1.</p>",
+      "citations": [
+        {
+          "book": "JOB",
+          "chapter": 18,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Job 18:17"
+        },
+        {
+          "book": "PSA",
+          "chapter": 104,
+          "verses": [
+            [
+              35,
+              35
+            ]
+          ],
+          "label": "Psalms 104:35"
+        },
+        {
+          "book": "PSA",
+          "chapter": 37,
+          "verses": [
+            [
+              22,
+              22
+            ]
+          ],
+          "label": "Psalms 37:22"
+        },
+        {
+          "book": "PSA",
+          "chapter": 52,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Psalms 52:5"
+        },
+        {
+          "book": "PSA",
+          "chapter": 10,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Psalms 10:16"
+        },
+        {
+          "book": "MAL",
+          "chapter": 4,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Malachi 4:1"
+        }
+      ]
+    },
+    "pro2-n30": {
+      "marker": "4",
+      "kind": "reading",
+      "anchor": "it",
+      "html": "<p>Or, <i>plucked up</i>.</p>",
+      "citations": []
+    }
+  },
+  "verseCommentary": {
+    "title": "CHAPTER II.",
+    "items": [
+      {
+        "heading": "Ver. 1–22.",
+        "paragraphs": [
+          "And for your excitement and encouragement, know assuredly, my children, that if you entertain, receive, and lay up in your heart the instructions and directions which I now give you; if you earnestly study, and importunately pray for, the enjoyment of Jesus Christ, and of all true and spiritual wisdom and knowledge in him, as infinitely more precious, useful, and desirable than all the treasures on earth, then you shall, by the influences of the Holy Spirit, happily obtain your desire, and be enabled and directed to know, obey, fear, love, worship, and serve God in a proper and truly acceptable manner. 6–9. For as wisdom and every other blessing is the free gift of God, he in his Word hath revealed, and by his Spirit bestows it upon men, and gives them a true and spiritual knowledge of himself and his ways. He hath in store, and is always ready to bestow upon such as ask it, true, solid, and substantial wisdom. And while he instructs and directs, he, by his almighty providence, infallibly preserves from soul-ruining mischiefs such as walk in a sincere, candid, and upright manner. He guides and enables the lovers of holiness to persevere in their integrity according to the rules of his Word, and preserves them from being drawn aside from it or endangered in it. And in seeking wisdom from him, you shall come to understand his righteousness and wisdom in all his administrations, and be enabled to imitate him in everything truly holy and virtuous. 10. And if Jesus Christ, the spiritual knowledge of divine things, and the power of practical godliness, have once been admitted to your heart and into your affections, 11–15. These will tend to preserve you from the crafty and ruinous seduction, either of subtle men, who, having apostatized from everything good, walk and delight in the perplexed ways of vice, and in making others as wicked as themselves, drawing them aside, and entangling them in courses directly contrary to their own true interest, safety, conscience, or reason; 16. Or of light and lewd women, unworthy to be reckoned Israelites, who set themselves, by all the arts of flattery, to decoy such as you into whoredom; 17. Perfidiously alienating their affections and persons from their own husbands, and disregarding the solemn vows made to them at marriage; 18. And who really love no one, but promote the death and eternal damnation of all such as cultivate any familiarity with them. 19. Very few who are once ensnared into their impure embraces are ever, by the grace of God, recovered to a penitent, chaste, and virtuous life on earth, or to everlasting glory in heaven.—20–22. And, moreover, while you are preserved from the ruinous infection of these wicked seducers, you shall be enabled to follow the example of the holy patriarchs and prophets; and, in consequence of this, shall happily dwell in this promised land of Canaan, and inherit the spiritual and everlasting felicity prefigured by it.—While these wicked seducers and their followers shall, after a short-lived flourish of prosperity, be furiously driven from this land and earth, and cast into the woe and depths of hell."
+        ]
+      },
+      {
+        "heading": "Ver. 4.",
+        "paragraphs": [
+          "Pearls are brought up from the depths of the sea; gold is washed from the earth and sands; silver is dug from the deep and dark mine; gems are extricated from the solid rock; the relics of antiquity are separated from rubbish and ruins—and shall the unsearchable riches of Christ be expected on the surface, as the reward of the indolent, or the discovery of accident? No. The believer searches in study of the Word, in study of the ways of Providence, in study of his own heart, in the depths of sovereign grace and eternal love—and discovers those treasures that lie hid from the wise and prudent, but which God by his Spirit reveals unto babes. C."
+        ]
+      },
+      {
+        "heading": "Ver. 9.",
+        "paragraphs": [
+          "Understand righteousness. It should never be forgotten that there is but one righteousness that can ever be discovered, ‘the righteousness of God which is by faith of Jesus Christ unto all, and upon all them that believe,’ Ro. 3. 10, 22. C."
+        ]
+      },
+      {
+        "heading": "Ver. 12.",
+        "paragraphs": [
+          "Men, evil in heart and froward in speech; for in the heart originate all evil things, and out of the abundance of an evil heart the mouth speaketh, Mat. 12. 34. C."
+        ]
+      },
+      {
+        "heading": "Ver. 17.",
+        "paragraphs": [
+          "A woman who has violated her marriage vow is here exhibited. Faithless to God, faithless to man—the perjured wanton is at once the original and the emblem of all that is most seductive, dangerous, and deadly. But to view the passage as a mere warning against a wicked woman, were to narrow it far within the limits of its full meaning. She is the emblem of that heathen idolatry by which the spirit is seduced from God, and immersed in sensuality; and she is the emblem of that seductive apostasy in the nominal Christian church which is called Babylon—with whom the kings of the earth have committed fornication, and whose judgment, though it linger, will come in one hour, Re. 18. 9, 10. C."
+        ]
+      }
+    ]
+  },
+  "reflections": {
+    "title": "Chapter II. Reflections.",
+    "paragraphs": [
+      "With remarkable diligence should we attend to all the exercises of true religion. The Lord is ready to bless such as are diligent with great success; and usually bestows upon them remarkable instruction, satisfaction, and protection. There is need of real religion to season and rule our heart; and of God’s special preservation and our utmost caution while we live in this world, where men of corrupt principles, and women of treacherous and corrupt practices, so greatly abound. In their sinful courses such are generally obstinate, active, and crafty. Ensnaring are their enticements, and dangerous and ordinarily ruinous their connections: and few, once entangled in their wickedness, ever seriously repent, or turn to Jesus Christ for life and salvation. Happy then are they who are delivered from them, and enabled to walk as truly pious and circumspect. Godliness has the promise of this life and of that which is to come. Even now the saints alone have a blessed portion on earth; and at last they only shall inhabit the new earth, into which no wicked person shall ever enter."
+    ],
+    "continues": false
+  },
+  "prev": 1,
+  "next": 3,
+  "source": {
+    "pages": "1083"
+  }
+}

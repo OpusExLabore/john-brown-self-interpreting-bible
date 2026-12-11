@@ -1,0 +1,854 @@
+{
+  "book": "Hosea",
+  "bookCode": "HOS",
+  "chapter": 3,
+  "chapterLabel": "III",
+  "title": "Hosea 3",
+  "summary": "<b>1</b> By the prophet taking unto him an adulteress, is showed the desolation of Israel, and their restoration.",
+  "verses": [
+    {
+      "n": 1,
+      "html": "Then said the LORD unto me, Go yet, love a [[hos3-n01]]woman beloved of <em class=\"supplied\">her</em> friend, yet an adulteress, [[hos3-n02]]according to the love of the LORD toward the children of Israel, [[hos3-n03]]who look to other gods, and love [[hos3-n04]]flagons of wine.[[hos3-n05]]"
+    },
+    {
+      "n": 2,
+      "html": "So I [[hos3-n06]]bought her[[hos3-n07]] to me for fifteen <em class=\"supplied\">pieces</em>[[hos3-n08]] of silver, and <em class=\"supplied\">for</em> an homer[[hos3-n09]] of barley, and an half homer[[hos3-n10]] of barley:"
+    },
+    {
+      "n": 3,
+      "html": "And I said unto her, [[hos3-n11]]Thou shalt abide for me many days; thou shalt not play the harlot, and thou shalt not be for <em class=\"supplied\">another</em> man:[[hos3-n12]] so <em class=\"supplied\">will</em> I also <em class=\"supplied\">be</em> for thee."
+    },
+    {
+      "n": 4,
+      "html": "For the children of Israel shall abide many days[[hos3-n13]] without a king,[[hos3-n14]] and without a prince, and without a sacrifice, and without an image,[[hos3-n15]] and without an ephod, and <em class=\"supplied\">without</em> teraphim."
+    },
+    {
+      "n": 5,
+      "html": "Afterward[[hos3-n16]] shall the children of Israel return, and [[hos3-n17]]seek the LORD their God, and [[hos3-n18]]David[[hos3-n19]] their king; and shall fear the LORD and [[hos3-n20]]his goodness in the [[hos3-n21]]latter days."
+    }
+  ],
+  "notes": {
+    "hos3-n01": {
+      "marker": "a",
+      "kind": "ref",
+      "anchor": "woman",
+      "html": "<p class=\"note-refs\">ch. 1. 2, 3.</p>",
+      "citations": [
+        {
+          "book": "HOS",
+          "chapter": 1,
+          "verses": [
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Hosea 1:2, 3"
+        }
+      ]
+    },
+    "hos3-n02": {
+      "marker": "b",
+      "kind": "ref",
+      "anchor": "according",
+      "html": "<p class=\"note-refs\">Je. 3. 1–4, 14, 20, 22. Ju. 10. 16. ch. 11. 8.</p>",
+      "citations": [
+        {
+          "book": "JER",
+          "chapter": 3,
+          "verses": [
+            [
+              1,
+              4
+            ],
+            [
+              14,
+              14
+            ],
+            [
+              20,
+              20
+            ],
+            [
+              22,
+              22
+            ]
+          ],
+          "label": "Jeremiah 3:1–4, 14, 20, 22"
+        },
+        {
+          "book": "JDG",
+          "chapter": 10,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Judges 10:16"
+        },
+        {
+          "book": "HOS",
+          "chapter": 11,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Hosea 11:8"
+        }
+      ]
+    },
+    "hos3-n03": {
+      "marker": "c",
+      "kind": "ref",
+      "anchor": "who",
+      "html": "<p class=\"note-refs\">Ju. 2. 11–19. 2 Ki. 17. 7–17. Je. 3. 6–9.</p>",
+      "citations": [
+        {
+          "book": "JDG",
+          "chapter": 2,
+          "verses": [
+            [
+              11,
+              19
+            ]
+          ],
+          "label": "Judges 2:11–19"
+        },
+        {
+          "book": "2KI",
+          "chapter": 17,
+          "verses": [
+            [
+              7,
+              17
+            ]
+          ],
+          "label": "2 Kings 17:7–17"
+        },
+        {
+          "book": "JER",
+          "chapter": 3,
+          "verses": [
+            [
+              6,
+              9
+            ]
+          ],
+          "label": "Jeremiah 3:6–9"
+        }
+      ]
+    },
+    "hos3-n04": {
+      "marker": "1",
+      "kind": "reading",
+      "anchor": "flagons",
+      "html": "<p>Or, <i>cakes of grapes</i>, Je. 7. 18; 44. 19. Am. 2. 8; 6. 4–6. 1 Co. 10. 7, 21.</p>",
+      "citations": [
+        {
+          "book": "JER",
+          "chapter": 7,
+          "verses": [
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Jeremiah 7:18"
+        },
+        {
+          "book": "JER",
+          "chapter": 44,
+          "verses": [
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Jeremiah 44:19"
+        },
+        {
+          "book": "AMO",
+          "chapter": 2,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Amos 2:8"
+        },
+        {
+          "book": "AMO",
+          "chapter": 6,
+          "verses": [
+            [
+              4,
+              6
+            ]
+          ],
+          "label": "Amos 6:4–6"
+        },
+        {
+          "book": "1CO",
+          "chapter": 10,
+          "verses": [
+            [
+              7,
+              7
+            ],
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "1 Corinthians 10:7, 21"
+        }
+      ]
+    },
+    "hos3-n05": {
+      "marker": "2",
+      "kind": "reading",
+      "anchor": "wine",
+      "html": "<p>Heb. <i>of grapes</i>.</p>",
+      "citations": []
+    },
+    "hos3-n06": {
+      "marker": "d",
+      "kind": "ref",
+      "anchor": "bought",
+      "html": "<p class=\"note-refs\">Ge. 34. 12; 31. 41. 1 Sa. 18. 25.</p>",
+      "citations": [
+        {
+          "book": "GEN",
+          "chapter": 34,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Genesis 34:12"
+        },
+        {
+          "book": "GEN",
+          "chapter": 31,
+          "verses": [
+            [
+              41,
+              41
+            ]
+          ],
+          "label": "Genesis 31:41"
+        },
+        {
+          "book": "1SA",
+          "chapter": 18,
+          "verses": [
+            [
+              25,
+              25
+            ]
+          ],
+          "label": "1 Samuel 18:25"
+        }
+      ]
+    },
+    "hos3-n07": {
+      "marker": "3",
+      "kind": "note",
+      "anchor": "her",
+      "html": "<p><i>I bought her</i>. Intimating the enslaved state into which Israel would be brought during the dispersion.—C.</p>",
+      "citations": []
+    },
+    "hos3-n08": {
+      "marker": "4",
+      "kind": "note",
+      "anchor": "pieces",
+      "html": "<p><i>i.e.</i> £1, 14s. 2½d. Ex. 21. 32. Le. 27. 4.</p>",
+      "citations": [
+        {
+          "book": "HOS",
+          "chapter": 3,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Hosea 3:1, 14"
+        },
+        {
+          "book": "HOS",
+          "chapter": 3,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Hosea 3:2"
+        },
+        {
+          "book": "EXO",
+          "chapter": 21,
+          "verses": [
+            [
+              32,
+              32
+            ]
+          ],
+          "label": "Exodus 21:32"
+        },
+        {
+          "book": "LEV",
+          "chapter": 27,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Leviticus 27:4"
+        }
+      ]
+    },
+    "hos3-n09": {
+      "marker": "5",
+      "kind": "note",
+      "anchor": "homer",
+      "html": "<p>In all 12 bushels, or 170 Scotch pints, Eze. 45. 11. Is. 5. 10.</p>",
+      "citations": [
+        {
+          "book": "EZK",
+          "chapter": 45,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Ezekiel 45:11"
+        },
+        {
+          "book": "ISA",
+          "chapter": 5,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Isaiah 5:10"
+        }
+      ]
+    },
+    "hos3-n10": {
+      "marker": "6",
+      "kind": "reading",
+      "anchor": "homer",
+      "html": "<p>Heb. <i>lethech</i>.</p>",
+      "citations": []
+    },
+    "hos3-n11": {
+      "marker": "e",
+      "kind": "ref",
+      "anchor": "Thou",
+      "html": "<p class=\"note-refs\">De. 21. 13, 14.</p>",
+      "citations": [
+        {
+          "book": "DEU",
+          "chapter": 21,
+          "verses": [
+            [
+              13,
+              13
+            ],
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Deuteronomy 21:13, 14"
+        }
+      ]
+    },
+    "hos3-n12": {
+      "marker": "7",
+      "kind": "note",
+      "anchor": "man",
+      "html": "<p>Have a husband, Eze. 44. 25. Ru. 1. 12.</p>",
+      "citations": [
+        {
+          "book": "EZK",
+          "chapter": 44,
+          "verses": [
+            [
+              25,
+              25
+            ]
+          ],
+          "label": "Ezekiel 44:25"
+        },
+        {
+          "book": "RUT",
+          "chapter": 1,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Ruth 1:12"
+        }
+      ]
+    },
+    "hos3-n13": {
+      "marker": "8",
+      "kind": "note",
+      "anchor": "days",
+      "html": "<p>Ro. 11. 25. ch. 6. 2, <i>i.e.</i> about 2600 years for the Israelites, and 1850 for the Jews.</p>",
+      "citations": [
+        {
+          "book": "ROM",
+          "chapter": 11,
+          "verses": [
+            [
+              25,
+              25
+            ]
+          ],
+          "label": "Romans 11:25"
+        },
+        {
+          "book": "HOS",
+          "chapter": 6,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Hosea 6:2"
+        }
+      ]
+    },
+    "hos3-n14": {
+      "marker": "9",
+      "kind": "note",
+      "anchor": "king",
+      "html": "<p>Without any civil or ecclesiastical constitution, ch. 10. 3. Je. 15. 4, 5.</p>",
+      "citations": [
+        {
+          "book": "HOS",
+          "chapter": 10,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Hosea 10:3"
+        },
+        {
+          "book": "JER",
+          "chapter": 15,
+          "verses": [
+            [
+              4,
+              4
+            ],
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Jeremiah 15:4, 5"
+        }
+      ]
+    },
+    "hos3-n15": {
+      "marker": "1",
+      "kind": "reading",
+      "anchor": "image",
+      "html": "<p>Heb. <i>a standing image or statue</i>, Is. 19. 19, 20.</p>",
+      "citations": [
+        {
+          "book": "ISA",
+          "chapter": 19,
+          "verses": [
+            [
+              19,
+              19
+            ],
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Isaiah 19:19, 20"
+        }
+      ]
+    },
+    "hos3-n16": {
+      "marker": "g",
+      "kind": "ref",
+      "anchor": "Afterward",
+      "html": "<p class=\"note-refs\">Is. 11. 11; 27. 12, 13; 66. 19. Je. 23. 5–8. Eze. 20. 38, 40, 41; xxxiv. xxxvi. xxxvii. Am. 9. 11–15. Je. xxx.–xxxiii. Is. 55. 3, 4. Ps. 89. 20–36.</p>",
+      "citations": [
+        {
+          "book": "ISA",
+          "chapter": 11,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Isaiah 11:11"
+        },
+        {
+          "book": "ISA",
+          "chapter": 27,
+          "verses": [
+            [
+              12,
+              12
+            ],
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "Isaiah 27:12, 13"
+        },
+        {
+          "book": "ISA",
+          "chapter": 66,
+          "verses": [
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Isaiah 66:19"
+        },
+        {
+          "book": "JER",
+          "chapter": 23,
+          "verses": [
+            [
+              5,
+              8
+            ]
+          ],
+          "label": "Jeremiah 23:5–8"
+        },
+        {
+          "book": "EZK",
+          "chapter": 20,
+          "verses": [
+            [
+              38,
+              38
+            ],
+            [
+              40,
+              40
+            ],
+            [
+              41,
+              41
+            ]
+          ],
+          "label": "Ezekiel 20:38, 40, 41"
+        },
+        {
+          "book": "AMO",
+          "chapter": 9,
+          "verses": [
+            [
+              11,
+              15
+            ]
+          ],
+          "label": "Amos 9:11–15"
+        },
+        {
+          "book": "JER",
+          "chapter": 30,
+          "verses": [
+            [
+              1,
+              24
+            ]
+          ],
+          "whole": true,
+          "label": "Jeremiah 30"
+        },
+        {
+          "book": "ISA",
+          "chapter": 55,
+          "verses": [
+            [
+              3,
+              3
+            ],
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Isaiah 55:3, 4"
+        },
+        {
+          "book": "PSA",
+          "chapter": 89,
+          "verses": [
+            [
+              20,
+              36
+            ]
+          ],
+          "label": "Psalms 89:20–36"
+        }
+      ]
+    },
+    "hos3-n17": {
+      "marker": "h",
+      "kind": "ref",
+      "anchor": "seek",
+      "html": "<p class=\"note-refs\">ch. 5. 15.</p>",
+      "citations": [
+        {
+          "book": "HOS",
+          "chapter": 5,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Hosea 5:15"
+        }
+      ]
+    },
+    "hos3-n18": {
+      "marker": "i",
+      "kind": "ref",
+      "anchor": "David",
+      "html": "<p class=\"note-refs\">Je. 30. 9. Eze. 34. 23, 24.</p>",
+      "citations": [
+        {
+          "book": "JER",
+          "chapter": 30,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Jeremiah 30:9"
+        },
+        {
+          "book": "EZK",
+          "chapter": 34,
+          "verses": [
+            [
+              23,
+              23
+            ],
+            [
+              24,
+              24
+            ]
+          ],
+          "label": "Ezekiel 34:23, 24"
+        }
+      ]
+    },
+    "hos3-n19": {
+      "marker": "2",
+      "kind": "note",
+      "anchor": "David",
+      "html": "<p><i>David</i> signifies ‘beloved,’ which is the name by which the Father acknowledges the Son from heaven, Mat. 3. 17—C.</p>",
+      "citations": [
+        {
+          "book": "MAT",
+          "chapter": 3,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Matthew 3:17"
+        }
+      ]
+    },
+    "hos3-n20": {
+      "marker": "j",
+      "kind": "ref",
+      "anchor": "his",
+      "html": "<p class=\"note-refs\">Je. 33. 9. Eze. 16. 63.</p>",
+      "citations": [
+        {
+          "book": "JER",
+          "chapter": 33,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Jeremiah 33:9"
+        },
+        {
+          "book": "EZK",
+          "chapter": 16,
+          "verses": [
+            [
+              63,
+              63
+            ]
+          ],
+          "label": "Ezekiel 16:63"
+        }
+      ]
+    },
+    "hos3-n21": {
+      "marker": "k",
+      "kind": "ref",
+      "anchor": "latter",
+      "html": "<p class=\"note-refs\">Da. 2. 28. Is. 2. 2, 3. De. 4. 30. Je. 30. 24. Eze. 38. 8, 16. Mi. 4. 1. Ro. 11. 25–32.</p>",
+      "citations": [
+        {
+          "book": "DAN",
+          "chapter": 2,
+          "verses": [
+            [
+              28,
+              28
+            ]
+          ],
+          "label": "Daniel 2:28"
+        },
+        {
+          "book": "ISA",
+          "chapter": 2,
+          "verses": [
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Isaiah 2:2, 3"
+        },
+        {
+          "book": "DEU",
+          "chapter": 4,
+          "verses": [
+            [
+              30,
+              30
+            ]
+          ],
+          "label": "Deuteronomy 4:30"
+        },
+        {
+          "book": "JER",
+          "chapter": 30,
+          "verses": [
+            [
+              24,
+              24
+            ]
+          ],
+          "label": "Jeremiah 30:24"
+        },
+        {
+          "book": "EZK",
+          "chapter": 38,
+          "verses": [
+            [
+              8,
+              8
+            ],
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Ezekiel 38:8, 16"
+        },
+        {
+          "book": "MIC",
+          "chapter": 4,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Micah 4:1"
+        },
+        {
+          "book": "ROM",
+          "chapter": 11,
+          "verses": [
+            [
+              25,
+              32
+            ]
+          ],
+          "label": "Romans 11:25–32"
+        }
+      ]
+    }
+  },
+  "verseCommentary": {
+    "title": "CHAPTER III.",
+    "items": [
+      {
+        "heading": "Ver. 2–5.",
+        "paragraphs": [
+          "Ver. 2. Hosea’s purchasing back his whorish wife at the price of a slave, denotes that base and disgraceful bondage in which the Israelites should long continue. 3, 4. This shows that the Israelites and Jews should, in the most deplorable manner, continue many ages without either civil or ecclesiastical establishment, neither worshipping the true God aright, nor professing regard to the idols of the nations. 5. But after the captivity, and especially in the beginning of the spiritual kingdom, shall all the Hebrew tribes, through the marvellous kindness of God, be converted to the Christian faith and true worship and fear of God."
+        ]
+      },
+      {
+        "heading": "Ver. 1.",
+        "paragraphs": [
+          "Go yet—go again. The former parable of the unfaithful wife, ch. 1. 2–9, related to ‘the house of Israel,’ ch. 1. 4; that is, to the ten tribes as a kingdom. This parable relates to ‘the children of Israel,’ ch. 2. 10, 11; 3. 2, which name includes the whole ‘twelve tribes scattered abroad.’—Beloved of her friend—her husband, Je. 3. 20; Ca. 5. 16.—Yet an adulteress. Though an adulteress, the emblem of Israel, ‘beloved for the fathers’ sakes,’ notwithstanding all their unfaithfulness. C."
+        ]
+      },
+      {
+        "heading": "Ver. 3.",
+        "paragraphs": [
+          "The dispersion of Israel was to cure them of idolatry—justly characterized as adultery, because idolatry and licentiousness have, in all ages, been intimately, if not inseparably, united. C."
+        ]
+      }
+    ]
+  },
+  "reflections": {
+    "title": "Chapter III. Reflections.",
+    "paragraphs": [
+      "It is very difficult to instruct or reclaim hardened professors. Precept must be upon precept, and sign upon sign. And the kindness of God seems long lost upon obstinate sinners. Sharply he must afflict them, even while he waits to be gracious: and long and disgraceful distress must teach them to value his kind returns. But happy are those afflictions which restrain us from using sinful means of relief, or which restrain us from following after idols. And thrice happy is it when both favours and frowns effectually draw us to Jesus Christ and his service. It is only in him that we can find JEHOVAH as ours, or taste of his heart-constraining goodness."
+    ],
+    "continues": false
+  },
+  "prev": 2,
+  "next": 4,
+  "source": {
+    "pages": "1410"
+  }
+}

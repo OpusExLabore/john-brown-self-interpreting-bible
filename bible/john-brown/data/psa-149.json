@@ -1,0 +1,875 @@
+{
+  "book": "Psalms",
+  "bookCode": "PSA",
+  "chapter": 149,
+  "chapterLabel": "CXLIX",
+  "title": "Psalms 149",
+  "summary": "<b>1</b> The prophet exhorteth to praise God for his love to the church, <b>5</b> and for that power which he hath given to his saints.",
+  "verses": [
+    {
+      "n": 1,
+      "html": "Praise ye the LORD.[[psa149-n01]] Sing[[psa149-n02]] unto the LORD a new song,[[psa149-n03]] <em class=\"supplied\">and</em> his praise in the congregation of saints.[[psa149-n04]]"
+    },
+    {
+      "n": 2,
+      "html": "Let[[psa149-n05]] Israel rejoice in him that [[psa149-n06]]made him: let the children of Zion be joyful in their King.[[psa149-n07]]"
+    },
+    {
+      "n": 3,
+      "html": "Let[[psa149-n08]] them praise his name in the [[psa149-n09]]dance: let them sing praises unto him with the timbrel and harp."
+    },
+    {
+      "n": 4,
+      "html": "For[[psa149-n10]] the LORD taketh pleasure in his people: [[psa149-n11]]he will beautify the meek with salvation."
+    },
+    {
+      "n": 5,
+      "html": "Let[[psa149-n12]] the saints be joyful in glory: let them sing aloud [[psa149-n13]]upon their beds.[[psa149-n14]]"
+    },
+    {
+      "n": 6,
+      "html": "<em class=\"supplied\">Let</em>[[psa149-n15]] the high <em class=\"supplied\">praises</em> of God <em class=\"supplied\">be</em> in their mouth,[[psa149-n16]] and a [[psa149-n17]]twoedged sword in their hand;"
+    },
+    {
+      "n": 7,
+      "html": "To[[psa149-n18]] execute vengeance upon the heathen, <em class=\"supplied\">and</em> punishments upon the people;"
+    },
+    {
+      "n": 8,
+      "html": "To bind their kings with chains, and their nobles with fetters of iron;"
+    },
+    {
+      "n": 9,
+      "html": "To[[psa149-n19]] execute upon them the judgment [[psa149-n20]]written: [[psa149-n21]]this honour have all his saints. Praise ye the LORD."
+    }
+  ],
+  "notes": {
+    "psa149-n01": {
+      "marker": "1",
+      "kind": "reading",
+      "anchor": "LORD",
+      "html": "<p>Heb. <i>Hallelujah</i>, Ps. 104. 35; 106. 1.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 104,
+          "verses": [
+            [
+              35,
+              35
+            ]
+          ],
+          "label": "Psalms 104:35"
+        },
+        {
+          "book": "PSA",
+          "chapter": 106,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Psalms 106:1"
+        }
+      ]
+    },
+    "psa149-n02": {
+      "marker": "a",
+      "kind": "ref",
+      "anchor": "Sing",
+      "html": "<p class=\"note-refs\">Ps. 33. 1–3; 68. 26; 89. 7; xcv.–c. cxxxiv.–cxxxvi. cxlv.–cl.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 33,
+          "verses": [
+            [
+              1,
+              3
+            ]
+          ],
+          "label": "Psalms 33:1–3"
+        },
+        {
+          "book": "PSA",
+          "chapter": 68,
+          "verses": [
+            [
+              26,
+              26
+            ]
+          ],
+          "label": "Psalms 68:26"
+        },
+        {
+          "book": "PSA",
+          "chapter": 89,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Psalms 89:7"
+        }
+      ]
+    },
+    "psa149-n03": {
+      "marker": "2",
+      "kind": "note",
+      "anchor": "song",
+      "html": "<p>See note on Ps. 96. 1.—C.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 96,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Psalms 96:1"
+        }
+      ]
+    },
+    "psa149-n04": {
+      "marker": "3",
+      "kind": "note",
+      "anchor": "saints",
+      "html": "<p>Them that are sanctified in Christ Jesus, 1 Co. 1. 2.—C.</p>",
+      "citations": [
+        {
+          "book": "1CO",
+          "chapter": 1,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "1 Corinthians 1:2"
+        }
+      ]
+    },
+    "psa149-n05": {
+      "marker": "b",
+      "kind": "ref",
+      "anchor": "Let",
+      "html": "<p class=\"note-refs\">Ps. 22. 23; 118. 3, 4; 135. 19, 20.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 22,
+          "verses": [
+            [
+              23,
+              23
+            ]
+          ],
+          "label": "Psalms 22:23"
+        },
+        {
+          "book": "PSA",
+          "chapter": 118,
+          "verses": [
+            [
+              3,
+              3
+            ],
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Psalms 118:3, 4"
+        },
+        {
+          "book": "PSA",
+          "chapter": 135,
+          "verses": [
+            [
+              19,
+              19
+            ],
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Psalms 135:19, 20"
+        }
+      ]
+    },
+    "psa149-n06": {
+      "marker": "c",
+      "kind": "ref",
+      "anchor": "made",
+      "html": "<p class=\"note-refs\">Ps. 100. 3. Is. 54. 5. Mat. 21. 5. 1 Ti. 6. 15.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 100,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Psalms 100:3"
+        },
+        {
+          "book": "ISA",
+          "chapter": 54,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Isaiah 54:5"
+        },
+        {
+          "book": "MAT",
+          "chapter": 21,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Matthew 21:5"
+        },
+        {
+          "book": "1TI",
+          "chapter": 6,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "1 Timothy 6:15"
+        }
+      ]
+    },
+    "psa149-n07": {
+      "marker": "4",
+      "kind": "note",
+      "anchor": "King",
+      "html": "<p>Zion signifies a monument, a sepulchre, a turret, dryness; and in any sense the regenerate believer is truly a ‘child of Zion.’—C.</p>",
+      "citations": []
+    },
+    "psa149-n08": {
+      "marker": "d",
+      "kind": "ref",
+      "anchor": "Let",
+      "html": "<p class=\"note-refs\">Ps. 33. 2; 81. 2, 3; 68. 25; 150. 3–5. Re. 7. 9; 14. 2.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 33,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Psalms 33:2"
+        },
+        {
+          "book": "PSA",
+          "chapter": 81,
+          "verses": [
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Psalms 81:2, 3"
+        },
+        {
+          "book": "PSA",
+          "chapter": 68,
+          "verses": [
+            [
+              25,
+              25
+            ]
+          ],
+          "label": "Psalms 68:25"
+        },
+        {
+          "book": "PSA",
+          "chapter": 150,
+          "verses": [
+            [
+              3,
+              5
+            ]
+          ],
+          "label": "Psalms 150:3–5"
+        },
+        {
+          "book": "REV",
+          "chapter": 7,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Revelation 7:9"
+        },
+        {
+          "book": "REV",
+          "chapter": 14,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Revelation 14:2"
+        }
+      ]
+    },
+    "psa149-n09": {
+      "marker": "5",
+      "kind": "reading",
+      "anchor": "dance",
+      "html": "<p>Or, <i>with the pipe</i>.</p>",
+      "citations": []
+    },
+    "psa149-n10": {
+      "marker": "e",
+      "kind": "ref",
+      "anchor": "For",
+      "html": "<p class=\"note-refs\">Ps. 147. 10, 11; 35. 27. Pr. 11. 20. Is. 62. 3–5. Zep. 3. 17.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 147,
+          "verses": [
+            [
+              10,
+              10
+            ],
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Psalms 147:10, 11"
+        },
+        {
+          "book": "PSA",
+          "chapter": 35,
+          "verses": [
+            [
+              27,
+              27
+            ]
+          ],
+          "label": "Psalms 35:27"
+        },
+        {
+          "book": "PRO",
+          "chapter": 11,
+          "verses": [
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Proverbs 11:20"
+        },
+        {
+          "book": "ISA",
+          "chapter": 62,
+          "verses": [
+            [
+              3,
+              5
+            ]
+          ],
+          "label": "Isaiah 62:3–5"
+        },
+        {
+          "book": "ZEP",
+          "chapter": 3,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Zephaniah 3:17"
+        }
+      ]
+    },
+    "psa149-n11": {
+      "marker": "g",
+      "kind": "ref",
+      "anchor": "he",
+      "html": "<p class=\"note-refs\">Is. 61. 10. Ps. 132. 16; 91. 15, 16.</p>",
+      "citations": [
+        {
+          "book": "ISA",
+          "chapter": 61,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Isaiah 61:10"
+        },
+        {
+          "book": "PSA",
+          "chapter": 132,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Psalms 132:16"
+        },
+        {
+          "book": "PSA",
+          "chapter": 91,
+          "verses": [
+            [
+              15,
+              15
+            ],
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Psalms 91:15, 16"
+        }
+      ]
+    },
+    "psa149-n12": {
+      "marker": "h",
+      "kind": "ref",
+      "anchor": "Let",
+      "html": "<p class=\"note-refs\">Ps. 33. 1; 118. 15; 145. 10.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 33,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Psalms 33:1"
+        },
+        {
+          "book": "PSA",
+          "chapter": 118,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Psalms 118:15"
+        },
+        {
+          "book": "PSA",
+          "chapter": 145,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Psalms 145:10"
+        }
+      ]
+    },
+    "psa149-n13": {
+      "marker": "i",
+      "kind": "ref",
+      "anchor": "upon",
+      "html": "<p class=\"note-refs\">Ps. 42. 8; 63. 6. Job 35. 10.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 42,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Psalms 42:8"
+        },
+        {
+          "book": "PSA",
+          "chapter": 63,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Psalms 63:6"
+        },
+        {
+          "book": "JOB",
+          "chapter": 35,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Job 35:10"
+        }
+      ]
+    },
+    "psa149-n14": {
+      "marker": "6",
+      "kind": "note",
+      "anchor": "beds",
+      "html": "<p>Not beds of sleep, but of rest, He. 4. 9.—C.</p>",
+      "citations": [
+        {
+          "book": "HEB",
+          "chapter": 4,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Hebrews 4:9"
+        }
+      ]
+    },
+    "psa149-n15": {
+      "marker": "j",
+      "kind": "ref",
+      "anchor": "Let",
+      "html": "<p class=\"note-refs\">Ps. 81. 14. Lu. 2. 14. Re. 5. 9; 7. 10, 12.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 81,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Psalms 81:14"
+        },
+        {
+          "book": "LUK",
+          "chapter": 2,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Luke 2:14"
+        },
+        {
+          "book": "REV",
+          "chapter": 5,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Revelation 5:9"
+        },
+        {
+          "book": "REV",
+          "chapter": 7,
+          "verses": [
+            [
+              10,
+              10
+            ],
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Revelation 7:10, 12"
+        }
+      ]
+    },
+    "psa149-n16": {
+      "marker": "7",
+      "kind": "reading",
+      "anchor": "mouth",
+      "html": "<p>Heb. <i>throat</i>.</p>",
+      "citations": []
+    },
+    "psa149-n17": {
+      "marker": "k",
+      "kind": "ref",
+      "anchor": "twoedged",
+      "html": "<p class=\"note-refs\">He. 4. 12. Ep. 6. 17. Re. 1. 16.</p>",
+      "citations": [
+        {
+          "book": "HEB",
+          "chapter": 4,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Hebrews 4:12"
+        },
+        {
+          "book": "EPH",
+          "chapter": 6,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Ephesians 6:17"
+        },
+        {
+          "book": "REV",
+          "chapter": 1,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Revelation 1:16"
+        }
+      ]
+    },
+    "psa149-n18": {
+      "marker": "l",
+      "kind": "ref",
+      "anchor": "To",
+      "html": "<p class=\"note-refs\">Re. 6. 13–17; 19. 14–21; 11. 15–18, with Jos. vi.–xii.</p>",
+      "citations": [
+        {
+          "book": "REV",
+          "chapter": 6,
+          "verses": [
+            [
+              13,
+              17
+            ]
+          ],
+          "label": "Revelation 6:13–17"
+        },
+        {
+          "book": "REV",
+          "chapter": 19,
+          "verses": [
+            [
+              14,
+              21
+            ]
+          ],
+          "label": "Revelation 19:14–21"
+        },
+        {
+          "book": "REV",
+          "chapter": 11,
+          "verses": [
+            [
+              15,
+              18
+            ]
+          ],
+          "label": "Revelation 11:15–18"
+        },
+        {
+          "book": "JOS",
+          "chapter": 6,
+          "verses": [
+            [
+              1,
+              27
+            ]
+          ],
+          "whole": true,
+          "label": "Joshua 6"
+        }
+      ]
+    },
+    "psa149-n19": {
+      "marker": "n",
+      "kind": "ref",
+      "anchor": "To",
+      "html": "<p class=\"note-refs\">De. 32. 41, 43. Nu. 24. 17. Re. 17. 14, 16.</p>",
+      "citations": [
+        {
+          "book": "DEU",
+          "chapter": 32,
+          "verses": [
+            [
+              41,
+              41
+            ],
+            [
+              43,
+              43
+            ]
+          ],
+          "label": "Deuteronomy 32:41, 43"
+        },
+        {
+          "book": "NUM",
+          "chapter": 24,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Numbers 24:17"
+        },
+        {
+          "book": "REV",
+          "chapter": 17,
+          "verses": [
+            [
+              14,
+              14
+            ],
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Revelation 17:14, 16"
+        }
+      ]
+    },
+    "psa149-n20": {
+      "marker": "8",
+      "kind": "note",
+      "anchor": "written",
+      "html": "<p>As conjoint judges with Christ, 1 Co. 6. 2.—C.</p>",
+      "citations": [
+        {
+          "book": "1CO",
+          "chapter": 6,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "1 Corinthians 6:2"
+        }
+      ]
+    },
+    "psa149-n21": {
+      "marker": "o",
+      "kind": "ref",
+      "anchor": "this",
+      "html": "<p class=\"note-refs\">Ps. 148. 14. Ro. 8. 37; 16. 20. 1 Jn. 5. 4.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 148,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Psalms 148:14"
+        },
+        {
+          "book": "ROM",
+          "chapter": 8,
+          "verses": [
+            [
+              37,
+              37
+            ]
+          ],
+          "label": "Romans 8:37"
+        },
+        {
+          "book": "ROM",
+          "chapter": 16,
+          "verses": [
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Romans 16:20"
+        },
+        {
+          "book": "1JN",
+          "chapter": 5,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "1 John 5:4"
+        }
+      ]
+    }
+  },
+  "verseCommentary": {
+    "title": "PSALM CXLIX.",
+    "items": [
+      {
+        "heading": "Ver. 2.",
+        "paragraphs": [
+          "Israel. They that have obtained a ‘new name,’ who wrestle with God in prayer, and prevail, by faith, in the name of Jesus, Ge. 32. 24, 28; Ho. 12. 3, 4; Jn. 14. 13. C."
+        ]
+      },
+      {
+        "heading": "Ver. 3.",
+        "paragraphs": [
+          "Dance. The word translated dance signifies a pipe, or some other fistular instrument of music, and not any mode of marching or saltation. C."
+        ]
+      },
+      {
+        "heading": "Ver. 6.",
+        "paragraphs": [
+          "Two-edged sword. The two-edged sword of the Word—the law of fire and the gospel of grace, Ep. 6. 17; He. 4. 12; De. 33. 2; Ac. 20. 24; Tit. 2. 11. C."
+        ]
+      }
+    ]
+  },
+  "reflections": {
+    "title": "Chapter CXLIX. Reflections.",
+    "paragraphs": [
+      "Behold here Jesus and his gospel church chiefly in her millennial state. He and his people mutually rejoice in one another:—while they praise him, he imparts the blessings of salvation to them; and while he goes forth in his chariots of salvation, conquering sinners by his grace, or in his chariots of judgment, to oppose his Jewish, heathen, and anti-christian enemies, by their prayers and influence they work together with him."
+    ],
+    "continues": false
+  },
+  "prev": 148,
+  "next": 150,
+  "source": {
+    "pages": "1079"
+  }
+}

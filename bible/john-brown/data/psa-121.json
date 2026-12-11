@@ -1,0 +1,741 @@
+{
+  "book": "Psalms",
+  "bookCode": "PSA",
+  "chapter": 121,
+  "chapterLabel": "CXXI",
+  "title": "Psalms 121",
+  "summary": "The great safety of the godly, who put their trust in God’s protection.",
+  "verses": [
+    {
+      "n": 1,
+      "html": "I will lift[[psa121-n01]] up mine eyes unto the hills, from whence cometh my help.[[psa121-n02]]"
+    },
+    {
+      "n": 2,
+      "html": "My[[psa121-n03]] help <em class=\"supplied\">cometh</em> from the LORD, which made heaven and earth."
+    },
+    {
+      "n": 3,
+      "html": "He[[psa121-n04]] will not suffer thy foot to be moved: he that keepeth thee will not slumber."
+    },
+    {
+      "n": 4,
+      "html": "Behold,[[psa121-n05]] he that keepeth Israel shall neither slumber nor sleep."
+    },
+    {
+      "n": 5,
+      "html": "The LORD <em class=\"supplied\">is</em> thy keeper: [[psa121-n06]]the LORD <em class=\"supplied\">is</em> thy shade upon thy right hand.[[psa121-n07]]"
+    },
+    {
+      "n": 6,
+      "html": "The[[psa121-n08]] sun shall not smite thee by day, nor the moon by night."
+    },
+    {
+      "n": 7,
+      "html": "The[[psa121-n09]] LORD shall preserve thee from all evil: he shall preserve thy soul."
+    },
+    {
+      "n": 8,
+      "html": "The[[psa121-n10]] LORD shall preserve thy going out, and thy coming in, from this time forth, and even for evermore."
+    }
+  ],
+  "notes": {
+    "psa121-n01": {
+      "marker": "b",
+      "kind": "ref",
+      "anchor": "lift",
+      "html": "<p class=\"note-refs\">Ps. 87. 1; 76. 2; 2. 6; 3. 4; 9. 11; 123. 1.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 87,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Psalms 87:1"
+        },
+        {
+          "book": "PSA",
+          "chapter": 76,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Psalms 76:2"
+        },
+        {
+          "book": "PSA",
+          "chapter": 2,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Psalms 2:6"
+        },
+        {
+          "book": "PSA",
+          "chapter": 3,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Psalms 3:4"
+        },
+        {
+          "book": "PSA",
+          "chapter": 9,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Psalms 9:11"
+        },
+        {
+          "book": "PSA",
+          "chapter": 123,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Psalms 123:1"
+        }
+      ]
+    },
+    "psa121-n02": {
+      "marker": "1",
+      "kind": "reading",
+      "anchor": "help",
+      "html": "<p>Or, <i>Shall I lift up mine eyes to the hills? whence should my help come?</i> Je. 3. 23.</p>",
+      "citations": [
+        {
+          "book": "JER",
+          "chapter": 3,
+          "verses": [
+            [
+              23,
+              23
+            ]
+          ],
+          "label": "Jeremiah 3:23"
+        }
+      ]
+    },
+    "psa121-n03": {
+      "marker": "c",
+      "kind": "ref",
+      "anchor": "My",
+      "html": "<p class=\"note-refs\">Ho. 13. 9. Ps. 124. 8; 3. 8; 18. 32–48.</p>",
+      "citations": [
+        {
+          "book": "HOS",
+          "chapter": 13,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Hosea 13:9"
+        },
+        {
+          "book": "PSA",
+          "chapter": 124,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Psalms 124:8"
+        },
+        {
+          "book": "PSA",
+          "chapter": 3,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Psalms 3:8"
+        },
+        {
+          "book": "PSA",
+          "chapter": 18,
+          "verses": [
+            [
+              32,
+              48
+            ]
+          ],
+          "label": "Psalms 18:32–48"
+        }
+      ]
+    },
+    "psa121-n04": {
+      "marker": "d",
+      "kind": "ref",
+      "anchor": "He",
+      "html": "<p class=\"note-refs\">1 Sa. 2. 9. Pr. 3. 25, 26. De. 33. 3. Ps. 62. 2; 37. 24. 1 Pe. 1. 5. Jude 1. Jn. 10. 28, 29.</p>",
+      "citations": [
+        {
+          "book": "1SA",
+          "chapter": 2,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "1 Samuel 2:9"
+        },
+        {
+          "book": "PRO",
+          "chapter": 3,
+          "verses": [
+            [
+              25,
+              25
+            ],
+            [
+              26,
+              26
+            ]
+          ],
+          "label": "Proverbs 3:25, 26"
+        },
+        {
+          "book": "DEU",
+          "chapter": 33,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Deuteronomy 33:3"
+        },
+        {
+          "book": "PSA",
+          "chapter": 62,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Psalms 62:2"
+        },
+        {
+          "book": "PSA",
+          "chapter": 37,
+          "verses": [
+            [
+              24,
+              24
+            ]
+          ],
+          "label": "Psalms 37:24"
+        },
+        {
+          "book": "1PE",
+          "chapter": 1,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "1 Peter 1:5"
+        },
+        {
+          "book": "JUD",
+          "chapter": 1,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Jude 1:1"
+        },
+        {
+          "book": "JHN",
+          "chapter": 10,
+          "verses": [
+            [
+              28,
+              28
+            ],
+            [
+              29,
+              29
+            ]
+          ],
+          "label": "John 10:28, 29"
+        }
+      ]
+    },
+    "psa121-n05": {
+      "marker": "e",
+      "kind": "ref",
+      "anchor": "Behold",
+      "html": "<p class=\"note-refs\">Is. 27. 3. 1 Ki. 18. 27. Ps. 27. 1; 32. 7, 8; 44. 23. Ge. 28. 15. De. 32. 10.</p>",
+      "citations": [
+        {
+          "book": "ISA",
+          "chapter": 27,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Isaiah 27:3"
+        },
+        {
+          "book": "1KI",
+          "chapter": 18,
+          "verses": [
+            [
+              27,
+              27
+            ]
+          ],
+          "label": "1 Kings 18:27"
+        },
+        {
+          "book": "PSA",
+          "chapter": 27,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Psalms 27:1"
+        },
+        {
+          "book": "PSA",
+          "chapter": 32,
+          "verses": [
+            [
+              7,
+              7
+            ],
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Psalms 32:7, 8"
+        },
+        {
+          "book": "PSA",
+          "chapter": 44,
+          "verses": [
+            [
+              23,
+              23
+            ]
+          ],
+          "label": "Psalms 44:23"
+        },
+        {
+          "book": "GEN",
+          "chapter": 28,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Genesis 28:15"
+        },
+        {
+          "book": "DEU",
+          "chapter": 32,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Deuteronomy 32:10"
+        }
+      ]
+    },
+    "psa121-n06": {
+      "marker": "g",
+      "kind": "ref",
+      "anchor": "the",
+      "html": "<p class=\"note-refs\">Is. 25. 4; 32. 2; 4. 6. Ex. 13. 21. Ps. 16. 8; 109. 31. Ca. 3. 3.</p>",
+      "citations": [
+        {
+          "book": "ISA",
+          "chapter": 25,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Isaiah 25:4"
+        },
+        {
+          "book": "ISA",
+          "chapter": 32,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Isaiah 32:2"
+        },
+        {
+          "book": "ISA",
+          "chapter": 4,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Isaiah 4:6"
+        },
+        {
+          "book": "EXO",
+          "chapter": 13,
+          "verses": [
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "Exodus 13:21"
+        },
+        {
+          "book": "PSA",
+          "chapter": 16,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Psalms 16:8"
+        },
+        {
+          "book": "PSA",
+          "chapter": 109,
+          "verses": [
+            [
+              31,
+              31
+            ]
+          ],
+          "label": "Psalms 109:31"
+        },
+        {
+          "book": "SNG",
+          "chapter": 3,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Song of Solomon 3:3"
+        }
+      ]
+    },
+    "psa121-n07": {
+      "marker": "2",
+      "kind": "note",
+      "anchor": "hand",
+      "html": "<p>Long exposure to the direct rays of an eastern sun causes intense suffering, and often results in death. The image here is therefore expressive as it is beautiful. The Lord is a shade to his people. He preserves them from the greatest calamities, and defends them from all danger.—P.</p>",
+      "citations": []
+    },
+    "psa121-n08": {
+      "marker": "h",
+      "kind": "ref",
+      "anchor": "The",
+      "html": "<p class=\"note-refs\">Ps. 91. 5, 10. Is. 49. 10. Re. 7. 16. Ge. 31. 40.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 91,
+          "verses": [
+            [
+              5,
+              5
+            ],
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Psalms 91:5, 10"
+        },
+        {
+          "book": "ISA",
+          "chapter": 49,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Isaiah 49:10"
+        },
+        {
+          "book": "REV",
+          "chapter": 7,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Revelation 7:16"
+        },
+        {
+          "book": "GEN",
+          "chapter": 31,
+          "verses": [
+            [
+              40,
+              40
+            ]
+          ],
+          "label": "Genesis 31:40"
+        }
+      ]
+    },
+    "psa121-n09": {
+      "marker": "i",
+      "kind": "ref",
+      "anchor": "The",
+      "html": "<p class=\"note-refs\">2 Ti. 4. 18. Is. 27. 3. Job 5. 19–23. Ps. 94. 18, 19. Re. 21. 3, 4; 22. 3. Jn. 17. 12, 15.</p>",
+      "citations": [
+        {
+          "book": "2TI",
+          "chapter": 4,
+          "verses": [
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "2 Timothy 4:18"
+        },
+        {
+          "book": "ISA",
+          "chapter": 27,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Isaiah 27:3"
+        },
+        {
+          "book": "JOB",
+          "chapter": 5,
+          "verses": [
+            [
+              19,
+              23
+            ]
+          ],
+          "label": "Job 5:19–23"
+        },
+        {
+          "book": "PSA",
+          "chapter": 94,
+          "verses": [
+            [
+              18,
+              18
+            ],
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Psalms 94:18, 19"
+        },
+        {
+          "book": "REV",
+          "chapter": 21,
+          "verses": [
+            [
+              3,
+              3
+            ],
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Revelation 21:3, 4"
+        },
+        {
+          "book": "REV",
+          "chapter": 22,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Revelation 22:3"
+        },
+        {
+          "book": "JHN",
+          "chapter": 17,
+          "verses": [
+            [
+              12,
+              12
+            ],
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "John 17:12, 15"
+        }
+      ]
+    },
+    "psa121-n10": {
+      "marker": "j",
+      "kind": "ref",
+      "anchor": "The",
+      "html": "<p class=\"note-refs\">De. 28. 6; 33. 3. Pr. 2. 8; 3. 6. 1 Sa. 2. 9. 1 Pe. 1. 5. Ps. 1. 3.</p>",
+      "citations": [
+        {
+          "book": "DEU",
+          "chapter": 28,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Deuteronomy 28:6"
+        },
+        {
+          "book": "DEU",
+          "chapter": 33,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Deuteronomy 33:3"
+        },
+        {
+          "book": "PRO",
+          "chapter": 2,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Proverbs 2:8"
+        },
+        {
+          "book": "PRO",
+          "chapter": 3,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Proverbs 3:6"
+        },
+        {
+          "book": "1SA",
+          "chapter": 2,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "1 Samuel 2:9"
+        },
+        {
+          "book": "1PE",
+          "chapter": 1,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "1 Peter 1:5"
+        },
+        {
+          "book": "PSA",
+          "chapter": 1,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Psalms 1:3"
+        }
+      ]
+    }
+  },
+  "verseCommentary": {
+    "title": "PSALM CXXI.",
+    "items": [
+      {
+        "heading": "Ver. 1.",
+        "paragraphs": [
+          "The margin, Boothroyd, and other high authorities, read this verse as two questions, and this sense seems preferable. C."
+        ]
+      },
+      {
+        "heading": "Ver. 3.",
+        "paragraphs": [
+          "Recollecting first that this, being a promise of the Spirit, must be true—then there will be little difficulty in concluding that such a promise could only be realized in Christ. See also ver. 7, 8. Here the church, by the Spirit, replies to Christ, and ministers to him promises nearly parallel to those in Ps. xci. C."
+        ]
+      }
+    ]
+  },
+  "reflections": {
+    "title": "Chapter CXXI. Reflections.",
+    "paragraphs": [
+      "In every difficulty our eyes ought to be fixed on God, in his temple, his Christ, his heaven, as the author of our help, protection, and deliverance. He is a sure refuge to them who flee to him; and with him nothing is impossible. In him nothing good can be wanting, no direction, no preservation; and in him no troubles can hurt us."
+    ],
+    "continues": false
+  },
+  "prev": 120,
+  "next": 122,
+  "source": {
+    "pages": "1067, 1069"
+  }
+}

@@ -1,0 +1,918 @@
+{
+  "book": "Psalms",
+  "bookCode": "PSA",
+  "chapter": 98,
+  "chapterLabel": "XCVIII",
+  "title": "Psalms 98",
+  "summary": "<b>1</b> The psalmist exhorteth the Jews, <b>4</b> the Gentiles, <b>7</b> and all the creatures to praise God.",
+  "verses": [
+    {
+      "n": 1,
+      "html": "O sing[[psa98-n01]] unto the LORD a new song;[[psa98-n02]] for he hath done marvellous things: [[psa98-n03]]his right hand, and his holy arm, hath gotten him the victory."
+    },
+    {
+      "n": 2,
+      "html": "The[[psa98-n04]] LORD hath made known his salvation: his righteousness hath he openly shewed[[psa98-n05]] in the sight of the heathen."
+    },
+    {
+      "n": 3,
+      "html": "He[[psa98-n06]] hath remembered his mercy and his truth toward the house of Israel: [[psa98-n07]]all the ends of the earth have seen the salvation of our God.[[psa98-n08]]"
+    },
+    {
+      "n": 4,
+      "html": "Make[[psa98-n09]] a joyful noise unto the LORD, all the earth: make a loud noise, and rejoice, and sing praise."
+    },
+    {
+      "n": 5,
+      "html": "Sing[[psa98-n10]] unto the LORD with the harp; with the harp, and the voice of a psalm."
+    },
+    {
+      "n": 6,
+      "html": "With trumpets and sound of cornet make a joyful noise before the LORD, the King."
+    },
+    {
+      "n": 7,
+      "html": "Let[[psa98-n11]] the sea roar, and the fulness thereof; the world, and they that dwell therein."
+    },
+    {
+      "n": 8,
+      "html": "Let the floods clap <em class=\"supplied\">their</em> hands: let the hills be joyful together"
+    },
+    {
+      "n": 9,
+      "html": "Before[[psa98-n12]] the LORD; for he cometh to judge the earth: with righteousness shall he judge the world, and the people with equity."
+    }
+  ],
+  "notes": {
+    "psa98-n01": {
+      "marker": "a",
+      "kind": "ref",
+      "anchor": "sing",
+      "html": "<p class=\"note-refs\">Ps. 33. 3; 96. 1. Is. 42. 10. Re. 15. 3, 4; 14. 3.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 33,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Psalms 33:3"
+        },
+        {
+          "book": "PSA",
+          "chapter": 96,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Psalms 96:1"
+        },
+        {
+          "book": "ISA",
+          "chapter": 42,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Isaiah 42:10"
+        },
+        {
+          "book": "REV",
+          "chapter": 15,
+          "verses": [
+            [
+              3,
+              3
+            ],
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Revelation 15:3, 4"
+        },
+        {
+          "book": "REV",
+          "chapter": 14,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Revelation 14:3"
+        }
+      ]
+    },
+    "psa98-n02": {
+      "marker": "1",
+      "kind": "note",
+      "anchor": "song",
+      "html": "<p>See note on Ps. 96. 1.—C.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 96,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Psalms 96:1"
+        }
+      ]
+    },
+    "psa98-n03": {
+      "marker": "b",
+      "kind": "ref",
+      "anchor": "his",
+      "html": "<p class=\"note-refs\">Ex. 15. 6. Is. 59. 16; 63. 5. Da. 9. 24. Col. 2. 15. Ps. 110. 2–6. Re. 6. 2, 17; 11. 17.</p>",
+      "citations": [
+        {
+          "book": "EXO",
+          "chapter": 15,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Exodus 15:6"
+        },
+        {
+          "book": "ISA",
+          "chapter": 59,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Isaiah 59:16"
+        },
+        {
+          "book": "ISA",
+          "chapter": 63,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Isaiah 63:5"
+        },
+        {
+          "book": "DAN",
+          "chapter": 9,
+          "verses": [
+            [
+              24,
+              24
+            ]
+          ],
+          "label": "Daniel 9:24"
+        },
+        {
+          "book": "COL",
+          "chapter": 2,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Colossians 2:15"
+        },
+        {
+          "book": "PSA",
+          "chapter": 110,
+          "verses": [
+            [
+              2,
+              6
+            ]
+          ],
+          "label": "Psalms 110:2–6"
+        },
+        {
+          "book": "REV",
+          "chapter": 6,
+          "verses": [
+            [
+              2,
+              2
+            ],
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Revelation 6:2, 17"
+        },
+        {
+          "book": "REV",
+          "chapter": 11,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Revelation 11:17"
+        }
+      ]
+    },
+    "psa98-n04": {
+      "marker": "c",
+      "kind": "ref",
+      "anchor": "The",
+      "html": "<p class=\"note-refs\">Is. 52. 10; 46. 13; 61. 10. Mar. 16. 15. Tit. 2. 11. Ps. 22. 31.</p>",
+      "citations": [
+        {
+          "book": "ISA",
+          "chapter": 52,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Isaiah 52:10"
+        },
+        {
+          "book": "ISA",
+          "chapter": 46,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "Isaiah 46:13"
+        },
+        {
+          "book": "ISA",
+          "chapter": 61,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Isaiah 61:10"
+        },
+        {
+          "book": "MRK",
+          "chapter": 16,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Mark 16:15"
+        },
+        {
+          "book": "TIT",
+          "chapter": 2,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Titus 2:11"
+        },
+        {
+          "book": "PSA",
+          "chapter": 22,
+          "verses": [
+            [
+              31,
+              31
+            ]
+          ],
+          "label": "Psalms 22:31"
+        }
+      ]
+    },
+    "psa98-n05": {
+      "marker": "2",
+      "kind": "reading",
+      "anchor": "shewed",
+      "html": "<p>Or, <i>revealed</i>, Ro. 1. 17; 3. 21, 22.</p>",
+      "citations": [
+        {
+          "book": "ROM",
+          "chapter": 1,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Romans 1:17"
+        },
+        {
+          "book": "ROM",
+          "chapter": 3,
+          "verses": [
+            [
+              21,
+              21
+            ],
+            [
+              22,
+              22
+            ]
+          ],
+          "label": "Romans 3:21, 22"
+        }
+      ]
+    },
+    "psa98-n06": {
+      "marker": "d",
+      "kind": "ref",
+      "anchor": "He",
+      "html": "<p class=\"note-refs\">Mi. 7. 20. Lu. 1. 54, 68–75.</p>",
+      "citations": [
+        {
+          "book": "MIC",
+          "chapter": 7,
+          "verses": [
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Micah 7:20"
+        },
+        {
+          "book": "LUK",
+          "chapter": 1,
+          "verses": [
+            [
+              54,
+              54
+            ],
+            [
+              68,
+              75
+            ]
+          ],
+          "label": "Luke 1:54, 68–75"
+        }
+      ]
+    },
+    "psa98-n07": {
+      "marker": "e",
+      "kind": "ref",
+      "anchor": "all",
+      "html": "<p class=\"note-refs\">Ro. 10. 12, 18. Is. 52. 10; 45. 22; 42. 6, 7; 49. 8. Lu. 2. 30. He. 2. 3. Tit. 2. 11.</p>",
+      "citations": [
+        {
+          "book": "ROM",
+          "chapter": 10,
+          "verses": [
+            [
+              12,
+              12
+            ],
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Romans 10:12, 18"
+        },
+        {
+          "book": "ISA",
+          "chapter": 52,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Isaiah 52:10"
+        },
+        {
+          "book": "ISA",
+          "chapter": 45,
+          "verses": [
+            [
+              22,
+              22
+            ]
+          ],
+          "label": "Isaiah 45:22"
+        },
+        {
+          "book": "ISA",
+          "chapter": 42,
+          "verses": [
+            [
+              6,
+              6
+            ],
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Isaiah 42:6, 7"
+        },
+        {
+          "book": "ISA",
+          "chapter": 49,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Isaiah 49:8"
+        },
+        {
+          "book": "LUK",
+          "chapter": 2,
+          "verses": [
+            [
+              30,
+              30
+            ]
+          ],
+          "label": "Luke 2:30"
+        },
+        {
+          "book": "HEB",
+          "chapter": 2,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Hebrews 2:3"
+        },
+        {
+          "book": "TIT",
+          "chapter": 2,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Titus 2:11"
+        }
+      ]
+    },
+    "psa98-n08": {
+      "marker": "3",
+      "kind": "note",
+      "anchor": "God",
+      "html": "<p>This psalm was, in all probability, composed to celebrate the dedication of the second temple. It was thus emphatically ‘a new song’—a song in which the grateful nation expressed anew praise &amp; thanks to Jehovah for restoring them to their fatherland, and giving them another temple. All nations had witnessed their humiliation and captivity; and now again all nations could see how JEHOVAH brought salvation to his people.—P.</p>",
+      "citations": []
+    },
+    "psa98-n09": {
+      "marker": "g",
+      "kind": "ref",
+      "anchor": "Make",
+      "html": "<p class=\"note-refs\">Ps. 95. 1; 100. 1; 66. 1, 4; 67. 3, 5; 47. 1, 5–7; 149. 2. Is. 44. 23; 42. 10.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 95,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Psalms 95:1"
+        },
+        {
+          "book": "PSA",
+          "chapter": 100,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Psalms 100:1"
+        },
+        {
+          "book": "PSA",
+          "chapter": 66,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Psalms 66:1, 4"
+        },
+        {
+          "book": "PSA",
+          "chapter": 67,
+          "verses": [
+            [
+              3,
+              3
+            ],
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Psalms 67:3, 5"
+        },
+        {
+          "book": "PSA",
+          "chapter": 47,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              5,
+              7
+            ]
+          ],
+          "label": "Psalms 47:1, 5–7"
+        },
+        {
+          "book": "PSA",
+          "chapter": 149,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Psalms 149:2"
+        },
+        {
+          "book": "ISA",
+          "chapter": 44,
+          "verses": [
+            [
+              23,
+              23
+            ]
+          ],
+          "label": "Isaiah 44:23"
+        },
+        {
+          "book": "ISA",
+          "chapter": 42,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Isaiah 42:10"
+        }
+      ]
+    },
+    "psa98-n10": {
+      "marker": "h",
+      "kind": "ref",
+      "anchor": "Sing",
+      "html": "<p class=\"note-refs\">Ps. 33. 2, 3; 68. 25; 81. 1, 2; 150. 3–5. Re. 14. 2, 3.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 33,
+          "verses": [
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Psalms 33:2, 3"
+        },
+        {
+          "book": "PSA",
+          "chapter": 68,
+          "verses": [
+            [
+              25,
+              25
+            ]
+          ],
+          "label": "Psalms 68:25"
+        },
+        {
+          "book": "PSA",
+          "chapter": 81,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Psalms 81:1, 2"
+        },
+        {
+          "book": "PSA",
+          "chapter": 150,
+          "verses": [
+            [
+              3,
+              5
+            ]
+          ],
+          "label": "Psalms 150:3–5"
+        },
+        {
+          "book": "REV",
+          "chapter": 14,
+          "verses": [
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Revelation 14:2, 3"
+        }
+      ]
+    },
+    "psa98-n11": {
+      "marker": "i",
+      "kind": "ref",
+      "anchor": "Let",
+      "html": "<p class=\"note-refs\">Ps. 96. 11–13. Is. 35. 1, 2; 42. 10–12; 49. 13; 61. 10, 11. Re. xv. xix.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 96,
+          "verses": [
+            [
+              11,
+              13
+            ]
+          ],
+          "label": "Psalms 96:11–13"
+        },
+        {
+          "book": "ISA",
+          "chapter": 35,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Isaiah 35:1, 2"
+        },
+        {
+          "book": "ISA",
+          "chapter": 42,
+          "verses": [
+            [
+              10,
+              12
+            ]
+          ],
+          "label": "Isaiah 42:10–12"
+        },
+        {
+          "book": "ISA",
+          "chapter": 49,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "Isaiah 49:13"
+        },
+        {
+          "book": "ISA",
+          "chapter": 61,
+          "verses": [
+            [
+              10,
+              10
+            ],
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Isaiah 61:10, 11"
+        },
+        {
+          "book": "REV",
+          "chapter": 15,
+          "verses": [
+            [
+              1,
+              8
+            ]
+          ],
+          "whole": true,
+          "label": "Revelation 15"
+        }
+      ]
+    },
+    "psa98-n12": {
+      "marker": "j",
+      "kind": "ref",
+      "anchor": "Before",
+      "html": "<p class=\"note-refs\">Re. 1. 7. Ps. 96. 13; 50. 6; 67. 4; 72. 2, 4; 9. 8; 110. 5, 6. Is. 5. 16. Ge. 18. 25. De. 32. 4. 2 Th. 1. 6–9.</p>",
+      "citations": [
+        {
+          "book": "REV",
+          "chapter": 1,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Revelation 1:7"
+        },
+        {
+          "book": "PSA",
+          "chapter": 96,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "Psalms 96:13"
+        },
+        {
+          "book": "PSA",
+          "chapter": 50,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Psalms 50:6"
+        },
+        {
+          "book": "PSA",
+          "chapter": 67,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Psalms 67:4"
+        },
+        {
+          "book": "PSA",
+          "chapter": 72,
+          "verses": [
+            [
+              2,
+              2
+            ],
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Psalms 72:2, 4"
+        },
+        {
+          "book": "PSA",
+          "chapter": 9,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Psalms 9:8"
+        },
+        {
+          "book": "PSA",
+          "chapter": 110,
+          "verses": [
+            [
+              5,
+              5
+            ],
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Psalms 110:5, 6"
+        },
+        {
+          "book": "ISA",
+          "chapter": 5,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Isaiah 5:16"
+        },
+        {
+          "book": "GEN",
+          "chapter": 18,
+          "verses": [
+            [
+              25,
+              25
+            ]
+          ],
+          "label": "Genesis 18:25"
+        },
+        {
+          "book": "DEU",
+          "chapter": 32,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Deuteronomy 32:4"
+        },
+        {
+          "book": "2TH",
+          "chapter": 1,
+          "verses": [
+            [
+              6,
+              9
+            ]
+          ],
+          "label": "2 Thessalonians 1:6–9"
+        }
+      ]
+    }
+  },
+  "verseCommentary": {
+    "title": "PSALM XCVIII.",
+    "items": [
+      {
+        "heading": "Ver. 3.",
+        "paragraphs": [
+          "Ends—countries of the world; evidently carrying forward to the period foretold by our Lord, Mat. 24. 14. C."
+        ]
+      },
+      {
+        "heading": "Ver. 6.",
+        "paragraphs": [
+          "See note on Ps. 92. 3. But these instruments are now, almost without exception, dedicated to military pomp, theatrical spectacles, bacchanalian revellings, and worldly amusements; and, married to a sensual and degrading poetry, whereby they become the great auxiliaries of the world against God—and are by many held inconsistent with the simplicity and purity of Christian worship. C."
+        ]
+      }
+    ]
+  },
+  "reflections": {
+    "title": "Chapter XCVIII. Reflections.",
+    "paragraphs": [
+      "While I review these lofty notes, let me think what is JEHOVAH! What is Jesus to my heart! What of his marvellous incarnation, miracles, life, death, resurrection, and ascension; of his love to sinners; and of his gifts of pardon, grace, and glory; have I seen! What of his victories over sin, Satan, the world, and death; and of his righteousness and salvation manifested in the gospel; have I known, believed, and embraced! What of his mercy and truth, in fulfilling his promises, have I experienced! What of his coming in power to gather the world to himself, and of his coming in glory to judge the world, do I know, believe, and rejoice in hope of!"
+    ]
+  },
+  "prev": 97,
+  "next": 99,
+  "source": {
+    "pages": "1050, 1052"
+  }
+}

@@ -1,0 +1,2454 @@
+{
+  "book": "Titus",
+  "bookCode": "TIT",
+  "chapter": 1,
+  "chapterLabel": "I",
+  "title": "Titus 1",
+  "bookIntroduction": {
+    "title": "THE EPISTLE OF PAUL THE APOSTLE TO TITUS.",
+    "paragraphs": [
+      "This epistle, as well as the two preceding to Timothy, chiefly contains directions for those in the ministerial office. Titus, to whom it was written, was a Gentile, early converted to Christ, perhaps by Paul’s ministry. Being found faithful and diligent in the improvement of his spiritual gifts and evangelical trusts, Paul left him in Crete—now Candia, a large island in the Mediterranean Sea—as an evangelist, to put in order the affairs of that infant church.—In this epistle he directs him to appoint proper officers, who might, by their life and doctrine, confute the judaizing preachers and wicked heathens, ch. i.; and to recommend, by his example and instruction, a truly religious behaviour to Christian professors in every station, answerable to that grace of the gospel which they had heard and experienced, ch. ii. iii.",
+      "[Of Titus nothing is certainly known than that he was a Greek, and one of Paul’s early converts who frequently attended him in his journeys, ch. 1. 4; Ga. 2. 3; 2 Co. 2. 13; 7. 6, 7, 13, 15; 8. 16, 23; 12. 18; neither is there any certain record of the time when, or the individual by whom, Christianity was first introduced into Crete. But it is probable it was introduced at an early period; for, on the day of Pentecost, there were Cretians present, Ac. 2. 11, who would naturally carry with them the account of what they had seen and heard, and thus, either prepare the way of the gospel, by the excitement of curiosity and inquiry, or actually found the church which Titus was now instructed more perfectly to organize. Nor is there any account of Paul’s labours in the island, except the bare fact of his visit, which may be inferred from this epistle, ch. 1. 5, though Luke mentions that he touched at the Fair Havens and Lasea on his voyage to Rome. It may therefore, with considerable probability, be inferred that Paul’s ministry in Crete was subsequent to his first imprisonment at Rome, and previous to his second, about A.D. 64. It is evident that Paul must have found the inhabitants of the island considerably advanced in the knowledge of the gospel, or that his own ministry had been crowned with much success. But it appears that, from some cause unknown, he was hurried away, and was necessitated to leave Titus behind to assist in completing the apostolic organization of the infant churches. Titus is represented, in ecclesiastical records founded upon early traditions, to have continued in Crete till the age of 94, and to have died and been buried there. The epistle contains references to De. 7. 6; 14. 2; Is. 29. 13; Eze. 36. 25; Ac. 10. 45; Ro. 3. 20; Ep. 5. 2; 1 Ti. 3. 2; 2 Ti. 1. 9; He. 9. 14; 1 Pe. 2. 9. C.",
+      "After his release from his first imprisonment from Rome Paul made a missionary tour among the various churches both in Europe and Asia. It was towards the close of this tour that he visited, apparently for the first time, the island of Crete. He did not remain long; and he left Titus there to complete the work of ecclesiastical organization which he had commenced. From Crete Paul appears to have travelled through the western part of Asia Minor, and then through northern Greece, on his way to Nicopolis, in Epirus, where he had determined to spend the winter. He wrote this epistle when on his way to Nicopolis, and probably about A.D. 66. P.]"
+    ]
+  },
+  "summary": "<b>1</b> For what end Titus was left in Crete. <b>6</b> How they that are to be chosen ministers ought to be qualified. <b>11</b> The mouths of evil teachers to be stopped: <b>12</b> and what manner of men they be.",
+  "verses": [
+    {
+      "n": 1,
+      "html": "Paul,[[tit1-n01]] a servant of God, and an apostle of Jesus Christ, according to [[tit1-n02]]the faith of God’s elect,[[tit1-n03]] and the [[tit1-n04]]acknowledging of the truth [[tit1-n05]]which is after godliness;"
+    },
+    {
+      "n": 2,
+      "html": "[[tit1-n06]]In[[tit1-n07]] hope of eternal life, which God, that cannot[[tit1-n08]] lie, promised [[tit1-n09]]before the world began;"
+    },
+    {
+      "n": 3,
+      "html": "But[[tit1-n10]] hath in due times manifested his word through preaching, which is [[tit1-n11]]committed unto me according to the commandment of God[[tit1-n12]] our Saviour;"
+    },
+    {
+      "n": 4,
+      "html": "To [[tit1-n13]]Titus, [[tit1-n14]]<em class=\"supplied\">mine</em> own son after the common faith: Grace, mercy, <em class=\"supplied\">and</em> peace, [[tit1-n15]]from God the Father and the Lord Jesus Christ our Saviour."
+    },
+    {
+      "n": 5,
+      "html": "For this cause left I thee in [[tit1-n16]]Crete, [[tit1-n17]]that thou shouldest set in order the things that are wanting,[[tit1-n18]] and ordain elders in every city, as I had appointed thee:"
+    },
+    {
+      "n": 6,
+      "html": "If[[tit1-n19]] any be blameless, the husband of one wife, having faithful children not accused of riot or unruly."
+    },
+    {
+      "n": 7,
+      "html": "For [[tit1-n20]]a bishop must be blameless, as the steward of God; [[tit1-n21]]not selfwilled, not soon angry, not given to wine, no striker, not given to filthy lucre;"
+    },
+    {
+      "n": 8,
+      "html": "But [[tit1-n22]]a lover of hospitality, a lover of good men,[[tit1-n23]] sober, just, holy, temperate;"
+    },
+    {
+      "n": 9,
+      "html": "Holding[[tit1-n24]] fast the faithful word as he hath been taught,[[tit1-n25]] that he may be able by sound doctrine both to exhort and to convince the gainsayers."
+    },
+    {
+      "n": 10,
+      "html": "For[[tit1-n26]] there are many unruly and vain talkers and deceivers, specially they of the circumcision:"
+    },
+    {
+      "n": 11,
+      "html": "Whose[[tit1-n27]] mouths must be stopped, [[tit1-n28]]who subvert whole houses,[[tit1-n29]] teaching things which they ought not, [[tit1-n30]]for filthy lucre’s sake."
+    },
+    {
+      "n": 12,
+      "html": "One of themselves, <em class=\"supplied\">even</em> a [[tit1-n31]]prophet of their own, said, The Cretians <em class=\"supplied\">are</em> alway liars, evil beasts, slow bellies."
+    },
+    {
+      "n": 13,
+      "html": "This witness is true. Wherefore [[tit1-n32]]rebuke them sharply, that they may be [[tit1-n33]]sound in the faith;"
+    },
+    {
+      "n": 14,
+      "html": "Not[[tit1-n34]] giving heed to Jewish fables, and commandments of men, that turn from the truth."
+    },
+    {
+      "n": 15,
+      "html": "Unto[[tit1-n35]] the pure all things <em class=\"supplied\">are</em> pure: but unto them that are defiled and unbelieving <em class=\"supplied\">is</em> nothing pure; but even their mind and conscience is defiled."
+    },
+    {
+      "n": 16,
+      "html": "They[[tit1-n36]] profess that they know God; but in works they deny <em class=\"supplied\">him</em>, being abominable, and disobedient, and unto every good work reprobate.[[tit1-n37]]"
+    }
+  ],
+  "notes": {
+    "tit1-n01": {
+      "marker": "a",
+      "kind": "ref",
+      "anchor": "Paul",
+      "html": "<p class=\"note-refs\">Ac. 13. 9; 9. 15; 22. 21; 26. 16–18. Ro. 1. 5, 9, 11. Ja. 1. 1. 2 Pe. 1. 1.</p>",
+      "citations": [
+        {
+          "book": "ACT",
+          "chapter": 13,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Acts 13:9"
+        },
+        {
+          "book": "ACT",
+          "chapter": 9,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Acts 9:15"
+        },
+        {
+          "book": "ACT",
+          "chapter": 22,
+          "verses": [
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "Acts 22:21"
+        },
+        {
+          "book": "ACT",
+          "chapter": 26,
+          "verses": [
+            [
+              16,
+              18
+            ]
+          ],
+          "label": "Acts 26:16–18"
+        },
+        {
+          "book": "ROM",
+          "chapter": 1,
+          "verses": [
+            [
+              5,
+              5
+            ],
+            [
+              9,
+              9
+            ],
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Romans 1:5, 9, 11"
+        },
+        {
+          "book": "JAS",
+          "chapter": 1,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "James 1:1"
+        },
+        {
+          "book": "2PE",
+          "chapter": 1,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "2 Peter 1:1"
+        }
+      ]
+    },
+    "tit1-n02": {
+      "marker": "b",
+      "kind": "ref",
+      "anchor": "the",
+      "html": "<p class=\"note-refs\">Ac. 13. 48. Jn. 10. 26. Ep. 2. 8. 2 Ti. 1. 5. Col. 2. 12.</p>",
+      "citations": [
+        {
+          "book": "ACT",
+          "chapter": 13,
+          "verses": [
+            [
+              48,
+              48
+            ]
+          ],
+          "label": "Acts 13:48"
+        },
+        {
+          "book": "JHN",
+          "chapter": 10,
+          "verses": [
+            [
+              26,
+              26
+            ]
+          ],
+          "label": "John 10:26"
+        },
+        {
+          "book": "EPH",
+          "chapter": 2,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Ephesians 2:8"
+        },
+        {
+          "book": "2TI",
+          "chapter": 1,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "2 Timothy 1:5"
+        },
+        {
+          "book": "COL",
+          "chapter": 2,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Colossians 2:12"
+        }
+      ]
+    },
+    "tit1-n03": {
+      "marker": "1",
+      "kind": "note",
+      "anchor": "elect",
+      "html": "<p>See note * below.</p><p>* ‘According to the faith of God’s true ones, who are accepted by sanctification of the Spirit and belief of the truth,’ 2 Th. 2. 13. 1 Pe. 1. 2. C. —More accurately: ‘For the faith of God’s elect.’ His work as an apostle of Christ was by preaching the gospel to lead men to the faith, to confirm and build them up in it.—P.</p>",
+      "citations": [
+        {
+          "book": "2TH",
+          "chapter": 2,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "2 Thessalonians 2:13"
+        },
+        {
+          "book": "1PE",
+          "chapter": 1,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "1 Peter 1:2"
+        }
+      ]
+    },
+    "tit1-n04": {
+      "marker": "c",
+      "kind": "ref",
+      "anchor": "acknowledging",
+      "html": "<p class=\"note-refs\">2 Ti. 2. 25.</p>",
+      "citations": [
+        {
+          "book": "2TI",
+          "chapter": 2,
+          "verses": [
+            [
+              25,
+              25
+            ]
+          ],
+          "label": "2 Timothy 2:25"
+        }
+      ]
+    },
+    "tit1-n05": {
+      "marker": "d",
+      "kind": "ref",
+      "anchor": "which",
+      "html": "<p class=\"note-refs\">1 Ti. 3. 16; 6. 3. ch. 2. 11, 12.</p>",
+      "citations": [
+        {
+          "book": "1TI",
+          "chapter": 3,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "1 Timothy 3:16"
+        },
+        {
+          "book": "1TI",
+          "chapter": 6,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "1 Timothy 6:3"
+        },
+        {
+          "book": "TIT",
+          "chapter": 2,
+          "verses": [
+            [
+              11,
+              11
+            ],
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Titus 2:11, 12"
+        }
+      ]
+    },
+    "tit1-n06": {
+      "marker": "e",
+      "kind": "ref",
+      "anchor": "In",
+      "html": "<p class=\"note-refs\">Ro. 8. 24; 5. 2. 1 Pe. 1. 3. Ga. 5. 5. Col. 1. 23. 1 Th. 5. 8. He. 6. 18, 19. ch. 3. 7.</p>",
+      "citations": [
+        {
+          "book": "ROM",
+          "chapter": 8,
+          "verses": [
+            [
+              24,
+              24
+            ]
+          ],
+          "label": "Romans 8:24"
+        },
+        {
+          "book": "ROM",
+          "chapter": 5,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Romans 5:2"
+        },
+        {
+          "book": "1PE",
+          "chapter": 1,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "1 Peter 1:3"
+        },
+        {
+          "book": "GAL",
+          "chapter": 5,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Galatians 5:5"
+        },
+        {
+          "book": "COL",
+          "chapter": 1,
+          "verses": [
+            [
+              23,
+              23
+            ]
+          ],
+          "label": "Colossians 1:23"
+        },
+        {
+          "book": "1TH",
+          "chapter": 5,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "1 Thessalonians 5:8"
+        },
+        {
+          "book": "HEB",
+          "chapter": 6,
+          "verses": [
+            [
+              18,
+              18
+            ],
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Hebrews 6:18, 19"
+        },
+        {
+          "book": "TIT",
+          "chapter": 3,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Titus 3:7"
+        }
+      ]
+    },
+    "tit1-n07": {
+      "marker": "2",
+      "kind": "reading",
+      "anchor": "In",
+      "html": "<p>Or, <i>For</i>.</p>",
+      "citations": []
+    },
+    "tit1-n08": {
+      "marker": "g",
+      "kind": "ref",
+      "anchor": "cannot",
+      "html": "<p class=\"note-refs\">Nu. 23. 19. He. 6. 17, 18. 1 Sa. 15. 29. 2 Ti. 2. 13.</p>",
+      "citations": [
+        {
+          "book": "NUM",
+          "chapter": 23,
+          "verses": [
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Numbers 23:19"
+        },
+        {
+          "book": "HEB",
+          "chapter": 6,
+          "verses": [
+            [
+              17,
+              17
+            ],
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Hebrews 6:17, 18"
+        },
+        {
+          "book": "1SA",
+          "chapter": 15,
+          "verses": [
+            [
+              29,
+              29
+            ]
+          ],
+          "label": "1 Samuel 15:29"
+        },
+        {
+          "book": "2TI",
+          "chapter": 2,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "2 Timothy 2:13"
+        }
+      ]
+    },
+    "tit1-n09": {
+      "marker": "h",
+      "kind": "ref",
+      "anchor": "before",
+      "html": "<p class=\"note-refs\">Ro. 1. 2; 16. 25. Ep. 1. 4, 9; 3. 9. Col. 1. 26. 2 Ti. 1. 9, 10. 1 Pe. 1. 20. Mat. 25. 34.</p>",
+      "citations": [
+        {
+          "book": "ROM",
+          "chapter": 1,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Romans 1:2"
+        },
+        {
+          "book": "ROM",
+          "chapter": 16,
+          "verses": [
+            [
+              25,
+              25
+            ]
+          ],
+          "label": "Romans 16:25"
+        },
+        {
+          "book": "EPH",
+          "chapter": 1,
+          "verses": [
+            [
+              4,
+              4
+            ],
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Ephesians 1:4, 9"
+        },
+        {
+          "book": "EPH",
+          "chapter": 3,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Ephesians 3:9"
+        },
+        {
+          "book": "COL",
+          "chapter": 1,
+          "verses": [
+            [
+              26,
+              26
+            ]
+          ],
+          "label": "Colossians 1:26"
+        },
+        {
+          "book": "2TI",
+          "chapter": 1,
+          "verses": [
+            [
+              9,
+              9
+            ],
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "2 Timothy 1:9, 10"
+        },
+        {
+          "book": "1PE",
+          "chapter": 1,
+          "verses": [
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "1 Peter 1:20"
+        },
+        {
+          "book": "MAT",
+          "chapter": 25,
+          "verses": [
+            [
+              34,
+              34
+            ]
+          ],
+          "label": "Matthew 25:34"
+        }
+      ]
+    },
+    "tit1-n10": {
+      "marker": "i",
+      "kind": "ref",
+      "anchor": "But",
+      "html": "<p class=\"note-refs\">Ro. 10. 14, 15; 16. 26. Col. 1. 6, 23, 26. Ep. 3. 5–8. 1 Co. 1. 21. Mar. 16. 15.</p>",
+      "citations": [
+        {
+          "book": "ROM",
+          "chapter": 10,
+          "verses": [
+            [
+              14,
+              14
+            ],
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Romans 10:14, 15"
+        },
+        {
+          "book": "ROM",
+          "chapter": 16,
+          "verses": [
+            [
+              26,
+              26
+            ]
+          ],
+          "label": "Romans 16:26"
+        },
+        {
+          "book": "COL",
+          "chapter": 1,
+          "verses": [
+            [
+              6,
+              6
+            ],
+            [
+              23,
+              23
+            ],
+            [
+              26,
+              26
+            ]
+          ],
+          "label": "Colossians 1:6, 23, 26"
+        },
+        {
+          "book": "EPH",
+          "chapter": 3,
+          "verses": [
+            [
+              5,
+              8
+            ]
+          ],
+          "label": "Ephesians 3:5–8"
+        },
+        {
+          "book": "1CO",
+          "chapter": 1,
+          "verses": [
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "1 Corinthians 1:21"
+        },
+        {
+          "book": "MRK",
+          "chapter": 16,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Mark 16:15"
+        }
+      ]
+    },
+    "tit1-n11": {
+      "marker": "j",
+      "kind": "ref",
+      "anchor": "committed",
+      "html": "<p class=\"note-refs\">Ac. 20. 24. 1 Co. 9. 16. 2 Co. 2. 12; 4. 13. Ga. 1. 1, 11; 2. 2, 7. 1 Ti. 1. 11, 12; 2. 7. 2 Ti. 1. 10, 11. 1 Th. 2. 4.</p>",
+      "citations": [
+        {
+          "book": "ACT",
+          "chapter": 20,
+          "verses": [
+            [
+              24,
+              24
+            ]
+          ],
+          "label": "Acts 20:24"
+        },
+        {
+          "book": "1CO",
+          "chapter": 9,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "1 Corinthians 9:16"
+        },
+        {
+          "book": "2CO",
+          "chapter": 2,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "2 Corinthians 2:12"
+        },
+        {
+          "book": "2CO",
+          "chapter": 4,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "2 Corinthians 4:13"
+        },
+        {
+          "book": "GAL",
+          "chapter": 1,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Galatians 1:1, 11"
+        },
+        {
+          "book": "GAL",
+          "chapter": 2,
+          "verses": [
+            [
+              2,
+              2
+            ],
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Galatians 2:2, 7"
+        },
+        {
+          "book": "1TI",
+          "chapter": 1,
+          "verses": [
+            [
+              11,
+              11
+            ],
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "1 Timothy 1:11, 12"
+        },
+        {
+          "book": "1TI",
+          "chapter": 2,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "1 Timothy 2:7"
+        },
+        {
+          "book": "2TI",
+          "chapter": 1,
+          "verses": [
+            [
+              10,
+              10
+            ],
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "2 Timothy 1:10, 11"
+        },
+        {
+          "book": "1TH",
+          "chapter": 2,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "1 Thessalonians 2:4"
+        }
+      ]
+    },
+    "tit1-n12": {
+      "marker": "k",
+      "kind": "ref",
+      "anchor": "God",
+      "html": "<p class=\"note-refs\">1 Ti. 1. 1; 2. 3; 4. 10.</p>",
+      "citations": [
+        {
+          "book": "1TI",
+          "chapter": 1,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "1 Timothy 1:1"
+        },
+        {
+          "book": "1TI",
+          "chapter": 2,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "1 Timothy 2:3"
+        },
+        {
+          "book": "1TI",
+          "chapter": 4,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "1 Timothy 4:10"
+        }
+      ]
+    },
+    "tit1-n13": {
+      "marker": "l",
+      "kind": "ref",
+      "anchor": "Titus",
+      "html": "<p class=\"note-refs\">2 Co. 2. 13; 8. 6, 16; 12. 18. Ga. 2. 3.</p>",
+      "citations": [
+        {
+          "book": "2CO",
+          "chapter": 2,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "2 Corinthians 2:13"
+        },
+        {
+          "book": "2CO",
+          "chapter": 8,
+          "verses": [
+            [
+              6,
+              6
+            ],
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "2 Corinthians 8:6, 16"
+        },
+        {
+          "book": "2CO",
+          "chapter": 12,
+          "verses": [
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "2 Corinthians 12:18"
+        },
+        {
+          "book": "GAL",
+          "chapter": 2,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Galatians 2:3"
+        }
+      ]
+    },
+    "tit1-n14": {
+      "marker": "n",
+      "kind": "ref",
+      "anchor": "mine",
+      "html": "<p class=\"note-refs\">1 Ti. 1. 1, 2. 1 Co. 4. 15.</p>",
+      "citations": [
+        {
+          "book": "1TI",
+          "chapter": 1,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "1 Timothy 1:1, 2"
+        },
+        {
+          "book": "1CO",
+          "chapter": 4,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "1 Corinthians 4:15"
+        }
+      ]
+    },
+    "tit1-n15": {
+      "marker": "o",
+      "kind": "ref",
+      "anchor": "from",
+      "html": "<p class=\"note-refs\">See Ro. 1. 7. 2 Co. 13. 11, 14. Phile. 3. 1 Pe. 1. 2. Col. 1. 2.</p>",
+      "citations": [
+        {
+          "book": "ROM",
+          "chapter": 1,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Romans 1:7"
+        },
+        {
+          "book": "2CO",
+          "chapter": 13,
+          "verses": [
+            [
+              11,
+              11
+            ],
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "2 Corinthians 13:11, 14"
+        },
+        {
+          "book": "PHM",
+          "chapter": 1,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Philemon 1:3"
+        },
+        {
+          "book": "1PE",
+          "chapter": 1,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "1 Peter 1:2"
+        },
+        {
+          "book": "COL",
+          "chapter": 1,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Colossians 1:2"
+        }
+      ]
+    },
+    "tit1-n16": {
+      "marker": "p",
+      "kind": "ref",
+      "anchor": "Crete",
+      "html": "<p class=\"note-refs\">Ac. 27. 7, 12, 13.</p>",
+      "citations": [
+        {
+          "book": "ACT",
+          "chapter": 27,
+          "verses": [
+            [
+              7,
+              7
+            ],
+            [
+              12,
+              12
+            ],
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "Acts 27:7, 12, 13"
+        }
+      ]
+    },
+    "tit1-n17": {
+      "marker": "q",
+      "kind": "ref",
+      "anchor": "that",
+      "html": "<p class=\"note-refs\">1 Co. 11. 34. 1 Ti. 1. 3. Ac. 14. 23. 2 Ti. 2. 2.</p>",
+      "citations": [
+        {
+          "book": "1CO",
+          "chapter": 11,
+          "verses": [
+            [
+              34,
+              34
+            ]
+          ],
+          "label": "1 Corinthians 11:34"
+        },
+        {
+          "book": "1TI",
+          "chapter": 1,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "1 Timothy 1:3"
+        },
+        {
+          "book": "ACT",
+          "chapter": 14,
+          "verses": [
+            [
+              23,
+              23
+            ]
+          ],
+          "label": "Acts 14:23"
+        },
+        {
+          "book": "2TI",
+          "chapter": 2,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "2 Timothy 2:2"
+        }
+      ]
+    },
+    "tit1-n18": {
+      "marker": "3",
+      "kind": "reading",
+      "anchor": "wanting",
+      "html": "<p>Or, <i>left undone</i>.</p>",
+      "citations": []
+    },
+    "tit1-n19": {
+      "marker": "r",
+      "kind": "ref",
+      "anchor": "If",
+      "html": "<p class=\"note-refs\">1 Ti. 3. 2–7, 12. 1 Th. 2. 10. 1 Ti. 4. 12; 6. 10–12. 2 Ti. 2. 22. Ge. 18. 19. Jos. 24. 15.</p>",
+      "citations": [
+        {
+          "book": "1TI",
+          "chapter": 3,
+          "verses": [
+            [
+              2,
+              7
+            ],
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "1 Timothy 3:2–7, 12"
+        },
+        {
+          "book": "1TH",
+          "chapter": 2,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "1 Thessalonians 2:10"
+        },
+        {
+          "book": "1TI",
+          "chapter": 4,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "1 Timothy 4:12"
+        },
+        {
+          "book": "1TI",
+          "chapter": 6,
+          "verses": [
+            [
+              10,
+              12
+            ]
+          ],
+          "label": "1 Timothy 6:10–12"
+        },
+        {
+          "book": "2TI",
+          "chapter": 2,
+          "verses": [
+            [
+              22,
+              22
+            ]
+          ],
+          "label": "2 Timothy 2:22"
+        },
+        {
+          "book": "GEN",
+          "chapter": 18,
+          "verses": [
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Genesis 18:19"
+        },
+        {
+          "book": "JOS",
+          "chapter": 24,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Joshua 24:15"
+        }
+      ]
+    },
+    "tit1-n20": {
+      "marker": "s",
+      "kind": "ref",
+      "anchor": "a",
+      "html": "<p class=\"note-refs\">2 Co. 6. 3–10. 1 Co. 4. 1, 2. Mat. 24. 45. 1 Ti. 3. 2, 3.</p>",
+      "citations": [
+        {
+          "book": "2CO",
+          "chapter": 6,
+          "verses": [
+            [
+              3,
+              10
+            ]
+          ],
+          "label": "2 Corinthians 6:3–10"
+        },
+        {
+          "book": "1CO",
+          "chapter": 4,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "1 Corinthians 4:1, 2"
+        },
+        {
+          "book": "MAT",
+          "chapter": 24,
+          "verses": [
+            [
+              45,
+              45
+            ]
+          ],
+          "label": "Matthew 24:45"
+        },
+        {
+          "book": "1TI",
+          "chapter": 3,
+          "verses": [
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "1 Timothy 3:2, 3"
+        }
+      ]
+    },
+    "tit1-n21": {
+      "marker": "t",
+      "kind": "ref",
+      "anchor": "not",
+      "html": "<p class=\"note-refs\">Pr. 26. 12, 16. 2 Ti. 2. 24, 25. Le. 10. 9. Ep. 5. 18. Eze. 44. 21. 1 Pe. 5. 2. Is. 56. 10–12. 1 Ti. 3. 3, 8.</p>",
+      "citations": [
+        {
+          "book": "PRO",
+          "chapter": 26,
+          "verses": [
+            [
+              12,
+              12
+            ],
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Proverbs 26:12, 16"
+        },
+        {
+          "book": "2TI",
+          "chapter": 2,
+          "verses": [
+            [
+              24,
+              24
+            ],
+            [
+              25,
+              25
+            ]
+          ],
+          "label": "2 Timothy 2:24, 25"
+        },
+        {
+          "book": "LEV",
+          "chapter": 10,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Leviticus 10:9"
+        },
+        {
+          "book": "EPH",
+          "chapter": 5,
+          "verses": [
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Ephesians 5:18"
+        },
+        {
+          "book": "EZK",
+          "chapter": 44,
+          "verses": [
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "Ezekiel 44:21"
+        },
+        {
+          "book": "1PE",
+          "chapter": 5,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "1 Peter 5:2"
+        },
+        {
+          "book": "ISA",
+          "chapter": 56,
+          "verses": [
+            [
+              10,
+              12
+            ]
+          ],
+          "label": "Isaiah 56:10–12"
+        },
+        {
+          "book": "1TI",
+          "chapter": 3,
+          "verses": [
+            [
+              3,
+              3
+            ],
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "1 Timothy 3:3, 8"
+        }
+      ]
+    },
+    "tit1-n22": {
+      "marker": "u",
+      "kind": "ref",
+      "anchor": "a",
+      "html": "<p class=\"note-refs\">1 Ti. 3. 2, 11. 1 Co. 6. 12. 2 Ti. 2. 22.</p>",
+      "citations": [
+        {
+          "book": "1TI",
+          "chapter": 3,
+          "verses": [
+            [
+              2,
+              2
+            ],
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "1 Timothy 3:2, 11"
+        },
+        {
+          "book": "1CO",
+          "chapter": 6,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "1 Corinthians 6:12"
+        },
+        {
+          "book": "2TI",
+          "chapter": 2,
+          "verses": [
+            [
+              22,
+              22
+            ]
+          ],
+          "label": "2 Timothy 2:22"
+        }
+      ]
+    },
+    "tit1-n23": {
+      "marker": "4",
+      "kind": "reading",
+      "anchor": "men",
+      "html": "<p>Or, <i>good things</i>.</p>",
+      "citations": []
+    },
+    "tit1-n24": {
+      "marker": "v",
+      "kind": "ref",
+      "anchor": "Holding",
+      "html": "<p class=\"note-refs\">2 Th. 2. 15. 2 Ti. 1. 13. Pr. 23. 23. Jude 3. 1 Ti. 1. 10; 6. 3. ch. 2. 1, 2, 7, 8.</p>",
+      "citations": [
+        {
+          "book": "2TH",
+          "chapter": 2,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "2 Thessalonians 2:15"
+        },
+        {
+          "book": "2TI",
+          "chapter": 1,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "2 Timothy 1:13"
+        },
+        {
+          "book": "PRO",
+          "chapter": 23,
+          "verses": [
+            [
+              23,
+              23
+            ]
+          ],
+          "label": "Proverbs 23:23"
+        },
+        {
+          "book": "JUD",
+          "chapter": 1,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Jude 1:3"
+        },
+        {
+          "book": "1TI",
+          "chapter": 1,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "1 Timothy 1:10"
+        },
+        {
+          "book": "1TI",
+          "chapter": 6,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "1 Timothy 6:3"
+        },
+        {
+          "book": "TIT",
+          "chapter": 2,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              7,
+              7
+            ],
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Titus 2:1, 2, 7, 8"
+        }
+      ]
+    },
+    "tit1-n25": {
+      "marker": "5",
+      "kind": "reading",
+      "anchor": "taught",
+      "html": "<p>Or, <i>in teaching</i>.</p>",
+      "citations": []
+    },
+    "tit1-n26": {
+      "marker": "x",
+      "kind": "ref",
+      "anchor": "For",
+      "html": "<p class=\"note-refs\">Ja. 1. 26. Ac. 15. 15, 24; 20. 29. Ro. 16. 17, 18. Ga. 1. 6–8; 3. 1. Ep. 4. 14. 1 Ti. 1. 4, 6, 7; 6. 3–5, 20. Col. 2. 8, 18–22. 2 Ti. 4. 4; 3. 13. 2 Pe. 2. 1–3, 10–19. 1 Jn. 4. 1.</p>",
+      "citations": [
+        {
+          "book": "JAS",
+          "chapter": 1,
+          "verses": [
+            [
+              26,
+              26
+            ]
+          ],
+          "label": "James 1:26"
+        },
+        {
+          "book": "ACT",
+          "chapter": 15,
+          "verses": [
+            [
+              15,
+              15
+            ],
+            [
+              24,
+              24
+            ]
+          ],
+          "label": "Acts 15:15, 24"
+        },
+        {
+          "book": "ACT",
+          "chapter": 20,
+          "verses": [
+            [
+              29,
+              29
+            ]
+          ],
+          "label": "Acts 20:29"
+        },
+        {
+          "book": "ROM",
+          "chapter": 16,
+          "verses": [
+            [
+              17,
+              17
+            ],
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Romans 16:17, 18"
+        },
+        {
+          "book": "GAL",
+          "chapter": 1,
+          "verses": [
+            [
+              6,
+              8
+            ]
+          ],
+          "label": "Galatians 1:6–8"
+        },
+        {
+          "book": "GAL",
+          "chapter": 3,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Galatians 3:1"
+        },
+        {
+          "book": "EPH",
+          "chapter": 4,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Ephesians 4:14"
+        },
+        {
+          "book": "1TI",
+          "chapter": 1,
+          "verses": [
+            [
+              4,
+              4
+            ],
+            [
+              6,
+              6
+            ],
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "1 Timothy 1:4, 6, 7"
+        },
+        {
+          "book": "1TI",
+          "chapter": 6,
+          "verses": [
+            [
+              3,
+              5
+            ],
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "1 Timothy 6:3–5, 20"
+        },
+        {
+          "book": "COL",
+          "chapter": 2,
+          "verses": [
+            [
+              8,
+              8
+            ],
+            [
+              18,
+              22
+            ]
+          ],
+          "label": "Colossians 2:8, 18–22"
+        },
+        {
+          "book": "2TI",
+          "chapter": 4,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "2 Timothy 4:4"
+        },
+        {
+          "book": "2TI",
+          "chapter": 3,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "2 Timothy 3:13"
+        },
+        {
+          "book": "2PE",
+          "chapter": 2,
+          "verses": [
+            [
+              1,
+              3
+            ],
+            [
+              10,
+              19
+            ]
+          ],
+          "label": "2 Peter 2:1–3, 10–19"
+        },
+        {
+          "book": "1JN",
+          "chapter": 4,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "1 John 4:1"
+        }
+      ]
+    },
+    "tit1-n27": {
+      "marker": "y",
+      "kind": "ref",
+      "anchor": "Whose",
+      "html": "<p class=\"note-refs\">ver. 9; ch. 3. 10. Re. 2. 2.</p>",
+      "citations": [
+        {
+          "book": "TIT",
+          "chapter": 1,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Titus 1:9"
+        },
+        {
+          "book": "TIT",
+          "chapter": 3,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Titus 3:10"
+        },
+        {
+          "book": "REV",
+          "chapter": 2,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Revelation 2:2"
+        }
+      ]
+    },
+    "tit1-n28": {
+      "marker": "z",
+      "kind": "ref",
+      "anchor": "who",
+      "html": "<p class=\"note-refs\">Mat. 23. 14. 2 Ti. 3. 6.</p>",
+      "citations": [
+        {
+          "book": "MAT",
+          "chapter": 23,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Matthew 23:14"
+        },
+        {
+          "book": "2TI",
+          "chapter": 3,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "2 Timothy 3:6"
+        }
+      ]
+    },
+    "tit1-n29": {
+      "marker": "6",
+      "kind": "note",
+      "anchor": "houses",
+      "html": "<p>See note * below.</p><p>* The connection will be more clearly observed if we translate thus:—‘Whose mouths must be stopped, inasmuch as they overthrow whole houses.’ By their persevering efforts to propagate error, they ruin the faith of whole families.—P.</p>",
+      "citations": []
+    },
+    "tit1-n30": {
+      "marker": "a",
+      "kind": "ref",
+      "anchor": "for",
+      "html": "<p class=\"note-refs\">Is. 56. 11. Eze. 13. 19. Mi. 3. 5, 11. Ro. 16. 18. Phi. 3. 19. 1 Ti. 3. 3, 8; 6. 5, 10.</p>",
+      "citations": [
+        {
+          "book": "ISA",
+          "chapter": 56,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Isaiah 56:11"
+        },
+        {
+          "book": "EZK",
+          "chapter": 13,
+          "verses": [
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Ezekiel 13:19"
+        },
+        {
+          "book": "MIC",
+          "chapter": 3,
+          "verses": [
+            [
+              5,
+              5
+            ],
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Micah 3:5, 11"
+        },
+        {
+          "book": "ROM",
+          "chapter": 16,
+          "verses": [
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Romans 16:18"
+        },
+        {
+          "book": "PHP",
+          "chapter": 3,
+          "verses": [
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Philippians 3:19"
+        },
+        {
+          "book": "1TI",
+          "chapter": 3,
+          "verses": [
+            [
+              3,
+              3
+            ],
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "1 Timothy 3:3, 8"
+        },
+        {
+          "book": "1TI",
+          "chapter": 6,
+          "verses": [
+            [
+              5,
+              5
+            ],
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "1 Timothy 6:5, 10"
+        }
+      ]
+    },
+    "tit1-n31": {
+      "marker": "b",
+      "kind": "ref",
+      "anchor": "prophet",
+      "html": "<p class=\"note-refs\">Ac. 17. 28. Ro. 2. 14.</p>",
+      "citations": [
+        {
+          "book": "ACT",
+          "chapter": 17,
+          "verses": [
+            [
+              28,
+              28
+            ]
+          ],
+          "label": "Acts 17:28"
+        },
+        {
+          "book": "ROM",
+          "chapter": 2,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Romans 2:14"
+        }
+      ]
+    },
+    "tit1-n32": {
+      "marker": "c",
+      "kind": "ref",
+      "anchor": "rebuke",
+      "html": "<p class=\"note-refs\">1 Ti. 5. 20. 2 Ti. 4. 2. ch. 2. 15.</p>",
+      "citations": [
+        {
+          "book": "1TI",
+          "chapter": 5,
+          "verses": [
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "1 Timothy 5:20"
+        },
+        {
+          "book": "2TI",
+          "chapter": 4,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "2 Timothy 4:2"
+        },
+        {
+          "book": "TIT",
+          "chapter": 2,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Titus 2:15"
+        }
+      ]
+    },
+    "tit1-n33": {
+      "marker": "d",
+      "kind": "ref",
+      "anchor": "sound",
+      "html": "<p class=\"note-refs\">ch. 1. 2. 1 Ti. 1. 10, 19; 4. 6; 6. 3. 2 Ti. 1. 13. Re. 2. 13; 3. 8, 10.</p>",
+      "citations": [
+        {
+          "book": "TIT",
+          "chapter": 1,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Titus 1:2"
+        },
+        {
+          "book": "1TI",
+          "chapter": 1,
+          "verses": [
+            [
+              10,
+              10
+            ],
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "1 Timothy 1:10, 19"
+        },
+        {
+          "book": "1TI",
+          "chapter": 4,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "1 Timothy 4:6"
+        },
+        {
+          "book": "1TI",
+          "chapter": 6,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "1 Timothy 6:3"
+        },
+        {
+          "book": "2TI",
+          "chapter": 1,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "2 Timothy 1:13"
+        },
+        {
+          "book": "REV",
+          "chapter": 2,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "Revelation 2:13"
+        },
+        {
+          "book": "REV",
+          "chapter": 3,
+          "verses": [
+            [
+              8,
+              8
+            ],
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Revelation 3:8, 10"
+        }
+      ]
+    },
+    "tit1-n34": {
+      "marker": "e",
+      "kind": "ref",
+      "anchor": "Not",
+      "html": "<p class=\"note-refs\">1 Ti. 1. 4, 6, 7; 4. 7; 6. 3–5, 20. 2 Ti. 4. 4. Mat. 15. 9. Col. 2. 20–22. Is. 29. 13; 66. 3, 4.</p>",
+      "citations": [
+        {
+          "book": "1TI",
+          "chapter": 1,
+          "verses": [
+            [
+              4,
+              4
+            ],
+            [
+              6,
+              6
+            ],
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "1 Timothy 1:4, 6, 7"
+        },
+        {
+          "book": "1TI",
+          "chapter": 4,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "1 Timothy 4:7"
+        },
+        {
+          "book": "1TI",
+          "chapter": 6,
+          "verses": [
+            [
+              3,
+              5
+            ],
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "1 Timothy 6:3–5, 20"
+        },
+        {
+          "book": "2TI",
+          "chapter": 4,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "2 Timothy 4:4"
+        },
+        {
+          "book": "MAT",
+          "chapter": 15,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Matthew 15:9"
+        },
+        {
+          "book": "COL",
+          "chapter": 2,
+          "verses": [
+            [
+              20,
+              22
+            ]
+          ],
+          "label": "Colossians 2:20–22"
+        },
+        {
+          "book": "ISA",
+          "chapter": 29,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "Isaiah 29:13"
+        },
+        {
+          "book": "ISA",
+          "chapter": 66,
+          "verses": [
+            [
+              3,
+              3
+            ],
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Isaiah 66:3, 4"
+        }
+      ]
+    },
+    "tit1-n35": {
+      "marker": "g",
+      "kind": "ref",
+      "anchor": "Unto",
+      "html": "<p class=\"note-refs\">Mat. 15. 11. Lu. 11. 39, 41. Ac. 10. 15. Ro. 14. 14, 20, 23. 1 Co. 6. 12; 10. 23, 25. 1 Ti. 4. 3, 4. Hag. 2. 13.</p>",
+      "citations": [
+        {
+          "book": "MAT",
+          "chapter": 15,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Matthew 15:11"
+        },
+        {
+          "book": "LUK",
+          "chapter": 11,
+          "verses": [
+            [
+              39,
+              39
+            ],
+            [
+              41,
+              41
+            ]
+          ],
+          "label": "Luke 11:39, 41"
+        },
+        {
+          "book": "ACT",
+          "chapter": 10,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Acts 10:15"
+        },
+        {
+          "book": "ROM",
+          "chapter": 14,
+          "verses": [
+            [
+              14,
+              14
+            ],
+            [
+              20,
+              20
+            ],
+            [
+              23,
+              23
+            ]
+          ],
+          "label": "Romans 14:14, 20, 23"
+        },
+        {
+          "book": "1CO",
+          "chapter": 6,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "1 Corinthians 6:12"
+        },
+        {
+          "book": "1CO",
+          "chapter": 10,
+          "verses": [
+            [
+              23,
+              23
+            ],
+            [
+              25,
+              25
+            ]
+          ],
+          "label": "1 Corinthians 10:23, 25"
+        },
+        {
+          "book": "1TI",
+          "chapter": 4,
+          "verses": [
+            [
+              3,
+              3
+            ],
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "1 Timothy 4:3, 4"
+        },
+        {
+          "book": "HAG",
+          "chapter": 2,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "Haggai 2:13"
+        }
+      ]
+    },
+    "tit1-n36": {
+      "marker": "h",
+      "kind": "ref",
+      "anchor": "They",
+      "html": "<p class=\"note-refs\">Is. 29. 13; 58. 2. Eze. 33. 31. Ho. 11. 12; 6. 4, 7. Ro. 2. 17–24. 2 Ti. 3. 5, 7, 8. Jude 4. Ro. 1. 28–32.</p>",
+      "citations": [
+        {
+          "book": "ISA",
+          "chapter": 29,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "Isaiah 29:13"
+        },
+        {
+          "book": "ISA",
+          "chapter": 58,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Isaiah 58:2"
+        },
+        {
+          "book": "EZK",
+          "chapter": 33,
+          "verses": [
+            [
+              31,
+              31
+            ]
+          ],
+          "label": "Ezekiel 33:31"
+        },
+        {
+          "book": "HOS",
+          "chapter": 11,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Hosea 11:12"
+        },
+        {
+          "book": "HOS",
+          "chapter": 6,
+          "verses": [
+            [
+              4,
+              4
+            ],
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Hosea 6:4, 7"
+        },
+        {
+          "book": "ROM",
+          "chapter": 2,
+          "verses": [
+            [
+              17,
+              24
+            ]
+          ],
+          "label": "Romans 2:17–24"
+        },
+        {
+          "book": "2TI",
+          "chapter": 3,
+          "verses": [
+            [
+              5,
+              5
+            ],
+            [
+              7,
+              7
+            ],
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "2 Timothy 3:5, 7, 8"
+        },
+        {
+          "book": "JUD",
+          "chapter": 1,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Jude 1:4"
+        },
+        {
+          "book": "ROM",
+          "chapter": 1,
+          "verses": [
+            [
+              28,
+              32
+            ]
+          ],
+          "label": "Romans 1:28–32"
+        }
+      ]
+    },
+    "tit1-n37": {
+      "marker": "7",
+      "kind": "reading",
+      "anchor": "reprobate",
+      "html": "<p>Or, <i>void of judgment</i>.</p>",
+      "citations": []
+    }
+  },
+  "verseCommentary": {
+    "title": "CHAPTER I.",
+    "items": [
+      {
+        "heading": "Ver. 1–16.",
+        "paragraphs": [
+          "Ver. 1. Paul—who, as a Christian and minister, is the devoted servant of the ever-blessed God, and who is graciously dignified with the commission, qualifications, and powers of an extraordinary messenger of Jesus Christ, to preach his gospel of salvation in all its extent to Gentiles as well as Jews—according to the doctrine of faith which is embraced by, and the means of working faith in, all those who accept the Lord Jesus Christ as their Saviour, and by faith walk in him, and according to their knowledge, approbation, and confession of its infallible truth, which is suited, designed, and made real to them for promoting practical godliness in heart and life, in all the duties thereof towards God or man: 2. Which truth is believed and professed, and godliness practised, in the exercise of a lively hope of the incorruptible and undefiled inheritance of eternal life, which the infinitely sincere and infallibly faithful JEHOVAH promised to all in Christ, as their blessed head, before the world began, and quickly after the fall published to our first parents in paradise; 3. And which now, in the fulness of time, he has clearly made known by the publication of his gospel, which is revealed and committed to me, as his apostle, to dispense it to Gentiles as well as Jews, according to the express commandment of Jesus Christ our divine Saviour, from sin and wrath:— 4. To his dearly beloved Titus, of whose instruction in the principles of the Christian religion, spiritual regeneration, and saving faith, God made him the instrument,—heartily wishes all the abundant manifestations of divine favour, and all peace and prosperity, in time or eternity, from God the Father as the fountain of all good, and from our Lord Jesus Christ as the revealer, source, and bestower of it. 5. You well know that I left you at Crete, when I departed from it, that you might complete whatever remained unfinished with regard to the doctrine, worship, discipline, and manners in the Christian congregation there planted; and particularly that, as an evangelist, you might preside in the election and ordination of teaching and ruling elders or bishops to take the oversight of the professed Christians in every city there, and feed them with knowledge and understanding according to the orders which I left with you: 6. Remember therefore that these overseers ought by all means to be persons of an unspotted moral character, unblemished with polygamy or causeless divorce; careful to bring up their children in the nurture, admonition, and ways of the Lord; and never suffering them to live disgracefully in a luxurious, dissolute, refractory, ungovernable, disobedient manner. 7. For the nature of an evangelical office, the honour of religion, and the good of souls, require that church-rulers, particularly ministers, be under no reproach or scandal in their life and conversation, be not chargeable with neglect, unfaithfulness, or partiality in dispensing the mysteries of God; nor of a headstrong, conceited, obstinate, inflexible temper; nor of a hasty spirit, falling into a passion upon every slight provocation; nor lovers of nor addicted to immoderate drinking of liquor; nor contentious nor violent in their behaviour, ready to strike such as displease them; nor of a niggardly, sordid, covetous spirit, bent to catch and keep all that they can of base worldly gain, by which the consciences of men are so frequently defiled: 8. But persons who take pleasure, on all proper occasions, to exert themselves in acts of benevolence, particularly to religious strangers, travelling preachers, and persecuted Christians—being hearty lovers and encouragers of whatever is good, having a cordial affection for all sincere and pious men; and being modest and humble, grave and prudent, upright and faithful, in all they say and do; exemplarily holy in their whole conversation, and chaste and moderate in their desires and pursuits after the pleasures of this life.—9. They ought also to be well enlightened and established in their faith and profession of the pure truths of the gospel, as they have learned them from their inspired writers and publishers—that, by a due application thereof, they may be able to comfort believers, and excite them to their duty; and to confute the errors, silence the cavils, and rebuke the perverseness of opposers.—10. For in Crete, as well as in other places, I understand there are many pretenders to Christianity, especially Jewish zealots for the Mosaic ceremonies, who are refractory and disorderly, not submitting to any divine rule in their doctrines or manners; but are most pernicious, proud, self-conceited disputers about trifles, and crafty seducers of the simple: 11. Whose mouths ought to be stopped, and their errors confuted, by scriptural proofs, solid arguments, and good examples, since they are so indefatigable and subtle, insinuating themselves into Christian families, and carrying them off from Jesus Christ and the gospel to the ceremonies and law of Moses—teaching and urging upon them things utterly false, and inconsistent with the true method of salvation by Christ alone; and all this to procure for themselves the sordid and defiling treasures of this world, by methods suited to the lusts of the Cretians;—12. For you well remember that Epimenides, their own poet and supposed prophet, describes that nation as constantly addicted to lying, and as crafty and savage in their temper; luxuriously and even ravenously gluttonous, and exceedingly lazy and idle, and so exposed to every temptation. 13, 14. And indeed the perfidious, mischievous, and sensual conduct of the judaizing Christians and their disciples, still confirm the justness of that description. It is therefore necessary that you deal plainly and sharply with them, that neither seducers nor seduced may dare to persist any longer in their evil principles and practices, but be recovered to and settled in the true and uncorrupted doctrines of faith, and may no more attend to or believe, and be carried away with, the fabulous traditions of the Jews, or the imperious injunctions of men prejudiced against and gone off from the truth of the gospel—relative to ceremonial rites of clean and unclean meats or drinks, which are no longer obligatory under the New Testament dispensation.—15. By real Christians, whose hearts and consciences are, through faith, purged by the blood of Christ, every kind of wholesome food may be lawfully eaten; but by those who are still unregenerate, and under the power of unbelief with respect to gospel truths, and who are cleaving to Mosaical institutions instead of Christ, nothing, however good or lawful in itself, can be used without sin or defilement, as their own understanding and conscience, those leading and directive powers of their soul, are quite misguided and corrupted. 16. They indeed make high professions and boasts of their knowledge of God and his will; but their practices are a plain confutation of all such pretences, and manifest them to be detestable enemies to God and godliness, unbelievers of the gospel revelation, disobedient to its authority, and utterly injudicious and unfit for performing anything good; and so disapproved of God."
+        ]
+      },
+      {
+        "heading": "Ver. 3.",
+        "paragraphs": [
+          "Ver. 3. In due times. Literally, ‘in its own’ or ‘his own times’—the times eternally purposed in divine wisdom, and prophetically foretold by his Spirit through the prophets.—On comparing the phrase ‘the commandment of God our Saviour’ with the narratives of Paul’s conversion and designation to the apostleship, Ac. 9. 15: 26. 16, it will be utterly impossible to deny that he believed Jesus Christ to be ‘God manifest in the flesh.’ C."
+        ]
+      },
+      {
+        "heading": "Ver. 5.",
+        "paragraphs": [
+          "Ver. 5. After comparing ver. 3, in which Titus is appointed to ‘ordain elders in every city,’ with ver. 6, in which every such elder is required to be ‘blameless,’ and then with ver. 7, in which every such blameless elder is described as a ‘bishop,’ it will be difficult to deny that in the apostolic church ‘elder’ and ‘bishop’ were but two names for the same person—one the title of qualification derived from age, or its equivalents, wisdom and gravity; the other the title of office and duty, the rule and oversight of the church. C."
+        ]
+      },
+      {
+        "heading": "Ver. 9.",
+        "paragraphs": [
+          "Ver. 9. Able—to convince, by refuting objections, unravelling sophistries, exposing misquotations, and establishing the truth on divine authority. C."
+        ]
+      },
+      {
+        "heading": "Ver. 11.",
+        "paragraphs": [
+          "Ver. 11. Whose mouths must be stopped—not by secular power, for Titus had none, either on his side or at his command; but by quotation of Scripture, such as our Saviour employed against the Sadducees; and the unmasking of hypocrisy, such as he practised against the Pharisees, Mat. 22. 23–46. C."
+        ]
+      },
+      {
+        "heading": "Ver. 12.",
+        "paragraphs": [
+          "Ver. 12. Jerome, Socrates, and Nicephorus apply this to Epimenides, who was born at Gnossus in Crete, and to whom several prophecies are ascribed, by Diogenes Laertes, Plato, and Cicero. The work in which the words are said to have been contained is lost. If he prophesied through mere human sagacity, and yet pretended to be an inspired prophet, the apostle merely gives him the title by which the Cretians recognized him; but if he was in any degree really inspired, and yet not a true follower of God, even so was Balaam, and so was Caiaphas; for the one ‘loved the wages of unrighteousness,’ and the other condemned to death the Lord of life and glory. C."
+        ]
+      }
+    ]
+  },
+  "reflections": {
+    "title": "Chapter I. Reflections.",
+    "paragraphs": [
+      "Nothing is of higher authority for our direction than such inspired epistles. Nor can anything be more honourable than to be a servant of God and an inspired messenger of Christ. Nothing is more answerable to our need or conducive to our happiness than grace, mercy, and peace: nothing more sure or comfortable than a promise of eternal life from God, who cannot lie. Nor can anything be better framed to convey these blessings to us than the gospel of Christ. As the work of preaching is of infinite importance, and the opposition to it strong and manifold, it requires many great qualifications in ministers, and great care in trying and setting them apart to their office.—False teachers and unruly professors create ministers much and hard work. But where wickedness abounds, professors are apt to be tainted with it. Men hardened in error need plain refutations; and stubborn sinners need severe rebukes. Such as have not right principles of grace abounding in their heart, and sound principles of truth in their belief, must necessarily err in their conduct. And it is not high professions, but holy lives, that characterize true Christians."
+    ],
+    "continues": false
+  },
+  "prev": null,
+  "next": 2,
+  "source": {
+    "pages": "451-452"
+  }
+}

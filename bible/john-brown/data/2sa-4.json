@@ -1,0 +1,997 @@
+{
+  "book": "2 Samuel",
+  "bookCode": "2SA",
+  "chapter": 4,
+  "chapterLabel": "IV",
+  "title": "2 Samuel 4",
+  "summary": "<b>1</b> The Israelites being troubled at the death of Abner, <b>2</b> Baanah and Rechab slay Ishbosheth, and bring his head to Hebron. <b>9</b> David causeth them to be slain, and Ishbosheth’s head to be buried.",
+  "verses": [
+    {
+      "n": 1,
+      "html": "And when Saul’s son heard that Abner was dead in Hebron, [[2sa4-n01]]his hands were feeble, and all the Israelites were troubled."
+    },
+    {
+      "n": 2,
+      "html": "And Saul’s son had two men <em class=\"supplied\">that were</em> captains of [[2sa4-n02]]bands:[[2sa4-n03]] the name of the one <em class=\"supplied\">was</em> Baanah, and the name of the other[[2sa4-n04]] Rechab, the sons of Rimmon a Beerothite, of the children of Benjamin: (for [[2sa4-n05]]Beeroth also was reckoned to Benjamin:"
+    },
+    {
+      "n": 3,
+      "html": "And the Beerothites fled to [[2sa4-n06]]Gittaim,[[2sa4-n07]] and were sojourners there until this day.)"
+    },
+    {
+      "n": 4,
+      "html": "And Jonathan, Saul’s son, had [[2sa4-n08]]a son <em class=\"supplied\">that was</em> lame of <em class=\"supplied\">his</em> feet. He was five years old when[[2sa4-n09]] the tidings came of Saul and Jonathan out of Jezreel, and his nurse took him up, and fled: and it came to pass, as she made haste to flee, that he fell, and became lame. And his name <em class=\"supplied\">was</em> [[2sa4-n10]]Mephibosheth.[[2sa4-n11]]"
+    },
+    {
+      "n": 5,
+      "html": "And the sons of Rimmon the Beerothite, Rechab and Baanah, [[2sa4-n12]]went, and came about the heat of the day[[2sa4-n13]] to the house of Ish-bosheth, who [[2sa4-n14]]lay on a bed at noon."
+    },
+    {
+      "n": 6,
+      "html": "And they came thither into the midst of the house, <em class=\"supplied\">as though</em> they would have fetched wheat;[[2sa4-n15]] and they [[2sa4-n16]]smote him under the fifth <em class=\"supplied\">rib:</em> and Rechab and Baanah his brother escaped."
+    },
+    {
+      "n": 7,
+      "html": "For when they came into the house, he lay on his bed in his bedchamber, and they smote him, and slew him, and beheaded him, and [[2sa4-n17]]took his head, and gat them away through the plain all night."
+    },
+    {
+      "n": 8,
+      "html": "And they [[2sa4-n18]]brought the head of Ish-bosheth unto David to Hebron, and said to the king, [[2sa4-n19]]Behold the head of Ish-bosheth the son of Saul thine enemy, which sought thy life; and the LORD hath avenged[[2sa4-n20]] my lord the king this day of Saul, and of his seed."
+    },
+    {
+      "n": 9,
+      "html": "And David answered Rechab and Baanah his brother, the sons of Rimmon the Beerothite, and said unto them, <em class=\"supplied\">As</em> the LORD liveth, who [[2sa4-n21]]hath redeemed my soul out of all adversity,"
+    },
+    {
+      "n": 10,
+      "html": "When[[2sa4-n22]] one told me, saying, Behold, Saul is dead, thinking to have brought[[2sa4-n23]] good tidings, I took hold of him, and slew him in Ziklag, who <em class=\"supplied\">thought</em> that I would have given him a reward for his tidings:[[2sa4-n24]]"
+    },
+    {
+      "n": 11,
+      "html": "How much more, when wicked men have slain a righteous person in his own house upon his bed? shall [[2sa4-n25]]I not therefore now require his blood of your hand, and take you away from the earth?"
+    },
+    {
+      "n": 12,
+      "html": "And David commanded his young men, and they [[2sa4-n26]]slew them, and cut off their hands and their feet, and [[2sa4-n27]]hanged <em class=\"supplied\">them</em> up over the pool in Hebron.[[2sa4-n28]] But they took the head of Ish-bosheth, and buried <em class=\"supplied\">it</em> [[2sa4-n29]]in the sepulchre of Abner in Hebron."
+    }
+  ],
+  "notes": {
+    "2sa4-n01": {
+      "marker": "a",
+      "kind": "ref",
+      "anchor": "his",
+      "html": "<p class=\"note-refs\">ch. 17. 2. Ezr. 4. 4. Ne. 9. 6. Zep. 3. 16. Is. 13. 17; 7. 2. Ps. 53. 5.</p>",
+      "citations": [
+        {
+          "book": "2SA",
+          "chapter": 17,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "2 Samuel 17:2"
+        },
+        {
+          "book": "EZR",
+          "chapter": 4,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Ezra 4:4"
+        },
+        {
+          "book": "NEH",
+          "chapter": 9,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Nehemiah 9:6"
+        },
+        {
+          "book": "ZEP",
+          "chapter": 3,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Zephaniah 3:16"
+        },
+        {
+          "book": "ISA",
+          "chapter": 13,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Isaiah 13:17"
+        },
+        {
+          "book": "ISA",
+          "chapter": 7,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Isaiah 7:2"
+        },
+        {
+          "book": "PSA",
+          "chapter": 53,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Psalms 53:5"
+        }
+      ]
+    },
+    "2sa4-n02": {
+      "marker": "b",
+      "kind": "ref",
+      "anchor": "bands",
+      "html": "<p class=\"note-refs\">ch. 3. 22. 2 Ki. 6. 23.</p>",
+      "citations": [
+        {
+          "book": "2SA",
+          "chapter": 3,
+          "verses": [
+            [
+              22,
+              22
+            ]
+          ],
+          "label": "2 Samuel 3:22"
+        },
+        {
+          "book": "2KI",
+          "chapter": 6,
+          "verses": [
+            [
+              23,
+              23
+            ]
+          ],
+          "label": "2 Kings 6:23"
+        }
+      ]
+    },
+    "2sa4-n03": {
+      "marker": "1",
+      "kind": "note",
+      "anchor": "bands",
+      "html": "<p>The Vulgate and Syriac have ‘chiefs of banditti.’ If they headed bands of marauders (retained by Ishbosheth to make sudden inroads across the frontier), they would be well qualified for their work of blood.—I.</p>",
+      "citations": []
+    },
+    "2sa4-n04": {
+      "marker": "2",
+      "kind": "reading",
+      "anchor": "other",
+      "html": "<p>Heb. <i>second</i>.</p>",
+      "citations": []
+    },
+    "2sa4-n05": {
+      "marker": "c",
+      "kind": "ref",
+      "anchor": "Beeroth",
+      "html": "<p class=\"note-refs\">Jos. 18. 25; 9. 17.</p>",
+      "citations": [
+        {
+          "book": "JOS",
+          "chapter": 18,
+          "verses": [
+            [
+              25,
+              25
+            ]
+          ],
+          "label": "Joshua 18:25"
+        },
+        {
+          "book": "JOS",
+          "chapter": 9,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Joshua 9:17"
+        }
+      ]
+    },
+    "2sa4-n06": {
+      "marker": "d",
+      "kind": "note",
+      "anchor": "Gittaim",
+      "html": "<p>Ne. 11. 33. Its inhabitants were called Gittites.</p>",
+      "citations": [
+        {
+          "book": "NEH",
+          "chapter": 11,
+          "verses": [
+            [
+              33,
+              33
+            ]
+          ],
+          "label": "Nehemiah 11:33"
+        }
+      ]
+    },
+    "2sa4-n07": {
+      "marker": "3",
+      "kind": "note",
+      "anchor": "Gittaim",
+      "html": "<p>This was a city of Benjamin, but its precise situation is totally unknown, Ne. 11. 30.—C.</p>",
+      "citations": [
+        {
+          "book": "NEH",
+          "chapter": 11,
+          "verses": [
+            [
+              30,
+              30
+            ]
+          ],
+          "label": "Nehemiah 11:30"
+        }
+      ]
+    },
+    "2sa4-n08": {
+      "marker": "e",
+      "kind": "ref",
+      "anchor": "a",
+      "html": "<p class=\"note-refs\">ch. 9. 3; 19. 26.</p>",
+      "citations": [
+        {
+          "book": "2SA",
+          "chapter": 9,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "2 Samuel 9:3"
+        },
+        {
+          "book": "2SA",
+          "chapter": 19,
+          "verses": [
+            [
+              26,
+              26
+            ]
+          ],
+          "label": "2 Samuel 19:26"
+        }
+      ]
+    },
+    "2sa4-n09": {
+      "marker": "f",
+      "kind": "ref",
+      "anchor": "when",
+      "html": "<p class=\"note-refs\">1 Sa. 29. 1; 31. 1–9.</p>",
+      "citations": [
+        {
+          "book": "1SA",
+          "chapter": 29,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "1 Samuel 29:1"
+        },
+        {
+          "book": "1SA",
+          "chapter": 31,
+          "verses": [
+            [
+              1,
+              9
+            ]
+          ],
+          "label": "1 Samuel 31:1–9"
+        }
+      ]
+    },
+    "2sa4-n10": {
+      "marker": "g",
+      "kind": "reading",
+      "anchor": "Mephibosheth",
+      "html": "<p>Or, <i>Merib-baal</i>, 1 Ch. 8. 34; 9. 40.</p>",
+      "citations": [
+        {
+          "book": "1CH",
+          "chapter": 8,
+          "verses": [
+            [
+              34,
+              34
+            ]
+          ],
+          "label": "1 Chronicles 8:34"
+        },
+        {
+          "book": "1CH",
+          "chapter": 9,
+          "verses": [
+            [
+              40,
+              40
+            ]
+          ],
+          "label": "1 Chronicles 9:40"
+        }
+      ]
+    },
+    "2sa4-n11": {
+      "marker": "4",
+      "kind": "note",
+      "anchor": "Mephibosheth",
+      "html": "<p>It was his youth and lameness that emboldened these ruffians to murder his uncle, for he was the next heir and the avenger of blood.—I.</p>",
+      "citations": []
+    },
+    "2sa4-n12": {
+      "marker": "h",
+      "kind": "ref",
+      "anchor": "went",
+      "html": "<p class=\"note-refs\">1 Ti. 6. 10. Jude 11. 2 Ch. 24. 25; 25. 27; 33. 24.</p>",
+      "citations": [
+        {
+          "book": "1TI",
+          "chapter": 6,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "1 Timothy 6:10"
+        },
+        {
+          "book": "JUD",
+          "chapter": 1,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Jude 1:11"
+        },
+        {
+          "book": "2CH",
+          "chapter": 24,
+          "verses": [
+            [
+              25,
+              25
+            ]
+          ],
+          "label": "2 Chronicles 24:25"
+        },
+        {
+          "book": "2CH",
+          "chapter": 25,
+          "verses": [
+            [
+              27,
+              27
+            ]
+          ],
+          "label": "2 Chronicles 25:27"
+        },
+        {
+          "book": "2CH",
+          "chapter": 33,
+          "verses": [
+            [
+              24,
+              24
+            ]
+          ],
+          "label": "2 Chronicles 33:24"
+        }
+      ]
+    },
+    "2sa4-n13": {
+      "marker": "5",
+      "kind": "note",
+      "anchor": "day",
+      "html": "<p>In warm climates it is customary for the inhabitants to retire to couches in the heat of the day, during which period the fields are deserted, and business ceases in towns. The traitors take advantage of this time of repose to effect their murderous purpose. <i>Note</i>, If wicked men are so careful to find the most suitable opportunity for sin, how watchful should God’s children be to seize the most favourable opportunities for doing good!—C.</p>",
+      "citations": []
+    },
+    "2sa4-n14": {
+      "marker": "i",
+      "kind": "ref",
+      "anchor": "lay",
+      "html": "<p class=\"note-refs\">Pr. 24. 33, 34. ch. 11. 2–4. Mat. 24. 50. 1 Th. 5. 2, 3.</p>",
+      "citations": [
+        {
+          "book": "PRO",
+          "chapter": 24,
+          "verses": [
+            [
+              33,
+              33
+            ],
+            [
+              34,
+              34
+            ]
+          ],
+          "label": "Proverbs 24:33, 34"
+        },
+        {
+          "book": "2SA",
+          "chapter": 11,
+          "verses": [
+            [
+              2,
+              4
+            ]
+          ],
+          "label": "2 Samuel 11:2–4"
+        },
+        {
+          "book": "MAT",
+          "chapter": 24,
+          "verses": [
+            [
+              50,
+              50
+            ]
+          ],
+          "label": "Matthew 24:50"
+        },
+        {
+          "book": "1TH",
+          "chapter": 5,
+          "verses": [
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "1 Thessalonians 5:2, 3"
+        }
+      ]
+    },
+    "2sa4-n15": {
+      "marker": "6",
+      "kind": "note",
+      "anchor": "wheat",
+      "html": "<p>To prepare it, by parching and grinding, for the use of the family.—C.</p>",
+      "citations": []
+    },
+    "2sa4-n16": {
+      "marker": "k",
+      "kind": "ref",
+      "anchor": "smote",
+      "html": "<p class=\"note-refs\">ch. 2. 23; 3. 27; 20. 10.</p>",
+      "citations": [
+        {
+          "book": "2SA",
+          "chapter": 2,
+          "verses": [
+            [
+              23,
+              23
+            ]
+          ],
+          "label": "2 Samuel 2:23"
+        },
+        {
+          "book": "2SA",
+          "chapter": 3,
+          "verses": [
+            [
+              27,
+              27
+            ]
+          ],
+          "label": "2 Samuel 3:27"
+        },
+        {
+          "book": "2SA",
+          "chapter": 20,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "2 Samuel 20:10"
+        }
+      ]
+    },
+    "2sa4-n17": {
+      "marker": "l",
+      "kind": "ref",
+      "anchor": "took",
+      "html": "<p class=\"note-refs\">1 Sa. 17. 54; 31. 9. Job 18. 5. Ps. 1. 4; 37. 2.</p>",
+      "citations": [
+        {
+          "book": "1SA",
+          "chapter": 17,
+          "verses": [
+            [
+              54,
+              54
+            ]
+          ],
+          "label": "1 Samuel 17:54"
+        },
+        {
+          "book": "1SA",
+          "chapter": 31,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "1 Samuel 31:9"
+        },
+        {
+          "book": "JOB",
+          "chapter": 18,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Job 18:5"
+        },
+        {
+          "book": "PSA",
+          "chapter": 1,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Psalms 1:4"
+        },
+        {
+          "book": "PSA",
+          "chapter": 37,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Psalms 37:2"
+        }
+      ]
+    },
+    "2sa4-n18": {
+      "marker": "m",
+      "kind": "ref",
+      "anchor": "brought",
+      "html": "<p class=\"note-refs\">ch. 1. 10. 2 Ki. 10. 7. Mat. 14. 14.</p>",
+      "citations": [
+        {
+          "book": "2SA",
+          "chapter": 1,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "2 Samuel 1:10"
+        },
+        {
+          "book": "2KI",
+          "chapter": 10,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "2 Kings 10:7"
+        },
+        {
+          "book": "MAT",
+          "chapter": 14,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Matthew 14:14"
+        }
+      ]
+    },
+    "2sa4-n19": {
+      "marker": "n",
+      "kind": "ref",
+      "anchor": "Behold",
+      "html": "<p class=\"note-refs\">Ps. 12. 2; 55. 21. 1 Sa. 20. 1; 23. 15. Pr. 29. 10. Mat. 2. 20.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 12,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Psalms 12:2"
+        },
+        {
+          "book": "PSA",
+          "chapter": 55,
+          "verses": [
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "Psalms 55:21"
+        },
+        {
+          "book": "1SA",
+          "chapter": 20,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "1 Samuel 20:1"
+        },
+        {
+          "book": "1SA",
+          "chapter": 23,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "1 Samuel 23:15"
+        },
+        {
+          "book": "PRO",
+          "chapter": 29,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Proverbs 29:10"
+        },
+        {
+          "book": "MAT",
+          "chapter": 2,
+          "verses": [
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Matthew 2:20"
+        }
+      ]
+    },
+    "2sa4-n20": {
+      "marker": "7",
+      "kind": "note",
+      "anchor": "avenged",
+      "html": "<p>How readily do these wicked men assume that God has directed what their unfaithfulness, malice, covetousness, and ambition prompted! David, however, ascribes their conduct to its true motive, and punishes them as their crime deserved.—C.</p>",
+      "citations": []
+    },
+    "2sa4-n21": {
+      "marker": "o",
+      "kind": "ref",
+      "anchor": "hath",
+      "html": "<p class=\"note-refs\">Ge. 48. 16. Ps. 31. 5; 19. 14; 71. 23.</p>",
+      "citations": [
+        {
+          "book": "GEN",
+          "chapter": 48,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Genesis 48:16"
+        },
+        {
+          "book": "PSA",
+          "chapter": 31,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Psalms 31:5"
+        },
+        {
+          "book": "PSA",
+          "chapter": 19,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Psalms 19:14"
+        },
+        {
+          "book": "PSA",
+          "chapter": 71,
+          "verses": [
+            [
+              23,
+              23
+            ]
+          ],
+          "label": "Psalms 71:23"
+        }
+      ]
+    },
+    "2sa4-n22": {
+      "marker": "p",
+      "kind": "ref",
+      "anchor": "When",
+      "html": "<p class=\"note-refs\">ch. 1. 1–16.</p>",
+      "citations": [
+        {
+          "book": "2SA",
+          "chapter": 1,
+          "verses": [
+            [
+              1,
+              16
+            ]
+          ],
+          "label": "2 Samuel 1:1–16"
+        }
+      ]
+    },
+    "2sa4-n23": {
+      "marker": "8",
+      "kind": "reading",
+      "anchor": "brought",
+      "html": "<p>Heb. <i>he was in his own eyes as a bringer, &amp;c.</i></p>",
+      "citations": []
+    },
+    "2sa4-n24": {
+      "marker": "9",
+      "kind": "reading",
+      "anchor": "tidings",
+      "html": "<p>Or, <i>which was the reward I gave him for his tidings</i>.</p>",
+      "citations": []
+    },
+    "2sa4-n25": {
+      "marker": "q",
+      "kind": "ref",
+      "anchor": "I",
+      "html": "<p class=\"note-refs\">Ge. 9. 6. Ex. 21. 12. Nu. 35. 30, 31. Ps. 9. 12. Eze. 3. 18, 20. Re. 13. 10; 16. 6.</p>",
+      "citations": [
+        {
+          "book": "GEN",
+          "chapter": 9,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Genesis 9:6"
+        },
+        {
+          "book": "EXO",
+          "chapter": 21,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Exodus 21:12"
+        },
+        {
+          "book": "NUM",
+          "chapter": 35,
+          "verses": [
+            [
+              30,
+              30
+            ],
+            [
+              31,
+              31
+            ]
+          ],
+          "label": "Numbers 35:30, 31"
+        },
+        {
+          "book": "PSA",
+          "chapter": 9,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Psalms 9:12"
+        },
+        {
+          "book": "EZK",
+          "chapter": 3,
+          "verses": [
+            [
+              18,
+              18
+            ],
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Ezekiel 3:18, 20"
+        },
+        {
+          "book": "REV",
+          "chapter": 13,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Revelation 13:10"
+        },
+        {
+          "book": "REV",
+          "chapter": 16,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Revelation 16:6"
+        }
+      ]
+    },
+    "2sa4-n26": {
+      "marker": "r",
+      "kind": "ref",
+      "anchor": "slew",
+      "html": "<p class=\"note-refs\">Mat. 7. 2. Ps. 55. 23.</p>",
+      "citations": [
+        {
+          "book": "MAT",
+          "chapter": 7,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Matthew 7:2"
+        },
+        {
+          "book": "PSA",
+          "chapter": 55,
+          "verses": [
+            [
+              23,
+              23
+            ]
+          ],
+          "label": "Psalms 55:23"
+        }
+      ]
+    },
+    "2sa4-n27": {
+      "marker": "s",
+      "kind": "ref",
+      "anchor": "hanged",
+      "html": "<p class=\"note-refs\">De. 21. 23. ch. 21. 9.</p>",
+      "citations": [
+        {
+          "book": "DEU",
+          "chapter": 21,
+          "verses": [
+            [
+              23,
+              23
+            ]
+          ],
+          "label": "Deuteronomy 21:23"
+        },
+        {
+          "book": "2SA",
+          "chapter": 21,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "2 Samuel 21:9"
+        }
+      ]
+    },
+    "2sa4-n28": {
+      "marker": "1",
+      "kind": "note",
+      "anchor": "Hebron",
+      "html": "<p>The pool of Hebron still exists. It is an immense tank 133 feet square and 21 feet deep. It is built of huge blocks of hewn stones, and the masonry is manifestly of remote antiquity. There is another smaller tank at some distance, but it is not of such ancient date as the former.—P.</p>",
+      "citations": []
+    },
+    "2sa4-n29": {
+      "marker": "t",
+      "kind": "ref",
+      "anchor": "in",
+      "html": "<p class=\"note-refs\">ch. 3. 32.</p>",
+      "citations": [
+        {
+          "book": "2SA",
+          "chapter": 3,
+          "verses": [
+            [
+              32,
+              32
+            ]
+          ],
+          "label": "2 Samuel 3:32"
+        }
+      ]
+    }
+  },
+  "verseCommentary": {
+    "title": "CHAPTER IV.",
+    "items": []
+  },
+  "reflections": {
+    "title": "Chapter IV. Reflections.",
+    "paragraphs": [
+      "Dreadful are the effects of war; numerous and great the perils of infancy; to have escaped them unhurt is a singular mercy. God soon removes every obstacle to the fulfilment of his purpose and promise: and the most flourishing families are quickly reduced to the most weak and abject conditions. The higher men’s station is the more dangerous it is: and when once they begin to fall, every pretended friend is ready to hasten forward their ruin, and make religion a pretext for their conduct. Very precarious is their life who have only wicked men for their guardians: but sinners’ hands make the snares wherewith themselves are caught. And it is proper that magistrates should think the best of their opposers; and that they should punish treachery and murder, even when it seems calculated to promote their own interests."
+    ],
+    "continues": false
+  },
+  "prev": 3,
+  "next": 5,
+  "source": {
+    "pages": "680, 681"
+  }
+}

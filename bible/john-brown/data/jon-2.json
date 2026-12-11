@@ -1,0 +1,1375 @@
+{
+  "book": "Jonah",
+  "bookCode": "JON",
+  "chapter": 2,
+  "chapterLabel": "II",
+  "title": "Jonah 2",
+  "summary": "<b>1</b> The prayer of Jonah. <b>10</b> He is delivered out of the belly of the fish.",
+  "verses": [
+    {
+      "n": 1,
+      "html": "Then Jonah [[jon2-n01]]prayed unto the LORD [[jon2-n02]]his God [[jon2-n03]]out of the fish’s belly,"
+    },
+    {
+      "n": 2,
+      "html": "And said, I [[jon2-n04]]cried by reason of[[jon2-n05]] mine affliction unto the LORD, and he [[jon2-n06]]heard me; [[jon2-n07]]out of the belly[[jon2-n08]] of hell[[jon2-n09]] cried I, <em class=\"supplied\">and</em> thou heardest my voice."
+    },
+    {
+      "n": 3,
+      "html": "For thou [[jon2-n10]]hadst cast me into the deep, in the midst[[jon2-n11]] of the seas; and [[jon2-n12]]the floods compassed me about: all thy billows and thy waves passed over me."
+    },
+    {
+      "n": 4,
+      "html": "Then I said, [[jon2-n13]]I am cast out of thy sight; yet I will [[jon2-n14]]look again toward thy holy temple."
+    },
+    {
+      "n": 5,
+      "html": "The [[jon2-n15]]waters compassed me about, <em class=\"supplied\">even</em> to the soul: the depth closed me round about, the weeds were wrapped about my head."
+    },
+    {
+      "n": 6,
+      "html": "I went down to the bottoms[[jon2-n16]] of the mountains; the earth with her bars <em class=\"supplied\">was</em> about me for ever:[[jon2-n17]] [[jon2-n18]]yet hast thou brought up my life from corruption,[[jon2-n19]] O LORD my God."
+    },
+    {
+      "n": 7,
+      "html": "When my soul [[jon2-n20]]fainted within me [[jon2-n21]]I remembered the LORD: and [[jon2-n22]]my prayer[[jon2-n23]] came in unto thee, into thine [[jon2-n24]]holy temple."
+    },
+    {
+      "n": 8,
+      "html": "They that [[jon2-n25]]observe lying vanities forsake their own mercy."
+    },
+    {
+      "n": 9,
+      "html": "But [[jon2-n26]]I will sacrifice unto thee with the voice of thanksgiving; I will pay <em class=\"supplied\">that</em> that I have vowed. [[jon2-n27]]Salvation <em class=\"supplied\">is</em> of the LORD."
+    },
+    {
+      "n": 10,
+      "html": "And the LORD [[jon2-n28]]spake[[jon2-n29]] unto the fish, and [[jon2-n30]]it vomited out Jonah upon the dry <em class=\"supplied\">land</em>."
+    }
+  ],
+  "notes": {
+    "jon2-n01": {
+      "marker": "a",
+      "kind": "ref",
+      "anchor": "prayed",
+      "html": "<p class=\"note-refs\">Ps. 50. 15; 91. 15. Ja. 5. 13.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 50,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Psalms 50:15"
+        },
+        {
+          "book": "PSA",
+          "chapter": 91,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Psalms 91:15"
+        },
+        {
+          "book": "JAS",
+          "chapter": 5,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "James 5:13"
+        }
+      ]
+    },
+    "jon2-n02": {
+      "marker": "b",
+      "kind": "ref",
+      "anchor": "his",
+      "html": "<p class=\"note-refs\">Ho. 14. 1. Ps. 50. 14; 18. 6.</p>",
+      "citations": [
+        {
+          "book": "HOS",
+          "chapter": 14,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Hosea 14:1"
+        },
+        {
+          "book": "PSA",
+          "chapter": 50,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Psalms 50:14"
+        },
+        {
+          "book": "PSA",
+          "chapter": 18,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Psalms 18:6"
+        }
+      ]
+    },
+    "jon2-n03": {
+      "marker": "c",
+      "kind": "ref",
+      "anchor": "out",
+      "html": "<p class=\"note-refs\">Ps. 130. 1; 69. 1, 2, 15; 142. 3–6.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 130,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Psalms 130:1"
+        },
+        {
+          "book": "PSA",
+          "chapter": 69,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Psalms 69:1, 2, 15"
+        },
+        {
+          "book": "PSA",
+          "chapter": 142,
+          "verses": [
+            [
+              3,
+              6
+            ]
+          ],
+          "label": "Psalms 142:3–6"
+        }
+      ]
+    },
+    "jon2-n04": {
+      "marker": "d",
+      "kind": "ref",
+      "anchor": "cried",
+      "html": "<p class=\"note-refs\">La. 3. 55, 56. Ps. 120. 1. Is. 26. 16, 17. 2 Ch. 33. 11, 12.</p>",
+      "citations": [
+        {
+          "book": "LAM",
+          "chapter": 3,
+          "verses": [
+            [
+              55,
+              55
+            ],
+            [
+              56,
+              56
+            ]
+          ],
+          "label": "Lamentations 3:55, 56"
+        },
+        {
+          "book": "PSA",
+          "chapter": 120,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Psalms 120:1"
+        },
+        {
+          "book": "ISA",
+          "chapter": 26,
+          "verses": [
+            [
+              16,
+              16
+            ],
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Isaiah 26:16, 17"
+        },
+        {
+          "book": "2CH",
+          "chapter": 33,
+          "verses": [
+            [
+              11,
+              11
+            ],
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "2 Chronicles 33:11, 12"
+        }
+      ]
+    },
+    "jon2-n05": {
+      "marker": "1",
+      "kind": "reading",
+      "anchor": "of",
+      "html": "<p>Or, <i>out of</i>.</p>",
+      "citations": []
+    },
+    "jon2-n06": {
+      "marker": "e",
+      "kind": "ref",
+      "anchor": "heard",
+      "html": "<p class=\"note-refs\">Ps. 65. 2; 18. 6; 34. 6. Is. 65. 24.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 65,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Psalms 65:2"
+        },
+        {
+          "book": "PSA",
+          "chapter": 18,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Psalms 18:6"
+        },
+        {
+          "book": "PSA",
+          "chapter": 34,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Psalms 34:6"
+        },
+        {
+          "book": "ISA",
+          "chapter": 65,
+          "verses": [
+            [
+              24,
+              24
+            ]
+          ],
+          "label": "Isaiah 65:24"
+        }
+      ]
+    },
+    "jon2-n07": {
+      "marker": "g",
+      "kind": "ref",
+      "anchor": "out",
+      "html": "<p class=\"note-refs\">Ps. 91. 2.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 91,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Psalms 91:2"
+        }
+      ]
+    },
+    "jon2-n08": {
+      "marker": "2",
+      "kind": "note",
+      "anchor": "belly",
+      "html": "<p><i>The belly</i> does not necessarily signify the region of the intestines, but merely the internal parts generally.—C.</p>",
+      "citations": []
+    },
+    "jon2-n09": {
+      "marker": "3",
+      "kind": "reading",
+      "anchor": "hell",
+      "html": "<p>Or, <i>the grave.</i>—[The place and state of the dead.—C.]</p>",
+      "citations": []
+    },
+    "jon2-n10": {
+      "marker": "h",
+      "kind": "ref",
+      "anchor": "hadst",
+      "html": "<p class=\"note-refs\">Ps. 32. 4; 69. 1, 2; 88. 5–8.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 32,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Psalms 32:4"
+        },
+        {
+          "book": "PSA",
+          "chapter": 69,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Psalms 69:1, 2"
+        },
+        {
+          "book": "PSA",
+          "chapter": 88,
+          "verses": [
+            [
+              5,
+              8
+            ]
+          ],
+          "label": "Psalms 88:5–8"
+        }
+      ]
+    },
+    "jon2-n11": {
+      "marker": "4",
+      "kind": "reading",
+      "anchor": "midst",
+      "html": "<p>Heb. <i>heart</i>.</p>",
+      "citations": []
+    },
+    "jon2-n12": {
+      "marker": "i",
+      "kind": "ref",
+      "anchor": "the",
+      "html": "<p class=\"note-refs\">Ps. 69. 1, 2; 42. 7.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 69,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Psalms 69:1, 2"
+        },
+        {
+          "book": "PSA",
+          "chapter": 42,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Psalms 42:7"
+        }
+      ]
+    },
+    "jon2-n13": {
+      "marker": "j",
+      "kind": "ref",
+      "anchor": "I",
+      "html": "<p class=\"note-refs\">Ps. 31. 22; 21. 32. Eze. 37. 11. Ps. 77. 1–10. Is. 49. 14.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 31,
+          "verses": [
+            [
+              22,
+              22
+            ]
+          ],
+          "label": "Psalms 31:22"
+        },
+        {
+          "book": "EZK",
+          "chapter": 37,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Ezekiel 37:11"
+        },
+        {
+          "book": "PSA",
+          "chapter": 77,
+          "verses": [
+            [
+              1,
+              10
+            ]
+          ],
+          "label": "Psalms 77:1–10"
+        },
+        {
+          "book": "ISA",
+          "chapter": 49,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Isaiah 49:14"
+        }
+      ]
+    },
+    "jon2-n14": {
+      "marker": "k",
+      "kind": "ref",
+      "anchor": "look",
+      "html": "<p class=\"note-refs\">1 Ki. 8. 38, 39. 2 Co. 4. 8. Ps. 42. 5, 11. 2 Ch. 6. 38.</p>",
+      "citations": [
+        {
+          "book": "1KI",
+          "chapter": 8,
+          "verses": [
+            [
+              38,
+              38
+            ],
+            [
+              39,
+              39
+            ]
+          ],
+          "label": "1 Kings 8:38, 39"
+        },
+        {
+          "book": "2CO",
+          "chapter": 4,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "2 Corinthians 4:8"
+        },
+        {
+          "book": "PSA",
+          "chapter": 42,
+          "verses": [
+            [
+              5,
+              5
+            ],
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Psalms 42:5, 11"
+        },
+        {
+          "book": "2CH",
+          "chapter": 6,
+          "verses": [
+            [
+              38,
+              38
+            ]
+          ],
+          "label": "2 Chronicles 6:38"
+        }
+      ]
+    },
+    "jon2-n15": {
+      "marker": "l",
+      "kind": "ref",
+      "anchor": "waters",
+      "html": "<p class=\"note-refs\">Ps. 69. 1, 2; 102. 3, 4; 42. 7; 38. 4; 40. 2. La. 3. 54.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 69,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Psalms 69:1, 2"
+        },
+        {
+          "book": "PSA",
+          "chapter": 102,
+          "verses": [
+            [
+              3,
+              3
+            ],
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Psalms 102:3, 4"
+        },
+        {
+          "book": "PSA",
+          "chapter": 42,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Psalms 42:7"
+        },
+        {
+          "book": "PSA",
+          "chapter": 38,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Psalms 38:4"
+        },
+        {
+          "book": "PSA",
+          "chapter": 40,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Psalms 40:2"
+        },
+        {
+          "book": "LAM",
+          "chapter": 3,
+          "verses": [
+            [
+              54,
+              54
+            ]
+          ],
+          "label": "Lamentations 3:54"
+        }
+      ]
+    },
+    "jon2-n16": {
+      "marker": "5",
+      "kind": "reading",
+      "anchor": "bottoms",
+      "html": "<p>Heb. <i>cuttings off</i>, Ps. 24. 2; 104. 3.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 24,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Psalms 24:2"
+        },
+        {
+          "book": "PSA",
+          "chapter": 104,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Psalms 104:3"
+        }
+      ]
+    },
+    "jon2-n17": {
+      "marker": "6",
+      "kind": "note",
+      "anchor": "ever",
+      "html": "<p><i>For ever.</i> That is, if not ‘brought up’ again by Almighty power.—C.</p>",
+      "citations": []
+    },
+    "jon2-n18": {
+      "marker": "n",
+      "kind": "ref",
+      "anchor": "yet",
+      "html": "<p class=\"note-refs\">Ge. 22. 14. Is. 38. 17. Ps. 16. 10. De. 32. 35.</p>",
+      "citations": [
+        {
+          "book": "GEN",
+          "chapter": 22,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Genesis 22:14"
+        },
+        {
+          "book": "ISA",
+          "chapter": 38,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Isaiah 38:17"
+        },
+        {
+          "book": "PSA",
+          "chapter": 16,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Psalms 16:10"
+        },
+        {
+          "book": "DEU",
+          "chapter": 32,
+          "verses": [
+            [
+              35,
+              35
+            ]
+          ],
+          "label": "Deuteronomy 32:35"
+        }
+      ]
+    },
+    "jon2-n19": {
+      "marker": "7",
+      "kind": "reading",
+      "anchor": "corruption",
+      "html": "<p>Or, <i>the pit</i>, Ps. 34. 6.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 34,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Psalms 34:6"
+        }
+      ]
+    },
+    "jon2-n20": {
+      "marker": "o",
+      "kind": "ref",
+      "anchor": "fainted",
+      "html": "<p class=\"note-refs\">Ps. 119. 81; 6. 3; 22. 14; 27. 13; 143. 3, 7.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 119,
+          "verses": [
+            [
+              81,
+              81
+            ]
+          ],
+          "label": "Psalms 119:81"
+        },
+        {
+          "book": "PSA",
+          "chapter": 6,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Psalms 6:3"
+        },
+        {
+          "book": "PSA",
+          "chapter": 22,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Psalms 22:14"
+        },
+        {
+          "book": "PSA",
+          "chapter": 27,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "Psalms 27:13"
+        },
+        {
+          "book": "PSA",
+          "chapter": 143,
+          "verses": [
+            [
+              3,
+              3
+            ],
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Psalms 143:3, 7"
+        }
+      ]
+    },
+    "jon2-n21": {
+      "marker": "p",
+      "kind": "ref",
+      "anchor": "I",
+      "html": "<p class=\"note-refs\">Ps. 20. 7; 27. 13; 77. 10, 11; 143. 5. Is. 50. 10; 63. 16.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 20,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Psalms 20:7"
+        },
+        {
+          "book": "PSA",
+          "chapter": 27,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "Psalms 27:13"
+        },
+        {
+          "book": "PSA",
+          "chapter": 77,
+          "verses": [
+            [
+              10,
+              10
+            ],
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Psalms 77:10, 11"
+        },
+        {
+          "book": "PSA",
+          "chapter": 143,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Psalms 143:5"
+        },
+        {
+          "book": "ISA",
+          "chapter": 50,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Isaiah 50:10"
+        },
+        {
+          "book": "ISA",
+          "chapter": 63,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Isaiah 63:16"
+        }
+      ]
+    },
+    "jon2-n22": {
+      "marker": "q",
+      "kind": "ref",
+      "anchor": "my",
+      "html": "<p class=\"note-refs\">Ps. 18. 6; 130. 2; 34. 6.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 18,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Psalms 18:6"
+        },
+        {
+          "book": "PSA",
+          "chapter": 130,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Psalms 130:2"
+        },
+        {
+          "book": "PSA",
+          "chapter": 34,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Psalms 34:6"
+        }
+      ]
+    },
+    "jon2-n23": {
+      "marker": "8",
+      "kind": "note",
+      "anchor": "prayer",
+      "html": "<p>This prayer was composed and uttered by the prophet in the deep, and written for our learning and comfort after his deliverance.—C.</p>",
+      "citations": []
+    },
+    "jon2-n24": {
+      "marker": "r",
+      "kind": "ref",
+      "anchor": "holy",
+      "html": "<p class=\"note-refs\">Ps. 11. 4; 18. 6; 102. 19. Mi. 1. 2. Hab. 2. 20. He. 4. 16.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 11,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Psalms 11:4"
+        },
+        {
+          "book": "PSA",
+          "chapter": 18,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Psalms 18:6"
+        },
+        {
+          "book": "PSA",
+          "chapter": 102,
+          "verses": [
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Psalms 102:19"
+        },
+        {
+          "book": "MIC",
+          "chapter": 1,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Micah 1:2"
+        },
+        {
+          "book": "HAB",
+          "chapter": 2,
+          "verses": [
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Habakkuk 2:20"
+        },
+        {
+          "book": "HEB",
+          "chapter": 4,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Hebrews 4:16"
+        }
+      ]
+    },
+    "jon2-n25": {
+      "marker": "s",
+      "kind": "ref",
+      "anchor": "observe",
+      "html": "<p class=\"note-refs\">1 Sa. 12. 21. Ps. 31. 6. Je. 2. 13. 2 Ki. 17. 15, 25. Je. 17. 5. Ps. 97. 7.</p>",
+      "citations": [
+        {
+          "book": "1SA",
+          "chapter": 12,
+          "verses": [
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "1 Samuel 12:21"
+        },
+        {
+          "book": "PSA",
+          "chapter": 31,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Psalms 31:6"
+        },
+        {
+          "book": "JER",
+          "chapter": 2,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "Jeremiah 2:13"
+        },
+        {
+          "book": "2KI",
+          "chapter": 17,
+          "verses": [
+            [
+              15,
+              15
+            ],
+            [
+              25,
+              25
+            ]
+          ],
+          "label": "2 Kings 17:15, 25"
+        },
+        {
+          "book": "JER",
+          "chapter": 17,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Jeremiah 17:5"
+        },
+        {
+          "book": "PSA",
+          "chapter": 97,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Psalms 97:7"
+        }
+      ]
+    },
+    "jon2-n26": {
+      "marker": "t",
+      "kind": "ref",
+      "anchor": "I",
+      "html": "<p class=\"note-refs\">Ps. 50. 14, 23; 116. 17; 66. 13–15. Ro. 12. 1. Ho. 14. 2. He. 13. 15.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 50,
+          "verses": [
+            [
+              14,
+              14
+            ],
+            [
+              23,
+              23
+            ]
+          ],
+          "label": "Psalms 50:14, 23"
+        },
+        {
+          "book": "PSA",
+          "chapter": 116,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Psalms 116:17"
+        },
+        {
+          "book": "PSA",
+          "chapter": 66,
+          "verses": [
+            [
+              13,
+              15
+            ]
+          ],
+          "label": "Psalms 66:13–15"
+        },
+        {
+          "book": "ROM",
+          "chapter": 12,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Romans 12:1"
+        },
+        {
+          "book": "HOS",
+          "chapter": 14,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Hosea 14:2"
+        },
+        {
+          "book": "HEB",
+          "chapter": 13,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Hebrews 13:15"
+        }
+      ]
+    },
+    "jon2-n27": {
+      "marker": "u",
+      "kind": "ref",
+      "anchor": "Salvation",
+      "html": "<p class=\"note-refs\">Ps. 3. 8; 68. 20. Is. 45. 17, 22. Ac. 4. 12. Re. 7. 10.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 3,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Psalms 3:8"
+        },
+        {
+          "book": "PSA",
+          "chapter": 68,
+          "verses": [
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Psalms 68:20"
+        },
+        {
+          "book": "ISA",
+          "chapter": 45,
+          "verses": [
+            [
+              17,
+              17
+            ],
+            [
+              22,
+              22
+            ]
+          ],
+          "label": "Isaiah 45:17, 22"
+        },
+        {
+          "book": "ACT",
+          "chapter": 4,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Acts 4:12"
+        },
+        {
+          "book": "REV",
+          "chapter": 7,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Revelation 7:10"
+        }
+      ]
+    },
+    "jon2-n28": {
+      "marker": "v",
+      "kind": "ref",
+      "anchor": "spake",
+      "html": "<p class=\"note-refs\">ch. 1. 17. Is. 50. 2. Mat. 12. 40, 8. 9. Ac. 12. 6, 9.</p>",
+      "citations": [
+        {
+          "book": "JON",
+          "chapter": 1,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Jonah 1:17"
+        },
+        {
+          "book": "ISA",
+          "chapter": 50,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Isaiah 50:2"
+        },
+        {
+          "book": "MAT",
+          "chapter": 12,
+          "verses": [
+            [
+              40,
+              40
+            ],
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Matthew 12:40, 8"
+        },
+        {
+          "book": "MAT",
+          "chapter": 9,
+          "verses": [
+            [
+              1,
+              38
+            ]
+          ],
+          "whole": true,
+          "label": "Matthew 9"
+        },
+        {
+          "book": "ACT",
+          "chapter": 12,
+          "verses": [
+            [
+              6,
+              6
+            ],
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Acts 12:6, 9"
+        }
+      ]
+    },
+    "jon2-n29": {
+      "marker": "9",
+      "kind": "note",
+      "anchor": "spake",
+      "html": "<p>How could God speak to the fish? Nay, but who art thou, O man, that limitest the Almighty?—C.</p>",
+      "citations": []
+    },
+    "jon2-n30": {
+      "marker": "x",
+      "kind": "ref",
+      "anchor": "it",
+      "html": "<p class=\"note-refs\">Ro. 4. 25; 6. 4, 9. Is. 25. 8. Ho. 13. 14.</p>",
+      "citations": [
+        {
+          "book": "ROM",
+          "chapter": 4,
+          "verses": [
+            [
+              25,
+              25
+            ]
+          ],
+          "label": "Romans 4:25"
+        },
+        {
+          "book": "ROM",
+          "chapter": 6,
+          "verses": [
+            [
+              4,
+              4
+            ],
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Romans 6:4, 9"
+        },
+        {
+          "book": "ISA",
+          "chapter": 25,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Isaiah 25:8"
+        },
+        {
+          "book": "HOS",
+          "chapter": 13,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Hosea 13:14"
+        }
+      ]
+    }
+  },
+  "verseCommentary": {
+    "title": "CHAPTER II.",
+    "items": [
+      {
+        "heading": "Ver. 5.",
+        "paragraphs": [
+          "The weeds. The bottom of the sea is replete with various plants, which being disengaged, and floating on the surface, might readily make way into the mouth, but not into the stomach, of the whale; for it does not live upon vegetable but upon animal food. C."
+        ]
+      }
+    ]
+  },
+  "reflections": {
+    "title": "Chapter II. Reflections.",
+    "paragraphs": [
+      "Many are forced to pray when and where they never expected. But no place can shut out a saint from communion with his God: nor need he doubt his nearness and willingness to help in a time of need. But how fearful is it to fall into the hands of the living God, even as a provoked Father! Into what hells, what depths, what pits of corruption, desertion, temptation, and affliction may a saint be plunged! and be reduced, how near the brink of despair! But troubles should lead us directly to our God, and make us by faith call to mind his new-covenant characters and promises. To expect happiness in sinful courses, or idolized creatures, is to forsake our own mercy. And if we run from our proper work, we run from our substantial comforts. It is unreasonable, on this side hell, to indulge despair. For great is the power of God over all creatures; and infinite and unbounded his mercy towards penitent and praying offenders. But noted deliverances ought always to issue in high praises and thanksgivings, and in redoubled applications to our duty."
+    ],
+    "continues": false
+  },
+  "prev": 1,
+  "next": 3,
+  "source": {
+    "pages": "1449"
+  }
+}

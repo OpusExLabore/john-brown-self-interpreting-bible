@@ -1,0 +1,2151 @@
+{
+  "book": "Amos",
+  "bookCode": "AMO",
+  "chapter": 1,
+  "chapterLabel": "I",
+  "title": "Amos 1",
+  "bookIntroduction": {
+    "title": "THE BOOK OF THE PROPHET AMOS.",
+    "paragraphs": [
+      "Amos was a native of Judea, ch. i.; vii. 14: and began to prophesy along with Hosea, about 800 years before Christ. After denouncing ruin to the neighbouring heathens, who had been bitter enemies to the Hebrews, he calls the Israelites, and sometimes the Jews, to account for their idolatry, ingratitude, violence, treachery, oppression, incorrigibleness, uncleanness, contempt of the Sabbath, worldliness, &c., ch. i.–viii.; and concludes, predicting the establishment of the gospel church in the apostolic and millennial periods.",
+      "[Amos was one among the herdmen of Tekoa, a town of Judah, four leagues south of Jerusalem; but Beth-el seems to have been his native city, and his removal to Tekoa the consequence of the anger of Jeroboam, the son of Joash, and of Amaziah the priest (ch. 7. 10–13), because of his faithful denunciation of their idolatry. He began to prophesy along with Hosea, about 800 years before Christ; and after proclaiming the judgments of God against the neighbouring heathens, who had cruelly persecuted the Jews, he proceeds to upbraid them with their ingratitude, idolatry, violence, oppression, treachery, Sabbath-breaking, licentiousness, and worldliness; and concludes with predicting the blessed restoration of Israel, and establishment of the universal kingdom of Christ. C.",
+      "Amos was of humble parentage, born in a remote and obscure village, and employed from youth apparently in an humble though honourable calling. He was a shepherd, and his circumstances were such that his chief food consisted of the coarse fruit of the sycamore. He had received no special training; he was not educated at any of those schools of the prophets then common in Palestine. His language and idiom are such as might be expected from one in his position, writing under divine inspiration. Noble thoughts and sublime imagery are couched in simple words, and intermixed with figures and similes drawn from the features of nature and from the ordinary events of village life. Tekoa was a mountain village, situated about half-way between Jerusalem and Hebron, on the borders, and commanding a wide view of, the wilderness of Judah. Its ruins now cover a bleak and dreary mountain side, and when wandering among and around them one can understand the simple words of Amos, ‘I was no prophet, neither was I a prophet’s son; but I was an herdman, and a gatherer of sycamore fruit: and the Lord took me as I followed the flock, and the Lord said unto me, Go, prophesy unto my people Israel.’ He did not seek, he did not expect, such a noble mission. It was wholly the Lord’s doing; and in meek submission he did the Lord’s work. P.]"
+    ]
+  },
+  "summary": "<b>3</b> Amos showeth God’s judgments upon Syria, <b>6</b> upon the Philistines, <b>9</b> upon Tyrus, <b>11</b> upon Edom, <b>13</b> upon Ammon.",
+  "verses": [
+    {
+      "n": 1,
+      "html": "The words[[amo1-n01]] of Amos, who was [[amo1-n02]]among the herdmen of [[amo1-n03]]Tekoa, which he saw concerning Israel [[amo1-n04]]in the days of Uzziah king of Judah, and in the days of Jeroboam the son of Joash king of Israel, two years before the earthquake.[[amo1-n05]]"
+    },
+    {
+      "n": 2,
+      "html": "And he said, The LORD will [[amo1-n06]]roar from Zion, and utter his voice from Jerusalem; and the[[amo1-n07]] habitations of the shepherds shall mourn, and the top of Carmel shall wither.[[amo1-n08]]"
+    },
+    {
+      "n": 3,
+      "html": "Thus saith the LORD; For three[[amo1-n09]] transgressions of Damascus, and[[amo1-n10]] for four,[[amo1-n11]] I[[amo1-n12]] will not turn away <em class=\"supplied\">the punishment</em> thereof;[[amo1-n13]] because they have [[amo1-n14]]threshed Gilead with threshing instruments of iron:"
+    },
+    {
+      "n": 4,
+      "html": "But [[amo1-n15]]I will send [[amo1-n16]]a fire into the house of Hazael, which shall devour the palaces of Ben-hadad."
+    },
+    {
+      "n": 5,
+      "html": "I[[amo1-n17]] will break also the bar of Damascus, and cut off the inhabitant from the [[amo1-n18]]plain of Aven,[[amo1-n19]] and him that holdeth the sceptre from the house of Eden:[[amo1-n20]] and [[amo1-n21]]the people of Syria shall go into captivity unto Kir, saith the LORD."
+    },
+    {
+      "n": 6,
+      "html": "Thus saith the LORD; For three transgressions of [[amo1-n22]]Gaza,[[amo1-n23]] and for four, I will not turn away <em class=\"supplied\">the punishment</em> thereof; because they carried away captive the whole captivity,[[amo1-n24]] to deliver <em class=\"supplied\">them</em> up to Edom:"
+    },
+    {
+      "n": 7,
+      "html": "But [[amo1-n25]]I will send a fire on the wall of Gaza, which shall devour the palaces thereof:"
+    },
+    {
+      "n": 8,
+      "html": "And [[amo1-n26]]I will cut off the inhabitant from Ashdod, and him that holdeth the sceptre from Ashkelon, and I will [[amo1-n27]]turn mine hand against Ekron: and the [[amo1-n28]]remnant of the Philistines shall perish, saith the Lord GOD."
+    },
+    {
+      "n": 9,
+      "html": "Thus saith the LORD; For three transgressions of Tyrus, and for four, I will not turn away <em class=\"supplied\">the punishment</em> thereof; [[amo1-n29]]because they delivered up the whole captivity to Edom, and remembered not the brotherly covenant:[[amo1-n30]]"
+    },
+    {
+      "n": 10,
+      "html": "But [[amo1-n31]]I will send a fire on the wall of Tyrus, which shall devour the palaces thereof."
+    },
+    {
+      "n": 11,
+      "html": "Thus saith the LORD; For three transgressions of [[amo1-n32]]Edom, and for four, I will not turn away <em class=\"supplied\">the punishment</em> thereof; [[amo1-n33]]because he did pursue his brother with the sword, and did cast off all pity,[[amo1-n34]] and his anger did tear perpetually, and he kept his wrath for ever:"
+    },
+    {
+      "n": 12,
+      "html": "But[[amo1-n35]] I will send a fire upon Teman, which shall devour the palaces of Bozrah.[[amo1-n36]]"
+    },
+    {
+      "n": 13,
+      "html": "Thus saith the LORD; For three transgressions of the children of Ammon, and for four, I will not turn away <em class=\"supplied\">the punishment</em> thereof; [[amo1-n37]]because they have ripped up the women with child[[amo1-n38]] of Gilead, that they might [[amo1-n39]]enlarge their border:"
+    },
+    {
+      "n": 14,
+      "html": "But [[amo1-n40]]I will kindle a fire in the wall of Rabbah, and it shall devour the palaces thereof, with shouting in the day of battle, with a tempest in the day of the whirlwind:"
+    },
+    {
+      "n": 15,
+      "html": "And[[amo1-n41]] their king shall go into captivity, he and his princes together, saith the LORD."
+    }
+  ],
+  "notes": {
+    "amo1-n01": {
+      "marker": "a",
+      "kind": "ref",
+      "anchor": "words",
+      "html": "<p class=\"note-refs\">Is. 1. 1. Je. 1. 1. Eze. 1. 1. Ho. 1. 1. Jonah 1. 1. Mi. 1. 1. Zep. 1. 1. Hag. 1. 1. Zec. 1. 1. Mal. 1. 1. 2 Pe. 1. 21. 2 Ti. 3. 16.</p>",
+      "citations": [
+        {
+          "book": "ISA",
+          "chapter": 1,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Isaiah 1:1"
+        },
+        {
+          "book": "JER",
+          "chapter": 1,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Jeremiah 1:1"
+        },
+        {
+          "book": "EZK",
+          "chapter": 1,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Ezekiel 1:1"
+        },
+        {
+          "book": "HOS",
+          "chapter": 1,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Hosea 1:1"
+        },
+        {
+          "book": "JON",
+          "chapter": 1,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Jonah 1:1"
+        },
+        {
+          "book": "MIC",
+          "chapter": 1,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Micah 1:1"
+        },
+        {
+          "book": "ZEP",
+          "chapter": 1,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Zephaniah 1:1"
+        },
+        {
+          "book": "HAG",
+          "chapter": 1,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Haggai 1:1"
+        },
+        {
+          "book": "ZEC",
+          "chapter": 1,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Zechariah 1:1"
+        },
+        {
+          "book": "MAL",
+          "chapter": 1,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Malachi 1:1"
+        },
+        {
+          "book": "2PE",
+          "chapter": 1,
+          "verses": [
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "2 Peter 1:21"
+        },
+        {
+          "book": "2TI",
+          "chapter": 3,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "2 Timothy 3:16"
+        }
+      ]
+    },
+    "amo1-n02": {
+      "marker": "b",
+      "kind": "ref",
+      "anchor": "among",
+      "html": "<p class=\"note-refs\">ch. 7. 14. Ps. 78. 70, 71. Mat. 4. 18. 1 Co. 1. 27.</p>",
+      "citations": [
+        {
+          "book": "AMO",
+          "chapter": 7,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Amos 7:14"
+        },
+        {
+          "book": "PSA",
+          "chapter": 78,
+          "verses": [
+            [
+              70,
+              70
+            ],
+            [
+              71,
+              71
+            ]
+          ],
+          "label": "Psalms 78:70, 71"
+        },
+        {
+          "book": "MAT",
+          "chapter": 4,
+          "verses": [
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Matthew 4:18"
+        },
+        {
+          "book": "1CO",
+          "chapter": 1,
+          "verses": [
+            [
+              27,
+              27
+            ]
+          ],
+          "label": "1 Corinthians 1:27"
+        }
+      ]
+    },
+    "amo1-n03": {
+      "marker": "c",
+      "kind": "ref",
+      "anchor": "Tekoa",
+      "html": "<p class=\"note-refs\">2 Sa. 14. 2. Je. 6. 1. 2 Ch. 11. 6; 20. 20.</p>",
+      "citations": [
+        {
+          "book": "2SA",
+          "chapter": 14,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "2 Samuel 14:2"
+        },
+        {
+          "book": "JER",
+          "chapter": 6,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Jeremiah 6:1"
+        },
+        {
+          "book": "2CH",
+          "chapter": 11,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "2 Chronicles 11:6"
+        },
+        {
+          "book": "2CH",
+          "chapter": 20,
+          "verses": [
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "2 Chronicles 20:20"
+        }
+      ]
+    },
+    "amo1-n04": {
+      "marker": "d",
+      "kind": "ref",
+      "anchor": "in",
+      "html": "<p class=\"note-refs\">Ho. 1. 1. 2 Ki. 14. 20; 15. 1. ch. 7. 9, 10.</p>",
+      "citations": [
+        {
+          "book": "HOS",
+          "chapter": 1,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Hosea 1:1"
+        },
+        {
+          "book": "2KI",
+          "chapter": 14,
+          "verses": [
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "2 Kings 14:20"
+        },
+        {
+          "book": "2KI",
+          "chapter": 15,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "2 Kings 15:1"
+        },
+        {
+          "book": "AMO",
+          "chapter": 7,
+          "verses": [
+            [
+              9,
+              9
+            ],
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Amos 7:9, 10"
+        }
+      ]
+    },
+    "amo1-n05": {
+      "marker": "e",
+      "kind": "ref",
+      "anchor": "earthquake",
+      "html": "<p class=\"note-refs\">Zec. 14. 5.</p>",
+      "citations": [
+        {
+          "book": "ZEC",
+          "chapter": 14,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Zechariah 14:5"
+        }
+      ]
+    },
+    "amo1-n06": {
+      "marker": "g",
+      "kind": "ref",
+      "anchor": "roar",
+      "html": "<p class=\"note-refs\">Je. 25. 30. Joel 3. 16; 2. 11. ch. 3. 7, 8. 2 Ti. 3. 16.</p>",
+      "citations": [
+        {
+          "book": "JER",
+          "chapter": 25,
+          "verses": [
+            [
+              30,
+              30
+            ]
+          ],
+          "label": "Jeremiah 25:30"
+        },
+        {
+          "book": "JOL",
+          "chapter": 3,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Joel 3:16"
+        },
+        {
+          "book": "JOL",
+          "chapter": 2,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Joel 2:11"
+        },
+        {
+          "book": "AMO",
+          "chapter": 3,
+          "verses": [
+            [
+              7,
+              7
+            ],
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Amos 3:7, 8"
+        },
+        {
+          "book": "2TI",
+          "chapter": 3,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "2 Timothy 3:16"
+        }
+      ]
+    },
+    "amo1-n07": {
+      "marker": "h",
+      "kind": "ref",
+      "anchor": "the",
+      "html": "<p class=\"note-refs\">ch. 4. 7, 8. Joel 1. 18–20. Is. 33. 9.</p>",
+      "citations": [
+        {
+          "book": "AMO",
+          "chapter": 4,
+          "verses": [
+            [
+              7,
+              7
+            ],
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Amos 4:7, 8"
+        },
+        {
+          "book": "JOL",
+          "chapter": 1,
+          "verses": [
+            [
+              18,
+              20
+            ]
+          ],
+          "label": "Joel 1:18–20"
+        },
+        {
+          "book": "ISA",
+          "chapter": 33,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Isaiah 33:9"
+        }
+      ]
+    },
+    "amo1-n08": {
+      "marker": "1",
+      "kind": "note",
+      "anchor": "wither",
+      "html": "<p>Carmel is celebrated for its flowers, foliage, and general verdure. No hill in Palestine has so much natural beauty. The withering of Carmel was thus the symbol of universal desolation.—P.</p>",
+      "citations": []
+    },
+    "amo1-n09": {
+      "marker": "2",
+      "kind": "note",
+      "anchor": "three",
+      "html": "<p>Several, Job 5. 19. Pr. 6. 16. Ec. 11. 2. Mi. 5. 5. Ps. 62. 11. Job 33. 29.</p>",
+      "citations": [
+        {
+          "book": "JOB",
+          "chapter": 5,
+          "verses": [
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Job 5:19"
+        },
+        {
+          "book": "PRO",
+          "chapter": 6,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Proverbs 6:16"
+        },
+        {
+          "book": "ECC",
+          "chapter": 11,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Ecclesiastes 11:2"
+        },
+        {
+          "book": "MIC",
+          "chapter": 5,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Micah 5:5"
+        },
+        {
+          "book": "PSA",
+          "chapter": 62,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Psalms 62:11"
+        },
+        {
+          "book": "JOB",
+          "chapter": 33,
+          "verses": [
+            [
+              29,
+              29
+            ]
+          ],
+          "label": "Job 33:29"
+        }
+      ]
+    },
+    "amo1-n10": {
+      "marker": "3",
+      "kind": "reading",
+      "anchor": "and",
+      "html": "<p>Or, <i>yea</i>.</p>",
+      "citations": []
+    },
+    "amo1-n11": {
+      "marker": "4",
+      "kind": "note",
+      "anchor": "four",
+      "html": "<p><i>For three transgressions, and for four.</i> ‘For the many transgressions.’—Boothroyd.</p>",
+      "citations": []
+    },
+    "amo1-n12": {
+      "marker": "i",
+      "kind": "ref",
+      "anchor": "I",
+      "html": "<p class=\"note-refs\">Is. 8. 4; 17. 1. Je. 49. 23, 27. Zec. 9. 1.</p>",
+      "citations": [
+        {
+          "book": "ISA",
+          "chapter": 8,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Isaiah 8:4"
+        },
+        {
+          "book": "ISA",
+          "chapter": 17,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Isaiah 17:1"
+        },
+        {
+          "book": "JER",
+          "chapter": 49,
+          "verses": [
+            [
+              23,
+              23
+            ],
+            [
+              27,
+              27
+            ]
+          ],
+          "label": "Jeremiah 49:23, 27"
+        },
+        {
+          "book": "ZEC",
+          "chapter": 9,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Zechariah 9:1"
+        }
+      ]
+    },
+    "amo1-n13": {
+      "marker": "5",
+      "kind": "reading",
+      "anchor": "thereof",
+      "html": "<p>Or, <i>convert it, or let it be quiet</i>, and so ver. 6, 9, 11, 13.</p>",
+      "citations": [
+        {
+          "book": "AMO",
+          "chapter": 1,
+          "verses": [
+            [
+              6,
+              6
+            ],
+            [
+              9,
+              9
+            ],
+            [
+              11,
+              11
+            ],
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "Amos 1:6, 9, 11, 13"
+        }
+      ]
+    },
+    "amo1-n14": {
+      "marker": "j",
+      "kind": "ref",
+      "anchor": "threshed",
+      "html": "<p class=\"note-refs\">Is. 41. 15. Je. 51. 33. 2 Ki. 10. 32, 33; 13. 3–7.</p>",
+      "citations": [
+        {
+          "book": "ISA",
+          "chapter": 41,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Isaiah 41:15"
+        },
+        {
+          "book": "JER",
+          "chapter": 51,
+          "verses": [
+            [
+              33,
+              33
+            ]
+          ],
+          "label": "Jeremiah 51:33"
+        },
+        {
+          "book": "2KI",
+          "chapter": 10,
+          "verses": [
+            [
+              32,
+              32
+            ],
+            [
+              33,
+              33
+            ]
+          ],
+          "label": "2 Kings 10:32, 33"
+        },
+        {
+          "book": "2KI",
+          "chapter": 13,
+          "verses": [
+            [
+              3,
+              7
+            ]
+          ],
+          "label": "2 Kings 13:3–7"
+        }
+      ]
+    },
+    "amo1-n15": {
+      "marker": "k",
+      "kind": "ref",
+      "anchor": "I",
+      "html": "<p class=\"note-refs\">De. 32. 41, 43. Ro. 12. 19. Hab. 2. 9, 12. Is. 45. 7. Ps. 75. 7, 8. ch. 3. 6.</p>",
+      "citations": [
+        {
+          "book": "DEU",
+          "chapter": 32,
+          "verses": [
+            [
+              41,
+              41
+            ],
+            [
+              43,
+              43
+            ]
+          ],
+          "label": "Deuteronomy 32:41, 43"
+        },
+        {
+          "book": "ROM",
+          "chapter": 12,
+          "verses": [
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Romans 12:19"
+        },
+        {
+          "book": "HAB",
+          "chapter": 2,
+          "verses": [
+            [
+              9,
+              9
+            ],
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Habakkuk 2:9, 12"
+        },
+        {
+          "book": "ISA",
+          "chapter": 45,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Isaiah 45:7"
+        },
+        {
+          "book": "PSA",
+          "chapter": 75,
+          "verses": [
+            [
+              7,
+              7
+            ],
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Psalms 75:7, 8"
+        },
+        {
+          "book": "AMO",
+          "chapter": 3,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Amos 3:6"
+        }
+      ]
+    },
+    "amo1-n16": {
+      "marker": "l",
+      "kind": "ref",
+      "anchor": "a",
+      "html": "<p class=\"note-refs\">ver. 7, 10, 12, 14; ch. 2. 25. Ps. 78. 63. Eze. 30. 8. Je. 49. 27.</p>",
+      "citations": [
+        {
+          "book": "AMO",
+          "chapter": 1,
+          "verses": [
+            [
+              7,
+              7
+            ],
+            [
+              10,
+              10
+            ],
+            [
+              12,
+              12
+            ],
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Amos 1:7, 10, 12, 14"
+        },
+        {
+          "book": "PSA",
+          "chapter": 78,
+          "verses": [
+            [
+              63,
+              63
+            ]
+          ],
+          "label": "Psalms 78:63"
+        },
+        {
+          "book": "EZK",
+          "chapter": 30,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Ezekiel 30:8"
+        },
+        {
+          "book": "JER",
+          "chapter": 49,
+          "verses": [
+            [
+              27,
+              27
+            ]
+          ],
+          "label": "Jeremiah 49:27"
+        }
+      ]
+    },
+    "amo1-n17": {
+      "marker": "n",
+      "kind": "ref",
+      "anchor": "I",
+      "html": "<p class=\"note-refs\">Is. 8. 4. Je. 49. 23; 51. 30. Zec. 9. 1.</p>",
+      "citations": [
+        {
+          "book": "ISA",
+          "chapter": 8,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Isaiah 8:4"
+        },
+        {
+          "book": "JER",
+          "chapter": 49,
+          "verses": [
+            [
+              23,
+              23
+            ]
+          ],
+          "label": "Jeremiah 49:23"
+        },
+        {
+          "book": "JER",
+          "chapter": 51,
+          "verses": [
+            [
+              30,
+              30
+            ]
+          ],
+          "label": "Jeremiah 51:30"
+        },
+        {
+          "book": "ZEC",
+          "chapter": 9,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Zechariah 9:1"
+        }
+      ]
+    },
+    "amo1-n18": {
+      "marker": "6",
+      "kind": "reading",
+      "anchor": "plain",
+      "html": "<p>Or, <i>Bikath-aven</i>.</p>",
+      "citations": []
+    },
+    "amo1-n19": {
+      "marker": "7",
+      "kind": "note",
+      "anchor": "Aven",
+      "html": "<p>See note * in second column.</p><p>* In Hebrew <i>Bikath-aven</i>. It is highly probable that the place referred to is the great plain or valley between Lebanon and Antilebanon, called Cœle-Syria by the Greeks, and <i>Bukâa</i> by the Arabs. It is worthy of note that in and near it are great numbers of ancient temples and Canaanitish high-places. The most celebrated of these is Bâalbek. It is one of the most fertile vales in Syria, and appears to have been densely peopled in all ages. Nothing is known of Eden; and the conjectures hazarded by some commentators are not worth repeating.—P.</p>",
+      "citations": []
+    },
+    "amo1-n20": {
+      "marker": "8",
+      "kind": "reading",
+      "anchor": "Eden",
+      "html": "<p>Or, <i>Beth-eden</i>.</p>",
+      "citations": []
+    },
+    "amo1-n21": {
+      "marker": "o",
+      "kind": "ref",
+      "anchor": "the",
+      "html": "<p class=\"note-refs\">ch. 9. 7. 2 Ki. 16. 9. Is. 17. 1–3. Je. 49. 23–27.</p>",
+      "citations": [
+        {
+          "book": "AMO",
+          "chapter": 9,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Amos 9:7"
+        },
+        {
+          "book": "2KI",
+          "chapter": 16,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "2 Kings 16:9"
+        },
+        {
+          "book": "ISA",
+          "chapter": 17,
+          "verses": [
+            [
+              1,
+              3
+            ]
+          ],
+          "label": "Isaiah 17:1–3"
+        },
+        {
+          "book": "JER",
+          "chapter": 49,
+          "verses": [
+            [
+              23,
+              27
+            ]
+          ],
+          "label": "Jeremiah 49:23–27"
+        }
+      ]
+    },
+    "amo1-n22": {
+      "marker": "p",
+      "kind": "ref",
+      "anchor": "Gaza",
+      "html": "<p class=\"note-refs\">ver. 8. Is. 14. 29–31. Je. 47. 1–7; 25. 20. Eze. 25. 16, 17. Zep. 2. 4.</p>",
+      "citations": [
+        {
+          "book": "AMO",
+          "chapter": 1,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Amos 1:8"
+        },
+        {
+          "book": "ISA",
+          "chapter": 14,
+          "verses": [
+            [
+              29,
+              31
+            ]
+          ],
+          "label": "Isaiah 14:29–31"
+        },
+        {
+          "book": "JER",
+          "chapter": 47,
+          "verses": [
+            [
+              1,
+              7
+            ]
+          ],
+          "label": "Jeremiah 47:1–7"
+        },
+        {
+          "book": "JER",
+          "chapter": 25,
+          "verses": [
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Jeremiah 25:20"
+        },
+        {
+          "book": "EZK",
+          "chapter": 25,
+          "verses": [
+            [
+              16,
+              16
+            ],
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Ezekiel 25:16, 17"
+        },
+        {
+          "book": "ZEP",
+          "chapter": 2,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Zephaniah 2:4"
+        }
+      ]
+    },
+    "amo1-n23": {
+      "marker": "9",
+      "kind": "note",
+      "anchor": "Gaza",
+      "html": "<p>Gaza being one of the chief cities of Philistia is here mentioned as the representative of the whole of that country. Amos refers in this verse to the invasion of Judah by the Philistines in the time of Joram, 2 Ch. 21. 16, when they captured many Jews, and sold them to the Edomites and Phoenicians.—P.</p>",
+      "citations": [
+        {
+          "book": "2CH",
+          "chapter": 21,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "2 Chronicles 21:16"
+        }
+      ]
+    },
+    "amo1-n24": {
+      "marker": "1",
+      "kind": "reading",
+      "anchor": "captivity",
+      "html": "<p>Or, <i>carried them away with an entire captivity</i>, 2 Ch. 21. 16, 17; 28. 18. Joel 3. 6.</p>",
+      "citations": [
+        {
+          "book": "2CH",
+          "chapter": 21,
+          "verses": [
+            [
+              16,
+              16
+            ],
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "2 Chronicles 21:16, 17"
+        },
+        {
+          "book": "2CH",
+          "chapter": 28,
+          "verses": [
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "2 Chronicles 28:18"
+        },
+        {
+          "book": "JOL",
+          "chapter": 3,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Joel 3:6"
+        }
+      ]
+    },
+    "amo1-n25": {
+      "marker": "q",
+      "kind": "ref",
+      "anchor": "I",
+      "html": "<p class=\"note-refs\">Zep. 2. 4. 2 Ch. 26. 6. 2 Ki. 18. 8. Je. 4. 7, 5. Eze. 25. 17. De. 32. 41–43.</p>",
+      "citations": [
+        {
+          "book": "ZEP",
+          "chapter": 2,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Zephaniah 2:4"
+        },
+        {
+          "book": "2CH",
+          "chapter": 26,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "2 Chronicles 26:6"
+        },
+        {
+          "book": "2KI",
+          "chapter": 18,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "2 Kings 18:8"
+        },
+        {
+          "book": "JER",
+          "chapter": 4,
+          "verses": [
+            [
+              7,
+              7
+            ],
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Jeremiah 4:7, 5"
+        },
+        {
+          "book": "EZK",
+          "chapter": 25,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Ezekiel 25:17"
+        },
+        {
+          "book": "DEU",
+          "chapter": 32,
+          "verses": [
+            [
+              41,
+              43
+            ]
+          ],
+          "label": "Deuteronomy 32:41–43"
+        }
+      ]
+    },
+    "amo1-n26": {
+      "marker": "r",
+      "kind": "ref",
+      "anchor": "I",
+      "html": "<p class=\"note-refs\">2 Ki. 18. 8. Is. 20. 1. Je. 25. 20; 47. 1–7. Eze. 25. 15–17. Zep. 1. 4. Zec. 9. 5, 6.</p>",
+      "citations": [
+        {
+          "book": "2KI",
+          "chapter": 18,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "2 Kings 18:8"
+        },
+        {
+          "book": "ISA",
+          "chapter": 20,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Isaiah 20:1"
+        },
+        {
+          "book": "JER",
+          "chapter": 25,
+          "verses": [
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Jeremiah 25:20"
+        },
+        {
+          "book": "JER",
+          "chapter": 47,
+          "verses": [
+            [
+              1,
+              7
+            ]
+          ],
+          "label": "Jeremiah 47:1–7"
+        },
+        {
+          "book": "EZK",
+          "chapter": 25,
+          "verses": [
+            [
+              15,
+              17
+            ]
+          ],
+          "label": "Ezekiel 25:15–17"
+        },
+        {
+          "book": "ZEP",
+          "chapter": 1,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Zephaniah 1:4"
+        },
+        {
+          "book": "ZEC",
+          "chapter": 9,
+          "verses": [
+            [
+              5,
+              5
+            ],
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Zechariah 9:5, 6"
+        }
+      ]
+    },
+    "amo1-n27": {
+      "marker": "s",
+      "kind": "ref",
+      "anchor": "turn",
+      "html": "<p class=\"note-refs\">Ps. 81. 14. Is. 1. 25. Zec. 13. 7.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 81,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Psalms 81:14"
+        },
+        {
+          "book": "ISA",
+          "chapter": 1,
+          "verses": [
+            [
+              25,
+              25
+            ]
+          ],
+          "label": "Isaiah 1:25"
+        },
+        {
+          "book": "ZEC",
+          "chapter": 13,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Zechariah 13:7"
+        }
+      ]
+    },
+    "amo1-n28": {
+      "marker": "t",
+      "kind": "ref",
+      "anchor": "remnant",
+      "html": "<p class=\"note-refs\">ch. 9. 7. Je. 47. 4. Eze. 25. 16.</p>",
+      "citations": [
+        {
+          "book": "AMO",
+          "chapter": 9,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Amos 9:7"
+        },
+        {
+          "book": "JER",
+          "chapter": 47,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Jeremiah 47:4"
+        },
+        {
+          "book": "EZK",
+          "chapter": 25,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Ezekiel 25:16"
+        }
+      ]
+    },
+    "amo1-n29": {
+      "marker": "u",
+      "kind": "ref",
+      "anchor": "because",
+      "html": "<p class=\"note-refs\">ver. 6, 11. Joel 3. 4–6.</p>",
+      "citations": [
+        {
+          "book": "AMO",
+          "chapter": 1,
+          "verses": [
+            [
+              6,
+              6
+            ],
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Amos 1:6, 11"
+        },
+        {
+          "book": "JOL",
+          "chapter": 3,
+          "verses": [
+            [
+              4,
+              6
+            ]
+          ],
+          "label": "Joel 3:4–6"
+        }
+      ]
+    },
+    "amo1-n30": {
+      "marker": "2",
+      "kind": "reading",
+      "anchor": "covenant",
+      "html": "<p>Heb. <i>the covenant of brethren</i>, 2 Sa. 5. 11. 1 Ki. 5. 1; 9. 11–14.</p>",
+      "citations": [
+        {
+          "book": "2SA",
+          "chapter": 5,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "2 Samuel 5:11"
+        },
+        {
+          "book": "1KI",
+          "chapter": 5,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "1 Kings 5:1"
+        },
+        {
+          "book": "1KI",
+          "chapter": 9,
+          "verses": [
+            [
+              11,
+              14
+            ]
+          ],
+          "label": "1 Kings 9:11–14"
+        }
+      ]
+    },
+    "amo1-n31": {
+      "marker": "v",
+      "kind": "ref",
+      "anchor": "I",
+      "html": "<p class=\"note-refs\">Is. xxiii. Je. 25. 22; 47. 4. Eze. xxvi.–xxviii. Joel 3. 4–8. Zec. 9. 1–5.</p>",
+      "citations": [
+        {
+          "book": "ISA",
+          "chapter": 23,
+          "verses": [
+            [
+              1,
+              18
+            ]
+          ],
+          "whole": true,
+          "label": "Isaiah 23"
+        },
+        {
+          "book": "JER",
+          "chapter": 25,
+          "verses": [
+            [
+              22,
+              22
+            ]
+          ],
+          "label": "Jeremiah 25:22"
+        },
+        {
+          "book": "JER",
+          "chapter": 47,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Jeremiah 47:4"
+        },
+        {
+          "book": "EZK",
+          "chapter": 26,
+          "verses": [
+            [
+              1,
+              21
+            ]
+          ],
+          "whole": true,
+          "label": "Ezekiel 26"
+        },
+        {
+          "book": "JOL",
+          "chapter": 3,
+          "verses": [
+            [
+              4,
+              8
+            ]
+          ],
+          "label": "Joel 3:4–8"
+        },
+        {
+          "book": "ZEC",
+          "chapter": 9,
+          "verses": [
+            [
+              1,
+              5
+            ]
+          ],
+          "label": "Zechariah 9:1–5"
+        }
+      ]
+    },
+    "amo1-n32": {
+      "marker": "x",
+      "kind": "ref",
+      "anchor": "Edom",
+      "html": "<p class=\"note-refs\">Je. 49. 7. Ob. 1, &amp;c.</p>",
+      "citations": [
+        {
+          "book": "JER",
+          "chapter": 49,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Jeremiah 49:7"
+        },
+        {
+          "book": "OBA",
+          "chapter": 1,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Obadiah 1:1"
+        }
+      ]
+    },
+    "amo1-n33": {
+      "marker": "y",
+      "kind": "ref",
+      "anchor": "because",
+      "html": "<p class=\"note-refs\">Ps. 83. 6, 7; 137. 7. Ge. 27. 40. De. 23. 7. Eze. 25. 8, 12; 35. 5–15. Ob. 10–14.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 83,
+          "verses": [
+            [
+              6,
+              6
+            ],
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Psalms 83:6, 7"
+        },
+        {
+          "book": "PSA",
+          "chapter": 137,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Psalms 137:7"
+        },
+        {
+          "book": "GEN",
+          "chapter": 27,
+          "verses": [
+            [
+              40,
+              40
+            ]
+          ],
+          "label": "Genesis 27:40"
+        },
+        {
+          "book": "DEU",
+          "chapter": 23,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Deuteronomy 23:7"
+        },
+        {
+          "book": "EZK",
+          "chapter": 25,
+          "verses": [
+            [
+              8,
+              8
+            ],
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Ezekiel 25:8, 12"
+        },
+        {
+          "book": "EZK",
+          "chapter": 35,
+          "verses": [
+            [
+              5,
+              15
+            ]
+          ],
+          "label": "Ezekiel 35:5–15"
+        },
+        {
+          "book": "OBA",
+          "chapter": 1,
+          "verses": [
+            [
+              10,
+              14
+            ]
+          ],
+          "label": "Obadiah 1:10–14"
+        }
+      ]
+    },
+    "amo1-n34": {
+      "marker": "3",
+      "kind": "reading",
+      "anchor": "pity",
+      "html": "<p>Heb. <i>corrupted his compassions</i>.</p>",
+      "citations": []
+    },
+    "amo1-n35": {
+      "marker": "z",
+      "kind": "ref",
+      "anchor": "But",
+      "html": "<p class=\"note-refs\">Is. 21. 11; 34. 5–15; 63. 1. Je. 25. 9, 16, 21; 49. 7–22. La. 4. 21, 22. Ps. 137. 7. Eze. 25. 8, 12–14. Joel 3. 19. Ob. 1–21. Mal. 1. 3, 4. Eze. xxxv.</p>",
+      "citations": [
+        {
+          "book": "ISA",
+          "chapter": 21,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Isaiah 21:11"
+        },
+        {
+          "book": "ISA",
+          "chapter": 34,
+          "verses": [
+            [
+              5,
+              15
+            ]
+          ],
+          "label": "Isaiah 34:5–15"
+        },
+        {
+          "book": "ISA",
+          "chapter": 63,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Isaiah 63:1"
+        },
+        {
+          "book": "JER",
+          "chapter": 25,
+          "verses": [
+            [
+              9,
+              9
+            ],
+            [
+              16,
+              16
+            ],
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "Jeremiah 25:9, 16, 21"
+        },
+        {
+          "book": "JER",
+          "chapter": 49,
+          "verses": [
+            [
+              7,
+              22
+            ]
+          ],
+          "label": "Jeremiah 49:7–22"
+        },
+        {
+          "book": "LAM",
+          "chapter": 4,
+          "verses": [
+            [
+              21,
+              21
+            ],
+            [
+              22,
+              22
+            ]
+          ],
+          "label": "Lamentations 4:21, 22"
+        },
+        {
+          "book": "PSA",
+          "chapter": 137,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Psalms 137:7"
+        },
+        {
+          "book": "EZK",
+          "chapter": 25,
+          "verses": [
+            [
+              8,
+              8
+            ],
+            [
+              12,
+              14
+            ]
+          ],
+          "label": "Ezekiel 25:8, 12–14"
+        },
+        {
+          "book": "JOL",
+          "chapter": 3,
+          "verses": [
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Joel 3:19"
+        },
+        {
+          "book": "OBA",
+          "chapter": 1,
+          "verses": [
+            [
+              1,
+              21
+            ]
+          ],
+          "label": "Obadiah 1:1–21"
+        },
+        {
+          "book": "MAL",
+          "chapter": 1,
+          "verses": [
+            [
+              3,
+              3
+            ],
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Malachi 1:3, 4"
+        },
+        {
+          "book": "EZK",
+          "chapter": 35,
+          "verses": [
+            [
+              1,
+              15
+            ]
+          ],
+          "whole": true,
+          "label": "Ezekiel 35"
+        }
+      ]
+    },
+    "amo1-n36": {
+      "marker": "4",
+      "kind": "note",
+      "anchor": "Bozrah",
+      "html": "<p>Teman was a district bordering upon and embracing part of Edom, and Bozrah was the capital of the country. It occupied a strong position on the top of a hill north of Petra.—P.</p>",
+      "citations": []
+    },
+    "amo1-n37": {
+      "marker": "a",
+      "kind": "ref",
+      "anchor": "because",
+      "html": "<p class=\"note-refs\">Je. 49. 1–6. Zep. 2. 8. Eze. 25. 2, 3, 6. Ho. 13. 16.</p>",
+      "citations": [
+        {
+          "book": "JER",
+          "chapter": 49,
+          "verses": [
+            [
+              1,
+              6
+            ]
+          ],
+          "label": "Jeremiah 49:1–6"
+        },
+        {
+          "book": "ZEP",
+          "chapter": 2,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Zephaniah 2:8"
+        },
+        {
+          "book": "EZK",
+          "chapter": 25,
+          "verses": [
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Ezekiel 25:2, 3, 6"
+        },
+        {
+          "book": "HOS",
+          "chapter": 13,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Hosea 13:16"
+        }
+      ]
+    },
+    "amo1-n38": {
+      "marker": "5",
+      "kind": "reading",
+      "anchor": "child",
+      "html": "<p>Or, <i>divided the mountains</i>.</p>",
+      "citations": []
+    },
+    "amo1-n39": {
+      "marker": "b",
+      "kind": "ref",
+      "anchor": "enlarge",
+      "html": "<p class=\"note-refs\">Is. 5. 8. 1 Ti. 6. 10. Ec. 1. 8.</p>",
+      "citations": [
+        {
+          "book": "ISA",
+          "chapter": 5,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Isaiah 5:8"
+        },
+        {
+          "book": "1TI",
+          "chapter": 6,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "1 Timothy 6:10"
+        },
+        {
+          "book": "ECC",
+          "chapter": 1,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Ecclesiastes 1:8"
+        }
+      ]
+    },
+    "amo1-n40": {
+      "marker": "c",
+      "kind": "ref",
+      "anchor": "I",
+      "html": "<p class=\"note-refs\">Ps. 83. 6, 9–17. Je. 25. 9, 16, 21; 49. 2–5. Eze. 25. 4–7. Zep. 2. 8–10.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 83,
+          "verses": [
+            [
+              6,
+              6
+            ],
+            [
+              9,
+              17
+            ]
+          ],
+          "label": "Psalms 83:6, 9–17"
+        },
+        {
+          "book": "JER",
+          "chapter": 25,
+          "verses": [
+            [
+              9,
+              9
+            ],
+            [
+              16,
+              16
+            ],
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "Jeremiah 25:9, 16, 21"
+        },
+        {
+          "book": "JER",
+          "chapter": 49,
+          "verses": [
+            [
+              2,
+              5
+            ]
+          ],
+          "label": "Jeremiah 49:2–5"
+        },
+        {
+          "book": "EZK",
+          "chapter": 25,
+          "verses": [
+            [
+              4,
+              7
+            ]
+          ],
+          "label": "Ezekiel 25:4–7"
+        },
+        {
+          "book": "ZEP",
+          "chapter": 2,
+          "verses": [
+            [
+              8,
+              10
+            ]
+          ],
+          "label": "Zephaniah 2:8–10"
+        }
+      ]
+    },
+    "amo1-n41": {
+      "marker": "d",
+      "kind": "ref",
+      "anchor": "And",
+      "html": "<p class=\"note-refs\">1 Sa. 12. 25. Job 21. 18. Je. 49. 3.</p>",
+      "citations": [
+        {
+          "book": "1SA",
+          "chapter": 12,
+          "verses": [
+            [
+              25,
+              25
+            ]
+          ],
+          "label": "1 Samuel 12:25"
+        },
+        {
+          "book": "JOB",
+          "chapter": 21,
+          "verses": [
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Job 21:18"
+        },
+        {
+          "book": "JER",
+          "chapter": 49,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Jeremiah 49:3"
+        }
+      ]
+    }
+  },
+  "verseCommentary": {
+    "title": "CHAPTER I.",
+    "items": [
+      {
+        "heading": "Ver. 2–15.",
+        "paragraphs": [
+          "Ver. 2. The just judgments of that God who dwells in his temple on Mount Zion shall in a terrible manner lay waste all the countries around, however fertile and populous. 3, 6, 9, 11, 13. Three, four, or seven transgressions, denote that they have filled up the measure of their iniquities. 4, 7, 10, 12, 14. Fire denotes furious enemies and destructive judgments. 3–5. Because the Syrians, whose capital is Damascus, have, to all their other wickedness, added the terrible oppression and murder of the Hebrews on the east of Jordan, I will cause the Assyrians to destroy their cities and forts, murder their people and princes, and carry the poor remains captives to Media. 6–8. Because the Philistines have completed their wickedness by apprehending the Hebrews in their distress, and giving them up to the cruel Edomites, I will, by the Assyrians, Chaldeans, Maccabees, and others, utterly destroy their cities, rulers, and people. 9–15. For their treachery and cruelty the Edomites and Ammonites shall be served in like manner."
+        ]
+      },
+      {
+        "heading": "Ver. 2.",
+        "paragraphs": [
+          "Roar. Either literally with the thunder as his voice, or with his terrible prophetic denunciations ready to be executed, and as appalling to the conscience of sinners as the lion’s voice to the shepherd and his timid flocks. C."
+        ]
+      },
+      {
+        "heading": "Ver. 5.",
+        "paragraphs": [
+          "Bar—the gate; as one of the gates of London is still called ‘Temple-bar.’—Aven, vanity. Most probably a plain remarkable for idolatrous rites, as Bethel is called ‘Beth-aven’ for this reason, Ho. 5. 8.—Kir, a city in Media, Is. 22. 6. See, for the fulfilment, 2 Ki. 16. 9. C."
+        ]
+      },
+      {
+        "heading": "Ver. 8.",
+        "paragraphs": [
+          "Philistines shall perish. While the Jews are still a distinct, numerous, and even great people, the Philistines their oppressors are utterly unknown, and would seem, according to this prophecy, to have been totally extirpated. C."
+        ]
+      },
+      {
+        "heading": "Ver. 9.",
+        "paragraphs": [
+          "The covenant. Begun by David, and continued by Solomon, 2 Sa. 5. 11; 1 Ki. 5. 1; 9. 11. C."
+        ]
+      },
+      {
+        "heading": "Ver. 10.",
+        "paragraphs": [
+          "Houses were often built on the lofty walls of ancient cities, Jos. 2. 15. And it is not improbable that, for sake of the elevated situation and prospect of the open country, there the most splendid buildings would be erected. Hence the threatening of fire to the wall and the palaces. C."
+        ]
+      },
+      {
+        "heading": "Ver. 13.",
+        "paragraphs": [
+          "Because they have, &c. This revolting cruelty proceeded upon the calculation that by destroying the mother and the child there might be no heir to claim the possession coveted. C."
+        ]
+      }
+    ]
+  },
+  "reflections": {
+    "title": "Chapter I. Reflections.",
+    "paragraphs": [
+      "No person need be ashamed of a mean, if honest, original. God can qualify the meanest for the most honourable work. But dreadful is the case of the mightiest nations when the measure of their iniquities is filled up, and the hour of God’s judgment is come. Nothing more hastens their destruction than their oppression or murder of the saints, or implacable enmity against near relations. Walls, palaces, cities, or armies are altogether ineffectual to withstand the power of God’s wrath. And they who spitefully, covetously, and cruelly thought to drive out others, are often themselves driven out from their dwellings."
+    ],
+    "continues": false
+  },
+  "prev": null,
+  "next": 2,
+  "source": {
+    "pages": "1434, 1436"
+  }
+}

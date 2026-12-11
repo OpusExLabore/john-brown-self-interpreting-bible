@@ -1,0 +1,839 @@
+{
+  "book": "Psalms",
+  "bookCode": "PSA",
+  "chapter": 87,
+  "chapterLabel": "LXXXVII",
+  "title": "Psalms 87",
+  "summary": "<b>1</b> The seat and glory of the church. <b>4</b> The increase, honour, and comfort of the members thereof.",
+  "verses": [
+    {
+      "n": 1,
+      "html": "His foundation[[psa87-n01]] <em class=\"supplied\">is</em> in the holy mountains."
+    },
+    {
+      "n": 2,
+      "html": "The[[psa87-n02]] LORD loveth the gates of Zion more than all the dwellings of Jacob.[[psa87-n03]]"
+    },
+    {
+      "n": 3,
+      "html": "Glorious[[psa87-n04]] things are spoken of thee, O city of God. Selah.[[psa87-n05]]"
+    },
+    {
+      "n": 4,
+      "html": "I will make mention of Rahab[[psa87-n06]] and Babylon to them that know me: behold [[psa87-n07]]Philistia, and Tyre, with Ethiopia; this <em class=\"supplied\">man</em>[[psa87-n08]] was [[psa87-n09]]born there."
+    },
+    {
+      "n": 5,
+      "html": "And[[psa87-n10]] of Zion it shall be said, This and that man was born in her; [[psa87-n11]]and the highest himself shall establish her."
+    },
+    {
+      "n": 6,
+      "html": "The LORD shall count, when he [[psa87-n12]]writeth up the people, <em class=\"supplied\">that</em> this <em class=\"supplied\">man</em> was born there. Selah."
+    },
+    {
+      "n": 7,
+      "html": "As[[psa87-n13]] well the singers as the players on instruments <em class=\"supplied\">shall be there:</em> [[psa87-n14]]all my springs <em class=\"supplied\">are</em> in thee.[[psa87-n15]]"
+    }
+  ],
+  "notes": {
+    "psa87-n01": {
+      "marker": "a",
+      "kind": "ref",
+      "anchor": "foundation",
+      "html": "<p class=\"note-refs\">2 Ch. 3.1. Ps. 48.1, 2; 78.67–69. Mat. 16.18. Is. 2.2, 3.</p>",
+      "citations": [
+        {
+          "book": "2CH",
+          "chapter": 3,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "2 Chronicles 3:1"
+        },
+        {
+          "book": "PSA",
+          "chapter": 48,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Psalms 48:1, 2"
+        },
+        {
+          "book": "PSA",
+          "chapter": 78,
+          "verses": [
+            [
+              67,
+              69
+            ]
+          ],
+          "label": "Psalms 78:67–69"
+        },
+        {
+          "book": "MAT",
+          "chapter": 16,
+          "verses": [
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Matthew 16:18"
+        },
+        {
+          "book": "ISA",
+          "chapter": 2,
+          "verses": [
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Isaiah 2:2, 3"
+        }
+      ]
+    },
+    "psa87-n02": {
+      "marker": "b",
+      "kind": "ref",
+      "anchor": "The",
+      "html": "<p class=\"note-refs\">2 Ch. 6.6. Ps. 132.13, 14.</p>",
+      "citations": [
+        {
+          "book": "2CH",
+          "chapter": 6,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "2 Chronicles 6:6"
+        },
+        {
+          "book": "PSA",
+          "chapter": 132,
+          "verses": [
+            [
+              13,
+              13
+            ],
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Psalms 132:13, 14"
+        }
+      ]
+    },
+    "psa87-n03": {
+      "marker": "2",
+      "kind": "note",
+      "anchor": "Jacob",
+      "html": "<p>See Ps. 78.67.—C.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 78,
+          "verses": [
+            [
+              67,
+              67
+            ]
+          ],
+          "label": "Psalms 78:67"
+        }
+      ]
+    },
+    "psa87-n04": {
+      "marker": "c",
+      "kind": "ref",
+      "anchor": "Glorious",
+      "html": "<p class=\"note-refs\">Hag. 2.9. Is. 49.16–26; 54.1–17; 55.1–13; 56.8; 57.15–20; 59.19–21; lx.–lxii. lxv. lvi. Je. iii. xxxi. xxxiii. Eze. xxxiv. xxxvi. xxxvii. xl.–xlviii., &amp;c. Re. 21.2.</p>",
+      "citations": [
+        {
+          "book": "HAG",
+          "chapter": 2,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Haggai 2:9"
+        },
+        {
+          "book": "ISA",
+          "chapter": 49,
+          "verses": [
+            [
+              16,
+              26
+            ]
+          ],
+          "label": "Isaiah 49:16–26"
+        },
+        {
+          "book": "ISA",
+          "chapter": 54,
+          "verses": [
+            [
+              1,
+              17
+            ]
+          ],
+          "label": "Isaiah 54:1–17"
+        },
+        {
+          "book": "ISA",
+          "chapter": 55,
+          "verses": [
+            [
+              1,
+              13
+            ]
+          ],
+          "label": "Isaiah 55:1–13"
+        },
+        {
+          "book": "ISA",
+          "chapter": 56,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Isaiah 56:8"
+        },
+        {
+          "book": "ISA",
+          "chapter": 57,
+          "verses": [
+            [
+              15,
+              20
+            ]
+          ],
+          "label": "Isaiah 57:15–20"
+        },
+        {
+          "book": "ISA",
+          "chapter": 59,
+          "verses": [
+            [
+              19,
+              21
+            ]
+          ],
+          "label": "Isaiah 59:19–21"
+        },
+        {
+          "book": "JER",
+          "chapter": 3,
+          "verses": [
+            [
+              1,
+              25
+            ]
+          ],
+          "whole": true,
+          "label": "Jeremiah 3"
+        },
+        {
+          "book": "EZK",
+          "chapter": 34,
+          "verses": [
+            [
+              1,
+              31
+            ]
+          ],
+          "whole": true,
+          "label": "Ezekiel 34"
+        },
+        {
+          "book": "REV",
+          "chapter": 21,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Revelation 21:2"
+        }
+      ]
+    },
+    "psa87-n05": {
+      "marker": "3",
+      "kind": "note",
+      "anchor": "Selah",
+      "html": "<p>See note on Ps. 3. 2.—C.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 3,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Psalms 3:2"
+        }
+      ]
+    },
+    "psa87-n06": {
+      "marker": "4",
+      "kind": "reading",
+      "anchor": "Rahab",
+      "html": "<p>Or, Egypt, Ps. 89.10. Is. 51.9; 19.18–25. 1 Pe. 5.13.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 89,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Psalms 89:10"
+        },
+        {
+          "book": "ISA",
+          "chapter": 51,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Isaiah 51:9"
+        },
+        {
+          "book": "ISA",
+          "chapter": 19,
+          "verses": [
+            [
+              18,
+              25
+            ]
+          ],
+          "label": "Isaiah 19:18–25"
+        },
+        {
+          "book": "1PE",
+          "chapter": 5,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "1 Peter 5:13"
+        }
+      ]
+    },
+    "psa87-n07": {
+      "marker": "d",
+      "kind": "ref",
+      "anchor": "Philistia",
+      "html": "<p class=\"note-refs\">Ac. 8.27, 40; 21.3, 4; 8.27. Ps. 45.12; 68.31.</p>",
+      "citations": [
+        {
+          "book": "ACT",
+          "chapter": 8,
+          "verses": [
+            [
+              27,
+              27
+            ],
+            [
+              40,
+              40
+            ]
+          ],
+          "label": "Acts 8:27, 40"
+        },
+        {
+          "book": "ACT",
+          "chapter": 21,
+          "verses": [
+            [
+              3,
+              3
+            ],
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Acts 21:3, 4"
+        },
+        {
+          "book": "ACT",
+          "chapter": 8,
+          "verses": [
+            [
+              27,
+              27
+            ]
+          ],
+          "label": "Acts 8:27"
+        },
+        {
+          "book": "PSA",
+          "chapter": 45,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Psalms 45:12"
+        },
+        {
+          "book": "PSA",
+          "chapter": 68,
+          "verses": [
+            [
+              31,
+              31
+            ]
+          ],
+          "label": "Psalms 68:31"
+        }
+      ]
+    },
+    "psa87-n08": {
+      "marker": "5",
+      "kind": "note",
+      "anchor": "man",
+      "html": "<p><i>This man.</i> Man is not in the original. The meaning seems to be—these renowned Egyptians, &amp;c., were born <i>there</i>—each in his own celebrated country. ‘But of Zion it shall be said’—her glory above all lands—‘The man of men,’ the Messiah, was born in her.—C.</p>",
+      "citations": []
+    },
+    "psa87-n09": {
+      "marker": "e",
+      "kind": "ref",
+      "anchor": "born",
+      "html": "<p class=\"note-refs\">Jn. 1.12, 13; 3.3, 5, 7. Ga. 3.26; 4.26. 1 Pe. 1.23. 2 Co. 5.17.</p>",
+      "citations": [
+        {
+          "book": "JHN",
+          "chapter": 1,
+          "verses": [
+            [
+              12,
+              12
+            ],
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "John 1:12, 13"
+        },
+        {
+          "book": "JHN",
+          "chapter": 3,
+          "verses": [
+            [
+              3,
+              3
+            ],
+            [
+              5,
+              5
+            ],
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "John 3:3, 5, 7"
+        },
+        {
+          "book": "GAL",
+          "chapter": 3,
+          "verses": [
+            [
+              26,
+              26
+            ]
+          ],
+          "label": "Galatians 3:26"
+        },
+        {
+          "book": "GAL",
+          "chapter": 4,
+          "verses": [
+            [
+              26,
+              26
+            ]
+          ],
+          "label": "Galatians 4:26"
+        },
+        {
+          "book": "1PE",
+          "chapter": 1,
+          "verses": [
+            [
+              23,
+              23
+            ]
+          ],
+          "label": "1 Peter 1:23"
+        },
+        {
+          "book": "2CO",
+          "chapter": 5,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "2 Corinthians 5:17"
+        }
+      ]
+    },
+    "psa87-n10": {
+      "marker": "g",
+      "kind": "ref",
+      "anchor": "And",
+      "html": "<p class=\"note-refs\">Is. 60.1–9; 49.12, 20; 19.24, 25; 44.4, 5. Col. 3.11. Ga. 3.28.</p>",
+      "citations": [
+        {
+          "book": "ISA",
+          "chapter": 60,
+          "verses": [
+            [
+              1,
+              9
+            ]
+          ],
+          "label": "Isaiah 60:1–9"
+        },
+        {
+          "book": "ISA",
+          "chapter": 49,
+          "verses": [
+            [
+              12,
+              12
+            ],
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Isaiah 49:12, 20"
+        },
+        {
+          "book": "ISA",
+          "chapter": 19,
+          "verses": [
+            [
+              24,
+              24
+            ],
+            [
+              25,
+              25
+            ]
+          ],
+          "label": "Isaiah 19:24, 25"
+        },
+        {
+          "book": "ISA",
+          "chapter": 44,
+          "verses": [
+            [
+              4,
+              4
+            ],
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Isaiah 44:4, 5"
+        },
+        {
+          "book": "COL",
+          "chapter": 3,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Colossians 3:11"
+        },
+        {
+          "book": "GAL",
+          "chapter": 3,
+          "verses": [
+            [
+              28,
+              28
+            ]
+          ],
+          "label": "Galatians 3:28"
+        }
+      ]
+    },
+    "psa87-n11": {
+      "marker": "h",
+      "kind": "ref",
+      "anchor": "and",
+      "html": "<p class=\"note-refs\">Mat. 16.18. Is. 22.23, 24.</p>",
+      "citations": [
+        {
+          "book": "MAT",
+          "chapter": 16,
+          "verses": [
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Matthew 16:18"
+        },
+        {
+          "book": "ISA",
+          "chapter": 22,
+          "verses": [
+            [
+              23,
+              23
+            ],
+            [
+              24,
+              24
+            ]
+          ],
+          "label": "Isaiah 22:23, 24"
+        }
+      ]
+    },
+    "psa87-n12": {
+      "marker": "i",
+      "kind": "ref",
+      "anchor": "writeth",
+      "html": "<p class=\"note-refs\">Eze. 13.9. Is. 4.3. Ps. 22.30. Je. 3.19.</p>",
+      "citations": [
+        {
+          "book": "EZK",
+          "chapter": 13,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Ezekiel 13:9"
+        },
+        {
+          "book": "ISA",
+          "chapter": 4,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Isaiah 4:3"
+        },
+        {
+          "book": "PSA",
+          "chapter": 22,
+          "verses": [
+            [
+              30,
+              30
+            ]
+          ],
+          "label": "Psalms 22:30"
+        },
+        {
+          "book": "JER",
+          "chapter": 3,
+          "verses": [
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Jeremiah 3:19"
+        }
+      ]
+    },
+    "psa87-n13": {
+      "marker": "j",
+      "kind": "ref",
+      "anchor": "As",
+      "html": "<p class=\"note-refs\">1 Ch. 23.5. Ps. 68.25, 26. Re. 14.1–5.</p>",
+      "citations": [
+        {
+          "book": "1CH",
+          "chapter": 23,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "1 Chronicles 23:5"
+        },
+        {
+          "book": "PSA",
+          "chapter": 68,
+          "verses": [
+            [
+              25,
+              25
+            ],
+            [
+              26,
+              26
+            ]
+          ],
+          "label": "Psalms 68:25, 26"
+        },
+        {
+          "book": "REV",
+          "chapter": 14,
+          "verses": [
+            [
+              1,
+              5
+            ]
+          ],
+          "label": "Revelation 14:1–5"
+        }
+      ]
+    },
+    "psa87-n14": {
+      "marker": "k",
+      "kind": "ref",
+      "anchor": "all",
+      "html": "<p class=\"note-refs\">Ja. 1.17. Ps. 46.4. Re. 22.1, 2. Ca. 4.15. Is. 12.3.</p>",
+      "citations": [
+        {
+          "book": "JAS",
+          "chapter": 1,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "James 1:17"
+        },
+        {
+          "book": "PSA",
+          "chapter": 46,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Psalms 46:4"
+        },
+        {
+          "book": "REV",
+          "chapter": 22,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Revelation 22:1, 2"
+        },
+        {
+          "book": "SNG",
+          "chapter": 4,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Song of Solomon 4:15"
+        },
+        {
+          "book": "ISA",
+          "chapter": 12,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Isaiah 12:3"
+        }
+      ]
+    },
+    "psa87-n15": {
+      "marker": "6",
+      "kind": "note",
+      "anchor": "thee",
+      "html": "<p>All the sources of pleasure, happiness, and life, are in thee—in Zion, because God and his ordinances are there.—P.</p>",
+      "citations": []
+    }
+  },
+  "verseCommentary": {
+    "title": "PSALM LXXXVII.",
+    "items": [
+      {
+        "heading": "Ver. 1.",
+        "paragraphs": [
+          "The chief object of this psalm is to show the advantages of religious ordinances and religious training. Especially the psalmist illustrates the great benefit of having been born and educated in the holy city, where God is honoured, and where the enlightening, restraining, and quickening influences of his worship are felt. P.—The Lord’s foundation is Christ, 1 Co. 3. 10, upon whom are builded, first apostles and prophets, then the whole church, Ep. 2. 20; and this foundation rests upon the mountains, the high raised strength of the Redeemer’s holiness, ver. 2. See Ps. 78. 68. C."
+        ]
+      },
+      {
+        "heading": "Ver. 4.",
+        "paragraphs": [
+          "I will mention Egypt, Ps. 89. 10; Is. 51. 9, 10, whom I judged with many plagues, and whence I delivered my people at the first; and Babylon, which I have doomed to extirpation, because she led Zion captive. Behold, also, Philistia, whose persevering enmity I have foiled and punished; Tyre, that once great city, which I have left a desolate rock—with the whole land of Ethiopia (Cush), which I have swept with successive judgments—and all this I have done for my Zion’s sake. C."
+        ]
+      }
+    ]
+  },
+  "reflections": {
+    "title": "Chapter LXXXVII. Reflections.",
+    "paragraphs": [
+      "Behold how firmly and publicly our gospel church is founded upon Jesus Christ the Rock of ages! And how JEHOVAH delights in fellowship with his people in the public and private ordinances of his grace. Glorious things are spoken of her foundation, her ordinances, her members, her properties, her fulness. And under the influence of almighty grace the heathen nations on every side crowd into her. Behold also the exact and kind care which God takes of every true member! And great spiritual joy and rejoicing, and fresh springs of salvation, are found in her by the saints."
+    ],
+    "continues": false
+  },
+  "prev": 86,
+  "next": 88,
+  "source": {
+    "pages": "1043"
+  }
+}

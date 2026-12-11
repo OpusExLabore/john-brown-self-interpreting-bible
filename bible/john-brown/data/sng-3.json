@@ -1,0 +1,1819 @@
+{
+  "book": "Song of Solomon",
+  "bookCode": "SNG",
+  "chapter": 3,
+  "chapterLabel": "III",
+  "title": "Song of Solomon 3",
+  "summary": "<b>1</b> The church’s fight and victory in temptation. <b>6</b> The church glorieth in Christ.",
+  "verses": [
+    {
+      "n": 1,
+      "html": "By night[[sng3-n01]] on my bed I sought [[sng3-n02]]him whom my soul loveth: I sought him, but [[sng3-n03]]I found him not."
+    },
+    {
+      "n": 2,
+      "html": "I[[sng3-n04]] will rise now, and go about the city in the streets, and in the broad ways I will seek him whom my soul loveth: [[sng3-n05]]I sought him, but I found him not."
+    },
+    {
+      "n": 3,
+      "html": "The[[sng3-n06]] watchmen that go about the city found me: <em class=\"supplied\">to whom I said</em>, [[sng3-n07]]Saw ye him whom my soul loveth?"
+    },
+    {
+      "n": 4,
+      "html": "<em class=\"supplied\">It[[sng3-n08]] was</em> but a little that I passed from them, but [[sng3-n09]]I found him whom my soul loveth: I [[sng3-n10]]held him, and would not let him go, until I [[sng3-n11]]had brought him into my mother’s house, and into the chamber of her that [[sng3-n12]]conceived me."
+    },
+    {
+      "n": 5,
+      "html": "I[[sng3-n13]] charge you, O ye daughters of Jerusalem, by the roes, and by the hinds of the field, that ye stir not up, nor awake <em class=\"supplied\">my</em> love, till he [[sng3-n14]]please."
+    },
+    {
+      "n": 6,
+      "html": "Who[[sng3-n15]] <em class=\"supplied\">is</em> this that cometh out of the wilderness [[sng3-n16]]like pillars of smoke, perfumed with myrrh and frankincense, with all powders of the merchant?[[sng3-n17]]"
+    },
+    {
+      "n": 7,
+      "html": "Behold [[sng3-n18]]his bed, which <em class=\"supplied\">is</em> [[sng3-n19]]Solomon’s; threescore [[sng3-n20]]valiant men <em class=\"supplied\">are</em> about it, of the valiant of Israel."
+    },
+    {
+      "n": 8,
+      "html": "They[[sng3-n21]] all hold swords,[[sng3-n22]] <em class=\"supplied\">being</em> expert in war: every man <em class=\"supplied\">hath</em> his sword upon his thigh because [[sng3-n23]]of fear in the night."
+    },
+    {
+      "n": 9,
+      "html": "King Solomon made [[sng3-n24]]himself a chariot[[sng3-n25]] of the wood of Lebanon."
+    },
+    {
+      "n": 10,
+      "html": "He[[sng3-n26]] made the pillars thereof <em class=\"supplied\">of</em> silver, the bottom thereof <em class=\"supplied\">of</em> gold, the covering of it <em class=\"supplied\">of</em> purple, the midst thereof being paved <em class=\"supplied\">with</em> love, for the daughters of Jerusalem."
+    },
+    {
+      "n": 11,
+      "html": "Go[[sng3-n27]] forth, O [[sng3-n28]]ye daughters of Zion, and behold [[sng3-n29]]king Solomon with the crown wherewith his [[sng3-n30]]mother[[sng3-n31]] crowned[[sng3-n32]] him in the [[sng3-n33]]day of his espousals, and in the day of the gladness of his heart."
+    }
+  ],
+  "notes": {
+    "sng3-n01": {
+      "marker": "a",
+      "kind": "ref",
+      "anchor": "night",
+      "html": "<p class=\"note-refs\">Is. 26. 9. Ps. 63. 6, 7; 4. 4; 22. 2; 77. 2–4.</p>",
+      "citations": [
+        {
+          "book": "ISA",
+          "chapter": 26,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Isaiah 26:9"
+        },
+        {
+          "book": "PSA",
+          "chapter": 63,
+          "verses": [
+            [
+              6,
+              6
+            ],
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Psalms 63:6, 7"
+        },
+        {
+          "book": "PSA",
+          "chapter": 4,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Psalms 4:4"
+        },
+        {
+          "book": "PSA",
+          "chapter": 22,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Psalms 22:2"
+        },
+        {
+          "book": "PSA",
+          "chapter": 77,
+          "verses": [
+            [
+              2,
+              4
+            ]
+          ],
+          "label": "Psalms 77:2–4"
+        }
+      ]
+    },
+    "sng3-n02": {
+      "marker": "b",
+      "kind": "ref",
+      "anchor": "him",
+      "html": "<p class=\"note-refs\">ch. 1. 2, 7, 16; 5. 8.</p>",
+      "citations": [
+        {
+          "book": "SNG",
+          "chapter": 1,
+          "verses": [
+            [
+              2,
+              2
+            ],
+            [
+              7,
+              7
+            ],
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Song of Solomon 1:2, 7, 16"
+        },
+        {
+          "book": "SNG",
+          "chapter": 5,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Song of Solomon 5:8"
+        }
+      ]
+    },
+    "sng3-n03": {
+      "marker": "c",
+      "kind": "ref",
+      "anchor": "I",
+      "html": "<p class=\"note-refs\">Job 23. 8, 9.</p>",
+      "citations": [
+        {
+          "book": "JOB",
+          "chapter": 23,
+          "verses": [
+            [
+              8,
+              8
+            ],
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Job 23:8, 9"
+        }
+      ]
+    },
+    "sng3-n04": {
+      "marker": "d",
+      "kind": "ref",
+      "anchor": "I",
+      "html": "<p class=\"note-refs\">ch. 5. 5. Is. 64. 7. Pr. 1. 20, 21; 8. 3, 34. Ps. 84. 1, 2, 10.</p>",
+      "citations": [
+        {
+          "book": "SNG",
+          "chapter": 5,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Song of Solomon 5:5"
+        },
+        {
+          "book": "ISA",
+          "chapter": 64,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Isaiah 64:7"
+        },
+        {
+          "book": "PRO",
+          "chapter": 1,
+          "verses": [
+            [
+              20,
+              20
+            ],
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "Proverbs 1:20, 21"
+        },
+        {
+          "book": "PRO",
+          "chapter": 8,
+          "verses": [
+            [
+              3,
+              3
+            ],
+            [
+              34,
+              34
+            ]
+          ],
+          "label": "Proverbs 8:3, 34"
+        },
+        {
+          "book": "PSA",
+          "chapter": 84,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Psalms 84:1, 2, 10"
+        }
+      ]
+    },
+    "sng3-n05": {
+      "marker": "e",
+      "kind": "ref",
+      "anchor": "I",
+      "html": "<p class=\"note-refs\">Ps. 22. 1, 2; 10. 1; 13. 1–4; 42. 9; 43. 2.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 22,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Psalms 22:1, 2"
+        },
+        {
+          "book": "PSA",
+          "chapter": 10,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Psalms 10:1"
+        },
+        {
+          "book": "PSA",
+          "chapter": 13,
+          "verses": [
+            [
+              1,
+              4
+            ]
+          ],
+          "label": "Psalms 13:1–4"
+        },
+        {
+          "book": "PSA",
+          "chapter": 42,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Psalms 42:9"
+        },
+        {
+          "book": "PSA",
+          "chapter": 43,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Psalms 43:2"
+        }
+      ]
+    },
+    "sng3-n06": {
+      "marker": "g",
+      "kind": "ref",
+      "anchor": "The",
+      "html": "<p class=\"note-refs\">ch. 5. 7. Is. 62. 6. Eze. 3. 17. He. 13. 17. ch. 5. 7.</p>",
+      "citations": [
+        {
+          "book": "SNG",
+          "chapter": 5,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Song of Solomon 5:7"
+        },
+        {
+          "book": "ISA",
+          "chapter": 62,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Isaiah 62:6"
+        },
+        {
+          "book": "EZK",
+          "chapter": 3,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Ezekiel 3:17"
+        },
+        {
+          "book": "HEB",
+          "chapter": 13,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Hebrews 13:17"
+        }
+      ]
+    },
+    "sng3-n07": {
+      "marker": "h",
+      "kind": "ref",
+      "anchor": "Saw",
+      "html": "<p class=\"note-refs\">Ac. 2. 37; 16. 30.</p>",
+      "citations": [
+        {
+          "book": "ACT",
+          "chapter": 2,
+          "verses": [
+            [
+              37,
+              37
+            ]
+          ],
+          "label": "Acts 2:37"
+        },
+        {
+          "book": "ACT",
+          "chapter": 16,
+          "verses": [
+            [
+              30,
+              30
+            ]
+          ],
+          "label": "Acts 16:30"
+        }
+      ]
+    },
+    "sng3-n08": {
+      "marker": "i",
+      "kind": "ref",
+      "anchor": "It",
+      "html": "<p class=\"note-refs\">ch. 6. 12. La. 3. 25. Pr. 8. 17. Mat. 7. 7. Ja. 4. 8.</p>",
+      "citations": [
+        {
+          "book": "SNG",
+          "chapter": 6,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Song of Solomon 6:12"
+        },
+        {
+          "book": "LAM",
+          "chapter": 3,
+          "verses": [
+            [
+              25,
+              25
+            ]
+          ],
+          "label": "Lamentations 3:25"
+        },
+        {
+          "book": "PRO",
+          "chapter": 8,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Proverbs 8:17"
+        },
+        {
+          "book": "MAT",
+          "chapter": 7,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Matthew 7:7"
+        },
+        {
+          "book": "JAS",
+          "chapter": 4,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "James 4:8"
+        }
+      ]
+    },
+    "sng3-n09": {
+      "marker": "j",
+      "kind": "ref",
+      "anchor": "I",
+      "html": "<p class=\"note-refs\">Is. 45. 19. Je. 29. 12, 13.</p>",
+      "citations": [
+        {
+          "book": "ISA",
+          "chapter": 45,
+          "verses": [
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Isaiah 45:19"
+        },
+        {
+          "book": "JER",
+          "chapter": 29,
+          "verses": [
+            [
+              12,
+              12
+            ],
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "Jeremiah 29:12, 13"
+        }
+      ]
+    },
+    "sng3-n10": {
+      "marker": "k",
+      "kind": "ref",
+      "anchor": "held",
+      "html": "<p class=\"note-refs\">Re. 3. 11, 12. Pr. 4. 13. ch. 7. 5. Ge. 32. 26. Ho. 12. 3, 4.</p>",
+      "citations": [
+        {
+          "book": "REV",
+          "chapter": 3,
+          "verses": [
+            [
+              11,
+              11
+            ],
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Revelation 3:11, 12"
+        },
+        {
+          "book": "PRO",
+          "chapter": 4,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "Proverbs 4:13"
+        },
+        {
+          "book": "SNG",
+          "chapter": 7,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Song of Solomon 7:5"
+        },
+        {
+          "book": "GEN",
+          "chapter": 32,
+          "verses": [
+            [
+              26,
+              26
+            ]
+          ],
+          "label": "Genesis 32:26"
+        },
+        {
+          "book": "HOS",
+          "chapter": 12,
+          "verses": [
+            [
+              3,
+              3
+            ],
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Hosea 12:3, 4"
+        }
+      ]
+    },
+    "sng3-n11": {
+      "marker": "l",
+      "kind": "ref",
+      "anchor": "had",
+      "html": "<p class=\"note-refs\">Ps. 51. 18; 122. 6–9; 137. 5, 6. Je. 51. 50.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 51,
+          "verses": [
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Psalms 51:18"
+        },
+        {
+          "book": "PSA",
+          "chapter": 122,
+          "verses": [
+            [
+              6,
+              9
+            ]
+          ],
+          "label": "Psalms 122:6–9"
+        },
+        {
+          "book": "PSA",
+          "chapter": 137,
+          "verses": [
+            [
+              5,
+              5
+            ],
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Psalms 137:5, 6"
+        },
+        {
+          "book": "JER",
+          "chapter": 51,
+          "verses": [
+            [
+              50,
+              50
+            ]
+          ],
+          "label": "Jeremiah 51:50"
+        }
+      ]
+    },
+    "sng3-n12": {
+      "marker": "n",
+      "kind": "ref",
+      "anchor": "conceived",
+      "html": "<p class=\"note-refs\">Ro. 10. 10, 14–17. Ga. 4. 19. 1 Co. 4. 15.</p>",
+      "citations": [
+        {
+          "book": "ROM",
+          "chapter": 10,
+          "verses": [
+            [
+              10,
+              10
+            ],
+            [
+              14,
+              17
+            ]
+          ],
+          "label": "Romans 10:10, 14–17"
+        },
+        {
+          "book": "GAL",
+          "chapter": 4,
+          "verses": [
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Galatians 4:19"
+        },
+        {
+          "book": "1CO",
+          "chapter": 4,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "1 Corinthians 4:15"
+        }
+      ]
+    },
+    "sng3-n13": {
+      "marker": "o",
+      "kind": "ref",
+      "anchor": "I",
+      "html": "<p class=\"note-refs\">ch. 2. 7; 8. 4, 5. Mi. 4. 8.</p>",
+      "citations": [
+        {
+          "book": "SNG",
+          "chapter": 2,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Song of Solomon 2:7"
+        },
+        {
+          "book": "SNG",
+          "chapter": 8,
+          "verses": [
+            [
+              4,
+              4
+            ],
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Song of Solomon 8:4, 5"
+        },
+        {
+          "book": "MIC",
+          "chapter": 4,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Micah 4:8"
+        }
+      ]
+    },
+    "sng3-n14": {
+      "marker": "1",
+      "kind": "note",
+      "anchor": "please",
+      "html": "<p>See ch. 2. 7.—C.</p>",
+      "citations": [
+        {
+          "book": "SNG",
+          "chapter": 2,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Song of Solomon 2:7"
+        }
+      ]
+    },
+    "sng3-n15": {
+      "marker": "p",
+      "kind": "ref",
+      "anchor": "Who",
+      "html": "<p class=\"note-refs\">De. 8. 2. Is. 43. 19. ch. 8. 5. Ps. 43. 3; 84. 7. 1 Jn. 5. 4. Ga. 6. 14.</p>",
+      "citations": [
+        {
+          "book": "DEU",
+          "chapter": 8,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Deuteronomy 8:2"
+        },
+        {
+          "book": "ISA",
+          "chapter": 43,
+          "verses": [
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Isaiah 43:19"
+        },
+        {
+          "book": "SNG",
+          "chapter": 8,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Song of Solomon 8:5"
+        },
+        {
+          "book": "PSA",
+          "chapter": 43,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Psalms 43:3"
+        },
+        {
+          "book": "PSA",
+          "chapter": 84,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Psalms 84:7"
+        },
+        {
+          "book": "1JN",
+          "chapter": 5,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "1 John 5:4"
+        },
+        {
+          "book": "GAL",
+          "chapter": 6,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Galatians 6:14"
+        }
+      ]
+    },
+    "sng3-n16": {
+      "marker": "q",
+      "kind": "ref",
+      "anchor": "like",
+      "html": "<p class=\"note-refs\">Phi. 4. 18. Re. 5. 8. Col. 3. 1. Phi. 3. 20. Ep. 1. 6. Ro. 12. 1, 2. 1 Pe. 2. 5.</p>",
+      "citations": [
+        {
+          "book": "PHP",
+          "chapter": 4,
+          "verses": [
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Philippians 4:18"
+        },
+        {
+          "book": "REV",
+          "chapter": 5,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Revelation 5:8"
+        },
+        {
+          "book": "COL",
+          "chapter": 3,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Colossians 3:1"
+        },
+        {
+          "book": "PHP",
+          "chapter": 3,
+          "verses": [
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Philippians 3:20"
+        },
+        {
+          "book": "EPH",
+          "chapter": 1,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Ephesians 1:6"
+        },
+        {
+          "book": "ROM",
+          "chapter": 12,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Romans 12:1, 2"
+        },
+        {
+          "book": "1PE",
+          "chapter": 2,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "1 Peter 2:5"
+        }
+      ]
+    },
+    "sng3-n17": {
+      "marker": "2",
+      "kind": "note",
+      "anchor": "merchant",
+      "html": "<p>Reference may here be made to sacrifice. The smoke ascended like a tall and graceful pillar from the burning victim, while the air around was filled with the fragrance of the perfumes and incense that were kindled at the same time. Dignity and grace are the characteristics chiefly represented.—P.</p>",
+      "citations": []
+    },
+    "sng3-n18": {
+      "marker": "r",
+      "kind": "ref",
+      "anchor": "his",
+      "html": "<p class=\"note-refs\">ch. 1. 16. Jn. 14. 21, 23. 1 Jn. 1. 3, 7.</p>",
+      "citations": [
+        {
+          "book": "SNG",
+          "chapter": 1,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Song of Solomon 1:16"
+        },
+        {
+          "book": "JHN",
+          "chapter": 14,
+          "verses": [
+            [
+              21,
+              21
+            ],
+            [
+              23,
+              23
+            ]
+          ],
+          "label": "John 14:21, 23"
+        },
+        {
+          "book": "1JN",
+          "chapter": 1,
+          "verses": [
+            [
+              3,
+              3
+            ],
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "1 John 1:3, 7"
+        }
+      ]
+    },
+    "sng3-n19": {
+      "marker": "3",
+      "kind": "note",
+      "anchor": "Solomon’s",
+      "html": "<p>‘Lo! it is the palanquin of Solomon!’—C.</p>",
+      "citations": []
+    },
+    "sng3-n20": {
+      "marker": "s",
+      "kind": "ref",
+      "anchor": "valiant",
+      "html": "<p class=\"note-refs\">2 Ki. 6. 17. He. 1. 14. 1 Co. 12. 28.</p>",
+      "citations": [
+        {
+          "book": "2KI",
+          "chapter": 6,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "2 Kings 6:17"
+        },
+        {
+          "book": "HEB",
+          "chapter": 1,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Hebrews 1:14"
+        },
+        {
+          "book": "1CO",
+          "chapter": 12,
+          "verses": [
+            [
+              28,
+              28
+            ]
+          ],
+          "label": "1 Corinthians 12:28"
+        }
+      ]
+    },
+    "sng3-n21": {
+      "marker": "t",
+      "kind": "ref",
+      "anchor": "They",
+      "html": "<p class=\"note-refs\">Ep. 6. 17. Ps. 45. 3. 2 Co. 10. 4, with Ex. 32. 27.</p>",
+      "citations": [
+        {
+          "book": "EPH",
+          "chapter": 6,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Ephesians 6:17"
+        },
+        {
+          "book": "PSA",
+          "chapter": 45,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Psalms 45:3"
+        },
+        {
+          "book": "2CO",
+          "chapter": 10,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "2 Corinthians 10:4"
+        },
+        {
+          "book": "EXO",
+          "chapter": 32,
+          "verses": [
+            [
+              27,
+              27
+            ]
+          ],
+          "label": "Exodus 32:27"
+        }
+      ]
+    },
+    "sng3-n22": {
+      "marker": "4",
+      "kind": "note",
+      "anchor": "swords",
+      "html": "<p>The emblem of that ‘sword of the Spirit, which is the word of God,’ Ep. 6. 17; and which every faithful soldier of Christ must bear for the defence of truth in the church.—C.</p>",
+      "citations": [
+        {
+          "book": "EPH",
+          "chapter": 6,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Ephesians 6:17"
+        }
+      ]
+    },
+    "sng3-n23": {
+      "marker": "u",
+      "kind": "ref",
+      "anchor": "of",
+      "html": "<p class=\"note-refs\">Is. 27. 3. Ne. 4. 22. Mat. 13. 25. Ep. 6. 12.</p>",
+      "citations": [
+        {
+          "book": "ISA",
+          "chapter": 27,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Isaiah 27:3"
+        },
+        {
+          "book": "NEH",
+          "chapter": 4,
+          "verses": [
+            [
+              22,
+              22
+            ]
+          ],
+          "label": "Nehemiah 4:22"
+        },
+        {
+          "book": "MAT",
+          "chapter": 13,
+          "verses": [
+            [
+              25,
+              25
+            ]
+          ],
+          "label": "Matthew 13:25"
+        },
+        {
+          "book": "EPH",
+          "chapter": 6,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Ephesians 6:12"
+        }
+      ]
+    },
+    "sng3-n24": {
+      "marker": "v",
+      "kind": "ref",
+      "anchor": "himself",
+      "html": "<p class=\"note-refs\">He. 2. 14. Jn. 1. 14, or Ps. 89. 3, 4. Is. 53. 10, or Mar. 16. 15. 1 Co. 1. 24. Mat. 16. 18. Re. 14. 6.</p>",
+      "citations": [
+        {
+          "book": "HEB",
+          "chapter": 2,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Hebrews 2:14"
+        },
+        {
+          "book": "JHN",
+          "chapter": 1,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "John 1:14"
+        },
+        {
+          "book": "PSA",
+          "chapter": 89,
+          "verses": [
+            [
+              3,
+              3
+            ],
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Psalms 89:3, 4"
+        },
+        {
+          "book": "ISA",
+          "chapter": 53,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Isaiah 53:10"
+        },
+        {
+          "book": "MRK",
+          "chapter": 16,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Mark 16:15"
+        },
+        {
+          "book": "1CO",
+          "chapter": 1,
+          "verses": [
+            [
+              24,
+              24
+            ]
+          ],
+          "label": "1 Corinthians 1:24"
+        },
+        {
+          "book": "MAT",
+          "chapter": 16,
+          "verses": [
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Matthew 16:18"
+        },
+        {
+          "book": "REV",
+          "chapter": 14,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Revelation 14:6"
+        }
+      ]
+    },
+    "sng3-n25": {
+      "marker": "5",
+      "kind": "reading",
+      "anchor": "chariot",
+      "html": "<p>Or, <i>bed</i>, or <i>litter</i>, or <i>throne</i>, ch. 1. 16; ver. 7. Re. 3. 21.</p>",
+      "citations": [
+        {
+          "book": "SNG",
+          "chapter": 1,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Song of Solomon 1:16"
+        },
+        {
+          "book": "SNG",
+          "chapter": 3,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Song of Solomon 3:7"
+        },
+        {
+          "book": "REV",
+          "chapter": 3,
+          "verses": [
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "Revelation 3:21"
+        }
+      ]
+    },
+    "sng3-n26": {
+      "marker": "x",
+      "kind": "ref",
+      "anchor": "He",
+      "html": "<p class=\"note-refs\">1 Ti. 3. 16. Is. 9. 6, 7, or 2 Sa. 23. 5, or Col. 1. 27, or Ps. 87. 3. Ep. 2. 20–22.</p>",
+      "citations": [
+        {
+          "book": "1TI",
+          "chapter": 3,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "1 Timothy 3:16"
+        },
+        {
+          "book": "ISA",
+          "chapter": 9,
+          "verses": [
+            [
+              6,
+              6
+            ],
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Isaiah 9:6, 7"
+        },
+        {
+          "book": "2SA",
+          "chapter": 23,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "2 Samuel 23:5"
+        },
+        {
+          "book": "COL",
+          "chapter": 1,
+          "verses": [
+            [
+              27,
+              27
+            ]
+          ],
+          "label": "Colossians 1:27"
+        },
+        {
+          "book": "PSA",
+          "chapter": 87,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Psalms 87:3"
+        },
+        {
+          "book": "EPH",
+          "chapter": 2,
+          "verses": [
+            [
+              20,
+              22
+            ]
+          ],
+          "label": "Ephesians 2:20–22"
+        }
+      ]
+    },
+    "sng3-n27": {
+      "marker": "y",
+      "kind": "ref",
+      "anchor": "Go",
+      "html": "<p class=\"note-refs\">ch. 4. 8. Re. 22. 17. 2 Co. 5. 20.</p>",
+      "citations": [
+        {
+          "book": "SNG",
+          "chapter": 4,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Song of Solomon 4:8"
+        },
+        {
+          "book": "REV",
+          "chapter": 22,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Revelation 22:17"
+        },
+        {
+          "book": "2CO",
+          "chapter": 5,
+          "verses": [
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "2 Corinthians 5:20"
+        }
+      ]
+    },
+    "sng3-n28": {
+      "marker": "z",
+      "kind": "ref",
+      "anchor": "ye",
+      "html": "<p class=\"note-refs\">ch. 1. 5; 2. 7; 5. 8; ver. 5. Ps. 48. 11; 9. 14.</p>",
+      "citations": [
+        {
+          "book": "SNG",
+          "chapter": 1,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Song of Solomon 1:5"
+        },
+        {
+          "book": "SNG",
+          "chapter": 2,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Song of Solomon 2:7"
+        },
+        {
+          "book": "SNG",
+          "chapter": 5,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Song of Solomon 5:8"
+        },
+        {
+          "book": "SNG",
+          "chapter": 3,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Song of Solomon 3:5"
+        },
+        {
+          "book": "PSA",
+          "chapter": 48,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Psalms 48:11"
+        },
+        {
+          "book": "PSA",
+          "chapter": 9,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Psalms 9:14"
+        }
+      ]
+    },
+    "sng3-n29": {
+      "marker": "a",
+      "kind": "ref",
+      "anchor": "king",
+      "html": "<p class=\"note-refs\">Mat. 12. 42. Is. 9. 6. He. 2. 9. Phi. 2. 9–11.</p>",
+      "citations": [
+        {
+          "book": "MAT",
+          "chapter": 12,
+          "verses": [
+            [
+              42,
+              42
+            ]
+          ],
+          "label": "Matthew 12:42"
+        },
+        {
+          "book": "ISA",
+          "chapter": 9,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Isaiah 9:6"
+        },
+        {
+          "book": "HEB",
+          "chapter": 2,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Hebrews 2:9"
+        },
+        {
+          "book": "PHP",
+          "chapter": 2,
+          "verses": [
+            [
+              9,
+              11
+            ]
+          ],
+          "label": "Philippians 2:9–11"
+        }
+      ]
+    },
+    "sng3-n30": {
+      "marker": "b",
+      "kind": "ref",
+      "anchor": "mother",
+      "html": "<p class=\"note-refs\">ch. 8. 5. Mat. 12. 50. Ga. 4. 19. Col. 1. 27.</p>",
+      "citations": [
+        {
+          "book": "SNG",
+          "chapter": 8,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Song of Solomon 8:5"
+        },
+        {
+          "book": "MAT",
+          "chapter": 12,
+          "verses": [
+            [
+              50,
+              50
+            ]
+          ],
+          "label": "Matthew 12:50"
+        },
+        {
+          "book": "GAL",
+          "chapter": 4,
+          "verses": [
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Galatians 4:19"
+        },
+        {
+          "book": "COL",
+          "chapter": 1,
+          "verses": [
+            [
+              27,
+              27
+            ]
+          ],
+          "label": "Colossians 1:27"
+        }
+      ]
+    },
+    "sng3-n31": {
+      "marker": "6",
+      "kind": "note",
+      "anchor": "mother",
+      "html": "<p><i>His mother.</i> The church as she took refuge in this wilderness state, Re. 12. 1–6.—C.</p>",
+      "citations": [
+        {
+          "book": "REV",
+          "chapter": 12,
+          "verses": [
+            [
+              1,
+              6
+            ]
+          ],
+          "label": "Revelation 12:1–6"
+        }
+      ]
+    },
+    "sng3-n32": {
+      "marker": "c",
+      "kind": "ref",
+      "anchor": "crowned",
+      "html": "<p class=\"note-refs\">Col. 1. 18. Re. 1. 5–7; 5. 9. Phi. 3. 8–10.</p>",
+      "citations": [
+        {
+          "book": "COL",
+          "chapter": 1,
+          "verses": [
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Colossians 1:18"
+        },
+        {
+          "book": "REV",
+          "chapter": 1,
+          "verses": [
+            [
+              5,
+              7
+            ]
+          ],
+          "label": "Revelation 1:5–7"
+        },
+        {
+          "book": "REV",
+          "chapter": 5,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Revelation 5:9"
+        },
+        {
+          "book": "PHP",
+          "chapter": 3,
+          "verses": [
+            [
+              8,
+              10
+            ]
+          ],
+          "label": "Philippians 3:8–10"
+        }
+      ]
+    },
+    "sng3-n33": {
+      "marker": "d",
+      "kind": "ref",
+      "anchor": "day",
+      "html": "<p class=\"note-refs\">Jn. 3. 29. Re. 21. 9, 10. Ps. 110. 3. Eze. 16. 6–14. Re. 11. 15; 19. 7. Is. 62. 5; 53. 11. Lu. 15. 32.</p>",
+      "citations": [
+        {
+          "book": "JHN",
+          "chapter": 3,
+          "verses": [
+            [
+              29,
+              29
+            ]
+          ],
+          "label": "John 3:29"
+        },
+        {
+          "book": "REV",
+          "chapter": 21,
+          "verses": [
+            [
+              9,
+              9
+            ],
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Revelation 21:9, 10"
+        },
+        {
+          "book": "PSA",
+          "chapter": 110,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Psalms 110:3"
+        },
+        {
+          "book": "EZK",
+          "chapter": 16,
+          "verses": [
+            [
+              6,
+              14
+            ]
+          ],
+          "label": "Ezekiel 16:6–14"
+        },
+        {
+          "book": "REV",
+          "chapter": 11,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Revelation 11:15"
+        },
+        {
+          "book": "REV",
+          "chapter": 19,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Revelation 19:7"
+        },
+        {
+          "book": "ISA",
+          "chapter": 62,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Isaiah 62:5"
+        },
+        {
+          "book": "ISA",
+          "chapter": 53,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Isaiah 53:11"
+        },
+        {
+          "book": "LUK",
+          "chapter": 15,
+          "verses": [
+            [
+              32,
+              32
+            ]
+          ],
+          "label": "Luke 15:32"
+        }
+      ]
+    }
+  },
+  "verseCommentary": {
+    "title": "CHAPTER III.",
+    "items": [
+      {
+        "heading": "Ver. 1–11.",
+        "paragraphs": [
+          "In time of desertion and trouble, and of a secure and slothful frame, in prayer and other private ordinances, I endeavoured to regain the sensible communications of Jesus’ love: I persevered therein, but without any discernible success. 2. Stirring up myself therefore to a more active and lively frame of spirit, I attended the public ordinances of his worship, in order to obtain communion with himself. I often repeated my endeavours, but met with nothing but disappointments and discouragements. 3. Faithful ministers, who with care and labour inspect the souls of men, were often directed to speak pointedly to my case, which encouraged me to open it to them in familiar conversation, and beg their assistance in furthering my fellowship with him. 4. Not resting in duties and ordinances, by faith I essayed still more earnest and immediate application to Jesus himself. He graciously vouchsafed me his sensible presence. Then my heart clave to him by a lively exercise of faith, and by the most ardent and resolute affection. I carefully avoided everything which tended to disturb our fellowship or provoke his withdrawment; and not only laboured to get intimate enjoyment and full assurance of his love to myself, but to have his promised presence in the church and the public ordinances thereof. 5. I therefore again charge you, my fellow-professors or saints, to avoid everything which may in the least tend to mar my intercourse with him. DAUGHTERS OF JERUSALEM. 6. What amazing persons are those who, separated from the world in affection, and delivered from former troubles, mount up heavenward in faith, in love, in spiritual-mindedness, and in holy desires and conversation;—all acceptable to God through Jesus’ merits and intercession, and endowed with the manifold and precious graces of his Holy Spirit! BELIEVERS. 7, 8. Nay, admire not us, nor the glories which we have freely received from Christ; but behold that new covenant of grace, and that familiar fellowship with him, which are the causes of everything amiable in us, and in which we are watched over and protected, amidst all our dangers, by almighty perfections, attendant angels, and vigilant ministers. 9, 10. Behold how, according to his deep compassion and universal love, he has not only assumed our nature in the most precious and useful form, but has formed a new covenant, and a gospel dispensation,—reared on stable, precious, and supporting promises,—founded in the unchangeable and everlasting love and purpose of God, in which men are protected by his righteousness and royal power; and his unbounded love makes everything proper, refreshing, and supporting for the members of his church, in order to transport them, in fellowship with him, through this world into the heavenly state! 11. Go forth then, my fellow-professors, from your unregeneracy, your self-righteousness, your filthy lusts, your carnal cares and sluggish frames; and with earnestness, faith, love, and wonder observe Jesus, our Prince of Peace, not only crowned by his Father with the highest glory and honour, but even by all the true members of his church, in their acceptance of him, and submission to him, as their Husband, Saviour, and Lord; particularly in that day of power, and time of love in which, to his inexpressible satisfaction, they are united to him by faith."
+        ]
+      },
+      {
+        "heading": "Ver. 1.",
+        "paragraphs": [
+          "‘In the night.’—That state of comparative darkness in which the believer and the whole church are still surrounded. See Ro. 13. 11, 12.—I sought him in his Word for direction, and in his promises for support.—I found him not. The seeker does not say, I believed him not, but ‘I found him not;’ because for more exercise of faith and faithful seeking, he calls the soul (the church) to add to private contemplation and prayer the observance and use of Christian converse and public ordinances. See ver. 2. C."
+        ]
+      },
+      {
+        "heading": "Ver. 6.",
+        "paragraphs": [
+          "The emblem here changes to the arrival of a traveller coming out of the wilderness, not like the wayworn Israelites when they emerged from its solitudes, but as a beauteous and beloved bride borne in splendour, and escorted by the mighty.—Note, The Hebrew shows the traveller is a female. C."
+        ]
+      },
+      {
+        "heading": "Ver. 9.",
+        "paragraphs": [
+          "A chariot. Rather, ‘a throne,’ as the mention of pillars seems to require, and as the word may be translated, ‘King Solomon made himself a throne’—the emblem of the King of Zion enthroned in glory, the reward and production of his humiliation unto death, Phi. 2. 5–11. C."
+        ]
+      },
+      {
+        "heading": "Ver. 10.",
+        "paragraphs": [
+          "Its inside strewed over with love-mottoes (after the manner of the East) by the daughters of Jerusalem, the emblems of those records whereby believers have witnessed Christ’s love to them, and their love to Christ. C."
+        ]
+      },
+      {
+        "heading": "Ver. 11.",
+        "paragraphs": [
+          "In the day of his espousals, &c. The church restored to paradise, and uninterrupted communion with Father, Son, and Holy Spirit. C."
+        ]
+      }
+    ]
+  },
+  "reflections": {
+    "title": "Chapter III. Reflections.",
+    "paragraphs": [
+      "In this world the clearest days of intimate fellowship with Christ are suddenly turned into nights of desertion, trouble, ignorance, and sloth. But precious and dear is Jesus to lively saints;—nothing can content them without his presence and favour; and they count no labour nor suffering too hard to obtain it. Great is his love to them. He is loath to contend long with his people lest their spirit should fail before him. And an hour, a minute of his presence, richly rewards all their pains and sorrows in seeking for it. Promising is the appearance when the Word preached pointedly touches the heart and conscience of hearers, and leads them to careful inquiries concerning Christ. And remarkable fellowship with him effectually animates to an earnest wrestling in behalf of the church and public interests of religion. What extensive honour believers procure to themselves from all around them by an earnest care to maintain fellowship with him, and to follow him in a gracious, upright, and heavenly conversation! But if distinguished saints be so admirable and lovely, how much more is Christ himself and his covenant! With great care ought we to labour to have the heart and eyes of all around us fixed on him: for great indeed is his love, that he should take pleasure in espousing to himself poor, guilty, polluted, diseased, wretched, and mischievous sinners of mankind."
+    ],
+    "continues": false
+  },
+  "prev": 2,
+  "next": 4,
+  "source": {
+    "pages": "575-576"
+  }
+}

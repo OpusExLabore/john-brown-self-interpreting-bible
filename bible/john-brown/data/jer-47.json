@@ -1,0 +1,948 @@
+{
+  "book": "Jeremiah",
+  "bookCode": "JER",
+  "chapter": 47,
+  "chapterLabel": "XLVII",
+  "title": "Jeremiah 47",
+  "summary": "The destruction of the Philistines.",
+  "verses": [
+    {
+      "n": 1,
+      "html": "The word of the LORD that came to Jeremiah the prophet [[jer47-n01]]against the Philistines, [[jer47-n02]]before that Pharaoh smote Gaza.[[jer47-n03]]"
+    },
+    {
+      "n": 2,
+      "html": "Thus saith the LORD; Behold, waters[[jer47-n04]] rise up out of the north, and shall be an overflowing flood, and shall overflow the land, and all that is therein;[[jer47-n05]] the city, and them that dwell therein: [[jer47-n06]]then the men shall cry, and all the inhabitants of the land shall howl."
+    },
+    {
+      "n": 3,
+      "html": "At the noise of the stamping of the hoofs of his [[jer47-n07]]strong <em class=\"supplied\">horses</em>, at [[jer47-n08]]the rushing of his chariots, <em class=\"supplied\">and at</em> the rumbling of his wheels, the fathers shall [[jer47-n09]]not look back to <em class=\"supplied\">their</em> children for feebleness of hands;"
+    },
+    {
+      "n": 4,
+      "html": "Because of [[jer47-n10]]the day that cometh to spoil all the Philistines, <em class=\"supplied\">and</em> to cut off [[jer47-n11]]from Tyrus and Zidon every helper that remaineth: for the LORD will spoil the Philistines, [[jer47-n12]]the remnant of the country[[jer47-n13]] of [[jer47-n14]]Caphtor."
+    },
+    {
+      "n": 5,
+      "html": "Baldness[[jer47-n15]] is come upon Gaza; Ashkelon is cut off <em class=\"supplied\">with</em> the remnant of their valley: how long [[jer47-n16]]wilt thou cut thyself?"
+    },
+    {
+      "n": 6,
+      "html": "O[[jer47-n17]] thou sword of the LORD, how long <em class=\"supplied\">will it be</em> ere thou be quiet? put up[[jer47-n18]] thyself into thy scabbard, rest, and be still."
+    },
+    {
+      "n": 7,
+      "html": "How can it[[jer47-n19]] be quiet, seeing the LORD [[jer47-n20]]hath given it a charge against Ashkelon, and against the sea shore?[[jer47-n21]] there hath he [[jer47-n22]]appointed it.[[jer47-n23]]"
+    }
+  ],
+  "notes": {
+    "jer47-n01": {
+      "marker": "a",
+      "kind": "ref",
+      "anchor": "against",
+      "html": "<p class=\"note-refs\">ch. 25. 20. Is. 14. 29–31. Eze. 25. 15–17. Am. 1. 6–8. Zep. 2. 4, 5.</p>",
+      "citations": [
+        {
+          "book": "JER",
+          "chapter": 25,
+          "verses": [
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Jeremiah 25:20"
+        },
+        {
+          "book": "ISA",
+          "chapter": 14,
+          "verses": [
+            [
+              29,
+              31
+            ]
+          ],
+          "label": "Isaiah 14:29–31"
+        },
+        {
+          "book": "EZK",
+          "chapter": 25,
+          "verses": [
+            [
+              15,
+              17
+            ]
+          ],
+          "label": "Ezekiel 25:15–17"
+        },
+        {
+          "book": "AMO",
+          "chapter": 1,
+          "verses": [
+            [
+              6,
+              8
+            ]
+          ],
+          "label": "Amos 1:6–8"
+        },
+        {
+          "book": "ZEP",
+          "chapter": 2,
+          "verses": [
+            [
+              4,
+              4
+            ],
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Zephaniah 2:4, 5"
+        }
+      ]
+    },
+    "jer47-n02": {
+      "marker": "b",
+      "kind": "ref",
+      "anchor": "before",
+      "html": "<p class=\"note-refs\">2 Ch. 35. 20; 36. 3.</p>",
+      "citations": [
+        {
+          "book": "2CH",
+          "chapter": 35,
+          "verses": [
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "2 Chronicles 35:20"
+        },
+        {
+          "book": "2CH",
+          "chapter": 36,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "2 Chronicles 36:3"
+        }
+      ]
+    },
+    "jer47-n03": {
+      "marker": "1",
+      "kind": "reading",
+      "anchor": "Gaza",
+      "html": "<p>Heb. <i>Azzah</i>, Ge. 10. 19. 1 Ki. 4. 24. Am. 1. 6–8.</p>",
+      "citations": [
+        {
+          "book": "GEN",
+          "chapter": 10,
+          "verses": [
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Genesis 10:19"
+        },
+        {
+          "book": "1KI",
+          "chapter": 4,
+          "verses": [
+            [
+              24,
+              24
+            ]
+          ],
+          "label": "1 Kings 4:24"
+        },
+        {
+          "book": "AMO",
+          "chapter": 1,
+          "verses": [
+            [
+              6,
+              8
+            ]
+          ],
+          "label": "Amos 1:6–8"
+        }
+      ]
+    },
+    "jer47-n04": {
+      "marker": "2",
+      "kind": "note",
+      "anchor": "waters",
+      "html": "<p>Is. 8. 7. ch. 46. 8, 9, 20; 25. 9, 20; 1. 14, 15, <i>i.e.</i> great armies of Chaldeans.</p>",
+      "citations": [
+        {
+          "book": "ISA",
+          "chapter": 8,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Isaiah 8:7"
+        },
+        {
+          "book": "JER",
+          "chapter": 46,
+          "verses": [
+            [
+              8,
+              8
+            ],
+            [
+              9,
+              9
+            ],
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Jeremiah 46:8, 9, 20"
+        },
+        {
+          "book": "JER",
+          "chapter": 25,
+          "verses": [
+            [
+              9,
+              9
+            ],
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Jeremiah 25:9, 20"
+        },
+        {
+          "book": "JER",
+          "chapter": 1,
+          "verses": [
+            [
+              14,
+              14
+            ],
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Jeremiah 1:14, 15"
+        }
+      ]
+    },
+    "jer47-n05": {
+      "marker": "3",
+      "kind": "reading",
+      "anchor": "therein",
+      "html": "<p>Heb. <i>the fulness thereof</i>.</p>",
+      "citations": []
+    },
+    "jer47-n06": {
+      "marker": "c",
+      "kind": "ref",
+      "anchor": "then",
+      "html": "<p class=\"note-refs\">ch. 46. 22; 48. 3–5, 39. Is. 15. 2–5, 8; 22. 1, 4.</p>",
+      "citations": [
+        {
+          "book": "JER",
+          "chapter": 46,
+          "verses": [
+            [
+              22,
+              22
+            ]
+          ],
+          "label": "Jeremiah 46:22"
+        },
+        {
+          "book": "JER",
+          "chapter": 48,
+          "verses": [
+            [
+              3,
+              5
+            ],
+            [
+              39,
+              39
+            ]
+          ],
+          "label": "Jeremiah 48:3–5, 39"
+        },
+        {
+          "book": "ISA",
+          "chapter": 15,
+          "verses": [
+            [
+              2,
+              5
+            ],
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Isaiah 15:2–5, 8"
+        },
+        {
+          "book": "ISA",
+          "chapter": 22,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Isaiah 22:1, 4"
+        }
+      ]
+    },
+    "jer47-n07": {
+      "marker": "d",
+      "kind": "ref",
+      "anchor": "strong",
+      "html": "<p class=\"note-refs\">ch. 8. 16. Job 39. 19–25.</p>",
+      "citations": [
+        {
+          "book": "JER",
+          "chapter": 8,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Jeremiah 8:16"
+        },
+        {
+          "book": "JOB",
+          "chapter": 39,
+          "verses": [
+            [
+              19,
+              25
+            ]
+          ],
+          "label": "Job 39:19–25"
+        }
+      ]
+    },
+    "jer47-n08": {
+      "marker": "e",
+      "kind": "ref",
+      "anchor": "the",
+      "html": "<p class=\"note-refs\">Na. 3. 2. Ju. 5. 22.</p>",
+      "citations": [
+        {
+          "book": "NAM",
+          "chapter": 3,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Nahum 3:2"
+        },
+        {
+          "book": "JDG",
+          "chapter": 5,
+          "verses": [
+            [
+              22,
+              22
+            ]
+          ],
+          "label": "Judges 5:22"
+        }
+      ]
+    },
+    "jer47-n09": {
+      "marker": "g",
+      "kind": "ref",
+      "anchor": "not",
+      "html": "<p class=\"note-refs\">Nu. 16. 34. De. 28. 54.</p>",
+      "citations": [
+        {
+          "book": "NUM",
+          "chapter": 16,
+          "verses": [
+            [
+              34,
+              34
+            ]
+          ],
+          "label": "Numbers 16:34"
+        },
+        {
+          "book": "DEU",
+          "chapter": 28,
+          "verses": [
+            [
+              54,
+              54
+            ]
+          ],
+          "label": "Deuteronomy 28:54"
+        }
+      ]
+    },
+    "jer47-n10": {
+      "marker": "h",
+      "kind": "ref",
+      "anchor": "the",
+      "html": "<p class=\"note-refs\">ch. 46. 10. Ps. 37. 13.</p>",
+      "citations": [
+        {
+          "book": "JER",
+          "chapter": 46,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Jeremiah 46:10"
+        },
+        {
+          "book": "PSA",
+          "chapter": 37,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "Psalms 37:13"
+        }
+      ]
+    },
+    "jer47-n11": {
+      "marker": "i",
+      "kind": "ref",
+      "anchor": "from",
+      "html": "<p class=\"note-refs\">ch. 25. 9, 22. Is. xxiii. Eze. xxvi. xxvii. xxxviii. Joel 3. 4–8. Am. 1. 9–11.</p>",
+      "citations": [
+        {
+          "book": "JER",
+          "chapter": 25,
+          "verses": [
+            [
+              9,
+              9
+            ],
+            [
+              22,
+              22
+            ]
+          ],
+          "label": "Jeremiah 25:9, 22"
+        },
+        {
+          "book": "ISA",
+          "chapter": 23,
+          "verses": [
+            [
+              1,
+              18
+            ]
+          ],
+          "whole": true,
+          "label": "Isaiah 23"
+        },
+        {
+          "book": "EZK",
+          "chapter": 26,
+          "verses": [
+            [
+              1,
+              21
+            ]
+          ],
+          "whole": true,
+          "label": "Ezekiel 26"
+        },
+        {
+          "book": "JOL",
+          "chapter": 3,
+          "verses": [
+            [
+              4,
+              8
+            ]
+          ],
+          "label": "Joel 3:4–8"
+        },
+        {
+          "book": "AMO",
+          "chapter": 1,
+          "verses": [
+            [
+              9,
+              11
+            ]
+          ],
+          "label": "Amos 1:9–11"
+        }
+      ]
+    },
+    "jer47-n12": {
+      "marker": "j",
+      "kind": "ref",
+      "anchor": "the",
+      "html": "<p class=\"note-refs\">ver. 7. Is. 20. 6. Am. 1. 8. Eze. 25. 16.</p>",
+      "citations": [
+        {
+          "book": "JER",
+          "chapter": 47,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Jeremiah 47:7"
+        },
+        {
+          "book": "ISA",
+          "chapter": 20,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Isaiah 20:6"
+        },
+        {
+          "book": "AMO",
+          "chapter": 1,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Amos 1:8"
+        },
+        {
+          "book": "EZK",
+          "chapter": 25,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Ezekiel 25:16"
+        }
+      ]
+    },
+    "jer47-n13": {
+      "marker": "4",
+      "kind": "reading",
+      "anchor": "country",
+      "html": "<p>Heb. <i>the isle</i>.</p>",
+      "citations": []
+    },
+    "jer47-n14": {
+      "marker": "k",
+      "kind": "ref",
+      "anchor": "Caphtor",
+      "html": "<p class=\"note-refs\">Ge. 10. 12–14. De. 2. 23. Am. 9. 7; 1. 8. Eze. 25. 16.</p>",
+      "citations": [
+        {
+          "book": "GEN",
+          "chapter": 10,
+          "verses": [
+            [
+              12,
+              14
+            ]
+          ],
+          "label": "Genesis 10:12–14"
+        },
+        {
+          "book": "DEU",
+          "chapter": 2,
+          "verses": [
+            [
+              23,
+              23
+            ]
+          ],
+          "label": "Deuteronomy 2:23"
+        },
+        {
+          "book": "AMO",
+          "chapter": 9,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Amos 9:7"
+        },
+        {
+          "book": "AMO",
+          "chapter": 1,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Amos 1:8"
+        },
+        {
+          "book": "EZK",
+          "chapter": 25,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Ezekiel 25:16"
+        }
+      ]
+    },
+    "jer47-n15": {
+      "marker": "5",
+      "kind": "note",
+      "anchor": "Baldness",
+      "html": "<p>Mi. 1. 16. Zec. 9. 5. ch. 41. 5; 48. 37; 16. 6. Zep. 2. 4–7, <i>i.e.</i> desolation and grief.</p>",
+      "citations": [
+        {
+          "book": "MIC",
+          "chapter": 1,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Micah 1:16"
+        },
+        {
+          "book": "ZEC",
+          "chapter": 9,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Zechariah 9:5"
+        },
+        {
+          "book": "JER",
+          "chapter": 41,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Jeremiah 41:5"
+        },
+        {
+          "book": "JER",
+          "chapter": 48,
+          "verses": [
+            [
+              37,
+              37
+            ]
+          ],
+          "label": "Jeremiah 48:37"
+        },
+        {
+          "book": "JER",
+          "chapter": 16,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Jeremiah 16:6"
+        },
+        {
+          "book": "ZEP",
+          "chapter": 2,
+          "verses": [
+            [
+              4,
+              7
+            ]
+          ],
+          "label": "Zephaniah 2:4–7"
+        }
+      ]
+    },
+    "jer47-n16": {
+      "marker": "l",
+      "kind": "ref",
+      "anchor": "wilt",
+      "html": "<p class=\"note-refs\">ch. 48. 37.</p>",
+      "citations": [
+        {
+          "book": "JER",
+          "chapter": 48,
+          "verses": [
+            [
+              37,
+              37
+            ]
+          ],
+          "label": "Jeremiah 48:37"
+        }
+      ]
+    },
+    "jer47-n17": {
+      "marker": "n",
+      "kind": "ref",
+      "anchor": "O",
+      "html": "<p class=\"note-refs\">Eze. 14. 17; 21. 3–5. ch. 48. 31, 32. De. 32. 41.</p>",
+      "citations": [
+        {
+          "book": "EZK",
+          "chapter": 14,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Ezekiel 14:17"
+        },
+        {
+          "book": "EZK",
+          "chapter": 21,
+          "verses": [
+            [
+              3,
+              5
+            ]
+          ],
+          "label": "Ezekiel 21:3–5"
+        },
+        {
+          "book": "JER",
+          "chapter": 48,
+          "verses": [
+            [
+              31,
+              31
+            ],
+            [
+              32,
+              32
+            ]
+          ],
+          "label": "Jeremiah 48:31, 32"
+        },
+        {
+          "book": "DEU",
+          "chapter": 32,
+          "verses": [
+            [
+              41,
+              41
+            ]
+          ],
+          "label": "Deuteronomy 32:41"
+        }
+      ]
+    },
+    "jer47-n18": {
+      "marker": "6",
+      "kind": "reading",
+      "anchor": "up",
+      "html": "<p>Heb. <i>gather</i>.</p>",
+      "citations": []
+    },
+    "jer47-n19": {
+      "marker": "7",
+      "kind": "reading",
+      "anchor": "it",
+      "html": "<p>Heb. <i>How canst thou?</i></p>",
+      "citations": []
+    },
+    "jer47-n20": {
+      "marker": "o",
+      "kind": "ref",
+      "anchor": "hath",
+      "html": "<p class=\"note-refs\">1 Sa. 3. 12. Mi. 6. 9. Zec. 2. 4–7. Eze. 25. 16; 14. 17.</p>",
+      "citations": [
+        {
+          "book": "1SA",
+          "chapter": 3,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "1 Samuel 3:12"
+        },
+        {
+          "book": "MIC",
+          "chapter": 6,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Micah 6:9"
+        },
+        {
+          "book": "ZEC",
+          "chapter": 2,
+          "verses": [
+            [
+              4,
+              7
+            ]
+          ],
+          "label": "Zechariah 2:4–7"
+        },
+        {
+          "book": "EZK",
+          "chapter": 25,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Ezekiel 25:16"
+        },
+        {
+          "book": "EZK",
+          "chapter": 14,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Ezekiel 14:17"
+        }
+      ]
+    },
+    "jer47-n21": {
+      "marker": "8",
+      "kind": "note",
+      "anchor": "shore",
+      "html": "<p>The Philistines dwelt along the shore of the Mediterranean Sea on the south-west, and the Tyrians and Zidonians on the north-west of Canaan, ver. 1, 4, 5.</p>",
+      "citations": [
+        {
+          "book": "JER",
+          "chapter": 47,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              4,
+              4
+            ],
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Jeremiah 47:1, 4, 5"
+        }
+      ]
+    },
+    "jer47-n22": {
+      "marker": "p",
+      "kind": "ref",
+      "anchor": "appointed",
+      "html": "<p class=\"note-refs\">Mi. 6. 9.</p>",
+      "citations": [
+        {
+          "book": "MIC",
+          "chapter": 6,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Micah 6:9"
+        }
+      ]
+    },
+    "jer47-n23": {
+      "marker": "9",
+      "kind": "note",
+      "anchor": "it",
+      "html": "<p>The topographical allusions in this brief prophecy are deserving of note. Gaza and Ashkelon were chief cities of Philistia; and the latter was situated, as indicated in ver. 7, on the shore of the Mediterranean. Phœnicia and Philistia formed parts of the plain which runs along the whole coast of Syria and Palestine. The inhabitants too were descended from one common stock. Caphtor was the country from which the Philistines migrated before settling on the coast of Palestine. It appears to have been a province of Egypt; and probably <i>Copt</i>, the present name of the native Egyptians, may be a corruption of the ancient Caphtor.—P.</p>",
+      "citations": [
+        {
+          "book": "JER",
+          "chapter": 47,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Jeremiah 47:7"
+        }
+      ]
+    }
+  },
+  "verseCommentary": {
+    "title": "CHAPTER XLVII.",
+    "items": [
+      {
+        "heading": "Ver. 1.",
+        "paragraphs": [
+          "Pharaoh. Whether this was Pharaoh-necho, or Pharaoh-hophra, is uncertain. It is equally uncertain at what time; the fact alone is known, and all mere conjecture is useless.—Gaza was a very ancient city, Ge. 10. 10, and being the frontier town of Palestine towards Egypt, was strongly fortified. By Joshua it was assigned to the tribe of Judah, who gained possession of it soon after his death, Ju. 1. 18. The Philistines regained the possession, during which it became the scene of some of the most memorable acts of Samson. Being regained by David, it continued subject to his successors for 150 years; and, after successively falling into the hands of the Assyrians, Egyptians, Chaldeans, and Persians, it withstood Alexander of Macedon a siege of two months, and was, when captured, barbarously razed to the ground. Gaza appears never to have been rebuilt, and is described shortly after the days of our Lord as a desert place, Ac. 8. 26. Another city of the same name was erected near the ancient site, which still remains a place of considerable importance, and contains about 5000 inhabitants. C."
+        ]
+      },
+      {
+        "heading": "Ver. 2.",
+        "paragraphs": [
+          "Waters are here, as elsewhere, used as an emblem of an ‘enemy coming in like a flood,’ Is. 59. 19. C."
+        ]
+      }
+    ]
+  },
+  "reflections": {
+    "title": "Chapter XLVII. Reflections.",
+    "paragraphs": [
+      "God exactly foresees the miseries of the most strong and flourishing states. And the strongest holds are of no avail against the justice of a threatening, an holy God. He effectually reckons with the spiteful or treacherous enemies of his people at last; and if he be against us, who can be for us? The more we trust to creatures for help, the more sad disappointments we shall meet with in a time of need. Yea, great distress may make us even to forget we have our darling babes, or to wish they had never been born. But. notwithstanding the confusions of war, every stroke shall be overruled of God, and none can stop it till it has finished its work."
+    ],
+    "continues": false
+  },
+  "prev": 46,
+  "next": 48,
+  "source": {
+    "pages": "1290"
+  }
+}

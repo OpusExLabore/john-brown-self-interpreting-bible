@@ -1,0 +1,3812 @@
+{
+  "book": "1 Kings",
+  "bookCode": "1KI",
+  "chapter": 1,
+  "chapterLabel": "I",
+  "title": "1 Kings 1",
+  "bookIntroduction": {
+    "title": "THE FIRST BOOK OF KINGS.",
+    "paragraphs": [
+      "Perhaps this and the following book were written by the prophets who lived in their respective periods; and the whole connected together by Jeremiah or Ezra. They contain the history of the Jewish church and nation for about 427 years, from the coronation of Solomon to the burning of the temple by the Chaldeans. The alternate changes of mercies and judgments therein represented are an exact fulfilment of Le. xxvi.; De. xxviii. xxxii.",
+      "Forty years the kingdom of Israel continued united under Solomon, whose instalment, wisdom, wealth, erection of the temple, and idolatrous apostasy, are largely described, i.–xi. After the division, the kingdom of the ten tribes continued two hundred and fifty-four years under nineteen kings, descended from nine different families; viz. Jeroboam I., Nadab;—Baasha, Elah;—Zimri;—Omri, Ahab, Ahaziah, Jehoram;—Jehu, Jehoahaz, Jehoash, Jeroboam II., Zechariah;—Shallum;—Menahem, Pekahiah;—Pekah;—Hoshea: all of them idolaters. The kingdom of Judah continued three hundred and eighty-seven years under nineteen kings of the line of David; viz. Rehoboam, Abijah, Asa, Jehoshaphat, Jehoram, Ahaziah (Athaliah was an usurper), Joash, Amaziah, Uzziah, Jotham, Ahaz, Hezekiah, Manasseh, Amon, Josiah, Jehoahaz, Jehoiakim, Jehoiachin, and Zedekiah: of whom Asa, Jehoshaphat, Jotham, Hezekiah, and Josiah were pious, and Manasseh a penitent. The history of these thirty-nine sovereigns, with that of the prophets Elijah and Elisha, is the subject-matter of these books. The scope is to show how righteousness exalts a nation, and sin is the reproach of any people.",
+      "[The First and Second Books of Kings were originally only one book. They are so still in Jewish manuscripts. They were divided in the Septuagint version, and printed so for the first time in Hebrew in the Bible edited by Bomberg. In the Septuagint and Vulgate they are called the Third and Fourth Books of Kings, First and Second Samuel being counted as First and Second Kings. The reason of this is obvious. The history in the four books is continuous, forming in fact a complete outline of the whole Israelitish monarchy from the anointing of David till the captivity.",
+      "There can be little doubt that Jeremiah was the author of the Books of Kings. Jewish tradition affirms the fact, and the language and style fully corroborate it. The last chapter bears evidence that the writer of it was an eye-witness of the triumph of the Babylonish arms and the capture of the Jews, while he himself remained in Judea. This exactly accords with the history of Jeremiah. The sources from which he derived his information were doubtless national records and other authentic documents. The latter part of the history came under the author’s own observation; and accordingly we find that the narrative of the appointment of Gedaliah as governor, of his murder, and of the flight of the Jews to Egypt, is just an abridgment of the Book of Jeremiah, ch. xl.–xliii. Several works are mentioned by the writer as sources of information:—The Book of the Acts of Solomon, 1 Ki. 11. 41; The Book of Jonah, 2 Ki. 14. 25. Others are named in Chronicles; such as The Acts of David; The Book of Nathan; The Prophecy of Ahijah the Shilonite; and The Visions of Iddo the Seer, &c. These were doubtless accessible to Jeremiah; and formed part of the materials from which, under divine inspiration, he composed the Books of Kings. P.]"
+    ]
+  },
+  "summary": "<b>1</b> Abishag cherisheth David in his extreme age. <b>5</b> Adonijah, David’s darling, usurpeth the kingdom. <b>11</b> By the counsel of Nathan, <b>15</b> Bathsheba moveth the king on Solomon’s behalf, <b>22</b> and Nathan secondeth her. <b>28</b> David reneweth his oath to Bathsheba. <b>32</b> Solomon, by David’s appointment, being anointed king by Zadok and Nathan, the people triumph. <b>41</b> Jonathan bringing these news, Adonijah’s guests flee. <b>50</b> Adonijah, fleeing to the horns of the altar, on condition of his good behaviour, is dismissed by Solomon.",
+  "verses": [
+    {
+      "n": 1,
+      "html": "Now king David was [[1ki1-n01]]old <em class=\"supplied\">and</em> stricken in years; and they covered him with clothes, but he gat no heat."
+    },
+    {
+      "n": 2,
+      "html": "Wherefore his [[1ki1-n02]]servants said unto him, Let there be sought for my lord the king a young virgin: and let her [[1ki1-n03]]stand before the king, and let her cherish[[1ki1-n04]] him, and [[1ki1-n05]]let her lie in thy bosom, that my lord the king [[1ki1-n06]]may get heat."
+    },
+    {
+      "n": 3,
+      "html": "So they [[1ki1-n07]]sought for a fair damsel throughout all the coasts of Israel, and found [[1ki1-n08]]Abishag a Shunammite, and brought her to the king."
+    },
+    {
+      "n": 4,
+      "html": "And the damsel <em class=\"supplied\">was</em> very fair, and cherished the king, and ministered to him: but the king [[1ki1-n09]]knew her not."
+    },
+    {
+      "n": 5,
+      "html": "Then [[1ki1-n10]]Adonijah the son of Haggith exalted[[1ki1-n11]] himself, saying, I will be king: and [[1ki1-n12]]he prepared him chariots and horsemen, and fifty men to run before him."
+    },
+    {
+      "n": 6,
+      "html": "And his father [[1ki1-n13]]had not displeased him at any time[[1ki1-n14]] in saying, Why hast thou done so? and he also <em class=\"supplied\">was a</em> very [[1ki1-n15]]goodly <em class=\"supplied\">man</em>; and <em class=\"supplied\">his mother</em>[[1ki1-n16]] bare him after Absalom.[[1ki1-n17]]"
+    },
+    {
+      "n": 7,
+      "html": "And he [[1ki1-n18]]conferred with [[1ki1-n19]]Joab the son of Zeruiah, and with Abiathar the priest: and they following Adonijah helped <em class=\"supplied\">him</em>."
+    },
+    {
+      "n": 8,
+      "html": "But [[1ki1-n20]]Zadok the priest, and Benaiah the son of Jehoiada, and Nathan the prophet, and Shimei,[[1ki1-n21]] and Rei, and the [[1ki1-n22]]mighty men which <em class=\"supplied\">belonged</em> to David, were not with Adonijah."
+    },
+    {
+      "n": 9,
+      "html": "And Adonijah [[1ki1-n23]]slew sheep and oxen and fat cattle by the stone of Zoheleth, which <em class=\"supplied\">is</em> by [[1ki1-n24]]En-rogel,[[1ki1-n25]] and called all his brethren the king’s sons, and all the men of Judah the king’s servants:"
+    },
+    {
+      "n": 10,
+      "html": "But Nathan the prophet, and Benaiah, and the mighty men, and Solomon his brother, he called not.[[1ki1-n26]]"
+    },
+    {
+      "n": 11,
+      "html": "Wherefore Nathan [[1ki1-n27]]spake unto Bath-sheba the mother of Solomon, saying, Hast thou not heard that Adonijah the son of Haggith doth reign, and David our lord knoweth <em class=\"supplied\">it</em> not?"
+    },
+    {
+      "n": 12,
+      "html": "Now therefore come, [[1ki1-n28]]let me, I pray thee, give thee counsel, that thou [[1ki1-n29]]mayest save thine own life, and the life of thy son Solomon."
+    },
+    {
+      "n": 13,
+      "html": "Go and get thee in unto king David, and say unto him, Didst not thou, my lord, O king, swear unto thine handmaid, saying, [[1ki1-n30]]Assuredly Solomon thy son shall reign after me, and he shall [[1ki1-n31]]sit upon my throne? why then doth Adonijah reign?"
+    },
+    {
+      "n": 14,
+      "html": "Behold, while thou yet talkest there with the king, I also will come in after thee, and confirm[[1ki1-n32]] thy words."
+    },
+    {
+      "n": 15,
+      "html": "And Bath-sheba went in unto the king into the chamber: and the [[1ki1-n33]]king was very old; and Abishag the Shunammite ministered unto the king."
+    },
+    {
+      "n": 16,
+      "html": "And Bath-sheba [[1ki1-n34]]bowed, and did obeisance unto the king. And the king said, What wouldest thou?"
+    },
+    {
+      "n": 17,
+      "html": "And she said unto him, [[1ki1-n35]]My lord, thou swarest by the LORD thy God unto thine handmaid, <em class=\"supplied\">saying</em>, [[1ki1-n36]]Assuredly Solomon thy son shall reign after me, and he shall sit upon my throne.[[1ki1-n37]]"
+    },
+    {
+      "n": 18,
+      "html": "And now, behold, [[1ki1-n38]]Adonijah reigneth; and now, my lord the king, thou knowest <em class=\"supplied\">it</em> not:"
+    },
+    {
+      "n": 19,
+      "html": "And he [[1ki1-n39]]hath slain oxen and fat cattle and sheep in abundance, and hath called all the sons of the king, and Abiathar the priest, and Joab the captain of the host: but Solomon thy servant hath he not called."
+    },
+    {
+      "n": 20,
+      "html": "And thou, my lord, O king, the eyes of all Israel <em class=\"supplied\">are</em> upon thee, that thou shouldest tell them who shall sit on the throne[[1ki1-n40]] of my lord the king after him."
+    },
+    {
+      "n": 21,
+      "html": "Otherwise it shall come to pass, when my lord the king shall [[1ki1-n41]]sleep with his fathers, that I and my son Solomon shall be counted [[1ki1-n42]]offenders."
+    },
+    {
+      "n": 22,
+      "html": "And, lo, while she yet talked with the king, [[1ki1-n43]]Nathan the prophet also came in.[[1ki1-n44]]"
+    },
+    {
+      "n": 23,
+      "html": "And they told the king, saying, Behold Nathan the prophet. And when he was come in before the king, he [[1ki1-n45]]bowed himself before the king with his face to the ground."
+    },
+    {
+      "n": 24,
+      "html": "And Nathan said, My lord, O king, hast thou said, Adonijah shall reign after me, and he shall sit upon my throne?"
+    },
+    {
+      "n": 25,
+      "html": "For [[1ki1-n46]]he is gone down this day, and hath slain oxen and fat cattle and sheep in abundance, and hath called all the king’s sons, and the captains of the host, and Abiathar the priest; and, behold, they eat and drink before him, and say, [[1ki1-n47]]God save king Adonijah."
+    },
+    {
+      "n": 26,
+      "html": "But me, [[1ki1-n48]]<em class=\"supplied\">even</em> me thy servant, and Zadok the priest, and Benaiah the son of Jehoiada, and thy servant Solomon, hath he not called."
+    },
+    {
+      "n": 27,
+      "html": "Is this thing done by my lord the king, and thou hast not [[1ki1-n49]]shewed[[1ki1-n50]] <em class=\"supplied\">it</em> unto thy servant, who should sit on the throne of my lord the king after him?"
+    },
+    {
+      "n": 28,
+      "html": "Then king David answered and said, Call me Bath-sheba.[[1ki1-n51]] And she came into the king’s presence,[[1ki1-n52]] and stood before the king."
+    },
+    {
+      "n": 29,
+      "html": "And the king sware, and said, [[1ki1-n53]]<em class=\"supplied\">As</em> the LORD liveth, that hath [[1ki1-n54]]redeemed my soul out of all distress,[[1ki1-n55]]"
+    },
+    {
+      "n": 30,
+      "html": "Even as [[1ki1-n56]]I sware unto thee by the LORD God of Israel, saying, Assuredly Solomon thy son shall reign after me, and he shall sit upon my throne in my stead; even so will I certainly do this day."
+    },
+    {
+      "n": 31,
+      "html": "Then Bath-sheba [[1ki1-n57]]bowed with <em class=\"supplied\">her</em> face to the earth, and did reverence to the king, and said, [[1ki1-n58]]Let my lord king David live for ever.[[1ki1-n59]]"
+    },
+    {
+      "n": 32,
+      "html": "And king David said, Call me [[1ki1-n60]]Zadok the priest, and Nathan the prophet, and Benaiah the son of Jehoiada. And they came before the king."
+    },
+    {
+      "n": 33,
+      "html": "The king also said unto them, Take with you the servants of your lord, and cause Solomon my son to [[1ki1-n61]]ride upon mine own mule,[[1ki1-n62]] and bring him down to [[1ki1-n63]]Gihon:[[1ki1-n64]]"
+    },
+    {
+      "n": 34,
+      "html": "And let Zadok the priest and Nathan the prophet [[1ki1-n65]]anoint him there king over Israel: and[[1ki1-n66]] blow ye with the trumpet, and say, God save king Solomon."
+    },
+    {
+      "n": 35,
+      "html": "Then ye shall come up after him, that he may come and sit upon my throne; for he shall be king in my stead: and [[1ki1-n67]]I have appointed him to be ruler over Israel and over Judah."
+    },
+    {
+      "n": 36,
+      "html": "And Benaiah the son of Jehoiada answered the king, and said, [[1ki1-n68]]Amen: the LORD God of my lord the king say so <em class=\"supplied\">too</em>."
+    },
+    {
+      "n": 37,
+      "html": "As[[1ki1-n69]] the LORD hath been with my lord the king, even so be he with Solomon, and [[1ki1-n70]]make his throne greater than the throne of my lord king David."
+    },
+    {
+      "n": 38,
+      "html": "So [[1ki1-n71]]Zadok the priest, and Nathan the prophet, and Benaiah the son of Jehoiada, and the Cherethites, and the Pelethites, went down, and caused Solomon to ride upon king David’s mule, and brought him to Gihon."
+    },
+    {
+      "n": 39,
+      "html": "And Zadok the priest took an [[1ki1-n72]]horn of oil out of the tabernacle, and anointed Solomon. And they blew the trumpet; and all the people said, God save king Solomon."
+    },
+    {
+      "n": 40,
+      "html": "And [[1ki1-n73]]all the people came up after him, and the people piped with pipes, and rejoiced with great joy, so that the earth rent[[1ki1-n74]] with the sound of them."
+    },
+    {
+      "n": 41,
+      "html": "And Adonijah and all the guests that <em class=\"supplied\">were</em> with him heard <em class=\"supplied\">it</em> as they had made an end[[1ki1-n75]] of eating.[[1ki1-n76]] And when Joab heard the sound of the trumpet, he said, Wherefore <em class=\"supplied\">is this</em> noise of the city being in an uproar?"
+    },
+    {
+      "n": 42,
+      "html": "And while he yet spake, behold, [[1ki1-n77]]Jonathan the son of Abiathar the priest came: and Adonijah said unto him, Come in; for thou <em class=\"supplied\">art</em> a[[1ki1-n78]] valiant man, and bringest good tidings."
+    },
+    {
+      "n": 43,
+      "html": "And Jonathan answered and said to Adonijah, [[1ki1-n79]]Verily our lord king David hath made Solomon king."
+    },
+    {
+      "n": 44,
+      "html": "And[[1ki1-n80]] the king hath sent with him Zadok the priest, and Nathan the prophet, and Benaiah the son of Jehoiada, and the Cherethites, and the Pelethites, and they have caused him to ride upon the king’s mule:"
+    },
+    {
+      "n": 45,
+      "html": "And Zadok the priest and Nathan the prophet have anointed him king in Gihon: and they are come [[1ki1-n81]]up from thence rejoicing, so that the city rang again. This <em class=\"supplied\">is</em> the noise that ye have heard."
+    },
+    {
+      "n": 46,
+      "html": "And also Solomon [[1ki1-n82]]sitteth on the throne of the kingdom."
+    },
+    {
+      "n": 47,
+      "html": "And moreover the king’s servants came to [[1ki1-n83]]bless our lord king David, saying, [[1ki1-n84]]God make the name of Solomon better than thy name, and make his throne greater than thy throne. And the king [[1ki1-n85]]bowed himself upon the bed."
+    },
+    {
+      "n": 48,
+      "html": "And also thus said the king, [[1ki1-n86]]Blessed <em class=\"supplied\">be</em> the LORD God of Israel, which hath given <em class=\"supplied\">one</em> to sit on my throne this day, mine eyes even seeing <em class=\"supplied\">it</em>."
+    },
+    {
+      "n": 49,
+      "html": "And [[1ki1-n87]]all the guests that <em class=\"supplied\">were</em> with Adonijah were afraid, and rose up, and went every man his way."
+    },
+    {
+      "n": 50,
+      "html": "And Adonijah feared because of Solomon, and arose, and went, [[1ki1-n88]]and caught hold on the horns of the altar.[[1ki1-n89]]"
+    },
+    {
+      "n": 51,
+      "html": "And it was told Solomon, saying, Behold, Adonijah feareth king Solomon: for, lo, he hath caught hold on the horns of the altar, saying, Let king Solomon swear unto me to day that he will not slay his servant with the sword."
+    },
+    {
+      "n": 52,
+      "html": "And Solomon said, If he will shew himself a worthy man, there [[1ki1-n90]]shall not an hair of him fall to the earth: but if [[1ki1-n91]]wickedness[[1ki1-n92]] shall be found in him, he shall die."
+    },
+    {
+      "n": 53,
+      "html": "So king Solomon sent, and they brought him down from the altar. And he came and bowed himself to king Solomon: and Solomon said unto him, [[1ki1-n93]]Go to thine house."
+    }
+  ],
+  "notes": {
+    "1ki1-n01": {
+      "marker": "a",
+      "kind": "ref",
+      "anchor": "old",
+      "html": "<p class=\"note-refs\">2 Sa. 5. 4. Ps. 90. 10.</p>",
+      "citations": [
+        {
+          "book": "2SA",
+          "chapter": 5,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "2 Samuel 5:4"
+        },
+        {
+          "book": "PSA",
+          "chapter": 90,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Psalms 90:10"
+        }
+      ]
+    },
+    "1ki1-n02": {
+      "marker": "b",
+      "kind": "ref",
+      "anchor": "servants",
+      "html": "<p class=\"note-refs\">Ge. 20. 8; 40. 20; 41. 37, 38, <i>i.e.</i> courtiers.</p>",
+      "citations": [
+        {
+          "book": "GEN",
+          "chapter": 20,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Genesis 20:8"
+        },
+        {
+          "book": "GEN",
+          "chapter": 40,
+          "verses": [
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Genesis 40:20"
+        },
+        {
+          "book": "GEN",
+          "chapter": 41,
+          "verses": [
+            [
+              37,
+              37
+            ],
+            [
+              38,
+              38
+            ]
+          ],
+          "label": "Genesis 41:37, 38"
+        }
+      ]
+    },
+    "1ki1-n03": {
+      "marker": "c",
+      "kind": "ref",
+      "anchor": "stand",
+      "html": "<p class=\"note-refs\">De. 1. 38; 10. 8. 1 Sa. 16. 21, 22.</p>",
+      "citations": [
+        {
+          "book": "DEU",
+          "chapter": 1,
+          "verses": [
+            [
+              38,
+              38
+            ]
+          ],
+          "label": "Deuteronomy 1:38"
+        },
+        {
+          "book": "DEU",
+          "chapter": 10,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Deuteronomy 10:8"
+        },
+        {
+          "book": "1SA",
+          "chapter": 16,
+          "verses": [
+            [
+              21,
+              21
+            ],
+            [
+              22,
+              22
+            ]
+          ],
+          "label": "1 Samuel 16:21, 22"
+        }
+      ]
+    },
+    "1ki1-n04": {
+      "marker": "1",
+      "kind": "note",
+      "anchor": "cherish",
+      "html": "<p>Heb. <i>be a cherisher unto him</i>. This practice is common in the East; old and decrepit men often repay a young person by leaving her a large property.—Roberts. —That Abishag was considered as David’s concubine is evident from ch. 2. 22. A ‘Shunammite’ means a native of Shunem, in the tribe of Issachar, a few miles south of Tabor.—I.</p>",
+      "citations": [
+        {
+          "book": "1KI",
+          "chapter": 2,
+          "verses": [
+            [
+              22,
+              22
+            ]
+          ],
+          "label": "1 Kings 2:22"
+        }
+      ]
+    },
+    "1ki1-n05": {
+      "marker": "d",
+      "kind": "ref",
+      "anchor": "let her lie",
+      "html": "<p class=\"note-refs\">Ge. 16. 5. De. 13. 6. 2 Sa. 12. 3. Mi. 7. 5.</p>",
+      "citations": [
+        {
+          "book": "GEN",
+          "chapter": 16,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Genesis 16:5"
+        },
+        {
+          "book": "DEU",
+          "chapter": 13,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Deuteronomy 13:6"
+        },
+        {
+          "book": "2SA",
+          "chapter": 12,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "2 Samuel 12:3"
+        },
+        {
+          "book": "MIC",
+          "chapter": 7,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Micah 7:5"
+        }
+      ]
+    },
+    "1ki1-n06": {
+      "marker": "e",
+      "kind": "ref",
+      "anchor": "may get heat",
+      "html": "<p class=\"note-refs\">Ec. 4. 11. ver. 1.</p>",
+      "citations": [
+        {
+          "book": "ECC",
+          "chapter": 4,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Ecclesiastes 4:11"
+        },
+        {
+          "book": "1KI",
+          "chapter": 1,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "1 Kings 1:1"
+        }
+      ]
+    },
+    "1ki1-n07": {
+      "marker": "f",
+      "kind": "ref",
+      "anchor": "sought",
+      "html": "<p class=\"note-refs\">Es. 2. 2–4.</p>",
+      "citations": [
+        {
+          "book": "EST",
+          "chapter": 2,
+          "verses": [
+            [
+              2,
+              4
+            ]
+          ],
+          "label": "Esther 2:2–4"
+        }
+      ]
+    },
+    "1ki1-n08": {
+      "marker": "g",
+      "kind": "ref",
+      "anchor": "Abishag",
+      "html": "<p class=\"note-refs\">ch. 2. 17, 22. Jos. 19. 18. 1 Sa. 28. 4. 2 Ki. 4. 6, 25.</p>",
+      "citations": [
+        {
+          "book": "1KI",
+          "chapter": 2,
+          "verses": [
+            [
+              17,
+              17
+            ],
+            [
+              22,
+              22
+            ]
+          ],
+          "label": "1 Kings 2:17, 22"
+        },
+        {
+          "book": "JOS",
+          "chapter": 19,
+          "verses": [
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Joshua 19:18"
+        },
+        {
+          "book": "1SA",
+          "chapter": 28,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "1 Samuel 28:4"
+        },
+        {
+          "book": "2KI",
+          "chapter": 4,
+          "verses": [
+            [
+              6,
+              6
+            ],
+            [
+              25,
+              25
+            ]
+          ],
+          "label": "2 Kings 4:6, 25"
+        }
+      ]
+    },
+    "1ki1-n09": {
+      "marker": "h",
+      "kind": "ref",
+      "anchor": "knew",
+      "html": "<p class=\"note-refs\">Ge. 4. 1. Mat. 1. 25.</p>",
+      "citations": [
+        {
+          "book": "GEN",
+          "chapter": 4,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Genesis 4:1"
+        },
+        {
+          "book": "MAT",
+          "chapter": 1,
+          "verses": [
+            [
+              25,
+              25
+            ]
+          ],
+          "label": "Matthew 1:25"
+        }
+      ]
+    },
+    "1ki1-n10": {
+      "marker": "i",
+      "kind": "ref",
+      "anchor": "Adonijah",
+      "html": "<p class=\"note-refs\">2 Sa. 3. 4. 1 Ch. 3. 2.</p>",
+      "citations": [
+        {
+          "book": "2SA",
+          "chapter": 3,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "2 Samuel 3:4"
+        },
+        {
+          "book": "1CH",
+          "chapter": 3,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "1 Chronicles 3:2"
+        }
+      ]
+    },
+    "1ki1-n11": {
+      "marker": "k",
+      "kind": "ref",
+      "anchor": "exalted",
+      "html": "<p class=\"note-refs\">Lu. 14. 11. Pr. 16. 18; 18. 12. 2 Sa. 12. 11. Ju. 9. 2. De. 17. 15. 1 Ch. 22. 9.</p>",
+      "citations": [
+        {
+          "book": "LUK",
+          "chapter": 14,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Luke 14:11"
+        },
+        {
+          "book": "PRO",
+          "chapter": 16,
+          "verses": [
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Proverbs 16:18"
+        },
+        {
+          "book": "PRO",
+          "chapter": 18,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Proverbs 18:12"
+        },
+        {
+          "book": "2SA",
+          "chapter": 12,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "2 Samuel 12:11"
+        },
+        {
+          "book": "JDG",
+          "chapter": 9,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Judges 9:2"
+        },
+        {
+          "book": "DEU",
+          "chapter": 17,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Deuteronomy 17:15"
+        },
+        {
+          "book": "1CH",
+          "chapter": 22,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "1 Chronicles 22:9"
+        }
+      ]
+    },
+    "1ki1-n12": {
+      "marker": "l",
+      "kind": "ref",
+      "anchor": "he",
+      "html": "<p class=\"note-refs\">2 Sa. 15. 1. De. 17. 16. Ps. 20. 7.</p>",
+      "citations": [
+        {
+          "book": "2SA",
+          "chapter": 15,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "2 Samuel 15:1"
+        },
+        {
+          "book": "DEU",
+          "chapter": 17,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Deuteronomy 17:16"
+        },
+        {
+          "book": "PSA",
+          "chapter": 20,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Psalms 20:7"
+        }
+      ]
+    },
+    "1ki1-n13": {
+      "marker": "m",
+      "kind": "ref",
+      "anchor": "had",
+      "html": "<p class=\"note-refs\">Pr. 23. 13; 29. 15. 1 Sa. 3. 13. Le. 19. 17.</p>",
+      "citations": [
+        {
+          "book": "PRO",
+          "chapter": 23,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "Proverbs 23:13"
+        },
+        {
+          "book": "PRO",
+          "chapter": 29,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Proverbs 29:15"
+        },
+        {
+          "book": "1SA",
+          "chapter": 3,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "1 Samuel 3:13"
+        },
+        {
+          "book": "LEV",
+          "chapter": 19,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Leviticus 19:17"
+        }
+      ]
+    },
+    "1ki1-n14": {
+      "marker": "1",
+      "kind": "note",
+      "anchor": "time",
+      "html": "<p>David’s weakness seems to have been over-fondness, and consequent indulgence, of his children. For such a line of education, it is no excuse to call it ‘a failing that leans to virtue’s side’—however amiable the over-fond parent may be, ‘he that spareth the rod (when it is deserved) hateth the child.’—C.</p>",
+      "citations": []
+    },
+    "1ki1-n15": {
+      "marker": "n",
+      "kind": "ref",
+      "anchor": "goodly",
+      "html": "<p class=\"note-refs\">2 Sa. 14. 25. 1 Sa. 9. 2. 10. 23.</p>",
+      "citations": [
+        {
+          "book": "2SA",
+          "chapter": 14,
+          "verses": [
+            [
+              25,
+              25
+            ]
+          ],
+          "label": "2 Samuel 14:25"
+        },
+        {
+          "book": "1SA",
+          "chapter": 9,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "1 Samuel 9:2"
+        },
+        {
+          "book": "1SA",
+          "chapter": 10,
+          "verses": [
+            [
+              23,
+              23
+            ]
+          ],
+          "label": "1 Samuel 10:23"
+        }
+      ]
+    },
+    "1ki1-n16": {
+      "marker": "o",
+      "kind": "ref",
+      "anchor": "mother",
+      "html": "<p class=\"note-refs\">2 Sa. 3. 3, 4. 1 Ch. 3. 2.</p>",
+      "citations": [
+        {
+          "book": "2SA",
+          "chapter": 3,
+          "verses": [
+            [
+              3,
+              3
+            ],
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "2 Samuel 3:3, 4"
+        },
+        {
+          "book": "1CH",
+          "chapter": 3,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "1 Chronicles 3:2"
+        }
+      ]
+    },
+    "1ki1-n17": {
+      "marker": "2",
+      "kind": "note",
+      "anchor": "Absalom",
+      "html": "<p>Absalom’s mother was Maacah, Adonijah’s Haggith, 2 Sa. 3. 3, 4, the words therefore mean that Haggith bare Adonijah after Maacah had born Absalom.—C.</p>",
+      "citations": [
+        {
+          "book": "2SA",
+          "chapter": 3,
+          "verses": [
+            [
+              3,
+              3
+            ],
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "2 Samuel 3:3, 4"
+        }
+      ]
+    },
+    "1ki1-n18": {
+      "marker": "p",
+      "kind": "ref",
+      "anchor": "conferred",
+      "html": "<p class=\"note-refs\">Ps. 2. 2. Eze. 38. 10.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 2,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Psalms 2:2"
+        },
+        {
+          "book": "EZK",
+          "chapter": 38,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Ezekiel 38:10"
+        }
+      ]
+    },
+    "1ki1-n19": {
+      "marker": "q",
+      "kind": "ref",
+      "anchor": "Joab",
+      "html": "<p class=\"note-refs\">2 Sa. 8. 16, 17. ch. 2. 28–35.</p>",
+      "citations": [
+        {
+          "book": "2SA",
+          "chapter": 8,
+          "verses": [
+            [
+              16,
+              16
+            ],
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "2 Samuel 8:16, 17"
+        },
+        {
+          "book": "1KI",
+          "chapter": 2,
+          "verses": [
+            [
+              28,
+              35
+            ]
+          ],
+          "label": "1 Kings 2:28–35"
+        }
+      ]
+    },
+    "1ki1-n20": {
+      "marker": "r",
+      "kind": "ref",
+      "anchor": "Zadok",
+      "html": "<p class=\"note-refs\">2 Sa. 8. 17, 18; 7. 2; 12. 1–15; 16. 5.</p>",
+      "citations": [
+        {
+          "book": "2SA",
+          "chapter": 8,
+          "verses": [
+            [
+              17,
+              17
+            ],
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "2 Samuel 8:17, 18"
+        },
+        {
+          "book": "2SA",
+          "chapter": 7,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "2 Samuel 7:2"
+        },
+        {
+          "book": "2SA",
+          "chapter": 12,
+          "verses": [
+            [
+              1,
+              15
+            ]
+          ],
+          "label": "2 Samuel 12:1–15"
+        },
+        {
+          "book": "2SA",
+          "chapter": 16,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "2 Samuel 16:5"
+        }
+      ]
+    },
+    "1ki1-n21": {
+      "marker": "3",
+      "kind": "note",
+      "anchor": "Shimei",
+      "html": "<p>It is by no means probable that this is Shimei of Bahurim, but one of David’s ‘mighty men’ of the same name, whom we find distinguished under Solomon, ch. 4. 18.—C.</p>",
+      "citations": [
+        {
+          "book": "1KI",
+          "chapter": 4,
+          "verses": [
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "1 Kings 4:18"
+        }
+      ]
+    },
+    "1ki1-n22": {
+      "marker": "s",
+      "kind": "ref",
+      "anchor": "mighty",
+      "html": "<p class=\"note-refs\">2 Sa. 23. 8–39. 1 Ch. 11. 10–47.</p>",
+      "citations": [
+        {
+          "book": "2SA",
+          "chapter": 23,
+          "verses": [
+            [
+              8,
+              39
+            ]
+          ],
+          "label": "2 Samuel 23:8–39"
+        },
+        {
+          "book": "1CH",
+          "chapter": 11,
+          "verses": [
+            [
+              10,
+              47
+            ]
+          ],
+          "label": "1 Chronicles 11:10–47"
+        }
+      ]
+    },
+    "1ki1-n23": {
+      "marker": "t",
+      "kind": "ref",
+      "anchor": "slew",
+      "html": "<p class=\"note-refs\">Nu. 23. 1. Pr. 15. 8. Is. 1. 11–15.</p>",
+      "citations": [
+        {
+          "book": "NUM",
+          "chapter": 23,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Numbers 23:1"
+        },
+        {
+          "book": "PRO",
+          "chapter": 15,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Proverbs 15:8"
+        },
+        {
+          "book": "ISA",
+          "chapter": 1,
+          "verses": [
+            [
+              11,
+              15
+            ]
+          ],
+          "label": "Isaiah 1:11–15"
+        }
+      ]
+    },
+    "1ki1-n24": {
+      "marker": "u",
+      "kind": "ref",
+      "anchor": "En-rogel",
+      "html": "<p class=\"note-refs\">2 Sa. 15. 17; 17. 17, <i>i.e.</i> the fuller’s well, Is. 7. 3.</p>",
+      "citations": [
+        {
+          "book": "2SA",
+          "chapter": 15,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "2 Samuel 15:17"
+        },
+        {
+          "book": "2SA",
+          "chapter": 17,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "2 Samuel 17:17"
+        },
+        {
+          "book": "ISA",
+          "chapter": 7,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Isaiah 7:3"
+        }
+      ]
+    },
+    "1ki1-n25": {
+      "marker": "4",
+      "kind": "note",
+      "anchor": "En-rogel",
+      "html": "<p>In the bottom of the Kidron, a short distance south of Jerusalem.—P.</p>",
+      "citations": []
+    },
+    "1ki1-n26": {
+      "marker": "5",
+      "kind": "note",
+      "anchor": "called not",
+      "html": "<p>This was a very significant exception, for he doubtless knew that the crown had been assigned to Solomon, though a younger brother. Feeling that this was his best opportunity of asserting his claim, he, in imitation of Absalom, set up a splendid retinue, and courted popularity.—I.</p>",
+      "citations": []
+    },
+    "1ki1-n27": {
+      "marker": "x",
+      "kind": "ref",
+      "anchor": "spake",
+      "html": "<p class=\"note-refs\">2 Sa. 7. 12–15; 12. 24. 1 Ch. 22. 9; 3. 5. Ps. 37. 3.</p>",
+      "citations": [
+        {
+          "book": "2SA",
+          "chapter": 7,
+          "verses": [
+            [
+              12,
+              15
+            ]
+          ],
+          "label": "2 Samuel 7:12–15"
+        },
+        {
+          "book": "2SA",
+          "chapter": 12,
+          "verses": [
+            [
+              24,
+              24
+            ]
+          ],
+          "label": "2 Samuel 12:24"
+        },
+        {
+          "book": "1CH",
+          "chapter": 22,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "1 Chronicles 22:9"
+        },
+        {
+          "book": "1CH",
+          "chapter": 3,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "1 Chronicles 3:5"
+        },
+        {
+          "book": "PSA",
+          "chapter": 37,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Psalms 37:3"
+        }
+      ]
+    },
+    "1ki1-n28": {
+      "marker": "y",
+      "kind": "ref",
+      "anchor": "let me",
+      "html": "<p class=\"note-refs\">Pr. 17. 21; 11. 14; 24. 6; 12. 15, 20; 15. 22; 27. 9.</p>",
+      "citations": [
+        {
+          "book": "PRO",
+          "chapter": 17,
+          "verses": [
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "Proverbs 17:21"
+        },
+        {
+          "book": "PRO",
+          "chapter": 11,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Proverbs 11:14"
+        },
+        {
+          "book": "PRO",
+          "chapter": 24,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Proverbs 24:6"
+        },
+        {
+          "book": "PRO",
+          "chapter": 12,
+          "verses": [
+            [
+              15,
+              15
+            ],
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Proverbs 12:15, 20"
+        },
+        {
+          "book": "PRO",
+          "chapter": 15,
+          "verses": [
+            [
+              22,
+              22
+            ]
+          ],
+          "label": "Proverbs 15:22"
+        },
+        {
+          "book": "PRO",
+          "chapter": 27,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Proverbs 27:9"
+        }
+      ]
+    },
+    "1ki1-n29": {
+      "marker": "z",
+      "kind": "ref",
+      "anchor": "mayest",
+      "html": "<p class=\"note-refs\">ver. 21. Ge. 19. 17. Ac. 27. 31.</p>",
+      "citations": [
+        {
+          "book": "1KI",
+          "chapter": 1,
+          "verses": [
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "1 Kings 1:21"
+        },
+        {
+          "book": "GEN",
+          "chapter": 19,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Genesis 19:17"
+        },
+        {
+          "book": "ACT",
+          "chapter": 27,
+          "verses": [
+            [
+              31,
+              31
+            ]
+          ],
+          "label": "Acts 27:31"
+        }
+      ]
+    },
+    "1ki1-n30": {
+      "marker": "a",
+      "kind": "ref",
+      "anchor": "Assuredly",
+      "html": "<p class=\"note-refs\">2 Ch. 22. 9, 10. 2 Sa. 12. 24, 25.</p>",
+      "citations": [
+        {
+          "book": "2CH",
+          "chapter": 22,
+          "verses": [
+            [
+              9,
+              9
+            ],
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "2 Chronicles 22:9, 10"
+        },
+        {
+          "book": "2SA",
+          "chapter": 12,
+          "verses": [
+            [
+              24,
+              24
+            ],
+            [
+              25,
+              25
+            ]
+          ],
+          "label": "2 Samuel 12:24, 25"
+        }
+      ]
+    },
+    "1ki1-n31": {
+      "marker": "b",
+      "kind": "ref",
+      "anchor": "sit",
+      "html": "<p class=\"note-refs\">De. 17. 18. 1 Ch. 29. 23; 28. 5; 22. 9, 10.</p>",
+      "citations": [
+        {
+          "book": "DEU",
+          "chapter": 17,
+          "verses": [
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Deuteronomy 17:18"
+        },
+        {
+          "book": "1CH",
+          "chapter": 29,
+          "verses": [
+            [
+              23,
+              23
+            ]
+          ],
+          "label": "1 Chronicles 29:23"
+        },
+        {
+          "book": "1CH",
+          "chapter": 28,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "1 Chronicles 28:5"
+        },
+        {
+          "book": "1CH",
+          "chapter": 22,
+          "verses": [
+            [
+              9,
+              9
+            ],
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "1 Chronicles 22:9, 10"
+        }
+      ]
+    },
+    "1ki1-n32": {
+      "marker": "c",
+      "kind": "reading",
+      "anchor": "confirm",
+      "html": "<p>Heb. <i>fill up</i>, ver. 17–27.</p>",
+      "citations": [
+        {
+          "book": "1KI",
+          "chapter": 1,
+          "verses": [
+            [
+              17,
+              27
+            ]
+          ],
+          "label": "1 Kings 1:17–27"
+        }
+      ]
+    },
+    "1ki1-n33": {
+      "marker": "d",
+      "kind": "ref",
+      "anchor": "king",
+      "html": "<p class=\"note-refs\">ver. 1, 4.</p>",
+      "citations": [
+        {
+          "book": "1KI",
+          "chapter": 1,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "1 Kings 1:1, 4"
+        }
+      ]
+    },
+    "1ki1-n34": {
+      "marker": "e",
+      "kind": "ref",
+      "anchor": "bowed",
+      "html": "<p class=\"note-refs\">Ge. 18. 2; 19. 1. Ru. 2. 10. 2 Sa. 9. 6, 8; 14. 4, 22, 33.</p>",
+      "citations": [
+        {
+          "book": "GEN",
+          "chapter": 18,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Genesis 18:2"
+        },
+        {
+          "book": "GEN",
+          "chapter": 19,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Genesis 19:1"
+        },
+        {
+          "book": "RUT",
+          "chapter": 2,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Ruth 2:10"
+        },
+        {
+          "book": "2SA",
+          "chapter": 9,
+          "verses": [
+            [
+              6,
+              6
+            ],
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "2 Samuel 9:6, 8"
+        },
+        {
+          "book": "2SA",
+          "chapter": 14,
+          "verses": [
+            [
+              4,
+              4
+            ],
+            [
+              22,
+              22
+            ],
+            [
+              33,
+              33
+            ]
+          ],
+          "label": "2 Samuel 14:4, 22, 33"
+        }
+      ]
+    },
+    "1ki1-n35": {
+      "marker": "f",
+      "kind": "ref",
+      "anchor": "My",
+      "html": "<p class=\"note-refs\">1 Pe. 3. 6. Ge. 18. 12. Ep. 5. 33.</p>",
+      "citations": [
+        {
+          "book": "1PE",
+          "chapter": 3,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "1 Peter 3:6"
+        },
+        {
+          "book": "GEN",
+          "chapter": 18,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Genesis 18:12"
+        },
+        {
+          "book": "EPH",
+          "chapter": 5,
+          "verses": [
+            [
+              33,
+              33
+            ]
+          ],
+          "label": "Ephesians 5:33"
+        }
+      ]
+    },
+    "1ki1-n36": {
+      "marker": "g",
+      "kind": "ref",
+      "anchor": "Assuredly",
+      "html": "<p class=\"note-refs\">2 Sa. 7. 13. 1 Ch. 29. 1, 9; 22. 9, 10. ver. 13.</p>",
+      "citations": [
+        {
+          "book": "2SA",
+          "chapter": 7,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "2 Samuel 7:13"
+        },
+        {
+          "book": "1CH",
+          "chapter": 29,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "1 Chronicles 29:1, 9"
+        },
+        {
+          "book": "1CH",
+          "chapter": 22,
+          "verses": [
+            [
+              9,
+              9
+            ],
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "1 Chronicles 22:9, 10"
+        },
+        {
+          "book": "1KI",
+          "chapter": 1,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "1 Kings 1:13"
+        }
+      ]
+    },
+    "1ki1-n37": {
+      "marker": "6",
+      "kind": "note",
+      "anchor": "throne",
+      "html": "<p>As Saul and David had been divinely designated to the throne, so was Solomon, as appears from 1 Ch. 22. 8–11, and not by any undue influence of Bathsheba, or paternal partiality of David.—<i>Note</i>, In this respect Solomon was a type of Christ, who became ‘prince of peace,’ not by the will of man, but by the election and appointment of God the Father, Is. 42. 1. Mat. 12. 18.—C.</p>",
+      "citations": [
+        {
+          "book": "1CH",
+          "chapter": 22,
+          "verses": [
+            [
+              8,
+              11
+            ]
+          ],
+          "label": "1 Chronicles 22:8–11"
+        },
+        {
+          "book": "ISA",
+          "chapter": 42,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Isaiah 42:1"
+        },
+        {
+          "book": "MAT",
+          "chapter": 12,
+          "verses": [
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Matthew 12:18"
+        }
+      ]
+    },
+    "1ki1-n38": {
+      "marker": "h",
+      "kind": "ref",
+      "anchor": "Adonijah",
+      "html": "<p class=\"note-refs\">ver. 11, 13, 25.</p>",
+      "citations": [
+        {
+          "book": "1KI",
+          "chapter": 1,
+          "verses": [
+            [
+              11,
+              11
+            ],
+            [
+              13,
+              13
+            ],
+            [
+              25,
+              25
+            ]
+          ],
+          "label": "1 Kings 1:11, 13, 25"
+        }
+      ]
+    },
+    "1ki1-n39": {
+      "marker": "i",
+      "kind": "ref",
+      "anchor": "hath",
+      "html": "<p class=\"note-refs\">ver. 7, 9, 10, 25.</p>",
+      "citations": [
+        {
+          "book": "1KI",
+          "chapter": 1,
+          "verses": [
+            [
+              7,
+              7
+            ],
+            [
+              9,
+              9
+            ],
+            [
+              10,
+              10
+            ],
+            [
+              25,
+              25
+            ]
+          ],
+          "label": "1 Kings 1:7, 9, 10, 25"
+        }
+      ]
+    },
+    "1ki1-n40": {
+      "marker": "7",
+      "kind": "note",
+      "anchor": "throne",
+      "html": "<p>It appears that David’s right to nominate which of his sons he pleased to succeed him was recognized by his subjects. Michaelis thinks that he had secured this right by the terms of his covenant with the people. But it rather seems to have been a right which needed no stipulation, being sanctioned by general usage; as we see exemplified in the case of Jacob, who deprived his eldest son Reuben of that priority which would otherwise have belonged to him. The right of the eldest son was in general recognized, but with a reserved right in the father to give the preference to a younger son if he saw occasion. Oriental kings still enjoy this power. The late King of Persia, for instance, publicly recognized his second son (Abbas Mirza) as his successor, to the exclusion of the eldest, who, however, took no pains to conceal his intention to put the matter to the arbitration of the sword.—Kitto.</p>",
+      "citations": []
+    },
+    "1ki1-n41": {
+      "marker": "k",
+      "kind": "reading",
+      "anchor": "sleep",
+      "html": "<p>Heb. <i>lie down</i>, De. 31. 16. Is. 57. 2. Ge. 15. 15; 47. 30.</p>",
+      "citations": [
+        {
+          "book": "DEU",
+          "chapter": 31,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Deuteronomy 31:16"
+        },
+        {
+          "book": "ISA",
+          "chapter": 57,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Isaiah 57:2"
+        },
+        {
+          "book": "GEN",
+          "chapter": 15,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Genesis 15:15"
+        },
+        {
+          "book": "GEN",
+          "chapter": 47,
+          "verses": [
+            [
+              30,
+              30
+            ]
+          ],
+          "label": "Genesis 47:30"
+        }
+      ]
+    },
+    "1ki1-n42": {
+      "marker": "l",
+      "kind": "reading",
+      "anchor": "offenders",
+      "html": "<p>Heb. <i>sinners</i>, Ge. 43. 9. Jos. 2. 19.</p>",
+      "citations": [
+        {
+          "book": "GEN",
+          "chapter": 43,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Genesis 43:9"
+        },
+        {
+          "book": "JOS",
+          "chapter": 2,
+          "verses": [
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Joshua 2:19"
+        }
+      ]
+    },
+    "1ki1-n43": {
+      "marker": "m",
+      "kind": "ref",
+      "anchor": "Nathan",
+      "html": "<p class=\"note-refs\">ver. 14.</p>",
+      "citations": [
+        {
+          "book": "1KI",
+          "chapter": 1,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "1 Kings 1:14"
+        }
+      ]
+    },
+    "1ki1-n44": {
+      "marker": "8",
+      "kind": "note",
+      "anchor": "came in",
+      "html": "<p>He had come into the anteroom, but not yet to the king’s private chamber. See ver. 28.—C.</p>",
+      "citations": [
+        {
+          "book": "1KI",
+          "chapter": 1,
+          "verses": [
+            [
+              28,
+              28
+            ]
+          ],
+          "label": "1 Kings 1:28"
+        }
+      ]
+    },
+    "1ki1-n45": {
+      "marker": "n",
+      "kind": "ref",
+      "anchor": "bowed",
+      "html": "<p class=\"note-refs\">ver. 16.</p>",
+      "citations": [
+        {
+          "book": "1KI",
+          "chapter": 1,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "1 Kings 1:16"
+        }
+      ]
+    },
+    "1ki1-n46": {
+      "marker": "o",
+      "kind": "ref",
+      "anchor": "he",
+      "html": "<p class=\"note-refs\">ver. 7, 9, 19.</p>",
+      "citations": [
+        {
+          "book": "1KI",
+          "chapter": 1,
+          "verses": [
+            [
+              7,
+              7
+            ],
+            [
+              9,
+              9
+            ],
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "1 Kings 1:7, 9, 19"
+        }
+      ]
+    },
+    "1ki1-n47": {
+      "marker": "p",
+      "kind": "reading",
+      "anchor": "God",
+      "html": "<p>Heb. <i>let king Adonijah live</i>, 1 Sa. 10. 24. ver. 34. Re. 13. 4.</p>",
+      "citations": [
+        {
+          "book": "1SA",
+          "chapter": 10,
+          "verses": [
+            [
+              24,
+              24
+            ]
+          ],
+          "label": "1 Samuel 10:24"
+        },
+        {
+          "book": "1KI",
+          "chapter": 1,
+          "verses": [
+            [
+              34,
+              34
+            ]
+          ],
+          "label": "1 Kings 1:34"
+        },
+        {
+          "book": "REV",
+          "chapter": 13,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Revelation 13:4"
+        }
+      ]
+    },
+    "1ki1-n48": {
+      "marker": "q",
+      "kind": "ref",
+      "anchor": "even",
+      "html": "<p class=\"note-refs\">ver. 8, 19.</p>",
+      "citations": [
+        {
+          "book": "1KI",
+          "chapter": 1,
+          "verses": [
+            [
+              8,
+              8
+            ],
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "1 Kings 1:8, 19"
+        }
+      ]
+    },
+    "1ki1-n49": {
+      "marker": "r",
+      "kind": "ref",
+      "anchor": "shewed",
+      "html": "<p class=\"note-refs\">2 Sa. 7. 2; 12. 24, 25. ver. 20.</p>",
+      "citations": [
+        {
+          "book": "2SA",
+          "chapter": 7,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "2 Samuel 7:2"
+        },
+        {
+          "book": "2SA",
+          "chapter": 12,
+          "verses": [
+            [
+              24,
+              24
+            ],
+            [
+              25,
+              25
+            ]
+          ],
+          "label": "2 Samuel 12:24, 25"
+        },
+        {
+          "book": "1KI",
+          "chapter": 1,
+          "verses": [
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "1 Kings 1:20"
+        }
+      ]
+    },
+    "1ki1-n50": {
+      "marker": "9",
+      "kind": "note",
+      "anchor": "shewed",
+      "html": "<p>This should rather be in the direct interrogative form, like the preceding clause: ‘Hast thou not shown to thy servant?’ insinuating, but in a delicate and respectful manner, that he had done so.—I.</p>",
+      "citations": []
+    },
+    "1ki1-n51": {
+      "marker": "1",
+      "kind": "note",
+      "anchor": "Bath-sheba",
+      "html": "<p>According to the abbreviated style of Scripture narrative, the retirement of Bathsheba, on the entrance of Nathan, is not noticed, but is clearly to be inferred from her recall.—C.</p>",
+      "citations": []
+    },
+    "1ki1-n52": {
+      "marker": "2",
+      "kind": "reading",
+      "anchor": "presence",
+      "html": "<p>Heb. <i>before the king</i>.</p>",
+      "citations": []
+    },
+    "1ki1-n53": {
+      "marker": "s",
+      "kind": "ref",
+      "anchor": "As",
+      "html": "<p class=\"note-refs\">Ju. 8. 18, 19. 2 Sa. 12. 5. ch. 17. 1.</p>",
+      "citations": [
+        {
+          "book": "JDG",
+          "chapter": 8,
+          "verses": [
+            [
+              18,
+              18
+            ],
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Judges 8:18, 19"
+        },
+        {
+          "book": "2SA",
+          "chapter": 12,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "2 Samuel 12:5"
+        },
+        {
+          "book": "1KI",
+          "chapter": 17,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "1 Kings 17:1"
+        }
+      ]
+    },
+    "1ki1-n54": {
+      "marker": "t",
+      "kind": "ref",
+      "anchor": "redeemed",
+      "html": "<p class=\"note-refs\">Ps. 34. 19, 22; 71. 23. 2 Sa. 4. 9. Ge. 48. 16.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 34,
+          "verses": [
+            [
+              19,
+              19
+            ],
+            [
+              22,
+              22
+            ]
+          ],
+          "label": "Psalms 34:19, 22"
+        },
+        {
+          "book": "PSA",
+          "chapter": 71,
+          "verses": [
+            [
+              23,
+              23
+            ]
+          ],
+          "label": "Psalms 71:23"
+        },
+        {
+          "book": "2SA",
+          "chapter": 4,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "2 Samuel 4:9"
+        },
+        {
+          "book": "GEN",
+          "chapter": 48,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Genesis 48:16"
+        }
+      ]
+    },
+    "1ki1-n55": {
+      "marker": "3",
+      "kind": "note",
+      "anchor": "distress",
+      "html": "<p>The true believer loves to review his past experience, and to remember all the way in which he has been led in the wilderness. The grateful recollection of the distresses out of which the Lord has redeemed him enhances his joy, enlivens his hope, and animates him to his duty, even under the decays of nature and the approach of death.—I.</p>",
+      "citations": []
+    },
+    "1ki1-n56": {
+      "marker": "u",
+      "kind": "ref",
+      "anchor": "I",
+      "html": "<p class=\"note-refs\">ver. 13, 17.</p>",
+      "citations": [
+        {
+          "book": "1KI",
+          "chapter": 1,
+          "verses": [
+            [
+              13,
+              13
+            ],
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "1 Kings 1:13, 17"
+        }
+      ]
+    },
+    "1ki1-n57": {
+      "marker": "x",
+      "kind": "ref",
+      "anchor": "bowed",
+      "html": "<p class=\"note-refs\">ver. 16, 23. Ge. 18. 2; 19. 1.</p>",
+      "citations": [
+        {
+          "book": "1KI",
+          "chapter": 1,
+          "verses": [
+            [
+              16,
+              16
+            ],
+            [
+              23,
+              23
+            ]
+          ],
+          "label": "1 Kings 1:16, 23"
+        },
+        {
+          "book": "GEN",
+          "chapter": 18,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Genesis 18:2"
+        },
+        {
+          "book": "GEN",
+          "chapter": 19,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Genesis 19:1"
+        }
+      ]
+    },
+    "1ki1-n58": {
+      "marker": "y",
+      "kind": "ref",
+      "anchor": "Let",
+      "html": "<p class=\"note-refs\">Ne. 2. 3. Da. 2. 4; 6. 21.</p>",
+      "citations": [
+        {
+          "book": "NEH",
+          "chapter": 2,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Nehemiah 2:3"
+        },
+        {
+          "book": "DAN",
+          "chapter": 2,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Daniel 2:4"
+        },
+        {
+          "book": "DAN",
+          "chapter": 6,
+          "verses": [
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "Daniel 6:21"
+        }
+      ]
+    },
+    "1ki1-n59": {
+      "marker": "4",
+      "kind": "note",
+      "anchor": "ever",
+      "html": "<p>Not a form of mere conventional ceremony or courtly adulation, but a prayer — a sincere and humble prayer, not that he might ‘live for ever’ on earth, in the feebleness and misery of old age, but that he might attain to ‘glory, and honour, and immortality, eternal life’ with God.—C.</p>",
+      "citations": []
+    },
+    "1ki1-n60": {
+      "marker": "z",
+      "kind": "ref",
+      "anchor": "Zadok",
+      "html": "<p class=\"note-refs\">ver. 8, 26, 38.</p>",
+      "citations": [
+        {
+          "book": "1KI",
+          "chapter": 1,
+          "verses": [
+            [
+              8,
+              8
+            ],
+            [
+              26,
+              26
+            ],
+            [
+              38,
+              38
+            ]
+          ],
+          "label": "1 Kings 1:8, 26, 38"
+        }
+      ]
+    },
+    "1ki1-n61": {
+      "marker": "a",
+      "kind": "ref",
+      "anchor": "ride",
+      "html": "<p class=\"note-refs\">Ge. 41. 43. Es. 6. 8.</p>",
+      "citations": [
+        {
+          "book": "GEN",
+          "chapter": 41,
+          "verses": [
+            [
+              43,
+              43
+            ]
+          ],
+          "label": "Genesis 41:43"
+        },
+        {
+          "book": "EST",
+          "chapter": 6,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Esther 6:8"
+        }
+      ]
+    },
+    "1ki1-n62": {
+      "marker": "5",
+      "kind": "note",
+      "anchor": "mule",
+      "html": "<p>Adonijah and his friends were now at the fountain of En-rogel, ver. 9, a place of public resort, well suited to give publicity to his assumption of royalty. This is generally admitted to have been on the east of Jerusalem. Solomon is sent to the fountain of Gihon, a place of similar publicity on the west, so that all collision of parties might be avoided, and his inauguration peaceably consummated.—C.</p>",
+      "citations": [
+        {
+          "book": "1KI",
+          "chapter": 1,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "1 Kings 1:9"
+        }
+      ]
+    },
+    "1ki1-n63": {
+      "marker": "b",
+      "kind": "ref",
+      "anchor": "Gihon",
+      "html": "<p class=\"note-refs\">2 Ch. 32. 30. ver. 45.</p>",
+      "citations": [
+        {
+          "book": "2CH",
+          "chapter": 32,
+          "verses": [
+            [
+              30,
+              30
+            ]
+          ],
+          "label": "2 Chronicles 32:30"
+        },
+        {
+          "book": "1KI",
+          "chapter": 1,
+          "verses": [
+            [
+              45,
+              45
+            ]
+          ],
+          "label": "1 Kings 1:45"
+        }
+      ]
+    },
+    "1ki1-n64": {
+      "marker": "6",
+      "kind": "note",
+      "anchor": "Gihon",
+      "html": "<p>The pool of Gihon lay at the head of the valley of Hinnom, nearly half a mile west of the city. From it an aqueduct was made to the city. The flat ground round the pool was an admirable place for public assemblies.—P.</p>",
+      "citations": []
+    },
+    "1ki1-n65": {
+      "marker": "c",
+      "kind": "ref",
+      "anchor": "anoint",
+      "html": "<p class=\"note-refs\">1 Sa. 10. 1; 16. 13. 2 Ki. 9. 3; 11. 12; 23. 30. Ps. 45. 7. Ac. 10. 38. 1 Jn. 2. 27.</p>",
+      "citations": [
+        {
+          "book": "1SA",
+          "chapter": 10,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "1 Samuel 10:1"
+        },
+        {
+          "book": "1SA",
+          "chapter": 16,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "1 Samuel 16:13"
+        },
+        {
+          "book": "2KI",
+          "chapter": 9,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "2 Kings 9:3"
+        },
+        {
+          "book": "2KI",
+          "chapter": 11,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "2 Kings 11:12"
+        },
+        {
+          "book": "2KI",
+          "chapter": 23,
+          "verses": [
+            [
+              30,
+              30
+            ]
+          ],
+          "label": "2 Kings 23:30"
+        },
+        {
+          "book": "PSA",
+          "chapter": 45,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Psalms 45:7"
+        },
+        {
+          "book": "ACT",
+          "chapter": 10,
+          "verses": [
+            [
+              38,
+              38
+            ]
+          ],
+          "label": "Acts 10:38"
+        },
+        {
+          "book": "1JN",
+          "chapter": 2,
+          "verses": [
+            [
+              27,
+              27
+            ]
+          ],
+          "label": "1 John 2:27"
+        }
+      ]
+    },
+    "1ki1-n66": {
+      "marker": "d",
+      "kind": "ref",
+      "anchor": "blow",
+      "html": "<p class=\"note-refs\">2 Ki. 9. 13; 11. 12–14. 2 Sa. 15. 10. ver. 25. Ps. 97. 1; 72. 17. Mar. 11. 9, 10.</p>",
+      "citations": [
+        {
+          "book": "2KI",
+          "chapter": 9,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "2 Kings 9:13"
+        },
+        {
+          "book": "2KI",
+          "chapter": 11,
+          "verses": [
+            [
+              12,
+              14
+            ]
+          ],
+          "label": "2 Kings 11:12–14"
+        },
+        {
+          "book": "2SA",
+          "chapter": 15,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "2 Samuel 15:10"
+        },
+        {
+          "book": "1KI",
+          "chapter": 1,
+          "verses": [
+            [
+              25,
+              25
+            ]
+          ],
+          "label": "1 Kings 1:25"
+        },
+        {
+          "book": "PSA",
+          "chapter": 97,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Psalms 97:1"
+        },
+        {
+          "book": "PSA",
+          "chapter": 72,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Psalms 72:17"
+        },
+        {
+          "book": "MRK",
+          "chapter": 11,
+          "verses": [
+            [
+              9,
+              9
+            ],
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Mark 11:9, 10"
+        }
+      ]
+    },
+    "1ki1-n67": {
+      "marker": "e",
+      "kind": "ref",
+      "anchor": "I",
+      "html": "<p class=\"note-refs\">Ps. 2. 6. 2 Sa. 19. 41. ch. 12. 19.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 2,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Psalms 2:6"
+        },
+        {
+          "book": "2SA",
+          "chapter": 19,
+          "verses": [
+            [
+              41,
+              41
+            ]
+          ],
+          "label": "2 Samuel 19:41"
+        },
+        {
+          "book": "1KI",
+          "chapter": 12,
+          "verses": [
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "1 Kings 12:19"
+        }
+      ]
+    },
+    "1ki1-n68": {
+      "marker": "f",
+      "kind": "ref",
+      "anchor": "Amen",
+      "html": "<p class=\"note-refs\">Je. 11. 5. De. 27. 15–26. Ps. 33. 9. Mat. 6. 13.</p>",
+      "citations": [
+        {
+          "book": "JER",
+          "chapter": 11,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Jeremiah 11:5"
+        },
+        {
+          "book": "DEU",
+          "chapter": 27,
+          "verses": [
+            [
+              15,
+              26
+            ]
+          ],
+          "label": "Deuteronomy 27:15–26"
+        },
+        {
+          "book": "PSA",
+          "chapter": 33,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Psalms 33:9"
+        },
+        {
+          "book": "MAT",
+          "chapter": 6,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "Matthew 6:13"
+        }
+      ]
+    },
+    "1ki1-n69": {
+      "marker": "g",
+      "kind": "ref",
+      "anchor": "As",
+      "html": "<p class=\"note-refs\">Jos. 1. 5, 17. 2 Ki. 2. 9. He. 13. 5. Is. 41. 10. 1 Ch. 22. 16.</p>",
+      "citations": [
+        {
+          "book": "JOS",
+          "chapter": 1,
+          "verses": [
+            [
+              5,
+              5
+            ],
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Joshua 1:5, 17"
+        },
+        {
+          "book": "2KI",
+          "chapter": 2,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "2 Kings 2:9"
+        },
+        {
+          "book": "HEB",
+          "chapter": 13,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Hebrews 13:5"
+        },
+        {
+          "book": "ISA",
+          "chapter": 41,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Isaiah 41:10"
+        },
+        {
+          "book": "1CH",
+          "chapter": 22,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "1 Chronicles 22:16"
+        }
+      ]
+    },
+    "1ki1-n70": {
+      "marker": "h",
+      "kind": "ref",
+      "anchor": "make",
+      "html": "<p class=\"note-refs\">ver. 47. Ps. 72. 8. 2 Ki. 2. 9. Da. 7. 14. Mat. 28. 18. Phi. 2. 10, 11.</p>",
+      "citations": [
+        {
+          "book": "1KI",
+          "chapter": 1,
+          "verses": [
+            [
+              47,
+              47
+            ]
+          ],
+          "label": "1 Kings 1:47"
+        },
+        {
+          "book": "PSA",
+          "chapter": 72,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Psalms 72:8"
+        },
+        {
+          "book": "2KI",
+          "chapter": 2,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "2 Kings 2:9"
+        },
+        {
+          "book": "DAN",
+          "chapter": 7,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Daniel 7:14"
+        },
+        {
+          "book": "MAT",
+          "chapter": 28,
+          "verses": [
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Matthew 28:18"
+        },
+        {
+          "book": "PHP",
+          "chapter": 2,
+          "verses": [
+            [
+              10,
+              10
+            ],
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Philippians 2:10, 11"
+        }
+      ]
+    },
+    "1ki1-n71": {
+      "marker": "i",
+      "kind": "ref",
+      "anchor": "Zadok",
+      "html": "<p class=\"note-refs\">ver. 8, 26, 32, 33, 44. 2 Sa. 15. 18; 8. 18.</p>",
+      "citations": [
+        {
+          "book": "1KI",
+          "chapter": 1,
+          "verses": [
+            [
+              8,
+              8
+            ],
+            [
+              26,
+              26
+            ],
+            [
+              32,
+              32
+            ],
+            [
+              33,
+              33
+            ],
+            [
+              44,
+              44
+            ]
+          ],
+          "label": "1 Kings 1:8, 26, 32, 33, 44"
+        },
+        {
+          "book": "2SA",
+          "chapter": 15,
+          "verses": [
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "2 Samuel 15:18"
+        },
+        {
+          "book": "2SA",
+          "chapter": 8,
+          "verses": [
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "2 Samuel 8:18"
+        }
+      ]
+    },
+    "1ki1-n72": {
+      "marker": "k",
+      "kind": "ref",
+      "anchor": "horn",
+      "html": "<p class=\"note-refs\">1 Sa. 10. 1; 16. 1. Ex. 25. 6. 1 Ch. 29. 22.</p>",
+      "citations": [
+        {
+          "book": "1SA",
+          "chapter": 10,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "1 Samuel 10:1"
+        },
+        {
+          "book": "1SA",
+          "chapter": 16,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "1 Samuel 16:1"
+        },
+        {
+          "book": "EXO",
+          "chapter": 25,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Exodus 25:6"
+        },
+        {
+          "book": "1CH",
+          "chapter": 29,
+          "verses": [
+            [
+              22,
+              22
+            ]
+          ],
+          "label": "1 Chronicles 29:22"
+        }
+      ]
+    },
+    "1ki1-n73": {
+      "marker": "l",
+      "kind": "ref",
+      "anchor": "all",
+      "html": "<p class=\"note-refs\">1 Sa. 10. 24; 11. 15. 2 Ki. 11. 20. 1 Ch. 12. 38. Zec. 9. 9. Ps. 97. 1; 47. 5–9. Re. 11. 15–18.</p>",
+      "citations": [
+        {
+          "book": "1SA",
+          "chapter": 10,
+          "verses": [
+            [
+              24,
+              24
+            ]
+          ],
+          "label": "1 Samuel 10:24"
+        },
+        {
+          "book": "1SA",
+          "chapter": 11,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "1 Samuel 11:15"
+        },
+        {
+          "book": "2KI",
+          "chapter": 11,
+          "verses": [
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "2 Kings 11:20"
+        },
+        {
+          "book": "1CH",
+          "chapter": 12,
+          "verses": [
+            [
+              38,
+              38
+            ]
+          ],
+          "label": "1 Chronicles 12:38"
+        },
+        {
+          "book": "ZEC",
+          "chapter": 9,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Zechariah 9:9"
+        },
+        {
+          "book": "PSA",
+          "chapter": 97,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Psalms 97:1"
+        },
+        {
+          "book": "PSA",
+          "chapter": 47,
+          "verses": [
+            [
+              5,
+              9
+            ]
+          ],
+          "label": "Psalms 47:5–9"
+        },
+        {
+          "book": "REV",
+          "chapter": 11,
+          "verses": [
+            [
+              15,
+              18
+            ]
+          ],
+          "label": "Revelation 11:15–18"
+        }
+      ]
+    },
+    "1ki1-n74": {
+      "marker": "7",
+      "kind": "note",
+      "anchor": "rent",
+      "html": "<p>This is not a mere figure, but may be matter of fact. In several parts of the Alps, the guides will not permit the traveller to speak above a whisper for fear of disengaging the avalanche. The rejoicing of the multitude may have produced a similar effect on the looser parts of the rocky cliffs around Jerusalem. C.—This is synonymous with our expression, ‘They rent the air with their cries.’—I.</p>",
+      "citations": []
+    },
+    "1ki1-n75": {
+      "marker": "m",
+      "kind": "ref",
+      "anchor": "end",
+      "html": "<p class=\"note-refs\">1 Th. 5. 2. Pr. 14. 13. Job 20. 5. Lu. 17. 26. Phi. 3. 19. Ac. 21. 31, 32.</p>",
+      "citations": [
+        {
+          "book": "1TH",
+          "chapter": 5,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "1 Thessalonians 5:2"
+        },
+        {
+          "book": "PRO",
+          "chapter": 14,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "Proverbs 14:13"
+        },
+        {
+          "book": "JOB",
+          "chapter": 20,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Job 20:5"
+        },
+        {
+          "book": "LUK",
+          "chapter": 17,
+          "verses": [
+            [
+              26,
+              26
+            ]
+          ],
+          "label": "Luke 17:26"
+        },
+        {
+          "book": "PHP",
+          "chapter": 3,
+          "verses": [
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Philippians 3:19"
+        },
+        {
+          "book": "ACT",
+          "chapter": 21,
+          "verses": [
+            [
+              31,
+              31
+            ],
+            [
+              32,
+              32
+            ]
+          ],
+          "label": "Acts 21:31, 32"
+        }
+      ]
+    },
+    "1ki1-n76": {
+      "marker": "8",
+      "kind": "note",
+      "anchor": "eating",
+      "html": "<p>Adonijah and his guests had wasted much time upon this magnificent feast, when far more important concerns were waiting their attention, and when ruin hung over their heads.—I.</p>",
+      "citations": []
+    },
+    "1ki1-n77": {
+      "marker": "n",
+      "kind": "ref",
+      "anchor": "Jonathan",
+      "html": "<p class=\"note-refs\">2 Sa. 15. 36; 17. 17.</p>",
+      "citations": [
+        {
+          "book": "2SA",
+          "chapter": 15,
+          "verses": [
+            [
+              36,
+              36
+            ]
+          ],
+          "label": "2 Samuel 15:36"
+        },
+        {
+          "book": "2SA",
+          "chapter": 17,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "2 Samuel 17:17"
+        }
+      ]
+    },
+    "1ki1-n78": {
+      "marker": "o",
+      "kind": "ref",
+      "anchor": "a",
+      "html": "<p class=\"note-refs\">2 Sa. 18. 27. 1 Ki. 22. 8. Je. 12. 6. 1 Th. 5. 2, 3.</p>",
+      "citations": [
+        {
+          "book": "2SA",
+          "chapter": 18,
+          "verses": [
+            [
+              27,
+              27
+            ]
+          ],
+          "label": "2 Samuel 18:27"
+        },
+        {
+          "book": "1KI",
+          "chapter": 22,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "1 Kings 22:8"
+        },
+        {
+          "book": "JER",
+          "chapter": 12,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Jeremiah 12:6"
+        },
+        {
+          "book": "1TH",
+          "chapter": 5,
+          "verses": [
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "1 Thessalonians 5:2, 3"
+        }
+      ]
+    },
+    "1ki1-n79": {
+      "marker": "p",
+      "kind": "ref",
+      "anchor": "Verily",
+      "html": "<p class=\"note-refs\">ver. 32–40.</p>",
+      "citations": [
+        {
+          "book": "1KI",
+          "chapter": 1,
+          "verses": [
+            [
+              32,
+              40
+            ]
+          ],
+          "label": "1 Kings 1:32–40"
+        }
+      ]
+    },
+    "1ki1-n80": {
+      "marker": "q",
+      "kind": "ref",
+      "anchor": "And",
+      "html": "<p class=\"note-refs\">ver. 38, 39.</p>",
+      "citations": [
+        {
+          "book": "1KI",
+          "chapter": 1,
+          "verses": [
+            [
+              38,
+              38
+            ],
+            [
+              39,
+              39
+            ]
+          ],
+          "label": "1 Kings 1:38, 39"
+        }
+      ]
+    },
+    "1ki1-n81": {
+      "marker": "r",
+      "kind": "ref",
+      "anchor": "up",
+      "html": "<p class=\"note-refs\">1 Ch. 11. 5. 2 Ch. 5. 2.</p>",
+      "citations": [
+        {
+          "book": "1CH",
+          "chapter": 11,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "1 Chronicles 11:5"
+        },
+        {
+          "book": "2CH",
+          "chapter": 5,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "2 Chronicles 5:2"
+        }
+      ]
+    },
+    "1ki1-n82": {
+      "marker": "s",
+      "kind": "ref",
+      "anchor": "sitteth",
+      "html": "<p class=\"note-refs\">ver. 13. Ps. 132. 11. 1 Ch. 22. 10; 28. 5; 29. 23.</p>",
+      "citations": [
+        {
+          "book": "1KI",
+          "chapter": 1,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "1 Kings 1:13"
+        },
+        {
+          "book": "PSA",
+          "chapter": 132,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Psalms 132:11"
+        },
+        {
+          "book": "1CH",
+          "chapter": 22,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "1 Chronicles 22:10"
+        },
+        {
+          "book": "1CH",
+          "chapter": 28,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "1 Chronicles 28:5"
+        },
+        {
+          "book": "1CH",
+          "chapter": 29,
+          "verses": [
+            [
+              23,
+              23
+            ]
+          ],
+          "label": "1 Chronicles 29:23"
+        }
+      ]
+    },
+    "1ki1-n83": {
+      "marker": "t",
+      "kind": "ref",
+      "anchor": "bless",
+      "html": "<p class=\"note-refs\">2 Sa. 8. 10; 21. 3. Ex. 12. 32.</p>",
+      "citations": [
+        {
+          "book": "2SA",
+          "chapter": 8,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "2 Samuel 8:10"
+        },
+        {
+          "book": "2SA",
+          "chapter": 21,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "2 Samuel 21:3"
+        },
+        {
+          "book": "EXO",
+          "chapter": 12,
+          "verses": [
+            [
+              32,
+              32
+            ]
+          ],
+          "label": "Exodus 12:32"
+        }
+      ]
+    },
+    "1ki1-n84": {
+      "marker": "u",
+      "kind": "ref",
+      "anchor": "God",
+      "html": "<p class=\"note-refs\">ver. 37.</p>",
+      "citations": [
+        {
+          "book": "1KI",
+          "chapter": 1,
+          "verses": [
+            [
+              37,
+              37
+            ]
+          ],
+          "label": "1 Kings 1:37"
+        }
+      ]
+    },
+    "1ki1-n85": {
+      "marker": "x",
+      "kind": "ref",
+      "anchor": "bowed",
+      "html": "<p class=\"note-refs\">Ge. 24. 26; 47. 31. He. 11. 21. Ps. 103. 1–6.</p>",
+      "citations": [
+        {
+          "book": "GEN",
+          "chapter": 24,
+          "verses": [
+            [
+              26,
+              26
+            ]
+          ],
+          "label": "Genesis 24:26"
+        },
+        {
+          "book": "GEN",
+          "chapter": 47,
+          "verses": [
+            [
+              31,
+              31
+            ]
+          ],
+          "label": "Genesis 47:31"
+        },
+        {
+          "book": "HEB",
+          "chapter": 11,
+          "verses": [
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "Hebrews 11:21"
+        },
+        {
+          "book": "PSA",
+          "chapter": 103,
+          "verses": [
+            [
+              1,
+              6
+            ]
+          ],
+          "label": "Psalms 103:1–6"
+        }
+      ]
+    },
+    "1ki1-n86": {
+      "marker": "y",
+      "kind": "ref",
+      "anchor": "Blessed",
+      "html": "<p class=\"note-refs\">Ps. 72. 18, 19. 1 Ch. 29. 10–20. Pr. 17. 6.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 72,
+          "verses": [
+            [
+              18,
+              18
+            ],
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Psalms 72:18, 19"
+        },
+        {
+          "book": "1CH",
+          "chapter": 29,
+          "verses": [
+            [
+              10,
+              20
+            ]
+          ],
+          "label": "1 Chronicles 29:10–20"
+        },
+        {
+          "book": "PRO",
+          "chapter": 17,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Proverbs 17:6"
+        }
+      ]
+    },
+    "1ki1-n87": {
+      "marker": "z",
+      "kind": "ref",
+      "anchor": "all",
+      "html": "<p class=\"note-refs\">Pr. 28. 1. Ps. 53. 5. Job 20. 5. Da. 5. 4–6. Ac. 12. 23.</p>",
+      "citations": [
+        {
+          "book": "PRO",
+          "chapter": 28,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Proverbs 28:1"
+        },
+        {
+          "book": "PSA",
+          "chapter": 53,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Psalms 53:5"
+        },
+        {
+          "book": "JOB",
+          "chapter": 20,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Job 20:5"
+        },
+        {
+          "book": "DAN",
+          "chapter": 5,
+          "verses": [
+            [
+              4,
+              6
+            ]
+          ],
+          "label": "Daniel 5:4–6"
+        },
+        {
+          "book": "ACT",
+          "chapter": 12,
+          "verses": [
+            [
+              23,
+              23
+            ]
+          ],
+          "label": "Acts 12:23"
+        }
+      ]
+    },
+    "1ki1-n88": {
+      "marker": "a",
+      "kind": "ref",
+      "anchor": "and caught",
+      "html": "<p class=\"note-refs\">Ex. 38. 2; 21. 14. ch. 2. 28. Ps. 118. 27.</p>",
+      "citations": [
+        {
+          "book": "EXO",
+          "chapter": 38,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Exodus 38:2"
+        },
+        {
+          "book": "EXO",
+          "chapter": 21,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Exodus 21:14"
+        },
+        {
+          "book": "1KI",
+          "chapter": 2,
+          "verses": [
+            [
+              28,
+              28
+            ]
+          ],
+          "label": "1 Kings 2:28"
+        },
+        {
+          "book": "PSA",
+          "chapter": 118,
+          "verses": [
+            [
+              27,
+              27
+            ]
+          ],
+          "label": "Psalms 118:27"
+        }
+      ]
+    },
+    "1ki1-n89": {
+      "marker": "9",
+      "kind": "note",
+      "anchor": "altar",
+      "html": "<p>There is no precept in the law directing a culprit to take hold of the horns of the altar. Yet it seems to be an act admitted as testimony of an appeal to the legal but temporary protection afforded to certain culprits in the cities of refuge. It is not said where this altar was, but as Gibeon was a city of refuge, and as an altar was still there, ch. 3. 4, it is most likely Adonijah would flee to it, as he might fear to be ranked, if not with actual, yet still with intentional manslayers, according to that principle of European jurisprudence which condemns even the imagining the death of a king. C.—The altar erected on the thrashing-floor of Araunah, 2 Sa. 24. 25. The altar of the Hebrews seems to have been a refuge till a man’s case was heard, or till pardon was obtained; though there is no precept in the law to make it a privileged place, as it was among the Greeks and Romans. The <i>murderer</i> was to be taken from the altar and slain, Ex. 21. 12–14. ‘Adonijah acknowledged Solomon as king both by word and deed, and received a conditional pardon; but Solomon gave him fair warning that he was put upon his good behaviour. He also required him to go to his house and live a retired life, not affecting the splendour and state that he had done before’ (Scott).—I.</p>",
+      "citations": [
+        {
+          "book": "1KI",
+          "chapter": 3,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "1 Kings 3:4"
+        },
+        {
+          "book": "2SA",
+          "chapter": 24,
+          "verses": [
+            [
+              25,
+              25
+            ]
+          ],
+          "label": "2 Samuel 24:25"
+        },
+        {
+          "book": "EXO",
+          "chapter": 21,
+          "verses": [
+            [
+              12,
+              14
+            ]
+          ],
+          "label": "Exodus 21:12–14"
+        }
+      ]
+    },
+    "1ki1-n90": {
+      "marker": "b",
+      "kind": "ref",
+      "anchor": "shall",
+      "html": "<p class=\"note-refs\">1 Sa. 14. 45. 2 Sa. 14. 11. Ac. 27. 34.</p>",
+      "citations": [
+        {
+          "book": "1SA",
+          "chapter": 14,
+          "verses": [
+            [
+              45,
+              45
+            ]
+          ],
+          "label": "1 Samuel 14:45"
+        },
+        {
+          "book": "2SA",
+          "chapter": 14,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "2 Samuel 14:11"
+        },
+        {
+          "book": "ACT",
+          "chapter": 27,
+          "verses": [
+            [
+              34,
+              34
+            ]
+          ],
+          "label": "Acts 27:34"
+        }
+      ]
+    },
+    "1ki1-n91": {
+      "marker": "c",
+      "kind": "ref",
+      "anchor": "wickedness",
+      "html": "<p class=\"note-refs\">Le. 19. 15. De. 1. 17. 2 Ch. 19. 7.</p>",
+      "citations": [
+        {
+          "book": "LEV",
+          "chapter": 19,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Leviticus 19:15"
+        },
+        {
+          "book": "DEU",
+          "chapter": 1,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Deuteronomy 1:17"
+        },
+        {
+          "book": "2CH",
+          "chapter": 19,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "2 Chronicles 19:7"
+        }
+      ]
+    },
+    "1ki1-n92": {
+      "marker": "1",
+      "kind": "note",
+      "anchor": "wickedness",
+      "html": "<p>Future plotting against Solomon’s government.—C.</p>",
+      "citations": []
+    },
+    "1ki1-n93": {
+      "marker": "d",
+      "kind": "ref",
+      "anchor": "Go",
+      "html": "<p class=\"note-refs\">Pr. 24. 21. Ezr. 7. 13, 14. Jn. 15. 14. 1 Co. 7. 20.</p>",
+      "citations": [
+        {
+          "book": "PRO",
+          "chapter": 24,
+          "verses": [
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "Proverbs 24:21"
+        },
+        {
+          "book": "EZR",
+          "chapter": 7,
+          "verses": [
+            [
+              13,
+              13
+            ],
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Ezra 7:13, 14"
+        },
+        {
+          "book": "JHN",
+          "chapter": 15,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "John 15:14"
+        },
+        {
+          "book": "1CO",
+          "chapter": 7,
+          "verses": [
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "1 Corinthians 7:20"
+        }
+      ]
+    }
+  },
+  "verseCommentary": {
+    "title": "CHAPTER I.",
+    "items": [
+      {
+        "heading": "[Ver. 1. King David was old.",
+        "paragraphs": [
+          "He was now about his 69th year. For he came to the throne at thirty, and reigned forty years; which extended to about a year after this period. He died therefore at an age comparatively young. But his fatigues in eluding Saul during his exile amongst the Philistines, his various harassing campaigns, but above all his family afflictions, might well bring on a premature old age, and wear out the most vigorous constitution. C.]"
+        ]
+      },
+      {
+        "heading": "Ver. 5. [Adonijah the son of Haggith exalted himself.",
+        "paragraphs": [
+          "The sons of David in order, were Amnon, slain by Absalom; Chileab, of whom there is no subsequent mention; Absalom, slain by Joab; and next Adonijah, who, as eldest, might now claim the throne, by right of orderly succession. C.]"
+        ]
+      }
+    ]
+  },
+  "plates": [
+    {
+      "sourcePdf": "vol2",
+      "pdfPage": 149,
+      "orientation": "upright",
+      "caption": "FOUNTAIN OF JOAB—THE KING'S POOL MENTIONED BY NEHEMIAH. [I. Kings, i : 9.]—“And Adonijah slew sheep and oxen and fat cattle by the stone of Zoheleth, which is by En-rogel, and called all his brethren the king's sons, and all the men of Judah the king's servants.” Joab's fountain is identical with En-rogel, which was for years identified with Bir Eyub south of the pool of Siloam, and at the union of the valleys of Hinnom and of Kedron. But according to Haskett Smith, M. Clermont-Ganneau recovered the stone of Zoheleth mentioned in I. Kings, i : 9, at a rocky plateau in the midst of the village of Silwan, which is known to-day in Arabic as Zhoheh. Thus it is thought that En-rogel or Joab's Fountain is identical with the Virgin's Fountain. This is thought also to be identical with the king's pool mentioned in Nehemiah, ii : 14, and is also thought to be the one called Solomon's reservoir by Josephus. This is between the pool of Siloam and the south side of the Temple.",
+      "ref": "1 Kings 1:9",
+      "image": "plates/vol2-p149.jpg"
+    }
+  ],
+  "reflections": {
+    "title": "Chapter I. Reflections.",
+    "paragraphs": [
+      "The strongest constitution of men quickly wastes of itself, and every project for retaining of strength or vigour is foolish and ineffectual. A burden of infirmities attends old age; and happy they who, in the views of it, have all things ready for an eternal state! Indulgent parents are commonly in their old age contemned and plagued by their children, especially such as they most indulged. Ambition of reigning leads many to trample on the ordinances of both God and men. And they are, in general, most fond of high stations who neither know the duties of them, nor consider the labour and vexation which attend them. Such as make their belly their god will side with any party that will feast them best. But how easily God defeats every project inconsistent with his promise, even when it seems fully secured! In times of danger every prudent mean ought to be used for averting it. And they who know God’s will should be zealous for the accomplishment of it.—While kings are often kept ignorant of things nearly concerning their kingdom and interest, usurpers will stick at no cruelty to fix themselves on a throne. But if the enemies of God’s people be alert and vigorous, their friends ought to be active and vigilant: and such as are weak, through infirmity, should be stirred up and encouraged. Our oaths should ever be remembered, and our consciences bound to fulfil them. Hearts truly grateful never forget God’s mercies, nor allow themselves to neglect opportunities of thankfully mentioning them. And it is extremely pleasant when aged saints take every opportunity of witnessing for God. What is right and seasonable should be done without delay: and that is most likely to prosper which is begun with dependence on God, and fervent prayer for his blessing. It is affection, not force, that can make dutiful subjects: and to leave church and state in a prosperous condition is the joy of a dying saint. What discouragement and danger attend a bad cause! And blustering traitors are often cowards when matters come to a crisis. How becoming is it when kings are ready to forgive those who have injured them! But much more astonishing is the pardoning mercy of our Lord Jesus to the guiltiest sinners who flee to his atonement, and prostrate themselves at his throne of grace."
+    ],
+    "continues": false
+  },
+  "prev": null,
+  "next": 2,
+  "source": {
+    "pages": "715, 716, 718"
+  }
+}

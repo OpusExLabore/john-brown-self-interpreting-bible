@@ -1,0 +1,914 @@
+{
+  "book": "1 Chronicles",
+  "bookCode": "1CH",
+  "chapter": 10,
+  "chapterLabel": "X",
+  "title": "1 Chronicles 10",
+  "summary": "<b>1</b> Saul’s overthrow and death. <b>8</b> The Philistines triumph over Saul. <b>11</b> The kindness shown by the men of Jabesh-gilead toward Saul and his sons. <b>13</b> Saul’s sin, for which the kingdom was translated from him to David.",
+  "verses": [
+    {
+      "n": 1,
+      "html": "Now[[1ch10-n01]] the [[1ch10-n02]]Philistines fought against Israel; and the men of Israel fled from before the Philistines, and fell down slain[[1ch10-n03]] in mount Gilboa."
+    },
+    {
+      "n": 2,
+      "html": "And the Philistines followed hard after Saul, and after his sons; and the Philistines slew [[1ch10-n04]]Jonathan, and [[1ch10-n05]]Abinadab, and Malchi-shua, the sons of Saul."
+    },
+    {
+      "n": 3,
+      "html": "And the battle went sore against Saul, and the [[1ch10-n06]]archers [[1ch10-n07]]hit him, and he was wounded of the archers."
+    },
+    {
+      "n": 4,
+      "html": "Then said Saul to his armourbearer, Draw thy sword, and thrust me through therewith; lest these uncircumcised come and [[1ch10-n08]]abuse me. But his armourbearer would not; for he was sore afraid.[[1ch10-n09]] So Saul took a sword, and fell upon it."
+    },
+    {
+      "n": 5,
+      "html": "And when his armourbearer saw that Saul was dead, he fell likewise on the sword,[[1ch10-n10]] and died."
+    },
+    {
+      "n": 6,
+      "html": "So Saul [[1ch10-n11]]died, and his three sons, and all his house died together.[[1ch10-n12]]"
+    },
+    {
+      "n": 7,
+      "html": "And when all the men of Israel that <em class=\"supplied\">were</em> in the valley saw that they fled, and that Saul and his sons were dead, then they forsook their cities, and fled: and the Philistines came and dwelt in them."
+    },
+    {
+      "n": 8,
+      "html": "And[[1ch10-n13]] it came to pass on the morrow, when the Philistines came to strip the slain, that they found Saul and his sons fallen in mount Gilboa."
+    },
+    {
+      "n": 9,
+      "html": "And when they had stripped him, they took his head, and his armour, and sent into the land of the Philistines round about, to carry tidings unto [[1ch10-n14]]their idols, and to the people."
+    },
+    {
+      "n": 10,
+      "html": "And they put his armour in the house of [[1ch10-n15]]their gods, and fastened his head in the temple of Dagon.[[1ch10-n16]]"
+    },
+    {
+      "n": 11,
+      "html": "And when all [[1ch10-n17]]Jabesh-gilead heard all that the Philistines had done to Saul,"
+    },
+    {
+      "n": 12,
+      "html": "They arose, all the valiant men, and took away the body of Saul, and the bodies of his sons, and brought them to Jabesh, and buried their bones under the [[1ch10-n18]]oak in Jabesh, and fasted[[1ch10-n19]] seven days.[[1ch10-n20]]"
+    },
+    {
+      "n": 13,
+      "html": "So Saul died for his transgression which he committed[[1ch10-n21]] against the LORD, [[1ch10-n22]]<em class=\"supplied\">even</em> against the word of the LORD, which he kept not, and also for asking <em class=\"supplied\">counsel</em> of <em class=\"supplied\">one that had</em> a familiar spirit, to [[1ch10-n23]]enquire <em class=\"supplied\">of it</em>;"
+    },
+    {
+      "n": 14,
+      "html": "And enquired not of the LORD:[[1ch10-n24]] therefore he slew him, and [[1ch10-n25]]turned the kingdom unto David the son of Jesse."
+    }
+  ],
+  "notes": {
+    "1ch10-n01": {
+      "marker": "1",
+      "kind": "note",
+      "anchor": "Now",
+      "html": "<p>The chief design of this book was to preserve the records of the house of David, which, though to a common eye much diminished by the captivity, yet grew more and more illustrious in the eyes of those who lived by faith, by the nearer approach of the Son of David. The writer therefore repeats not the history of Saul’s reign, but only of his death, which paved the way for David’s accession. The reader will find the same history in almost the same words in 1 Sa. 31. 1–13.—I.</p>",
+      "citations": [
+        {
+          "book": "1SA",
+          "chapter": 31,
+          "verses": [
+            [
+              1,
+              13
+            ]
+          ],
+          "label": "1 Samuel 31:1–13"
+        }
+      ]
+    },
+    "1ch10-n02": {
+      "marker": "a",
+      "kind": "ref",
+      "anchor": "Philistines",
+      "html": "<p class=\"note-refs\">1 Sa. 28. 1; xxxi. 2. 2 Sa. 1. 1–10.</p>",
+      "citations": [
+        {
+          "book": "1SA",
+          "chapter": 28,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "1 Samuel 28:1"
+        },
+        {
+          "book": "1SA",
+          "chapter": 2,
+          "verses": [
+            [
+              1,
+              36
+            ]
+          ],
+          "whole": true,
+          "label": "1 Samuel 2"
+        },
+        {
+          "book": "2SA",
+          "chapter": 1,
+          "verses": [
+            [
+              1,
+              10
+            ]
+          ],
+          "label": "2 Samuel 1:1–10"
+        }
+      ]
+    },
+    "1ch10-n03": {
+      "marker": "2",
+      "kind": "reading",
+      "anchor": "slain",
+      "html": "<p>Heb. <i>thrust through</i>.</p>",
+      "citations": []
+    },
+    "1ch10-n04": {
+      "marker": "b",
+      "kind": "ref",
+      "anchor": "Jonathan",
+      "html": "<p class=\"note-refs\">1 Sa. 31. 2. 2 Ki. 23. 29. Ec. 9. 1.</p>",
+      "citations": [
+        {
+          "book": "1SA",
+          "chapter": 31,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "1 Samuel 31:2"
+        },
+        {
+          "book": "2KI",
+          "chapter": 23,
+          "verses": [
+            [
+              29,
+              29
+            ]
+          ],
+          "label": "2 Kings 23:29"
+        },
+        {
+          "book": "ECC",
+          "chapter": 9,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Ecclesiastes 9:1"
+        }
+      ]
+    },
+    "1ch10-n05": {
+      "marker": "c",
+      "kind": "reading",
+      "anchor": "Abinadab",
+      "html": "<p>Or, <i>Ishui</i>, 1 Sa. 14. 49.</p>",
+      "citations": [
+        {
+          "book": "1SA",
+          "chapter": 14,
+          "verses": [
+            [
+              49,
+              49
+            ]
+          ],
+          "label": "1 Samuel 14:49"
+        }
+      ]
+    },
+    "1ch10-n06": {
+      "marker": "2",
+      "kind": "reading",
+      "anchor": "archers",
+      "html": "<p>Heb. <i>shooters with bows</i>.</p>",
+      "citations": []
+    },
+    "1ch10-n07": {
+      "marker": "d",
+      "kind": "reading",
+      "anchor": "hit",
+      "html": "<p>Heb. <i>found him</i>, 1 Sa. 31. 3.</p>",
+      "citations": [
+        {
+          "book": "1SA",
+          "chapter": 31,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "1 Samuel 31:3"
+        }
+      ]
+    },
+    "1ch10-n08": {
+      "marker": "e",
+      "kind": "reading",
+      "anchor": "abuse",
+      "html": "<p>Or, <i>mock me</i>, Ju. 16. 21; 9. 54. 1 Sa. 31. 4.</p>",
+      "citations": [
+        {
+          "book": "JDG",
+          "chapter": 16,
+          "verses": [
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "Judges 16:21"
+        },
+        {
+          "book": "JDG",
+          "chapter": 9,
+          "verses": [
+            [
+              54,
+              54
+            ]
+          ],
+          "label": "Judges 9:54"
+        },
+        {
+          "book": "1SA",
+          "chapter": 31,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "1 Samuel 31:4"
+        }
+      ]
+    },
+    "1ch10-n09": {
+      "marker": "3",
+      "kind": "note",
+      "anchor": "afraid",
+      "html": "<p>Not afraid of the deed he was called on to commit, but so panic-struck by the flight of the arrows that he would not attend to anything but his own safety.—C.</p>",
+      "citations": []
+    },
+    "1ch10-n10": {
+      "marker": "4",
+      "kind": "note",
+      "anchor": "sword",
+      "html": "<p>The Jewish tradition is, that this was Doeg, and if so, then both now fell by the same sword with which Doeg, at the command of Saul, had formerly murdered the priests of the Lord, 1 Sa. 22. 18. An instance of retribution frequently exemplified in history. So Haman died by the lofty gallows of his own erecting.—C.</p>",
+      "citations": [
+        {
+          "book": "1SA",
+          "chapter": 22,
+          "verses": [
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "1 Samuel 22:18"
+        }
+      ]
+    },
+    "1ch10-n11": {
+      "marker": "f",
+      "kind": "ref",
+      "anchor": "died",
+      "html": "<p class=\"note-refs\">1 Sa. 31. 6, 7. Ex. 20. 5; 34. 7. Nu. 14. 18.</p>",
+      "citations": [
+        {
+          "book": "1SA",
+          "chapter": 31,
+          "verses": [
+            [
+              6,
+              6
+            ],
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "1 Samuel 31:6, 7"
+        },
+        {
+          "book": "EXO",
+          "chapter": 20,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Exodus 20:5"
+        },
+        {
+          "book": "EXO",
+          "chapter": 34,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Exodus 34:7"
+        },
+        {
+          "book": "NUM",
+          "chapter": 14,
+          "verses": [
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Numbers 14:18"
+        }
+      ]
+    },
+    "1ch10-n12": {
+      "marker": "5",
+      "kind": "note",
+      "anchor": "together",
+      "html": "<p>Not all his descendants, but according to 1 Sa. 31. 6, ‘all his men,’ that is all his adults that were with him in the battle. C.—This does not mean his family, but his household servants (for Ishbosheth remained), or ‘all his men,’ as they are called in 1 Sa. 31. 6, that is, all who were present with him in the battle; and his family had received such a blow that it never recovered itself again.—I.</p>",
+      "citations": [
+        {
+          "book": "1SA",
+          "chapter": 31,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "1 Samuel 31:6"
+        }
+      ]
+    },
+    "1ch10-n13": {
+      "marker": "g",
+      "kind": "ref",
+      "anchor": "And",
+      "html": "<p class=\"note-refs\">1 Sa. 31. 8–10. 2 Sa. 1. 20.</p>",
+      "citations": [
+        {
+          "book": "1SA",
+          "chapter": 31,
+          "verses": [
+            [
+              8,
+              10
+            ]
+          ],
+          "label": "1 Samuel 31:8–10"
+        },
+        {
+          "book": "2SA",
+          "chapter": 1,
+          "verses": [
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "2 Samuel 1:20"
+        }
+      ]
+    },
+    "1ch10-n14": {
+      "marker": "h",
+      "kind": "ref",
+      "anchor": "their",
+      "html": "<p class=\"note-refs\">Ju. 16. 24. 2 Sa. 1. 20. Is. 48. 5.</p>",
+      "citations": [
+        {
+          "book": "JDG",
+          "chapter": 16,
+          "verses": [
+            [
+              24,
+              24
+            ]
+          ],
+          "label": "Judges 16:24"
+        },
+        {
+          "book": "2SA",
+          "chapter": 1,
+          "verses": [
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "2 Samuel 1:20"
+        },
+        {
+          "book": "ISA",
+          "chapter": 48,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Isaiah 48:5"
+        }
+      ]
+    },
+    "1ch10-n15": {
+      "marker": "i",
+      "kind": "ref",
+      "anchor": "their",
+      "html": "<p class=\"note-refs\">1 Sa. 5. 2. 1 Ki. 11. 5. Is. 48. 5.</p>",
+      "citations": [
+        {
+          "book": "1SA",
+          "chapter": 5,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "1 Samuel 5:2"
+        },
+        {
+          "book": "1KI",
+          "chapter": 11,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "1 Kings 11:5"
+        },
+        {
+          "book": "ISA",
+          "chapter": 48,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Isaiah 48:5"
+        }
+      ]
+    },
+    "1ch10-n16": {
+      "marker": "6",
+      "kind": "note",
+      "anchor": "Dagon",
+      "html": "<p>The heads of enemies are still the triumphal ornaments of the palaces of Mahomedans and the temples of idolaters.—C.</p>",
+      "citations": []
+    },
+    "1ch10-n17": {
+      "marker": "k",
+      "kind": "ref",
+      "anchor": "Jabesh-gilead",
+      "html": "<p class=\"note-refs\">1 Sa. 11. 1–11; 31. 11–13. 2 Sa. 2. 5, 6, with Ju. 21. 8–12.</p>",
+      "citations": [
+        {
+          "book": "1SA",
+          "chapter": 11,
+          "verses": [
+            [
+              1,
+              11
+            ]
+          ],
+          "label": "1 Samuel 11:1–11"
+        },
+        {
+          "book": "1SA",
+          "chapter": 31,
+          "verses": [
+            [
+              11,
+              13
+            ]
+          ],
+          "label": "1 Samuel 31:11–13"
+        },
+        {
+          "book": "2SA",
+          "chapter": 2,
+          "verses": [
+            [
+              5,
+              5
+            ],
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "2 Samuel 2:5, 6"
+        },
+        {
+          "book": "JDG",
+          "chapter": 21,
+          "verses": [
+            [
+              8,
+              12
+            ]
+          ],
+          "label": "Judges 21:8–12"
+        }
+      ]
+    },
+    "1ch10-n18": {
+      "marker": "l",
+      "kind": "ref",
+      "anchor": "oak",
+      "html": "<p class=\"note-refs\">Ge. 35. 8.</p>",
+      "citations": [
+        {
+          "book": "GEN",
+          "chapter": 35,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Genesis 35:8"
+        }
+      ]
+    },
+    "1ch10-n19": {
+      "marker": "m",
+      "kind": "ref",
+      "anchor": "fasted",
+      "html": "<p class=\"note-refs\">Ge. 50. 10. 2 Sa. 1. 12; 3. 35.</p>",
+      "citations": [
+        {
+          "book": "GEN",
+          "chapter": 50,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Genesis 50:10"
+        },
+        {
+          "book": "2SA",
+          "chapter": 1,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "2 Samuel 1:12"
+        },
+        {
+          "book": "2SA",
+          "chapter": 3,
+          "verses": [
+            [
+              35,
+              35
+            ]
+          ],
+          "label": "2 Samuel 3:35"
+        }
+      ]
+    },
+    "1ch10-n20": {
+      "marker": "7",
+      "kind": "note",
+      "anchor": "days",
+      "html": "<p>Not seven whole days of 24 hours each; but seven days from sunrise to sunset.—C.</p>",
+      "citations": []
+    },
+    "1ch10-n21": {
+      "marker": "8",
+      "kind": "note",
+      "anchor": "committed",
+      "html": "<p>That sickness and death are ‘the wages of sin,’ is the invariable doctrine of the Scripture. See 1 Co. 11. 30. 1 Jn. 5. 16. Even God’s dear children die, because ‘sin entered into the world, and death by sin; and so death passed upon all men, for that all have sinned,’ Ro. 5. 12. To them, however, it is deliverance; to the impenitent a judgment.—C.</p>",
+      "citations": [
+        {
+          "book": "1CO",
+          "chapter": 11,
+          "verses": [
+            [
+              30,
+              30
+            ]
+          ],
+          "label": "1 Corinthians 11:30"
+        },
+        {
+          "book": "1JN",
+          "chapter": 5,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "1 John 5:16"
+        },
+        {
+          "book": "ROM",
+          "chapter": 5,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Romans 5:12"
+        }
+      ]
+    },
+    "1ch10-n22": {
+      "marker": "n",
+      "kind": "ref",
+      "anchor": "even",
+      "html": "<p class=\"note-refs\">1 Sa. 13. 13; 15. 3, 23.</p>",
+      "citations": [
+        {
+          "book": "1SA",
+          "chapter": 13,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "1 Samuel 13:13"
+        },
+        {
+          "book": "1SA",
+          "chapter": 15,
+          "verses": [
+            [
+              3,
+              3
+            ],
+            [
+              23,
+              23
+            ]
+          ],
+          "label": "1 Samuel 15:3, 23"
+        }
+      ]
+    },
+    "1ch10-n23": {
+      "marker": "o",
+      "kind": "ref",
+      "anchor": "enquire",
+      "html": "<p class=\"note-refs\">1 Sa. 28. 7–20. 2 Ki. 21. 6; 1. 2. Ex. 22. 18. Le. 19. 26, 31; 20. 6. De. 18. 10–14. Is. 8. 19.</p>",
+      "citations": [
+        {
+          "book": "1SA",
+          "chapter": 28,
+          "verses": [
+            [
+              7,
+              20
+            ]
+          ],
+          "label": "1 Samuel 28:7–20"
+        },
+        {
+          "book": "2KI",
+          "chapter": 21,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "2 Kings 21:6"
+        },
+        {
+          "book": "2KI",
+          "chapter": 1,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "2 Kings 1:2"
+        },
+        {
+          "book": "EXO",
+          "chapter": 22,
+          "verses": [
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Exodus 22:18"
+        },
+        {
+          "book": "LEV",
+          "chapter": 19,
+          "verses": [
+            [
+              26,
+              26
+            ],
+            [
+              31,
+              31
+            ]
+          ],
+          "label": "Leviticus 19:26, 31"
+        },
+        {
+          "book": "LEV",
+          "chapter": 20,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Leviticus 20:6"
+        },
+        {
+          "book": "DEU",
+          "chapter": 18,
+          "verses": [
+            [
+              10,
+              14
+            ]
+          ],
+          "label": "Deuteronomy 18:10–14"
+        },
+        {
+          "book": "ISA",
+          "chapter": 8,
+          "verses": [
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Isaiah 8:19"
+        }
+      ]
+    },
+    "1ch10-n24": {
+      "marker": "9",
+      "kind": "note",
+      "anchor": "LORD",
+      "html": "<p>There is no contradiction between this statement and 1 Sa. 28. 6, where Saul is said to inquire of the Lord. He inquired, but not in faith; he asked, but he asked amiss, Ja. 1. 6, 7; 4. 8.—C.</p>",
+      "citations": [
+        {
+          "book": "1SA",
+          "chapter": 28,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "1 Samuel 28:6"
+        },
+        {
+          "book": "JAS",
+          "chapter": 1,
+          "verses": [
+            [
+              6,
+              6
+            ],
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "James 1:6, 7"
+        },
+        {
+          "book": "JAS",
+          "chapter": 4,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "James 4:8"
+        }
+      ]
+    },
+    "1ch10-n25": {
+      "marker": "p",
+      "kind": "ref",
+      "anchor": "turned",
+      "html": "<p class=\"note-refs\">1 Sa. 13. 14; 15. 28; 28. 17. 2 Sa. ii.–v. ch. xi. xii.</p>",
+      "citations": [
+        {
+          "book": "1SA",
+          "chapter": 13,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "1 Samuel 13:14"
+        },
+        {
+          "book": "1SA",
+          "chapter": 15,
+          "verses": [
+            [
+              28,
+              28
+            ]
+          ],
+          "label": "1 Samuel 15:28"
+        },
+        {
+          "book": "1SA",
+          "chapter": 28,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "1 Samuel 28:17"
+        },
+        {
+          "book": "2SA",
+          "chapter": 2,
+          "verses": [
+            [
+              1,
+              32
+            ]
+          ],
+          "whole": true,
+          "label": "2 Samuel 2"
+        },
+        {
+          "book": "1CH",
+          "chapter": 11,
+          "verses": [
+            [
+              1,
+              47
+            ]
+          ],
+          "whole": true,
+          "label": "1 Chronicles 11"
+        }
+      ]
+    }
+  },
+  "verseCommentary": {
+    "title": "CHAPTER X.",
+    "items": [
+      {
+        "heading": "Ver. 12.",
+        "paragraphs": [
+          "[The narrative of the defeat of Israel at Gilboa, and of the death of Saul and Jonathan, is almost verbatim the same as that in 1 Sa. xxxi. It is introduced here simply as a preface to the history of David's reign in Jerusalem. The anointing of David in Hebron, and his coronation and reign of seven years there, are dismissed in a very few words. The main object of the historian evidently is to narrate the achievements of David and his band of heroic followers, commencing with the siege and capture of Jerusalem. P.]"
+        ]
+      }
+    ]
+  },
+  "reflections": {
+    "title": "Chapter X. Reflections.",
+    "paragraphs": [
+      "Behold how God stains the pride of human glory! He is sovereign, but righteous and terrible, in all his judgments! The hands of sinners often make the snares with which themselves are caught. And disobedience to God, and intimacy with the devil, most certainly bring to ruin persons, families, and nations."
+    ],
+    "continues": false
+  },
+  "prev": 9,
+  "next": 11,
+  "source": {
+    "pages": "820-821"
+  }
+}

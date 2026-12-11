@@ -1,0 +1,242 @@
+{
+  "book": "Psalms",
+  "bookCode": "PSA",
+  "chapter": 131,
+  "chapterLabel": "CXXXI",
+  "title": "Psalms 131",
+  "summary": "<b>1</b> David, professing his humility, <b>3</b> exhorteth Israel to hope in God.",
+  "verses": [
+    {
+      "n": 1,
+      "html": "LORD, [[psa131-n01]]my heart is not haughty, nor mine eyes lofty; neither do I exercise[[psa131-n02]] myself in great matters, or in things too high[[psa131-n03]] for me."
+    },
+    {
+      "n": 2,
+      "html": "Surely I have behaved and quieted [[psa131-n04]]myself, [[psa131-n05]]as a child that is weaned of his mother: my soul <em class=\"supplied\">is</em> even as a weaned child."
+    },
+    {
+      "n": 3,
+      "html": "Let[[psa131-n06]] Israel hope in the LORD from henceforth[[psa131-n07]] and for ever."
+    }
+  ],
+  "notes": {
+    "psa131-n01": {
+      "marker": "b",
+      "kind": "ref",
+      "anchor": "my",
+      "html": "<p class=\"note-refs\">De. 17. 20; 9. 19. Pr. 6. 17; 21. 4; 30. 13. Job 42. 3.</p>",
+      "citations": [
+        {
+          "book": "DEU",
+          "chapter": 17,
+          "verses": [
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Deuteronomy 17:20"
+        },
+        {
+          "book": "DEU",
+          "chapter": 9,
+          "verses": [
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Deuteronomy 9:19"
+        },
+        {
+          "book": "PRO",
+          "chapter": 6,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Proverbs 6:17"
+        },
+        {
+          "book": "PRO",
+          "chapter": 21,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Proverbs 21:4"
+        },
+        {
+          "book": "PRO",
+          "chapter": 30,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "Proverbs 30:13"
+        },
+        {
+          "book": "JOB",
+          "chapter": 42,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Job 42:3"
+        }
+      ]
+    },
+    "psa131-n02": {
+      "marker": "1",
+      "kind": "reading",
+      "anchor": "exercise",
+      "html": "<p>Heb. <i>war</i>.</p>",
+      "citations": []
+    },
+    "psa131-n03": {
+      "marker": "2",
+      "kind": "reading",
+      "anchor": "high",
+      "html": "<p>Heb. <i>wonderful</i>.</p>",
+      "citations": []
+    },
+    "psa131-n04": {
+      "marker": "3",
+      "kind": "reading",
+      "anchor": "myself",
+      "html": "<p>Heb. <i>my soul</i>.</p>",
+      "citations": []
+    },
+    "psa131-n05": {
+      "marker": "c",
+      "kind": "ref",
+      "anchor": "as",
+      "html": "<p class=\"note-refs\">Mat. 18. 3. 1 Co. 14. 20.</p>",
+      "citations": [
+        {
+          "book": "MAT",
+          "chapter": 18,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Matthew 18:3"
+        },
+        {
+          "book": "1CO",
+          "chapter": 14,
+          "verses": [
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "1 Corinthians 14:20"
+        }
+      ]
+    },
+    "psa131-n06": {
+      "marker": "d",
+      "kind": "ref",
+      "anchor": "Let",
+      "html": "<p class=\"note-refs\">Ps. 130. 7; 71. 14; 146. 5–10. He. 3. 6. 1 Pe. 1. 13.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 130,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Psalms 130:7"
+        },
+        {
+          "book": "PSA",
+          "chapter": 71,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Psalms 71:14"
+        },
+        {
+          "book": "PSA",
+          "chapter": 146,
+          "verses": [
+            [
+              5,
+              10
+            ]
+          ],
+          "label": "Psalms 146:5–10"
+        },
+        {
+          "book": "HEB",
+          "chapter": 3,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Hebrews 3:6"
+        },
+        {
+          "book": "1PE",
+          "chapter": 1,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "1 Peter 1:13"
+        }
+      ]
+    },
+    "psa131-n07": {
+      "marker": "4",
+      "kind": "reading",
+      "anchor": "henceforth",
+      "html": "<p>Heb. <i>from now</i>.</p>",
+      "citations": []
+    }
+  },
+  "verseCommentary": {
+    "title": "PSALM CXXXI.",
+    "items": [
+      {
+        "heading": "Ver. 1.",
+        "paragraphs": [
+          "My heart is not haughty. The true description of him who said, ‘Come unto me, all ye that labour and are heavy laden,’ ‘learn of me, for I am meek and lowly in heart, and ye shall find rest unto your souls,’ Mat. 11, 28, 29. C."
+        ]
+      }
+    ]
+  },
+  "reflections": {
+    "title": "Chapter CXXXI. Reflections.",
+    "paragraphs": [
+      "Humility is the ornament of every station. A child-like spirit, meek and weaned from the things of this world, is a good symptom of a gracious heart. But to wade out of our depth, either in religion, learning, or power, is dangerous. And proud looks show a proud heart. If we are in trouble, let us patiently hope and wait till God bring us out of it. They who hope in Jesus Christ, and wait for his salvation, shall partake of it in time and in eternity."
+    ],
+    "continues": false
+  },
+  "prev": 130,
+  "next": 132,
+  "source": {
+    "pages": "1072"
+  }
+}

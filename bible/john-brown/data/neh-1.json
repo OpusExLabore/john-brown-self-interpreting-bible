@@ -1,0 +1,910 @@
+{
+  "book": "Nehemiah",
+  "bookCode": "NEH",
+  "chapter": 1,
+  "chapterLabel": "I",
+  "title": "Nehemiah 1",
+  "bookIntroduction": {
+    "title": "THE BOOK OF NEHEMIAH",
+    "paragraphs": [
+      "Was probably written by himself. It commences twelve years after the dissolution of the unhallowed marriages; and, including at least twelve years of historical account, reaches to about the hundred and fourth after the return from Babylon. It represents (1) Nehemiah’s deep concern for the desolations of Jerusalem, and the commission he obtained from king Artaxerxes to rebuild the wall of it, i. ii. (2) His building of the wall and dedicating it, notwithstanding great opposition from the heathens around, iii. iv. vi. xii. 27–43. (3) His redressing the people’s grievances, their debts, and mortgages, v. (4) His taking account of those who returned from Babylon, vii. (5) His care to promote the solemn reading of the law, fasting, and renovation of their covenant with God, viii.–x. (6) His care to replenish Jerusalem, and settle the priests, Levites, singers, and porters in their proper work, xi. xii. (7) His care to check unhallowed marriages, procure the Levites their provision, and restrain profanation of the Sabbath, xiii."
+    ]
+  },
+  "summary": "<b>1</b> Nehemiah, informed by Hanani concerning the afflicted state of Jerusalem, mourneth, fasteth, and prayeth. <b>5</b> His prayer.",
+  "verses": [
+    {
+      "n": 1,
+      "html": "The words of [[neh1-n01]]Nehemiah the son of Hachaliah. And it came to pass in [[neh1-n02]]the month Chisleu, in the [[neh1-n03]]twentieth year, as I was in Shushan[[neh1-n04]] the palace,"
+    },
+    {
+      "n": 2,
+      "html": "That [[neh1-n05]]Hanani, one of my brethren, came, he and <em class=\"supplied\">certain</em> men of Judah; and I asked them concerning the Jews that had escaped, which were left of the captivity, and concerning Jerusalem."
+    },
+    {
+      "n": 3,
+      "html": "And they said unto me, The remnant that are left of the captivity there in the [[neh1-n06]]province <em class=\"supplied\">are</em> [[neh1-n07]]in great affliction and reproach: the wall of Jerusalem also [[neh1-n08]]<em class=\"supplied\">is</em> broken down, and the gates thereof are burned with fire."
+    },
+    {
+      "n": 4,
+      "html": "And it came to pass, when I heard these words, that I [[neh1-n09]]sat down and wept, and mourned <em class=\"supplied\">certain</em> days, and fasted, and prayed before the God of heaven,[[neh1-n10]]"
+    },
+    {
+      "n": 5,
+      "html": "And said, I beseech thee, [[neh1-n11]]O LORD God of heaven, the great and terrible God, [[neh1-n12]]that keepeth covenant and mercy for them that love him and observe his commandments:"
+    },
+    {
+      "n": 6,
+      "html": "Let [[neh1-n13]]thine ear now be attentive, and thine eyes open, that thou mayest hear the prayer of thy servant, which I pray before thee now, day[[neh1-n14]] and night, for the children of Israel thy servants, and [[neh1-n15]]confess the sins of the children of Israel, which we have sinned against thee: both I and my father’s house have sinned."
+    },
+    {
+      "n": 7,
+      "html": "We [[neh1-n16]]have dealt very corruptly against thee, and have not kept the commandments, nor the statutes, nor the judgments, which thou commandedst thy servant Moses."
+    },
+    {
+      "n": 8,
+      "html": "Remember,[[neh1-n17]] I beseech thee, the word that thou commandedst thy servant Moses, saying, <em class=\"supplied\">If</em> ye transgress, I will scatter you abroad among the nations:[[neh1-n18]]"
+    },
+    {
+      "n": 9,
+      "html": "But <em class=\"supplied\">if</em> ye turn unto me, and keep my commandments, and do them; though there were of you cast out unto the uttermost part of the heaven, <em class=\"supplied\">yet</em> will I gather them from thence, and will bring them unto the [[neh1-n19]]place that I have chosen to set my name there."
+    },
+    {
+      "n": 10,
+      "html": "Now these <em class=\"supplied\">are</em> [[neh1-n20]]thy servants and thy people, whom thou hast redeemed by thy great power, and by thy strong hand."
+    },
+    {
+      "n": 11,
+      "html": "O Lord, I beseech thee, let now thine ear be attentive to the prayer of thy servant, and to the prayer of thy servants, who desire to fear thy name: and prosper, I pray thee, thy servant this day, and grant him mercy in the sight of this man.[[neh1-n21]] For I was the king’s cupbearer.[[neh1-n22]]"
+    }
+  ],
+  "notes": {
+    "neh1-n01": {
+      "marker": "a",
+      "kind": "ref",
+      "anchor": "Nehemiah",
+      "html": "<p class=\"note-refs\">ch. 10. 1.</p>",
+      "citations": [
+        {
+          "book": "NEH",
+          "chapter": 10,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Nehemiah 10:1"
+        }
+      ]
+    },
+    "neh1-n02": {
+      "marker": "b",
+      "kind": "ref",
+      "anchor": "the",
+      "html": "<p class=\"note-refs\">Ezr. 10. 9. Zec. 7. 1.</p>",
+      "citations": [
+        {
+          "book": "EZR",
+          "chapter": 10,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Ezra 10:9"
+        },
+        {
+          "book": "ZEC",
+          "chapter": 7,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Zechariah 7:1"
+        }
+      ]
+    },
+    "neh1-n03": {
+      "marker": "c",
+      "kind": "note",
+      "anchor": "twentieth",
+      "html": "<p>Of Artaxerxes, Ezr. 7. 7. ch. 2. 1.</p>",
+      "citations": [
+        {
+          "book": "EZR",
+          "chapter": 7,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Ezra 7:7"
+        },
+        {
+          "book": "NEH",
+          "chapter": 2,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Nehemiah 2:1"
+        }
+      ]
+    },
+    "neh1-n04": {
+      "marker": "1",
+      "kind": "note",
+      "anchor": "Shushan",
+      "html": "<p>Shushan or Susa, one of the ancient capitals of Persia, being the winter residence of the kings. It was taken by Alexander of Macedon, with all the chief treasures of the empire. The city called Shuster is now supposed to occupy its site.—C.</p>",
+      "citations": []
+    },
+    "neh1-n05": {
+      "marker": "d",
+      "kind": "ref",
+      "anchor": "Hanani",
+      "html": "<p class=\"note-refs\">ch. 7. 2.</p>",
+      "citations": [
+        {
+          "book": "NEH",
+          "chapter": 7,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Nehemiah 7:2"
+        }
+      ]
+    },
+    "neh1-n06": {
+      "marker": "e",
+      "kind": "ref",
+      "anchor": "province",
+      "html": "<p class=\"note-refs\">Ezr. 2. 1; 5. 8.</p>",
+      "citations": [
+        {
+          "book": "EZR",
+          "chapter": 2,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Ezra 2:1"
+        },
+        {
+          "book": "EZR",
+          "chapter": 5,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Ezra 5:8"
+        }
+      ]
+    },
+    "neh1-n07": {
+      "marker": "f",
+      "kind": "ref",
+      "anchor": "in",
+      "html": "<p class=\"note-refs\">Is. 32. 10. Ps. 44. 11–16.</p>",
+      "citations": [
+        {
+          "book": "ISA",
+          "chapter": 32,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Isaiah 32:10"
+        },
+        {
+          "book": "PSA",
+          "chapter": 44,
+          "verses": [
+            [
+              11,
+              16
+            ]
+          ],
+          "label": "Psalms 44:11–16"
+        }
+      ]
+    },
+    "neh1-n08": {
+      "marker": "g",
+      "kind": "ref",
+      "anchor": "is",
+      "html": "<p class=\"note-refs\">2 Ki. 25. 10. Je. 5. 10; 39. 8; 52. 13.</p>",
+      "citations": [
+        {
+          "book": "2KI",
+          "chapter": 25,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "2 Kings 25:10"
+        },
+        {
+          "book": "JER",
+          "chapter": 5,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Jeremiah 5:10"
+        },
+        {
+          "book": "JER",
+          "chapter": 39,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Jeremiah 39:8"
+        },
+        {
+          "book": "JER",
+          "chapter": 52,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "Jeremiah 52:13"
+        }
+      ]
+    },
+    "neh1-n09": {
+      "marker": "h",
+      "kind": "ref",
+      "anchor": "sat",
+      "html": "<p class=\"note-refs\">1 Sa. 4. 19, 22. Zep. 3. 18. Ro. 12. 15. Ps. 69. 9. La. 2. 10. Ezr. ix. Da. ix.</p>",
+      "citations": [
+        {
+          "book": "1SA",
+          "chapter": 4,
+          "verses": [
+            [
+              19,
+              19
+            ],
+            [
+              22,
+              22
+            ]
+          ],
+          "label": "1 Samuel 4:19, 22"
+        },
+        {
+          "book": "ZEP",
+          "chapter": 3,
+          "verses": [
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Zephaniah 3:18"
+        },
+        {
+          "book": "ROM",
+          "chapter": 12,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Romans 12:15"
+        },
+        {
+          "book": "PSA",
+          "chapter": 69,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Psalms 69:9"
+        },
+        {
+          "book": "LAM",
+          "chapter": 2,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Lamentations 2:10"
+        },
+        {
+          "book": "EZR",
+          "chapter": 9,
+          "verses": [
+            [
+              1,
+              15
+            ]
+          ],
+          "whole": true,
+          "label": "Ezra 9"
+        },
+        {
+          "book": "DAN",
+          "chapter": 9,
+          "verses": [
+            [
+              1,
+              27
+            ]
+          ],
+          "whole": true,
+          "label": "Daniel 9"
+        }
+      ]
+    },
+    "neh1-n10": {
+      "marker": "2",
+      "kind": "note",
+      "anchor": "heaven",
+      "html": "<p>Genuine patriotism consists in grief for our country’s sins and sufferings, with deep humiliation and earnest prayer before God for their pardon and deliverance.—C.</p>",
+      "citations": []
+    },
+    "neh1-n11": {
+      "marker": "i",
+      "kind": "ref",
+      "anchor": "O",
+      "html": "<p class=\"note-refs\">ch. 4. 14. De. 7. 21. 1 Ch. 17. 21. Ps. 47. 2.</p>",
+      "citations": [
+        {
+          "book": "NEH",
+          "chapter": 4,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Nehemiah 4:14"
+        },
+        {
+          "book": "DEU",
+          "chapter": 7,
+          "verses": [
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "Deuteronomy 7:21"
+        },
+        {
+          "book": "1CH",
+          "chapter": 17,
+          "verses": [
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "1 Chronicles 17:21"
+        },
+        {
+          "book": "PSA",
+          "chapter": 47,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Psalms 47:2"
+        }
+      ]
+    },
+    "neh1-n12": {
+      "marker": "k",
+      "kind": "ref",
+      "anchor": "that",
+      "html": "<p class=\"note-refs\">Da. 9. 4. De. 7. 9, 12. 1 Ki. 8. 22. Ex. 20. 6. ch. 9. 32. Ps. 89. 2, 28, 33, 34.</p>",
+      "citations": [
+        {
+          "book": "DAN",
+          "chapter": 9,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Daniel 9:4"
+        },
+        {
+          "book": "DEU",
+          "chapter": 7,
+          "verses": [
+            [
+              9,
+              9
+            ],
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Deuteronomy 7:9, 12"
+        },
+        {
+          "book": "1KI",
+          "chapter": 8,
+          "verses": [
+            [
+              22,
+              22
+            ]
+          ],
+          "label": "1 Kings 8:22"
+        },
+        {
+          "book": "EXO",
+          "chapter": 20,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Exodus 20:6"
+        },
+        {
+          "book": "NEH",
+          "chapter": 9,
+          "verses": [
+            [
+              32,
+              32
+            ]
+          ],
+          "label": "Nehemiah 9:32"
+        },
+        {
+          "book": "PSA",
+          "chapter": 89,
+          "verses": [
+            [
+              2,
+              2
+            ],
+            [
+              28,
+              28
+            ],
+            [
+              33,
+              33
+            ],
+            [
+              34,
+              34
+            ]
+          ],
+          "label": "Psalms 89:2, 28, 33, 34"
+        }
+      ]
+    },
+    "neh1-n13": {
+      "marker": "m",
+      "kind": "ref",
+      "anchor": "thine",
+      "html": "<p class=\"note-refs\">1 Ki. 8. 29. Ps. 34. 15; 130. 2; 119. 132. ver. 11.</p>",
+      "citations": [
+        {
+          "book": "1KI",
+          "chapter": 8,
+          "verses": [
+            [
+              29,
+              29
+            ]
+          ],
+          "label": "1 Kings 8:29"
+        },
+        {
+          "book": "PSA",
+          "chapter": 34,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Psalms 34:15"
+        },
+        {
+          "book": "PSA",
+          "chapter": 130,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Psalms 130:2"
+        },
+        {
+          "book": "PSA",
+          "chapter": 119,
+          "verses": [
+            [
+              132,
+              132
+            ]
+          ],
+          "label": "Psalms 119:132"
+        },
+        {
+          "book": "NEH",
+          "chapter": 1,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Nehemiah 1:11"
+        }
+      ]
+    },
+    "neh1-n14": {
+      "marker": "n",
+      "kind": "ref",
+      "anchor": "day",
+      "html": "<p class=\"note-refs\">Ps. 55. 17. Ep. 6. 18. Lu. 18. 1–7.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 55,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Psalms 55:17"
+        },
+        {
+          "book": "EPH",
+          "chapter": 6,
+          "verses": [
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Ephesians 6:18"
+        },
+        {
+          "book": "LUK",
+          "chapter": 18,
+          "verses": [
+            [
+              1,
+              7
+            ]
+          ],
+          "label": "Luke 18:1–7"
+        }
+      ]
+    },
+    "neh1-n15": {
+      "marker": "o",
+      "kind": "ref",
+      "anchor": "confess",
+      "html": "<p class=\"note-refs\">Le. 26. 40, 41. Je. 3. 13. Ps. 51. 4.</p>",
+      "citations": [
+        {
+          "book": "LEV",
+          "chapter": 26,
+          "verses": [
+            [
+              40,
+              40
+            ],
+            [
+              41,
+              41
+            ]
+          ],
+          "label": "Leviticus 26:40, 41"
+        },
+        {
+          "book": "JER",
+          "chapter": 3,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "Jeremiah 3:13"
+        },
+        {
+          "book": "PSA",
+          "chapter": 51,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Psalms 51:4"
+        }
+      ]
+    },
+    "neh1-n16": {
+      "marker": "p",
+      "kind": "ref",
+      "anchor": "have",
+      "html": "<p class=\"note-refs\">Da. 9. 4–16. Ezr. 9. 5–15.</p>",
+      "citations": [
+        {
+          "book": "DAN",
+          "chapter": 9,
+          "verses": [
+            [
+              4,
+              16
+            ]
+          ],
+          "label": "Daniel 9:4–16"
+        },
+        {
+          "book": "EZR",
+          "chapter": 9,
+          "verses": [
+            [
+              5,
+              15
+            ]
+          ],
+          "label": "Ezra 9:5–15"
+        }
+      ]
+    },
+    "neh1-n17": {
+      "marker": "q",
+      "kind": "ref",
+      "anchor": "Remember",
+      "html": "<p class=\"note-refs\">Ps. 119. 49; 105. 8. Is. 43. 26.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 119,
+          "verses": [
+            [
+              49,
+              49
+            ]
+          ],
+          "label": "Psalms 119:49"
+        },
+        {
+          "book": "PSA",
+          "chapter": 105,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Psalms 105:8"
+        },
+        {
+          "book": "ISA",
+          "chapter": 43,
+          "verses": [
+            [
+              26,
+              26
+            ]
+          ],
+          "label": "Isaiah 43:26"
+        }
+      ]
+    },
+    "neh1-n18": {
+      "marker": "3",
+      "kind": "note",
+      "anchor": "nations",
+      "html": "<p>A voice directly from heaven is not more decisive of a divine revelation than is the voice of prophecy and its historic fulfilment. Accordingly God has been pleased to spread this evidence over the history of the four great empires, the Assyrian, the Persian, the Grecian, and Roman, but to concentrate it chiefly upon the history of the Jews, whose whole condition, past and present, has been made the continual theme of prophetic announcement; and thus their separation, their captivities, their scattering abroad, with their still unsettled condition, are all prophecies whose literal fulfilment constitutes such irresistible evidence of the divine origin of the Scriptures that contain them, that reason must acknowledge they came from God.—C.</p>",
+      "citations": []
+    },
+    "neh1-n19": {
+      "marker": "r",
+      "kind": "ref",
+      "anchor": "place",
+      "html": "<p class=\"note-refs\">Ps. 78. 68, 69; 132. 13, 14. 2 Ch. 6. 6.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 78,
+          "verses": [
+            [
+              68,
+              68
+            ],
+            [
+              69,
+              69
+            ]
+          ],
+          "label": "Psalms 78:68, 69"
+        },
+        {
+          "book": "PSA",
+          "chapter": 132,
+          "verses": [
+            [
+              13,
+              13
+            ],
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Psalms 132:13, 14"
+        },
+        {
+          "book": "2CH",
+          "chapter": 6,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "2 Chronicles 6:6"
+        }
+      ]
+    },
+    "neh1-n20": {
+      "marker": "s",
+      "kind": "ref",
+      "anchor": "thy",
+      "html": "<p class=\"note-refs\">Ex. 19. 5–7; 6. 1; 13. 9; 14. 8; 32. 11.</p>",
+      "citations": [
+        {
+          "book": "EXO",
+          "chapter": 19,
+          "verses": [
+            [
+              5,
+              7
+            ]
+          ],
+          "label": "Exodus 19:5–7"
+        },
+        {
+          "book": "EXO",
+          "chapter": 6,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Exodus 6:1"
+        },
+        {
+          "book": "EXO",
+          "chapter": 13,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Exodus 13:9"
+        },
+        {
+          "book": "EXO",
+          "chapter": 14,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Exodus 14:8"
+        },
+        {
+          "book": "EXO",
+          "chapter": 32,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Exodus 32:11"
+        }
+      ]
+    },
+    "neh1-n21": {
+      "marker": "4",
+      "kind": "note",
+      "anchor": "man",
+      "html": "<p>Nehemiah prepared for a noble and patriotic enterprise by a humble and penitent confession of sin, and an earnest supplication for divine mercy, guidance, and strength. The act which is prompted by the love of God, initiated by earnest prayer, and prosecuted in faith, will and must eventually succeed.—P.</p>",
+      "citations": []
+    },
+    "neh1-n22": {
+      "marker": "5",
+      "kind": "note",
+      "anchor": "cupbearer",
+      "html": "<p>This was an office of great dignity at the court of the Medes and Persians. The person holding it was the chief confidant of the monarch, and introduced or excluded petitioners at his pleasure; it was consequently an office of great emolument, which will account for the vast riches of Nehemiah, of which he made such pious and generous use. See Herodotus, <i>Thalia</i>, 34; Xenop. <i>Cyrop.</i> l. 3.—C.</p>",
+      "citations": [
+        {
+          "book": "NEH",
+          "chapter": 3,
+          "verses": [
+            [
+              1,
+              32
+            ]
+          ],
+          "whole": true,
+          "label": "Nehemiah 3"
+        }
+      ]
+    }
+  },
+  "verseCommentary": {
+    "title": "CHAPTER I.",
+    "items": [
+      {
+        "heading": "[Ver. 1. Nehemiah the son of Hachaliah.",
+        "paragraphs": [
+          "Some have supposed that Nehemiah was descended from a priestly family, because it is said in ch. 10. 8, after a list of names, ‘these were the priests.’ Nehemiah is the first name on the list; but a careful examination shows that his name was placed at the head not because he was a priest, but because he was Tirshatha, or recognized leader of the nation. In the translation of 2 Mac. 1. 21 he is called ‘Nehemiah the priest.’ This, however, is an error, for the Greek has it, ‘Nehemiah ordered the priests.’ He was probably of the tribe of Judah, and perhaps of the royal house of David, as his forefathers were buried at Jerusalem. Nehemiah was a man distinguished for piety, energy, tact, and courage. With the single exception of Ezra he conferred more signal benefits upon his country than any man of that age. He found the people oppressed, the country desolate, the walls of Jerusalem in ruins. He rebuilt the walls, and thus laid the foundation of national independence. By his vigilance and prudence he overcame the opposition of powerful enemies; and by the example of his energy and courage he roused the Jews from their ignominious lethargy. ‘For pure and disinterested patriotism Nehemiah stands unrivalled. But in nothing was he more remarkable than for his piety, and the singleness of eye with which he walked before God. He seems to have undertaken everything in dependence upon God, with prayer for his blessing and guidance, and to have sought his reward only from God.’—Shushan the palace. Shushan was one of the most ancient cities in the world. It was the capital of the Elam mentioned in Ge. 14. 1. It was successively under the dominion of the Assyrians, Babylonians, and Persians. It became metropolis of the Persian empire, and was the scene of the romantic story of Esther. Its site is now marked by the extensive ruins of Sus, which cover a wide extent of plain between the rivers Eulæus and Shapur. See note on Es. 1. 2. P.]"
+        ]
+      }
+    ]
+  },
+  "reflections": {
+    "title": "Chapter I. Reflections.",
+    "paragraphs": [
+      "Sad defects still remain in the militant church. But whenever God has work to be done, he can easily find or qualify instruments for it. Lively saints may often be found where we could least expect them—courts not excepted. And no dignity or distance can make such a one careless of the honour of the church of God.",
+      "The poverty or persecution which discourages others awakens his zeal and concern. In seasons of public or private distress, fasting and tears should accompany our prayers. It is a great relief for a sorrowful spirit to pour out its complaints into the bosom of a compassionate God. While we have a God in Christ to go to, our case is never desperate. And if he pour out upon us his Spirit of grace and supplication, he will certainly hear us.",
+      "Let us then, with holy and believing awe of his greatness and grace, rest on the stability of his promise. And let candid confessions of our sins and unworthiness attend our supplications for mercy. It is infinitely encouraging to us that we have to deal with a God who is our own God; a God who has done great things for us, and has pledged his promise to do more. Let us therefore put our own, and the hearts of all connected with the welfare of Zion, into his hand."
+    ],
+    "continues": false
+  },
+  "prev": null,
+  "next": 2,
+  "source": {
+    "pages": "907-908"
+  }
+}

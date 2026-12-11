@@ -1,0 +1,529 @@
+{
+  "book": "Psalms",
+  "bookCode": "PSA",
+  "chapter": 43,
+  "chapterLabel": "XLIII",
+  "title": "Psalms 43",
+  "summary": "<b>1</b> The psalmist, praying to be restored to the temple, promiseth to serve God joyfully. <b>5</b> He encourageth his soul to trust in God.",
+  "verses": [
+    {
+      "n": 1,
+      "html": "Judge[[psa43-n01]] me,[[psa43-n02]] O God, and plead my cause against an ungodly[[psa43-n03]] nation: O deliver me from the deceitful and unjust man.[[psa43-n04]]"
+    },
+    {
+      "n": 2,
+      "html": "For thou <em class=\"supplied\">art</em>[[psa43-n05]] the God of my strength: [[psa43-n06]]why dost thou cast me off? why go I mourning because of the oppression of the enemy?"
+    },
+    {
+      "n": 3,
+      "html": "O send out thy [[psa43-n07]]light and thy truth: let them lead me; let them bring me unto thy [[psa43-n08]]holy hill, and to thy tabernacles."
+    },
+    {
+      "n": 4,
+      "html": "Then[[psa43-n09]] will I go unto the altar of God, unto God my exceeding joy:[[psa43-n10]] yea, [[psa43-n11]]upon the harp will I praise thee, O God my God."
+    },
+    {
+      "n": 5,
+      "html": "Why[[psa43-n12]] art thou cast down, O my soul? and why art thou disquieted within me? hope in God: for I shall yet praise him, <em class=\"supplied\">who is</em> the health of my countenance, and my God."
+    }
+  ],
+  "notes": {
+    "psa43-n01": {
+      "marker": "2",
+      "kind": "note",
+      "anchor": "Judge",
+      "html": "<p><i>Judge</i>. Who but the Christ would venture to call for judgment?—C.</p>",
+      "citations": []
+    },
+    "psa43-n02": {
+      "marker": "a",
+      "kind": "ref",
+      "anchor": "me",
+      "html": "<p class=\"note-refs\">Ps. 7. 8; 35. 1; 75. 7. 1 Pe. 4. 19.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 7,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Psalms 7:8"
+        },
+        {
+          "book": "PSA",
+          "chapter": 35,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Psalms 35:1"
+        },
+        {
+          "book": "PSA",
+          "chapter": 75,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Psalms 75:7"
+        },
+        {
+          "book": "1PE",
+          "chapter": 4,
+          "verses": [
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "1 Peter 4:19"
+        }
+      ]
+    },
+    "psa43-n03": {
+      "marker": "3",
+      "kind": "reading",
+      "anchor": "ungodly",
+      "html": "<p>Or, <i>unmerciful</i>.</p>",
+      "citations": []
+    },
+    "psa43-n04": {
+      "marker": "4",
+      "kind": "reading",
+      "anchor": "man",
+      "html": "<p>Heb. <i>from a man of deceit and iniquity</i>, 1 Sa. xviii. xxiv. 2 Sa. 15. 31; 16. 23.</p>",
+      "citations": [
+        {
+          "book": "1SA",
+          "chapter": 18,
+          "verses": [
+            [
+              1,
+              30
+            ]
+          ],
+          "whole": true,
+          "label": "1 Samuel 18"
+        },
+        {
+          "book": "2SA",
+          "chapter": 15,
+          "verses": [
+            [
+              31,
+              31
+            ]
+          ],
+          "label": "2 Samuel 15:31"
+        },
+        {
+          "book": "2SA",
+          "chapter": 16,
+          "verses": [
+            [
+              23,
+              23
+            ]
+          ],
+          "label": "2 Samuel 16:23"
+        }
+      ]
+    },
+    "psa43-n05": {
+      "marker": "b",
+      "kind": "ref",
+      "anchor": "art",
+      "html": "<p class=\"note-refs\">Ex. 15. 2. Is. 26. 4; 12. 2; 40. 31. Zec. 10. 12.</p>",
+      "citations": [
+        {
+          "book": "EXO",
+          "chapter": 15,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Exodus 15:2"
+        },
+        {
+          "book": "ISA",
+          "chapter": 26,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Isaiah 26:4"
+        },
+        {
+          "book": "ISA",
+          "chapter": 12,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Isaiah 12:2"
+        },
+        {
+          "book": "ISA",
+          "chapter": 40,
+          "verses": [
+            [
+              31,
+              31
+            ]
+          ],
+          "label": "Isaiah 40:31"
+        },
+        {
+          "book": "ZEC",
+          "chapter": 10,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Zechariah 10:12"
+        }
+      ]
+    },
+    "psa43-n06": {
+      "marker": "c",
+      "kind": "ref",
+      "anchor": "why",
+      "html": "<p class=\"note-refs\">Ps. 42. 9.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 42,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Psalms 42:9"
+        }
+      ]
+    },
+    "psa43-n07": {
+      "marker": "d",
+      "kind": "ref",
+      "anchor": "light",
+      "html": "<p class=\"note-refs\">Ps. 119. 49, 50. 2 Sa. 7. 25. Mi. 7. 20.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 119,
+          "verses": [
+            [
+              49,
+              49
+            ],
+            [
+              50,
+              50
+            ]
+          ],
+          "label": "Psalms 119:49, 50"
+        },
+        {
+          "book": "2SA",
+          "chapter": 7,
+          "verses": [
+            [
+              25,
+              25
+            ]
+          ],
+          "label": "2 Samuel 7:25"
+        },
+        {
+          "book": "MIC",
+          "chapter": 7,
+          "verses": [
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Micah 7:20"
+        }
+      ]
+    },
+    "psa43-n08": {
+      "marker": "e",
+      "kind": "ref",
+      "anchor": "holy",
+      "html": "<p class=\"note-refs\">Ps. 2. 6; 78. 68.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 2,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Psalms 2:6"
+        },
+        {
+          "book": "PSA",
+          "chapter": 78,
+          "verses": [
+            [
+              68,
+              68
+            ]
+          ],
+          "label": "Psalms 78:68"
+        }
+      ]
+    },
+    "psa43-n09": {
+      "marker": "g",
+      "kind": "ref",
+      "anchor": "Then",
+      "html": "<p class=\"note-refs\">Ps. 66. 13–15; 116. 14, 17–19.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 66,
+          "verses": [
+            [
+              13,
+              15
+            ]
+          ],
+          "label": "Psalms 66:13–15"
+        },
+        {
+          "book": "PSA",
+          "chapter": 116,
+          "verses": [
+            [
+              14,
+              14
+            ],
+            [
+              17,
+              19
+            ]
+          ],
+          "label": "Psalms 116:14, 17–19"
+        }
+      ]
+    },
+    "psa43-n10": {
+      "marker": "5",
+      "kind": "reading",
+      "anchor": "joy",
+      "html": "<p>Heb. <i>the gladness of my joy</i>, Is. 61. 10; 12. 1–6. Hab. 3. 17, 18.</p>",
+      "citations": [
+        {
+          "book": "ISA",
+          "chapter": 61,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Isaiah 61:10"
+        },
+        {
+          "book": "ISA",
+          "chapter": 12,
+          "verses": [
+            [
+              1,
+              6
+            ]
+          ],
+          "label": "Isaiah 12:1–6"
+        },
+        {
+          "book": "HAB",
+          "chapter": 3,
+          "verses": [
+            [
+              17,
+              17
+            ],
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Habakkuk 3:17, 18"
+        }
+      ]
+    },
+    "psa43-n11": {
+      "marker": "h",
+      "kind": "ref",
+      "anchor": "upon",
+      "html": "<p class=\"note-refs\">Ex. 15. 1–19. Ju. v. 1 Sa. 2. 1–10. Is. xii. xxv. xxvi. Lu. i. Ps. xviii. cxviii. &amp;c. Re. xiv. xv. xix; 5. 8.</p>",
+      "citations": [
+        {
+          "book": "EXO",
+          "chapter": 15,
+          "verses": [
+            [
+              1,
+              19
+            ]
+          ],
+          "label": "Exodus 15:1–19"
+        },
+        {
+          "book": "JDG",
+          "chapter": 5,
+          "verses": [
+            [
+              1,
+              31
+            ]
+          ],
+          "whole": true,
+          "label": "Judges 5"
+        },
+        {
+          "book": "1SA",
+          "chapter": 2,
+          "verses": [
+            [
+              1,
+              10
+            ]
+          ],
+          "label": "1 Samuel 2:1–10"
+        },
+        {
+          "book": "ISA",
+          "chapter": 12,
+          "verses": [
+            [
+              1,
+              6
+            ]
+          ],
+          "whole": true,
+          "label": "Isaiah 12"
+        },
+        {
+          "book": "LUK",
+          "chapter": 1,
+          "verses": [
+            [
+              1,
+              80
+            ]
+          ],
+          "whole": true,
+          "label": "Luke 1"
+        },
+        {
+          "book": "PSA",
+          "chapter": 18,
+          "verses": [
+            [
+              1,
+              50
+            ]
+          ],
+          "whole": true,
+          "label": "Psalms 18"
+        },
+        {
+          "book": "REV",
+          "chapter": 14,
+          "verses": [
+            [
+              1,
+              20
+            ]
+          ],
+          "whole": true,
+          "label": "Revelation 14"
+        },
+        {
+          "book": "REV",
+          "chapter": 5,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Revelation 5:8"
+        }
+      ]
+    },
+    "psa43-n12": {
+      "marker": "i",
+      "kind": "ref",
+      "anchor": "Why",
+      "html": "<p class=\"note-refs\">Ps. 42. 5, 11.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 42,
+          "verses": [
+            [
+              5,
+              5
+            ],
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Psalms 42:5, 11"
+        }
+      ]
+    }
+  },
+  "verseCommentary": {
+    "title": "PSALM XLIII.",
+    "items": [
+      {
+        "heading": "Ver. 1.",
+        "paragraphs": [
+          "The meaning is, not that the writer desired the Lord to try and judge him as a culprit; but rather to interfere in his behalf—to save him from the unjust accusations of the wicked. The psalmist was conscious that he was guiltless in regard to the charges brought against him, and therefore he made his appeal from unjust men to a just and righteous God. He does not represent himself as absolutely pure, or perfectly holy before God; but simply as innocent of the crimes laid against him by men. P."
+        ]
+      },
+      {
+        "heading": "Ver. 2.",
+        "paragraphs": [
+          "Why dost thou cast me off? This expostulation was exemplified in the crucifixion, Mat. 27. 46, when our Lord cried with a loud voice, as if it were a special thing that all should hear, ‘My God, my God, why hast thou forsaken me?’ C."
+        ]
+      }
+    ]
+  },
+  "reflections": {
+    "title": "Chapter XLIII. Reflections.",
+    "paragraphs": [
+      "When men wrong us and God deserts us, our only refuge is still in God himself. He may frown, but he cannot cease to love his people, however hard they find it to believe so amidst deep convictions and raging lusts. It may be for a time difficult to reconcile God’s providences with his promises; but with a little patience the mystery will be unveiled. Such as love Christ’s appearance shall have their cause judged far sooner than their enemies wish, and far better than themselves conceive. Next to God himself, the saints love nothing more dearly than the ordinances of his grace. But none can approach ordinances aright unless they exercise faith in their hearts; and it is for his sake the saints delight to be there."
+    ],
+    "continues": false
+  },
+  "prev": 42,
+  "next": 44,
+  "source": {
+    "pages": "1013-1014"
+  }
+}

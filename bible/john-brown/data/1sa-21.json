@@ -1,0 +1,958 @@
+{
+  "book": "1 Samuel",
+  "bookCode": "1SA",
+  "chapter": 21,
+  "chapterLabel": "XXI",
+  "title": "1 Samuel 21",
+  "summary": "<b>1</b> David at Nob obtaineth of Ahimelech hallowed bread. <b>7</b> Doeg is present. <b>8</b> David taketh Goliath’s sword. <b>10</b> He fleeth to Gath, where to save his life he feigneth himself mad.",
+  "verses": [
+    {
+      "n": 1,
+      "html": "Then came David to [[1sa21-n01]]Nob [[1sa21-n02]]to Ahimelech the priest: and Ahimelech [[1sa21-n03]]was afraid[[1sa21-n04]] at the meeting of David, and said unto him, Why <em class=\"supplied\">art</em> thou alone, and no man with thee?"
+    },
+    {
+      "n": 2,
+      "html": "And David [[1sa21-n05]]said unto Ahimelech the priest, The king hath commanded me a business, and hath said unto me, Let no man know any thing of the business whereabout I send thee, and what I have commanded thee: and I have appointed <em class=\"supplied\">my</em> servants to such and such a place.[[1sa21-n06]]"
+    },
+    {
+      "n": 3,
+      "html": "Now therefore what is under thine hand? give <em class=\"supplied\">me</em> five <em class=\"supplied\">loaves of</em> bread in mine hand, or what there is present.[[1sa21-n07]]"
+    },
+    {
+      "n": 4,
+      "html": "And the priest answered David, and said, <em class=\"supplied\">There is</em> no common bread under mine hand, but there is [[1sa21-n08]]hallowed bread; if the young men have kept themselves at least [[1sa21-n09]]from women."
+    },
+    {
+      "n": 5,
+      "html": "And David answered the priest,[[1sa21-n10]] and said unto him, Of a truth women <em class=\"supplied\">have been</em> kept from us about these three days, since I came out, and the [[1sa21-n11]]vessels of the young men are holy, and <em class=\"supplied\">the bread is</em> [[1sa21-n12]]in a manner common, yea, though it were sanctified this day in the vessel."
+    },
+    {
+      "n": 6,
+      "html": "So the priest [[1sa21-n13]]gave him hallowed <em class=\"supplied\">bread:</em> for there was no bread there but the shewbread, that was taken from before the LORD, to put [[1sa21-n14]]hot bread in the day when it was taken away."
+    },
+    {
+      "n": 7,
+      "html": "Now a certain man of the servants of Saul <em class=\"supplied\">was</em> there that day, [[1sa21-n15]]detained before the LORD; and his name <em class=\"supplied\">was</em> [[1sa21-n16]]Doeg, an Edomite,[[1sa21-n17]] the chiefest of the herdmen that <em class=\"supplied\">belonged</em> to Saul.[[1sa21-n18]]"
+    },
+    {
+      "n": 8,
+      "html": "And David said unto Ahimelech, And is there not here under thine hand spear or sword? for I have neither brought my sword nor my weapons with me, because the king’s business required haste.[[1sa21-n19]]"
+    },
+    {
+      "n": 9,
+      "html": "And the priest said, The [[1sa21-n20]]sword of Goliath the Philistine, whom thou slewest in the valley of Elah, behold, it <em class=\"supplied\">is here</em> wrapped in a cloth behind the ephod: if thou wilt take that, take <em class=\"supplied\">it:</em> for <em class=\"supplied\">there is</em> no other save that here. And David said, <em class=\"supplied\">There is</em> none like that; give it me."
+    },
+    {
+      "n": 10,
+      "html": "And David arose, and [[1sa21-n21]]fled that day for fear of Saul, and went to Achish the king of Gath."
+    },
+    {
+      "n": 11,
+      "html": "And the [[1sa21-n22]]servants of Achish said unto him, <em class=\"supplied\">Is</em> not this David the king of the land? did they not sing one to another of him in dances, saying, Saul hath slain his thousands, and David his ten thousands?"
+    },
+    {
+      "n": 12,
+      "html": "And David [[1sa21-n23]]laid up these words in his heart, and [[1sa21-n24]]was sore afraid of Achish the king of Gath."
+    },
+    {
+      "n": 13,
+      "html": "And he [[1sa21-n25]]changed his behaviour before them, and feigned himself mad in their hands, and scrabbled[[1sa21-n26]] on the doors of the gate, and let his spittle fall down upon his beard.[[1sa21-n27]]"
+    },
+    {
+      "n": 14,
+      "html": "Then said Achish unto his servants, Lo, ye see the man is mad:[[1sa21-n28]] wherefore <em class=\"supplied\">then</em> have ye brought him to me?"
+    },
+    {
+      "n": 15,
+      "html": "Have I need of mad men, that ye have brought this <em class=\"supplied\">fellow</em> to play the mad man in my presence? shall this <em class=\"supplied\">fellow</em> come into my house?[[1sa21-n29]]"
+    }
+  ],
+  "notes": {
+    "1sa21-n01": {
+      "marker": "a",
+      "kind": "ref",
+      "anchor": "Nob",
+      "html": "<p class=\"note-refs\">ch. 22. 9, 19. Ne. 11. 32. Is. 10. 32.</p>",
+      "citations": [
+        {
+          "book": "1SA",
+          "chapter": 22,
+          "verses": [
+            [
+              9,
+              9
+            ],
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "1 Samuel 22:9, 19"
+        },
+        {
+          "book": "NEH",
+          "chapter": 11,
+          "verses": [
+            [
+              32,
+              32
+            ]
+          ],
+          "label": "Nehemiah 11:32"
+        },
+        {
+          "book": "ISA",
+          "chapter": 10,
+          "verses": [
+            [
+              32,
+              32
+            ]
+          ],
+          "label": "Isaiah 10:32"
+        }
+      ]
+    },
+    "1sa21-n02": {
+      "marker": "b",
+      "kind": "ref",
+      "anchor": "to",
+      "html": "<p class=\"note-refs\">Mar. 2. 26. 2 Sa. 8. 17. ch. 22. 10–13.</p>",
+      "citations": [
+        {
+          "book": "MRK",
+          "chapter": 2,
+          "verses": [
+            [
+              26,
+              26
+            ]
+          ],
+          "label": "Mark 2:26"
+        },
+        {
+          "book": "2SA",
+          "chapter": 8,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "2 Samuel 8:17"
+        },
+        {
+          "book": "1SA",
+          "chapter": 22,
+          "verses": [
+            [
+              10,
+              13
+            ]
+          ],
+          "label": "1 Samuel 22:10–13"
+        }
+      ]
+    },
+    "1sa21-n03": {
+      "marker": "c",
+      "kind": "ref",
+      "anchor": "was",
+      "html": "<p class=\"note-refs\">ch. 16. 4. Mat. 12. 3.</p>",
+      "citations": [
+        {
+          "book": "1SA",
+          "chapter": 16,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "1 Samuel 16:4"
+        },
+        {
+          "book": "MAT",
+          "chapter": 12,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Matthew 12:3"
+        }
+      ]
+    },
+    "1sa21-n04": {
+      "marker": "1",
+      "kind": "note",
+      "anchor": "afraid",
+      "html": "<p>It is most probable the antipathy of Saul to David was not known to Ahimelech, and that he anticipated the vengeance of Saul for any intercourse he might hold with him—a fear sadly realized within a brief period.—C.</p>",
+      "citations": []
+    },
+    "1sa21-n05": {
+      "marker": "d",
+      "kind": "ref",
+      "anchor": "said",
+      "html": "<p class=\"note-refs\">ch. 22. 22. Ps. 119. 29. Col. 3. 9. Ep. 4. 25. Zec. 8. 16.</p>",
+      "citations": [
+        {
+          "book": "1SA",
+          "chapter": 22,
+          "verses": [
+            [
+              22,
+              22
+            ]
+          ],
+          "label": "1 Samuel 22:22"
+        },
+        {
+          "book": "PSA",
+          "chapter": 119,
+          "verses": [
+            [
+              29,
+              29
+            ]
+          ],
+          "label": "Psalms 119:29"
+        },
+        {
+          "book": "COL",
+          "chapter": 3,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Colossians 3:9"
+        },
+        {
+          "book": "EPH",
+          "chapter": 4,
+          "verses": [
+            [
+              25,
+              25
+            ]
+          ],
+          "label": "Ephesians 4:25"
+        },
+        {
+          "book": "ZEC",
+          "chapter": 8,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Zechariah 8:16"
+        }
+      ]
+    },
+    "1sa21-n06": {
+      "marker": "2",
+      "kind": "note",
+      "anchor": "place",
+      "html": "<p>It is melancholy to read this second instance of David’s disingenuity and falsehood. See note ch. 20. 6. These are some of the iniquities for which God afterwards afflicts him till he sees his sin, and turns to the Lord, not with divided affections, but with all his heart.—C.</p>",
+      "citations": [
+        {
+          "book": "1SA",
+          "chapter": 20,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "1 Samuel 20:6"
+        }
+      ]
+    },
+    "1sa21-n07": {
+      "marker": "3",
+      "kind": "reading",
+      "anchor": "present",
+      "html": "<p>Heb. <i>found</i>.</p>",
+      "citations": []
+    },
+    "1sa21-n08": {
+      "marker": "e",
+      "kind": "ref",
+      "anchor": "hallowed",
+      "html": "<p class=\"note-refs\">Ex. 25. 30. Le. 24. 5. Mat. 12. 4. ver. 6.</p>",
+      "citations": [
+        {
+          "book": "EXO",
+          "chapter": 25,
+          "verses": [
+            [
+              30,
+              30
+            ]
+          ],
+          "label": "Exodus 25:30"
+        },
+        {
+          "book": "LEV",
+          "chapter": 24,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Leviticus 24:5"
+        },
+        {
+          "book": "MAT",
+          "chapter": 12,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Matthew 12:4"
+        },
+        {
+          "book": "1SA",
+          "chapter": 21,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "1 Samuel 21:6"
+        }
+      ]
+    },
+    "1sa21-n09": {
+      "marker": "f",
+      "kind": "ref",
+      "anchor": "from",
+      "html": "<p class=\"note-refs\">Ex. 19. 15. Le. 15. 18. 1 Co. 7. 5.</p>",
+      "citations": [
+        {
+          "book": "EXO",
+          "chapter": 19,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Exodus 19:15"
+        },
+        {
+          "book": "LEV",
+          "chapter": 15,
+          "verses": [
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Leviticus 15:18"
+        },
+        {
+          "book": "1CO",
+          "chapter": 7,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "1 Corinthians 7:5"
+        }
+      ]
+    },
+    "1sa21-n10": {
+      "marker": "4",
+      "kind": "note",
+      "anchor": "priest",
+      "html": "<p>The conduct of David in practising deception admits of no defence; and David, when more enlightened by the Spirit of God, and more dead to the world, would himself have been the last to attempt such defence. The record illustrates the sinfulness of man, and the weakness of David’s faith, while the pardon of it displays the long-suffering and mercy of God. See note on ch. 20. 6.—C.</p>",
+      "citations": [
+        {
+          "book": "1SA",
+          "chapter": 20,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "1 Samuel 20:6"
+        }
+      ]
+    },
+    "1sa21-n11": {
+      "marker": "g",
+      "kind": "reading",
+      "anchor": "vessels",
+      "html": "<p>Bodies. Ac. 9. 15. 2 Co. 4. 7. 1 Th. 4. 3, 4. 1 Pe. 3. 7. 2 Ti. 2. 21.</p>",
+      "citations": [
+        {
+          "book": "ACT",
+          "chapter": 9,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Acts 9:15"
+        },
+        {
+          "book": "2CO",
+          "chapter": 4,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "2 Corinthians 4:7"
+        },
+        {
+          "book": "1TH",
+          "chapter": 4,
+          "verses": [
+            [
+              3,
+              3
+            ],
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "1 Thessalonians 4:3, 4"
+        },
+        {
+          "book": "1PE",
+          "chapter": 3,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "1 Peter 3:7"
+        },
+        {
+          "book": "2TI",
+          "chapter": 2,
+          "verses": [
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "2 Timothy 2:21"
+        }
+      ]
+    },
+    "1sa21-n12": {
+      "marker": "h",
+      "kind": "ref",
+      "anchor": "in",
+      "html": "<p class=\"note-refs\">Mat. 12. 3, 4, 7.</p>",
+      "citations": [
+        {
+          "book": "MAT",
+          "chapter": 12,
+          "verses": [
+            [
+              3,
+              3
+            ],
+            [
+              4,
+              4
+            ],
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Matthew 12:3, 4, 7"
+        }
+      ]
+    },
+    "1sa21-n13": {
+      "marker": "i",
+      "kind": "ref",
+      "anchor": "gave",
+      "html": "<p class=\"note-refs\">Mar. 2. 25. Lu. 6. 3. Mat. 12. 4.</p>",
+      "citations": [
+        {
+          "book": "MRK",
+          "chapter": 2,
+          "verses": [
+            [
+              25,
+              25
+            ]
+          ],
+          "label": "Mark 2:25"
+        },
+        {
+          "book": "LUK",
+          "chapter": 6,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Luke 6:3"
+        },
+        {
+          "book": "MAT",
+          "chapter": 12,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Matthew 12:4"
+        }
+      ]
+    },
+    "1sa21-n14": {
+      "marker": "k",
+      "kind": "ref",
+      "anchor": "hot",
+      "html": "<p class=\"note-refs\">Le. 24. 8. Ex. 25. 30.</p>",
+      "citations": [
+        {
+          "book": "LEV",
+          "chapter": 24,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Leviticus 24:8"
+        },
+        {
+          "book": "EXO",
+          "chapter": 25,
+          "verses": [
+            [
+              30,
+              30
+            ]
+          ],
+          "label": "Exodus 25:30"
+        }
+      ]
+    },
+    "1sa21-n15": {
+      "marker": "l",
+      "kind": "note",
+      "anchor": "detained",
+      "html": "<p>Je. 7. 9, 10. Is. 1. 15. Tit. 1. 10. Mat. 15. 8. He was detained at the tabernacle to be purified; but he had no love to God’s ordinances.</p>",
+      "citations": [
+        {
+          "book": "JER",
+          "chapter": 7,
+          "verses": [
+            [
+              9,
+              9
+            ],
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Jeremiah 7:9, 10"
+        },
+        {
+          "book": "ISA",
+          "chapter": 1,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Isaiah 1:15"
+        },
+        {
+          "book": "TIT",
+          "chapter": 1,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Titus 1:10"
+        },
+        {
+          "book": "MAT",
+          "chapter": 15,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Matthew 15:8"
+        }
+      ]
+    },
+    "1sa21-n16": {
+      "marker": "m",
+      "kind": "ref",
+      "anchor": "Doeg",
+      "html": "<p class=\"note-refs\">Ps. 52. title, 1–7; cxx.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 52,
+          "verses": [
+            [
+              1,
+              7
+            ]
+          ],
+          "label": "Psalms 52:1–7"
+        }
+      ]
+    },
+    "1sa21-n17": {
+      "marker": "5",
+      "kind": "note",
+      "anchor": "Edomite",
+      "html": "<p>Either an Edomite born, and a proselyte to the Jewish religion, or an Israelite born and educated in the land of Edom.—C.</p>",
+      "citations": []
+    },
+    "1sa21-n18": {
+      "marker": "6",
+      "kind": "note",
+      "anchor": "Saul",
+      "html": "<p>The state of Israel admitting scarcely of any revenue for the support of the king’s dignity, or defraying the unavoidable expense of the public service, the king must become a large proprietor of cattle, the staple of the country, and these required regular officers for their management, of whom Doeg was the chief.—C.</p>",
+      "citations": []
+    },
+    "1sa21-n19": {
+      "marker": "7",
+      "kind": "note",
+      "anchor": "haste",
+      "html": "<p>Another act of deception, and liable to the same condemnation as every such former act. See notes on ch. 20. 6; 21. 2.—C.</p>",
+      "citations": [
+        {
+          "book": "1SA",
+          "chapter": 20,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "1 Samuel 20:6"
+        },
+        {
+          "book": "1SA",
+          "chapter": 21,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "1 Samuel 21:2"
+        }
+      ]
+    },
+    "1sa21-n20": {
+      "marker": "n",
+      "kind": "ref",
+      "anchor": "sword",
+      "html": "<p class=\"note-refs\">ch. 17. 2–51, 54.</p>",
+      "citations": [
+        {
+          "book": "1SA",
+          "chapter": 17,
+          "verses": [
+            [
+              2,
+              51
+            ],
+            [
+              54,
+              54
+            ]
+          ],
+          "label": "1 Samuel 17:2–51, 54"
+        }
+      ]
+    },
+    "1sa21-n21": {
+      "marker": "o",
+      "kind": "ref",
+      "anchor": "fled",
+      "html": "<p class=\"note-refs\">1 Ki. 19. 3. Ps. 34. title. Mat. 10. 23. ch. 27. 2; 20. 1.</p>",
+      "citations": [
+        {
+          "book": "1KI",
+          "chapter": 19,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "1 Kings 19:3"
+        },
+        {
+          "book": "PSA",
+          "chapter": 34,
+          "verses": [
+            [
+              1,
+              22
+            ]
+          ],
+          "whole": true,
+          "label": "Psalms 34"
+        },
+        {
+          "book": "MAT",
+          "chapter": 10,
+          "verses": [
+            [
+              23,
+              23
+            ]
+          ],
+          "label": "Matthew 10:23"
+        },
+        {
+          "book": "1SA",
+          "chapter": 27,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "1 Samuel 27:2"
+        },
+        {
+          "book": "1SA",
+          "chapter": 20,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "1 Samuel 20:1"
+        }
+      ]
+    },
+    "1sa21-n22": {
+      "marker": "p",
+      "kind": "ref",
+      "anchor": "servants",
+      "html": "<p class=\"note-refs\">Ps. 56. title. ch. 18. 7; 29. 5.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 56,
+          "verses": [
+            [
+              1,
+              13
+            ]
+          ],
+          "whole": true,
+          "label": "Psalms 56"
+        },
+        {
+          "book": "1SA",
+          "chapter": 18,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "1 Samuel 18:7"
+        },
+        {
+          "book": "1SA",
+          "chapter": 29,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "1 Samuel 29:5"
+        }
+      ]
+    },
+    "1sa21-n23": {
+      "marker": "q",
+      "kind": "ref",
+      "anchor": "laid",
+      "html": "<p class=\"note-refs\">Lu. 2. 19, 51.</p>",
+      "citations": [
+        {
+          "book": "LUK",
+          "chapter": 2,
+          "verses": [
+            [
+              19,
+              19
+            ],
+            [
+              51,
+              51
+            ]
+          ],
+          "label": "Luke 2:19, 51"
+        }
+      ]
+    },
+    "1sa21-n24": {
+      "marker": "r",
+      "kind": "ref",
+      "anchor": "was",
+      "html": "<p class=\"note-refs\">Ge. 26. 7. Ps. 34. 4.</p>",
+      "citations": [
+        {
+          "book": "GEN",
+          "chapter": 26,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Genesis 26:7"
+        },
+        {
+          "book": "PSA",
+          "chapter": 34,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Psalms 34:4"
+        }
+      ]
+    },
+    "1sa21-n25": {
+      "marker": "s",
+      "kind": "ref",
+      "anchor": "changed",
+      "html": "<p class=\"note-refs\">Ps. 34. title. Pr. 29. 25.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 34,
+          "verses": [
+            [
+              1,
+              22
+            ]
+          ],
+          "whole": true,
+          "label": "Psalms 34"
+        },
+        {
+          "book": "PRO",
+          "chapter": 29,
+          "verses": [
+            [
+              25,
+              25
+            ]
+          ],
+          "label": "Proverbs 29:25"
+        }
+      ]
+    },
+    "1sa21-n26": {
+      "marker": "8",
+      "kind": "reading",
+      "anchor": "scrabbled",
+      "html": "<p>Or, <i>made marks</i>.</p>",
+      "citations": []
+    },
+    "1sa21-n27": {
+      "marker": "9",
+      "kind": "note",
+      "anchor": "beard",
+      "html": "<p>In eastern countries the beard is an object of much attention, and to spit upon it, or even to threaten to spit upon it, is the most heinous insult. Achish therefore concludes that the man who spits upon his own beard must have lost his reason. Some commentators are of opinion that David was really affected by epilepsy, a disease that might produce the effects recorded; but it seems much more natural to consider it another act of wilful deception, less criminal indeed than his former acts of the same kind, but still to be condemned as the result of timidity and want of faith in God.—C.</p>",
+      "citations": []
+    },
+    "1sa21-n28": {
+      "marker": "1",
+      "kind": "reading",
+      "anchor": "mad",
+      "html": "<p>Or, <i>playeth the madman</i>.</p>",
+      "citations": []
+    },
+    "1sa21-n29": {
+      "marker": "2",
+      "kind": "note",
+      "anchor": "house",
+      "html": "<p>Among other qualities, David was an accomplished actor. Perfect coolness and fertility of resource, in circumstances of great danger, were prominent characteristics of his mind. Madmen were, and still are, privileged in the East. David’s feigned madness saved his life, and embracing a favourable opportunity, he fled to the cave of Adullam. It was easy to escape when once he got outside the walls, for the wooded hills and secluded valleys adjoining the city afford a ready asylum to the fugitive.—P.</p>",
+      "citations": []
+    }
+  },
+  "verseCommentary": {
+    "title": "CHAPTER XXI.",
+    "items": [
+      {
+        "heading": "[Ver. 1.",
+        "paragraphs": [
+          "The word Nob signifies 'a high place,' and we may conclude that it stood on a height. Its geographical position is incidentally indicated in this narrative. It lay south of Gibeah, for David was on his way to Philistia when he called at Nob. It was also close to Gibeah. From Is. 10. 32 we learn that it was within sight of Jerusalem, and not far from Anathoth. About a mile south of the site of Gibeah is a conical rocky hill, on whose summit and sides are traces of a small but very ancient town. It commands a wide view, including the top of Mount Zion. This appears to me to be the site of Nob. P.]"
+        ]
+      },
+      {
+        "heading": "Ver. 4.",
+        "paragraphs": [
+          "[The latter part of this verse as here translated is unintelligible. The meaning of it appears to be this—'The bodies of the young men are clean; and though the way (i.e. the purpose or enterprise on which we go) is common (that is, not strictly ecclesiastical), yet is it to-day sanctified through the instrument' (i.e. through me as the appointed ambassador of the king). David pretended that he was upon a royal commission, and that he was thus justified in taking even holy bread. P.]"
+        ]
+      },
+      {
+        "heading": "Ver. 10.",
+        "paragraphs": [
+          "[The site of Gath has long been a subject of difficulty and doubt among biblical geographers. Its exact position is not described in Scripture. From a careful study of incidental notices, and of the topography of the country, I have come to the conclusion that it stood upon the conical hill now called Tell es-Sâfieh. It is about 7 miles from Bethshemesh, and 6 miles north of Eleutheropolis. It stands close to the base of the mountains of Judah. The site is a most commanding one, and well suited to a royal city. Gath appears to have been in ruins in the time of Amos, ch. 6. 2; and with the exception of an incidental allusion to it in a proverb, Mi. 1. 10, we hear no more of it in history. It is not mentioned by the later prophets among the royal cities of Philistia. P.]"
+        ]
+      }
+    ]
+  },
+  "reflections": {
+    "title": "Chapter XXI. Reflections.",
+    "paragraphs": [
+      "High stations are slippery places. Often a person is scarcely fixed in when he is driven from them. How weak are the best of men when left to themselves; and how unreasonable therefore to be secure or self-confident! We know not what temptations are before us, or how weak we are to resist them. God will have mercy and not sacrifice: and what we have devoted to his honour may become the means of our protection.",
+      "But even in the house of God Satan has his spies, who come pretending to worship, but are sent by him for mischief. Oppression sometimes makes a wise man mad; and the fear of man causeth a snare. But in every trial God can open a way for our escape, and make even our enemies instruments of our deliverance.",
+      "In distress let me flee to God’s sanctuary, where I may have spiritual armour, comfort, and direction. However Providence alter my lot, let me always retain my Christian candour: and if my troubles be great, let strong faith and prudent circumspection attend me; not craftiness or dissimulation."
+    ],
+    "continues": false
+  },
+  "prev": 20,
+  "next": 22,
+  "source": {
+    "pages": "662-663"
+  }
+}

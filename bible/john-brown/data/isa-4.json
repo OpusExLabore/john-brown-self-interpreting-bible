@@ -1,0 +1,1473 @@
+{
+  "book": "Isaiah",
+  "bookCode": "ISA",
+  "chapter": 4,
+  "chapterLabel": "IV",
+  "title": "Isaiah 4",
+  "summary": "In the extremity of evils, Christ’s kingdom shall be a sanctuary.",
+  "verses": [
+    {
+      "n": 1,
+      "html": "And in that day seven women [[isa4-n01]]shall take hold of one man, saying, We will eat our own bread, and wear our own apparel: only let us be called by thy name,[[isa4-n02]] to take away[[isa4-n03]] our reproach.[[isa4-n04]]"
+    },
+    {
+      "n": 2,
+      "html": "In [[isa4-n05]]that day shall the [[isa4-n06]]branch of the LORD be beautiful and glorious,[[isa4-n07]] and [[isa4-n08]]the fruit of the earth <em class=\"supplied\">shall be</em> excellent and comely for them that [[isa4-n09]]are escaped of Israel.[[isa4-n10]]"
+    },
+    {
+      "n": 3,
+      "html": "And it shall come to pass, <em class=\"supplied\">that he that is</em> left in Zion, and <em class=\"supplied\">he that</em> remaineth in Jerusalem, [[isa4-n11]]shall be called holy, <em class=\"supplied\">even</em> every one that is [[isa4-n12]]written among the living[[isa4-n13]] in Jerusalem:"
+    },
+    {
+      "n": 4,
+      "html": "When the Lord shall have washed away the [[isa4-n14]]filth of the daughters of Zion, and shall have purged the blood of Jerusalem from the midst thereof [[isa4-n15]]by the spirit of judgment, and by the spirit of burning.[[isa4-n16]]"
+    },
+    {
+      "n": 5,
+      "html": "And the LORD will create upon every dwelling place of mount Zion, and upon her assemblies, a [[isa4-n17]]cloud and smoke by day, and the shining of a flaming fire by night: for upon[[isa4-n18]] all the [[isa4-n19]]glory <em class=\"supplied\">shall be</em> a defence.[[isa4-n20]]"
+    },
+    {
+      "n": 6,
+      "html": "And there shall be a [[isa4-n21]]tabernacle for a shadow in the daytime from the heat, and for a place of refuge, and for a covert from storm and from rain."
+    }
+  ],
+  "notes": {
+    "isa4-n01": {
+      "marker": "a",
+      "kind": "ref",
+      "anchor": "shall",
+      "html": "<p class=\"note-refs\">ch. 3. 25, 26.</p>",
+      "citations": [
+        {
+          "book": "ISA",
+          "chapter": 3,
+          "verses": [
+            [
+              25,
+              25
+            ],
+            [
+              26,
+              26
+            ]
+          ],
+          "label": "Isaiah 3:25, 26"
+        }
+      ]
+    },
+    "isa4-n02": {
+      "marker": "1",
+      "kind": "reading",
+      "anchor": "name",
+      "html": "<p>Heb. <i>Let thy name be called upon us</i>, Jn. 19. 25. Ge. 48. 16.</p>",
+      "citations": [
+        {
+          "book": "JHN",
+          "chapter": 19,
+          "verses": [
+            [
+              25,
+              25
+            ]
+          ],
+          "label": "John 19:25"
+        },
+        {
+          "book": "GEN",
+          "chapter": 48,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Genesis 48:16"
+        }
+      ]
+    },
+    "isa4-n03": {
+      "marker": "2",
+      "kind": "reading",
+      "anchor": "away",
+      "html": "<p>Or, <i>take thou away</i>.</p>",
+      "citations": []
+    },
+    "isa4-n04": {
+      "marker": "b",
+      "kind": "ref",
+      "anchor": "reproach",
+      "html": "<p class=\"note-refs\">Ge. 30. 23. 1 Sa. 1. 6. Lu. 1. 25. Ps. 78. 63, with Ex. 23. 26.</p>",
+      "citations": [
+        {
+          "book": "GEN",
+          "chapter": 30,
+          "verses": [
+            [
+              23,
+              23
+            ]
+          ],
+          "label": "Genesis 30:23"
+        },
+        {
+          "book": "1SA",
+          "chapter": 1,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "1 Samuel 1:6"
+        },
+        {
+          "book": "LUK",
+          "chapter": 1,
+          "verses": [
+            [
+              25,
+              25
+            ]
+          ],
+          "label": "Luke 1:25"
+        },
+        {
+          "book": "PSA",
+          "chapter": 78,
+          "verses": [
+            [
+              63,
+              63
+            ]
+          ],
+          "label": "Psalms 78:63"
+        },
+        {
+          "book": "EXO",
+          "chapter": 23,
+          "verses": [
+            [
+              26,
+              26
+            ]
+          ],
+          "label": "Exodus 23:26"
+        }
+      ]
+    },
+    "isa4-n05": {
+      "marker": "c",
+      "kind": "ref",
+      "anchor": "that",
+      "html": "<p class=\"note-refs\">ch. 2. 11, 12; 10. 20; 17. 7; 19. 18.</p>",
+      "citations": [
+        {
+          "book": "ISA",
+          "chapter": 2,
+          "verses": [
+            [
+              11,
+              11
+            ],
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Isaiah 2:11, 12"
+        },
+        {
+          "book": "ISA",
+          "chapter": 10,
+          "verses": [
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Isaiah 10:20"
+        },
+        {
+          "book": "ISA",
+          "chapter": 17,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Isaiah 17:7"
+        },
+        {
+          "book": "ISA",
+          "chapter": 19,
+          "verses": [
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Isaiah 19:18"
+        }
+      ]
+    },
+    "isa4-n06": {
+      "marker": "d",
+      "kind": "ref",
+      "anchor": "branch",
+      "html": "<p class=\"note-refs\">ch. 11. 1; 9. 6; 60. 21; 45. 25. Je. 23. 5, 6; 30. 21; 33. 15. Zec. 3. 8; 6. 12, 13. Jn. 1. 14; 3. 31. Ps. 8. 4. Mat. 26. 64.</p>",
+      "citations": [
+        {
+          "book": "ISA",
+          "chapter": 11,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Isaiah 11:1"
+        },
+        {
+          "book": "ISA",
+          "chapter": 9,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Isaiah 9:6"
+        },
+        {
+          "book": "ISA",
+          "chapter": 60,
+          "verses": [
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "Isaiah 60:21"
+        },
+        {
+          "book": "ISA",
+          "chapter": 45,
+          "verses": [
+            [
+              25,
+              25
+            ]
+          ],
+          "label": "Isaiah 45:25"
+        },
+        {
+          "book": "JER",
+          "chapter": 23,
+          "verses": [
+            [
+              5,
+              5
+            ],
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Jeremiah 23:5, 6"
+        },
+        {
+          "book": "JER",
+          "chapter": 30,
+          "verses": [
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "Jeremiah 30:21"
+        },
+        {
+          "book": "JER",
+          "chapter": 33,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Jeremiah 33:15"
+        },
+        {
+          "book": "ZEC",
+          "chapter": 3,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Zechariah 3:8"
+        },
+        {
+          "book": "ZEC",
+          "chapter": 6,
+          "verses": [
+            [
+              12,
+              12
+            ],
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "Zechariah 6:12, 13"
+        },
+        {
+          "book": "JHN",
+          "chapter": 1,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "John 1:14"
+        },
+        {
+          "book": "JHN",
+          "chapter": 3,
+          "verses": [
+            [
+              31,
+              31
+            ]
+          ],
+          "label": "John 3:31"
+        },
+        {
+          "book": "PSA",
+          "chapter": 8,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Psalms 8:4"
+        },
+        {
+          "book": "MAT",
+          "chapter": 26,
+          "verses": [
+            [
+              64,
+              64
+            ]
+          ],
+          "label": "Matthew 26:64"
+        }
+      ]
+    },
+    "isa4-n07": {
+      "marker": "3",
+      "kind": "reading",
+      "anchor": "glorious",
+      "html": "<p>Heb. <i>beauty and glory</i>.</p>",
+      "citations": []
+    },
+    "isa4-n08": {
+      "marker": "e",
+      "kind": "ref",
+      "anchor": "the",
+      "html": "<p class=\"note-refs\">ch. 27. 6; 30. 23; 32. 20; 45. 8. Joel 3. 18. Ps. 67. 6; 85. 11, 12. Ho. 2. 22. Zec. 9. 17.</p>",
+      "citations": [
+        {
+          "book": "ISA",
+          "chapter": 27,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Isaiah 27:6"
+        },
+        {
+          "book": "ISA",
+          "chapter": 30,
+          "verses": [
+            [
+              23,
+              23
+            ]
+          ],
+          "label": "Isaiah 30:23"
+        },
+        {
+          "book": "ISA",
+          "chapter": 32,
+          "verses": [
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Isaiah 32:20"
+        },
+        {
+          "book": "ISA",
+          "chapter": 45,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Isaiah 45:8"
+        },
+        {
+          "book": "JOL",
+          "chapter": 3,
+          "verses": [
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Joel 3:18"
+        },
+        {
+          "book": "PSA",
+          "chapter": 67,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Psalms 67:6"
+        },
+        {
+          "book": "PSA",
+          "chapter": 85,
+          "verses": [
+            [
+              11,
+              11
+            ],
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Psalms 85:11, 12"
+        },
+        {
+          "book": "HOS",
+          "chapter": 2,
+          "verses": [
+            [
+              22,
+              22
+            ]
+          ],
+          "label": "Hosea 2:22"
+        },
+        {
+          "book": "ZEC",
+          "chapter": 9,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Zechariah 9:17"
+        }
+      ]
+    },
+    "isa4-n09": {
+      "marker": "g",
+      "kind": "ref",
+      "anchor": "are",
+      "html": "<p class=\"note-refs\">Re. 7. 14. Mat. 24. 21. Da. 12. 1. ch. 6. 13; 10. 20; 27. 12, 13; 45. 20; 66. 19. Eze. 20. 34–43. 1 Co. 1. 24. 1 Pe. 1. 7.</p>",
+      "citations": [
+        {
+          "book": "REV",
+          "chapter": 7,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Revelation 7:14"
+        },
+        {
+          "book": "MAT",
+          "chapter": 24,
+          "verses": [
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "Matthew 24:21"
+        },
+        {
+          "book": "DAN",
+          "chapter": 12,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Daniel 12:1"
+        },
+        {
+          "book": "ISA",
+          "chapter": 6,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "Isaiah 6:13"
+        },
+        {
+          "book": "ISA",
+          "chapter": 10,
+          "verses": [
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Isaiah 10:20"
+        },
+        {
+          "book": "ISA",
+          "chapter": 27,
+          "verses": [
+            [
+              12,
+              12
+            ],
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "Isaiah 27:12, 13"
+        },
+        {
+          "book": "ISA",
+          "chapter": 45,
+          "verses": [
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Isaiah 45:20"
+        },
+        {
+          "book": "ISA",
+          "chapter": 66,
+          "verses": [
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Isaiah 66:19"
+        },
+        {
+          "book": "EZK",
+          "chapter": 20,
+          "verses": [
+            [
+              34,
+              43
+            ]
+          ],
+          "label": "Ezekiel 20:34–43"
+        },
+        {
+          "book": "1CO",
+          "chapter": 1,
+          "verses": [
+            [
+              24,
+              24
+            ]
+          ],
+          "label": "1 Corinthians 1:24"
+        },
+        {
+          "book": "1PE",
+          "chapter": 1,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "1 Peter 1:7"
+        }
+      ]
+    },
+    "isa4-n10": {
+      "marker": "4",
+      "kind": "reading",
+      "anchor": "Israel",
+      "html": "<p>Heb. <i>for the escaping of Israel</i>.</p>",
+      "citations": []
+    },
+    "isa4-n11": {
+      "marker": "h",
+      "kind": "ref",
+      "anchor": "shall",
+      "html": "<p class=\"note-refs\">ch. 1. 27; 52. 1; 60. 21. Eze. 20. 38; 43. 12. Zep. 3. 11. Zec. 14. 20. Ac. 4. 33. Phi. 2. 16. He. 3. 1; 12. 14. 1 Pe. 2. 9.</p>",
+      "citations": [
+        {
+          "book": "ISA",
+          "chapter": 1,
+          "verses": [
+            [
+              27,
+              27
+            ]
+          ],
+          "label": "Isaiah 1:27"
+        },
+        {
+          "book": "ISA",
+          "chapter": 52,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Isaiah 52:1"
+        },
+        {
+          "book": "ISA",
+          "chapter": 60,
+          "verses": [
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "Isaiah 60:21"
+        },
+        {
+          "book": "EZK",
+          "chapter": 20,
+          "verses": [
+            [
+              38,
+              38
+            ]
+          ],
+          "label": "Ezekiel 20:38"
+        },
+        {
+          "book": "EZK",
+          "chapter": 43,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Ezekiel 43:12"
+        },
+        {
+          "book": "ZEP",
+          "chapter": 3,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Zephaniah 3:11"
+        },
+        {
+          "book": "ZEC",
+          "chapter": 14,
+          "verses": [
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Zechariah 14:20"
+        },
+        {
+          "book": "ACT",
+          "chapter": 4,
+          "verses": [
+            [
+              33,
+              33
+            ]
+          ],
+          "label": "Acts 4:33"
+        },
+        {
+          "book": "PHP",
+          "chapter": 2,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Philippians 2:16"
+        },
+        {
+          "book": "HEB",
+          "chapter": 3,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Hebrews 3:1"
+        },
+        {
+          "book": "HEB",
+          "chapter": 12,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Hebrews 12:14"
+        },
+        {
+          "book": "1PE",
+          "chapter": 2,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "1 Peter 2:9"
+        }
+      ]
+    },
+    "isa4-n12": {
+      "marker": "i",
+      "kind": "ref",
+      "anchor": "written",
+      "html": "<p class=\"note-refs\">Phi. 4. 3. Ac. 13. 48. Lu. 10. 20. Ro. 11. 5. Re. 3. 5; 21. 27, with Eze. 13. 9. Ezr. 2. 59, 62.</p>",
+      "citations": [
+        {
+          "book": "PHP",
+          "chapter": 4,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Philippians 4:3"
+        },
+        {
+          "book": "ACT",
+          "chapter": 13,
+          "verses": [
+            [
+              48,
+              48
+            ]
+          ],
+          "label": "Acts 13:48"
+        },
+        {
+          "book": "LUK",
+          "chapter": 10,
+          "verses": [
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Luke 10:20"
+        },
+        {
+          "book": "ROM",
+          "chapter": 11,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Romans 11:5"
+        },
+        {
+          "book": "REV",
+          "chapter": 3,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Revelation 3:5"
+        },
+        {
+          "book": "REV",
+          "chapter": 21,
+          "verses": [
+            [
+              27,
+              27
+            ]
+          ],
+          "label": "Revelation 21:27"
+        },
+        {
+          "book": "EZK",
+          "chapter": 13,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Ezekiel 13:9"
+        },
+        {
+          "book": "EZR",
+          "chapter": 2,
+          "verses": [
+            [
+              59,
+              59
+            ],
+            [
+              62,
+              62
+            ]
+          ],
+          "label": "Ezra 2:59, 62"
+        }
+      ]
+    },
+    "isa4-n13": {
+      "marker": "5",
+      "kind": "reading",
+      "anchor": "living",
+      "html": "<p>Or, <i>to life</i>.</p>",
+      "citations": []
+    },
+    "isa4-n14": {
+      "marker": "j",
+      "kind": "ref",
+      "anchor": "filth",
+      "html": "<p class=\"note-refs\">Zec. 13. 1. ch. 3. 16; 1. 21–23; 5. 7. Mat. 23. 35, 37; 27. 25. 1 Th. 2. 15, 16. Ac. 7. 52. Eze. 16. 6. Joel 3. 21. Mal. 3. 2, 3.</p>",
+      "citations": [
+        {
+          "book": "ZEC",
+          "chapter": 13,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Zechariah 13:1"
+        },
+        {
+          "book": "ISA",
+          "chapter": 3,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Isaiah 3:16"
+        },
+        {
+          "book": "ISA",
+          "chapter": 1,
+          "verses": [
+            [
+              21,
+              23
+            ]
+          ],
+          "label": "Isaiah 1:21–23"
+        },
+        {
+          "book": "ISA",
+          "chapter": 5,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Isaiah 5:7"
+        },
+        {
+          "book": "MAT",
+          "chapter": 23,
+          "verses": [
+            [
+              35,
+              35
+            ],
+            [
+              37,
+              37
+            ]
+          ],
+          "label": "Matthew 23:35, 37"
+        },
+        {
+          "book": "MAT",
+          "chapter": 27,
+          "verses": [
+            [
+              25,
+              25
+            ]
+          ],
+          "label": "Matthew 27:25"
+        },
+        {
+          "book": "1TH",
+          "chapter": 2,
+          "verses": [
+            [
+              15,
+              15
+            ],
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "1 Thessalonians 2:15, 16"
+        },
+        {
+          "book": "ACT",
+          "chapter": 7,
+          "verses": [
+            [
+              52,
+              52
+            ]
+          ],
+          "label": "Acts 7:52"
+        },
+        {
+          "book": "EZK",
+          "chapter": 16,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Ezekiel 16:6"
+        },
+        {
+          "book": "JOL",
+          "chapter": 3,
+          "verses": [
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "Joel 3:21"
+        },
+        {
+          "book": "MAL",
+          "chapter": 3,
+          "verses": [
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Malachi 3:2, 3"
+        }
+      ]
+    },
+    "isa4-n15": {
+      "marker": "k",
+      "kind": "ref",
+      "anchor": "by",
+      "html": "<p class=\"note-refs\">Eze. 22. 21. Mat. 3. 11, 12. 1 Co. 6. 11. ch. 28. 6.</p>",
+      "citations": [
+        {
+          "book": "EZK",
+          "chapter": 22,
+          "verses": [
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "Ezekiel 22:21"
+        },
+        {
+          "book": "MAT",
+          "chapter": 3,
+          "verses": [
+            [
+              11,
+              11
+            ],
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Matthew 3:11, 12"
+        },
+        {
+          "book": "1CO",
+          "chapter": 6,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "1 Corinthians 6:11"
+        },
+        {
+          "book": "ISA",
+          "chapter": 28,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Isaiah 28:6"
+        }
+      ]
+    },
+    "isa4-n16": {
+      "marker": "6",
+      "kind": "note",
+      "anchor": "burning",
+      "html": "<p>The Spirit here spoken of is not to be interpreted as an abstract quality—a mere influence or power. It means a personal agent. It is in fact the divine Spirit, the third person of the glorious Trinity. The Holy Spirit is the agent who shall judge and burn.—P.</p>",
+      "citations": []
+    },
+    "isa4-n17": {
+      "marker": "l",
+      "kind": "ref",
+      "anchor": "cloud",
+      "html": "<p class=\"note-refs\">ch. 32. 18; 33. 21; 62. 6. Zec. 2. 5. 1 Pe. 4. 14; 3. 13. Ps. 121. 6, with Ex. 13. 21; 40. 34.</p>",
+      "citations": [
+        {
+          "book": "ISA",
+          "chapter": 32,
+          "verses": [
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Isaiah 32:18"
+        },
+        {
+          "book": "ISA",
+          "chapter": 33,
+          "verses": [
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "Isaiah 33:21"
+        },
+        {
+          "book": "ISA",
+          "chapter": 62,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Isaiah 62:6"
+        },
+        {
+          "book": "ZEC",
+          "chapter": 2,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Zechariah 2:5"
+        },
+        {
+          "book": "1PE",
+          "chapter": 4,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "1 Peter 4:14"
+        },
+        {
+          "book": "1PE",
+          "chapter": 3,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "1 Peter 3:13"
+        },
+        {
+          "book": "PSA",
+          "chapter": 121,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Psalms 121:6"
+        },
+        {
+          "book": "EXO",
+          "chapter": 13,
+          "verses": [
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "Exodus 13:21"
+        },
+        {
+          "book": "EXO",
+          "chapter": 40,
+          "verses": [
+            [
+              34,
+              34
+            ]
+          ],
+          "label": "Exodus 40:34"
+        }
+      ]
+    },
+    "isa4-n18": {
+      "marker": "7",
+      "kind": "reading",
+      "anchor": "upon",
+      "html": "<p>Or, <i>above</i>.</p>",
+      "citations": []
+    },
+    "isa4-n19": {
+      "marker": "n",
+      "kind": "ref",
+      "anchor": "glory",
+      "html": "<p class=\"note-refs\">ch. 46. 13; 61. 3; 49. 3. Ps. 87. 3.</p>",
+      "citations": [
+        {
+          "book": "ISA",
+          "chapter": 46,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "Isaiah 46:13"
+        },
+        {
+          "book": "ISA",
+          "chapter": 61,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Isaiah 61:3"
+        },
+        {
+          "book": "ISA",
+          "chapter": 49,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Isaiah 49:3"
+        },
+        {
+          "book": "PSA",
+          "chapter": 87,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Psalms 87:3"
+        }
+      ]
+    },
+    "isa4-n20": {
+      "marker": "8",
+      "kind": "reading",
+      "anchor": "defence",
+      "html": "<p>Heb. <i>a covering</i>, Mi. 7. 15. 1 Pe. 1. 18, 19. Ac. 26. 17. ch. 26. 1. Ps. 125. 1. Zec. 2. 5.</p>",
+      "citations": [
+        {
+          "book": "MIC",
+          "chapter": 7,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Micah 7:15"
+        },
+        {
+          "book": "1PE",
+          "chapter": 1,
+          "verses": [
+            [
+              18,
+              18
+            ],
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "1 Peter 1:18, 19"
+        },
+        {
+          "book": "ACT",
+          "chapter": 26,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Acts 26:17"
+        },
+        {
+          "book": "ISA",
+          "chapter": 26,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Isaiah 26:1"
+        },
+        {
+          "book": "PSA",
+          "chapter": 125,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Psalms 125:1"
+        },
+        {
+          "book": "ZEC",
+          "chapter": 2,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Zechariah 2:5"
+        }
+      ]
+    },
+    "isa4-n21": {
+      "marker": "o",
+      "kind": "ref",
+      "anchor": "tabernacle",
+      "html": "<p class=\"note-refs\">Le. 26. 11, 12. Ps. 91. 1; 27. 5; 121. 5–8. ch. 25. 4; 32. 2; 8. 14. He. 6. 18. Re. 7. 16.</p>",
+      "citations": [
+        {
+          "book": "LEV",
+          "chapter": 26,
+          "verses": [
+            [
+              11,
+              11
+            ],
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Leviticus 26:11, 12"
+        },
+        {
+          "book": "PSA",
+          "chapter": 91,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Psalms 91:1"
+        },
+        {
+          "book": "PSA",
+          "chapter": 27,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Psalms 27:5"
+        },
+        {
+          "book": "PSA",
+          "chapter": 121,
+          "verses": [
+            [
+              5,
+              8
+            ]
+          ],
+          "label": "Psalms 121:5–8"
+        },
+        {
+          "book": "ISA",
+          "chapter": 25,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Isaiah 25:4"
+        },
+        {
+          "book": "ISA",
+          "chapter": 32,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Isaiah 32:2"
+        },
+        {
+          "book": "ISA",
+          "chapter": 8,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Isaiah 8:14"
+        },
+        {
+          "book": "HEB",
+          "chapter": 6,
+          "verses": [
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Hebrews 6:18"
+        },
+        {
+          "book": "REV",
+          "chapter": 7,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Revelation 7:16"
+        }
+      ]
+    }
+  },
+  "verseCommentary": {
+    "title": "CHAPTER IV.",
+    "items": [
+      {
+        "heading": "Ver. 2–4.",
+        "paragraphs": [
+          "Not only shall the fields yield abundant increase, but Jesus Christ shall shine forth in his glory; bring forth for, and communicate to, his chosen people, whom he has reserved for himself, the precious fruits of spiritual and eternal blessings:—while they, refined in the furnace of his judgments, justified by his blood, and sanctified by his Spirit, shall be remarkably sound in their principles, and holy in their hearts and conversations. 5, 6. And as the Lord by his pillar of cloud and fire protected, refreshed, and guided the Israelites in the wilderness, so shall he by his blood, his power, his care, his glory displayed, protect his church."
+        ]
+      },
+      {
+        "heading": "Ver. 1.",
+        "paragraphs": [
+          "In that day. What is meant by ‘that day?’ Looking backward in the prophecy, ch. 2. 2 introduces ‘the last days’ (see note), within which period again and again recurs ‘that day.’ It occurs ch. 2. 11, 12, 17, 20, characterized as ‘the day of the Lord of hosts,’ comp. ch. 6. 1, 3, with Jn. 12. 41, as the time ‘when the Lord shall shake terribly the earth,’ which generally signifies the land of Judea—‘when the LORD alone shall be exalted,’ the day when ‘a man shall cast his idols to the moles and to the bats’—and in ch. 3. 7, 18, 25, when a man, on account of the universal poverty, shall refuse to become a ruler—and the ‘bravery’ of female apparel shall be utterly taken away. Farther, it is characterized, ch. 3. 25; 4. 1–3, by the destruction of men and unprotected state of women—and by blessings to them that are ‘escaped’—and by the terrible judgments inflicted by the Gentiles on account of the unfruitfulness of Israel. Now, does it not hence appear, that ‘that day’ is not any one day or period in which all these events meet (for that is impossible), but any day or period within the ‘last days,’ marked by its own specific event, whether past or future? C.—This verse should be connected with the previous chapter. The social result of the great slaughter of the men of Israel recorded in ver. 25 above is here indicated by a bold figure. In that day, when the males of the nation would be almost exterminated, seven women would solicit one man in marriage, and that under the most humiliating conditions. They would provide for themselves; they would not ask of him either food or clothing, only his name, and the honourable position of wives. It is a sad and graphic picture of the misery the Israelites were entailing upon themselves by their sins. P."
+        ]
+      },
+      {
+        "heading": "Ver. 2.",
+        "paragraphs": [
+          "Branch of the Lord. The word ‘branch’ is one of the epithets applied to the Messiah in the Old Testament. See Je. 23. 5; 33. 15; Zec. 3. 8; 6. 12. The figure is beautiful and appropriate. Christ was a noble shoot from a royal though decayed family. ‘The branch of the Lord’ is Christ; and the joys and blessings of his future kingdom are here described. P."
+        ]
+      }
+    ]
+  },
+  "reflections": {
+    "title": "Chapter IV. Reflections.",
+    "paragraphs": [
+      "How often women’s high decking, to procure themselves marriages, issues in contempt and impudence! But let the much-despised Jesus and his fulness be ever precious to my soul.—Let his gracious election of me to everlasting life be manifested in the sanctification of my nature and practice. Amidst manifold pollutions of my heart and nature, let me depend for effectual purification on his power and blood. And amidst every danger let him, and JEHOVAH as reconciled in him, be our protection and comfort."
+    ],
+    "continues": false
+  },
+  "prev": 3,
+  "next": 5,
+  "source": {
+    "pages": "1150"
+  }
+}

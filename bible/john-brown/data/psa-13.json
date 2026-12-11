@@ -1,0 +1,584 @@
+{
+  "book": "Psalms",
+  "bookCode": "PSA",
+  "chapter": 13,
+  "chapterLabel": "XIII",
+  "title": "Psalms 13",
+  "summary": "<b>1</b> David complaineth of God’s delay to help him. <b>3</b> He prayeth for preventing grace. <b>5</b> He trusteth in the divine mercy.",
+  "verses": [
+    {
+      "n": 1,
+      "html": "How[[psa13-n01]] long wilt thou forget me, O LORD? for ever? how long wilt thou [[psa13-n02]]hide thy face from me?[[psa13-n03]]"
+    },
+    {
+      "n": 2,
+      "html": "How[[psa13-n04]] long shall I take counsel in my soul, <em class=\"supplied\">having</em> sorrow in my heart daily? [[psa13-n05]]how long shall mine enemy be exalted over me?"
+    },
+    {
+      "n": 3,
+      "html": "Consider[[psa13-n06]] <em class=\"supplied\">and</em> hear me, O LORD my God: lighten mine eyes, lest I sleep the <em class=\"supplied\">sleep of</em> death;"
+    },
+    {
+      "n": 4,
+      "html": "Lest[[psa13-n07]] mine enemy say, I have prevailed against him; <em class=\"supplied\">and</em> those that trouble me rejoice when I am moved."
+    },
+    {
+      "n": 5,
+      "html": "But[[psa13-n08]] I have trusted in thy mercy; my heart shall rejoice in thy salvation."
+    },
+    {
+      "n": 6,
+      "html": "I[[psa13-n09]] will sing unto the LORD, because he hath dealt bountifully with me.[[psa13-n10]]"
+    }
+  ],
+  "notes": {
+    "psa13-n01": {
+      "marker": "a",
+      "kind": "ref",
+      "anchor": "How",
+      "html": "<p class=\"note-refs\">Ps. 44.23; 89.46; 6.3; 22.1, 2; 9.18. De. 31.17. Job 13.24. Is. 8.17; 54.7–10.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 44,
+          "verses": [
+            [
+              23,
+              23
+            ]
+          ],
+          "label": "Psalms 44:23"
+        },
+        {
+          "book": "PSA",
+          "chapter": 89,
+          "verses": [
+            [
+              46,
+              46
+            ]
+          ],
+          "label": "Psalms 89:46"
+        },
+        {
+          "book": "PSA",
+          "chapter": 6,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Psalms 6:3"
+        },
+        {
+          "book": "PSA",
+          "chapter": 22,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Psalms 22:1, 2"
+        },
+        {
+          "book": "PSA",
+          "chapter": 9,
+          "verses": [
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Psalms 9:18"
+        },
+        {
+          "book": "DEU",
+          "chapter": 31,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Deuteronomy 31:17"
+        },
+        {
+          "book": "JOB",
+          "chapter": 13,
+          "verses": [
+            [
+              24,
+              24
+            ]
+          ],
+          "label": "Job 13:24"
+        },
+        {
+          "book": "ISA",
+          "chapter": 8,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Isaiah 8:17"
+        },
+        {
+          "book": "ISA",
+          "chapter": 54,
+          "verses": [
+            [
+              7,
+              10
+            ]
+          ],
+          "label": "Isaiah 54:7–10"
+        }
+      ]
+    },
+    "psa13-n02": {
+      "marker": "b",
+      "kind": "ref",
+      "anchor": "hide",
+      "html": "<p class=\"note-refs\">Ps. 88.14.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 88,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Psalms 88:14"
+        }
+      ]
+    },
+    "psa13-n03": {
+      "marker": "2",
+      "kind": "note",
+      "anchor": "me",
+      "html": "<p>This psalm is a record of the victory of faith over weakness of body and anguish of soul. ‘Like Job, the psalmist is afflicted with sickness, which has prostrated his energies, and threatens to cut short his career of service in God’s cause by an untimely death, and is at the same time assailed by persecutors, who, as birds of prey over the sinking traveller, exult over the progress of his malady, and long for his death, as a crowning triumph in their war of persecution against the godly.’—P.</p>",
+      "citations": []
+    },
+    "psa13-n04": {
+      "marker": "c",
+      "kind": "ref",
+      "anchor": "How",
+      "html": "<p class=\"note-refs\">Ps. 77.2–9; 94.18, 19; 88.1–18.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 77,
+          "verses": [
+            [
+              2,
+              9
+            ]
+          ],
+          "label": "Psalms 77:2–9"
+        },
+        {
+          "book": "PSA",
+          "chapter": 94,
+          "verses": [
+            [
+              18,
+              18
+            ],
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Psalms 94:18, 19"
+        },
+        {
+          "book": "PSA",
+          "chapter": 88,
+          "verses": [
+            [
+              1,
+              18
+            ]
+          ],
+          "label": "Psalms 88:1–18"
+        }
+      ]
+    },
+    "psa13-n05": {
+      "marker": "d",
+      "kind": "ref",
+      "anchor": "how",
+      "html": "<p class=\"note-refs\">Ps. 17.9; 22.7–21; 31.11, 13, 18; 38.12; 43.1, 2; 44.14–16.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 17,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Psalms 17:9"
+        },
+        {
+          "book": "PSA",
+          "chapter": 22,
+          "verses": [
+            [
+              7,
+              21
+            ]
+          ],
+          "label": "Psalms 22:7–21"
+        },
+        {
+          "book": "PSA",
+          "chapter": 31,
+          "verses": [
+            [
+              11,
+              11
+            ],
+            [
+              13,
+              13
+            ],
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Psalms 31:11, 13, 18"
+        },
+        {
+          "book": "PSA",
+          "chapter": 38,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Psalms 38:12"
+        },
+        {
+          "book": "PSA",
+          "chapter": 43,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Psalms 43:1, 2"
+        },
+        {
+          "book": "PSA",
+          "chapter": 44,
+          "verses": [
+            [
+              14,
+              16
+            ]
+          ],
+          "label": "Psalms 44:14–16"
+        }
+      ]
+    },
+    "psa13-n06": {
+      "marker": "e",
+      "kind": "ref",
+      "anchor": "Consider",
+      "html": "<p class=\"note-refs\">Ps. 25.18, 19; 119.153; 143.7, 8. Ezr. 9.8. Jn. 1.4. Pr. 29.13. Ep. 1.18. Je. 51.39.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 25,
+          "verses": [
+            [
+              18,
+              18
+            ],
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Psalms 25:18, 19"
+        },
+        {
+          "book": "PSA",
+          "chapter": 119,
+          "verses": [
+            [
+              153,
+              153
+            ]
+          ],
+          "label": "Psalms 119:153"
+        },
+        {
+          "book": "PSA",
+          "chapter": 143,
+          "verses": [
+            [
+              7,
+              7
+            ],
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Psalms 143:7, 8"
+        },
+        {
+          "book": "EZR",
+          "chapter": 9,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Ezra 9:8"
+        },
+        {
+          "book": "JHN",
+          "chapter": 1,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "John 1:4"
+        },
+        {
+          "book": "PRO",
+          "chapter": 29,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "Proverbs 29:13"
+        },
+        {
+          "book": "EPH",
+          "chapter": 1,
+          "verses": [
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Ephesians 1:18"
+        },
+        {
+          "book": "JER",
+          "chapter": 51,
+          "verses": [
+            [
+              39,
+              39
+            ]
+          ],
+          "label": "Jeremiah 51:39"
+        }
+      ]
+    },
+    "psa13-n07": {
+      "marker": "g",
+      "kind": "ref",
+      "anchor": "Lest",
+      "html": "<p class=\"note-refs\">De. 32.27. Ps. 25.2. Eze. 35.10–15.</p>",
+      "citations": [
+        {
+          "book": "DEU",
+          "chapter": 32,
+          "verses": [
+            [
+              27,
+              27
+            ]
+          ],
+          "label": "Deuteronomy 32:27"
+        },
+        {
+          "book": "PSA",
+          "chapter": 25,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Psalms 25:2"
+        },
+        {
+          "book": "EZK",
+          "chapter": 35,
+          "verses": [
+            [
+              10,
+              15
+            ]
+          ],
+          "label": "Ezekiel 35:10–15"
+        }
+      ]
+    },
+    "psa13-n08": {
+      "marker": "h",
+      "kind": "ref",
+      "anchor": "But",
+      "html": "<p class=\"note-refs\">2 Ch. 20.12. 2 Ti. 1.12. Ps. 42.11; 43.5; 130.4–8. Is. 12.1–6.</p>",
+      "citations": [
+        {
+          "book": "2CH",
+          "chapter": 20,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "2 Chronicles 20:12"
+        },
+        {
+          "book": "2TI",
+          "chapter": 1,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "2 Timothy 1:12"
+        },
+        {
+          "book": "PSA",
+          "chapter": 42,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Psalms 42:11"
+        },
+        {
+          "book": "PSA",
+          "chapter": 43,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Psalms 43:5"
+        },
+        {
+          "book": "PSA",
+          "chapter": 130,
+          "verses": [
+            [
+              4,
+              8
+            ]
+          ],
+          "label": "Psalms 130:4–8"
+        },
+        {
+          "book": "ISA",
+          "chapter": 12,
+          "verses": [
+            [
+              1,
+              6
+            ]
+          ],
+          "label": "Isaiah 12:1–6"
+        }
+      ]
+    },
+    "psa13-n09": {
+      "marker": "i",
+      "kind": "ref",
+      "anchor": "I",
+      "html": "<p class=\"note-refs\">Ps. ciii. cxvi. cxviii.; 40.1–5.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 103,
+          "verses": [
+            [
+              1,
+              22
+            ]
+          ],
+          "whole": true,
+          "label": "Psalms 103"
+        },
+        {
+          "book": "PSA",
+          "chapter": 40,
+          "verses": [
+            [
+              1,
+              5
+            ]
+          ],
+          "label": "Psalms 40:1–5"
+        }
+      ]
+    },
+    "psa13-n10": {
+      "marker": "3",
+      "kind": "note",
+      "anchor": "me",
+      "html": "<p>‘The psalm closes with expressions of joy, thankfulness, and triumph. Though it begins with depression and sadness, it ends with joy. This is often observable in the Psalms. In the commencement it often occurs that the mind is overwhelmed with sorrow, and there is earnest pleading with God. Light, under the influence of prayer, breaks in gradually upon the soul. The clouds disperse, the darkness disappears; new views of the goodness and mercy of God are imparted; an assurance of his favour is brought to the soul; confidence in his mercy springs up in the heart; and the psalm that began with sorrowful complaining, ends with the language of praise and joy’ (Barnes).—P.</p>",
+      "citations": []
+    }
+  },
+  "verseCommentary": {
+    "title": "PSALM XIII.",
+    "items": [
+      {
+        "heading": "Ver. 2.",
+        "paragraphs": [
+          "The ‘Man of sorrows,’ who knew no joy but ‘the joy set before him,’ here speaks while he ‘endures the cross,’ and bears ‘the contradiction of sinners.’ C."
+        ]
+      }
+    ]
+  },
+  "reflections": {
+    "title": "Chapter XIII. Reflections.",
+    "paragraphs": [
+      "How painful to an exercised believer is the sense of God’s absence and frowns! An hour is an age without his love! But the most precious saints are often exercised with long and constant sorrows: and their anxiety and vain contrivances to help themselves will but add to their burden, entangle them more and more, and bring them to the brink of despair. But though God hide, and frown, and smite, his love for all men cannot be broken. Let Satan and his agents triumph as they may in their fall, there is full hope of their recovery; nay, it is at hand. Trust in God’s mercy and prayers poured into his bosom will quickly issue in great deliverance and joy."
+    ],
+    "continues": false
+  },
+  "prev": 12,
+  "next": 14,
+  "source": {
+    "pages": "993-994"
+  }
+}

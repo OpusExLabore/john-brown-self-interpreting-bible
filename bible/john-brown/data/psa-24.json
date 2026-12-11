@@ -1,0 +1,878 @@
+{
+  "book": "Psalms",
+  "bookCode": "PSA",
+  "chapter": 24,
+  "chapterLabel": "XXIV",
+  "title": "Psalms 24",
+  "summary": "<b>1</b> God’s sovereignty over the whole world. <b>3</b> The citizens of his spiritual kingdom. <b>7</b> The solemn entrance of the Lord into his sanctuary.",
+  "verses": [
+    {
+      "n": 1,
+      "html": "The earth[[psa24-n01]] <em class=\"supplied\">is</em> the LORD’s, and the fulness thereof; the world, and they that dwell therein.[[psa24-n02]]"
+    },
+    {
+      "n": 2,
+      "html": "For[[psa24-n03]] he hath founded it upon the seas, and established it upon the floods."
+    },
+    {
+      "n": 3,
+      "html": "Who[[psa24-n04]] shall ascend into the hill of the LORD? and who shall stand in his holy place?"
+    },
+    {
+      "n": 4,
+      "html": "He[[psa24-n05]] that hath clean hands,[[psa24-n06]] and a pure heart; who hath not lifted up his soul unto vanity, nor sworn deceitfully."
+    },
+    {
+      "n": 5,
+      "html": "He shall receive [[psa24-n07]]the blessing from the LORD, and [[psa24-n08]]righteousness from the God of his salvation."
+    },
+    {
+      "n": 6,
+      "html": "This <em class=\"supplied\">is</em> [[psa24-n09]]the generation of them that seek him, that seek thy face, O Jacob.[[psa24-n10]] Selah."
+    },
+    {
+      "n": 7,
+      "html": "Lift[[psa24-n11]] up your heads, O ye gates; and be ye lift up, ye everlasting doors; and the [[psa24-n12]]King of glory shall come in."
+    },
+    {
+      "n": 8,
+      "html": "Who <em class=\"supplied\">is</em> this King of glory? [[psa24-n13]]The LORD strong and mighty, the LORD mighty in battle."
+    },
+    {
+      "n": 9,
+      "html": "Lift[[psa24-n14]] up your heads, O ye gates; even lift <em class=\"supplied\">them</em> up, ye everlasting doors; and the King of glory shall come in."
+    },
+    {
+      "n": 10,
+      "html": "Who[[psa24-n15]] <em class=\"supplied\">is</em> this King of glory? The LORD of hosts, he <em class=\"supplied\">is</em> the King of glory. Selah."
+    }
+  ],
+  "notes": {
+    "psa24-n01": {
+      "marker": "a",
+      "kind": "ref",
+      "anchor": "earth",
+      "html": "<p class=\"note-refs\">Ex. 9. 29; 19. 5. De. 10. 14. Job 41. 11. Ps. 50. 10–12. 1 Co. 10. 26, 28.</p>",
+      "citations": [
+        {
+          "book": "EXO",
+          "chapter": 9,
+          "verses": [
+            [
+              29,
+              29
+            ]
+          ],
+          "label": "Exodus 9:29"
+        },
+        {
+          "book": "EXO",
+          "chapter": 19,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Exodus 19:5"
+        },
+        {
+          "book": "DEU",
+          "chapter": 10,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Deuteronomy 10:14"
+        },
+        {
+          "book": "JOB",
+          "chapter": 41,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Job 41:11"
+        },
+        {
+          "book": "PSA",
+          "chapter": 50,
+          "verses": [
+            [
+              10,
+              12
+            ]
+          ],
+          "label": "Psalms 50:10–12"
+        },
+        {
+          "book": "1CO",
+          "chapter": 10,
+          "verses": [
+            [
+              26,
+              26
+            ],
+            [
+              28,
+              28
+            ]
+          ],
+          "label": "1 Corinthians 10:26, 28"
+        }
+      ]
+    },
+    "psa24-n02": {
+      "marker": "1",
+      "kind": "note",
+      "anchor": "therein",
+      "html": "<p>David seems to have written this psalm as a part of that public and solemn service of praise rendered to the Lord on the occasion of the ark being carried into the new tabernacle which he had prepared for it on Mount Zion, 2 Sa. 6. 12–17. The latter part of the psalm is arranged for being chanted by two choirs, the one carrying the ark, the other standing at the gates of Zion. The conception is sublime, and the language corresponds.—P.</p>",
+      "citations": [
+        {
+          "book": "2SA",
+          "chapter": 6,
+          "verses": [
+            [
+              12,
+              17
+            ]
+          ],
+          "label": "2 Samuel 6:12–17"
+        }
+      ]
+    },
+    "psa24-n03": {
+      "marker": "b",
+      "kind": "ref",
+      "anchor": "For",
+      "html": "<p class=\"note-refs\">Job 26. 7; 38. 6. Ps. 104. 5; 136. 6. 2 Pe. 3. 5. Col. 1. 16, 17.</p>",
+      "citations": [
+        {
+          "book": "JOB",
+          "chapter": 26,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Job 26:7"
+        },
+        {
+          "book": "JOB",
+          "chapter": 38,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Job 38:6"
+        },
+        {
+          "book": "PSA",
+          "chapter": 104,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Psalms 104:5"
+        },
+        {
+          "book": "PSA",
+          "chapter": 136,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Psalms 136:6"
+        },
+        {
+          "book": "2PE",
+          "chapter": 3,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "2 Peter 3:5"
+        },
+        {
+          "book": "COL",
+          "chapter": 1,
+          "verses": [
+            [
+              16,
+              16
+            ],
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Colossians 1:16, 17"
+        }
+      ]
+    },
+    "psa24-n04": {
+      "marker": "c",
+      "kind": "ref",
+      "anchor": "Who",
+      "html": "<p class=\"note-refs\">Ps. xv. Mi. 6. 6.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 15,
+          "verses": [
+            [
+              1,
+              5
+            ]
+          ],
+          "whole": true,
+          "label": "Psalms 15"
+        },
+        {
+          "book": "MIC",
+          "chapter": 6,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Micah 6:6"
+        }
+      ]
+    },
+    "psa24-n05": {
+      "marker": "d",
+      "kind": "ref",
+      "anchor": "He",
+      "html": "<p class=\"note-refs\">Is. 33. 15–17. 1 Ti. 2. 8. Ps. 25. 1; 143. 8; xv. Mat. 5. 8. Ac. 15. 9. De. 4. 14–16. Re. 14. 1, 4.</p>",
+      "citations": [
+        {
+          "book": "ISA",
+          "chapter": 33,
+          "verses": [
+            [
+              15,
+              17
+            ]
+          ],
+          "label": "Isaiah 33:15–17"
+        },
+        {
+          "book": "1TI",
+          "chapter": 2,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "1 Timothy 2:8"
+        },
+        {
+          "book": "PSA",
+          "chapter": 25,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Psalms 25:1"
+        },
+        {
+          "book": "PSA",
+          "chapter": 143,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Psalms 143:8"
+        },
+        {
+          "book": "MAT",
+          "chapter": 5,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Matthew 5:8"
+        },
+        {
+          "book": "ACT",
+          "chapter": 15,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Acts 15:9"
+        },
+        {
+          "book": "DEU",
+          "chapter": 4,
+          "verses": [
+            [
+              14,
+              16
+            ]
+          ],
+          "label": "Deuteronomy 4:14–16"
+        },
+        {
+          "book": "REV",
+          "chapter": 14,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Revelation 14:1, 4"
+        }
+      ]
+    },
+    "psa24-n06": {
+      "marker": "2",
+      "kind": "reading",
+      "anchor": "hands",
+      "html": "<p>Heb. <i>The clean of hands</i>.</p>",
+      "citations": []
+    },
+    "psa24-n07": {
+      "marker": "e",
+      "kind": "ref",
+      "anchor": "the",
+      "html": "<p class=\"note-refs\">1 Pe. 3. 9. Ps. 72. 17. Ga. 3. 13, 14. Ep. 1. 3.</p>",
+      "citations": [
+        {
+          "book": "1PE",
+          "chapter": 3,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "1 Peter 3:9"
+        },
+        {
+          "book": "PSA",
+          "chapter": 72,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Psalms 72:17"
+        },
+        {
+          "book": "GAL",
+          "chapter": 3,
+          "verses": [
+            [
+              13,
+              13
+            ],
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Galatians 3:13, 14"
+        },
+        {
+          "book": "EPH",
+          "chapter": 1,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Ephesians 1:3"
+        }
+      ]
+    },
+    "psa24-n08": {
+      "marker": "g",
+      "kind": "ref",
+      "anchor": "righteousness",
+      "html": "<p class=\"note-refs\">Is. 46. 13; 54. 17; 61. 10. 2 Co. 5. 21. Ro. 5. 21. 2 Ti. 4. 8.</p>",
+      "citations": [
+        {
+          "book": "ISA",
+          "chapter": 46,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "Isaiah 46:13"
+        },
+        {
+          "book": "ISA",
+          "chapter": 54,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Isaiah 54:17"
+        },
+        {
+          "book": "ISA",
+          "chapter": 61,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Isaiah 61:10"
+        },
+        {
+          "book": "2CO",
+          "chapter": 5,
+          "verses": [
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "2 Corinthians 5:21"
+        },
+        {
+          "book": "ROM",
+          "chapter": 5,
+          "verses": [
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "Romans 5:21"
+        },
+        {
+          "book": "2TI",
+          "chapter": 4,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "2 Timothy 4:8"
+        }
+      ]
+    },
+    "psa24-n09": {
+      "marker": "h",
+      "kind": "ref",
+      "anchor": "the",
+      "html": "<p class=\"note-refs\">Ps. 22. 30; 73. 15. Is. 53. 10. Jn. 1. 47. Ga. 6. 16.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 22,
+          "verses": [
+            [
+              30,
+              30
+            ]
+          ],
+          "label": "Psalms 22:30"
+        },
+        {
+          "book": "PSA",
+          "chapter": 73,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Psalms 73:15"
+        },
+        {
+          "book": "ISA",
+          "chapter": 53,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Isaiah 53:10"
+        },
+        {
+          "book": "JHN",
+          "chapter": 1,
+          "verses": [
+            [
+              47,
+              47
+            ]
+          ],
+          "label": "John 1:47"
+        },
+        {
+          "book": "GAL",
+          "chapter": 6,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Galatians 6:16"
+        }
+      ]
+    },
+    "psa24-n10": {
+      "marker": "3",
+      "kind": "reading",
+      "anchor": "Jacob",
+      "html": "<p>Or, O God of <i>Jacob</i> or <i>Jesus</i>.</p>",
+      "citations": []
+    },
+    "psa24-n11": {
+      "marker": "i",
+      "kind": "ref",
+      "anchor": "Lift",
+      "html": "<p class=\"note-refs\">Ps. 118. 19. Mar. 16. 19. Re. 3. 20. Ca. 5. 2. Pr. 23. 26.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 118,
+          "verses": [
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Psalms 118:19"
+        },
+        {
+          "book": "MRK",
+          "chapter": 16,
+          "verses": [
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Mark 16:19"
+        },
+        {
+          "book": "REV",
+          "chapter": 3,
+          "verses": [
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Revelation 3:20"
+        },
+        {
+          "book": "SNG",
+          "chapter": 5,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Song of Solomon 5:2"
+        },
+        {
+          "book": "PRO",
+          "chapter": 23,
+          "verses": [
+            [
+              26,
+              26
+            ]
+          ],
+          "label": "Proverbs 23:26"
+        }
+      ]
+    },
+    "psa24-n12": {
+      "marker": "j",
+      "kind": "ref",
+      "anchor": "King",
+      "html": "<p class=\"note-refs\">Hag. 2. 7. 1 Co. 2. 8. Ja. 2. 1. Ac. 7. 2.</p>",
+      "citations": [
+        {
+          "book": "HAG",
+          "chapter": 2,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Haggai 2:7"
+        },
+        {
+          "book": "1CO",
+          "chapter": 2,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "1 Corinthians 2:8"
+        },
+        {
+          "book": "JAS",
+          "chapter": 2,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "James 2:1"
+        },
+        {
+          "book": "ACT",
+          "chapter": 7,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Acts 7:2"
+        }
+      ]
+    },
+    "psa24-n13": {
+      "marker": "k",
+      "kind": "ref",
+      "anchor": "The",
+      "html": "<p class=\"note-refs\">Is. 9. 6; 63. 1–4; 49. 24–26. Ps. 45. 3–5. Re. 18. 8. Col. 2. 15. Mat. 12. 29. 1 Jn. 3. 8.</p>",
+      "citations": [
+        {
+          "book": "ISA",
+          "chapter": 9,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Isaiah 9:6"
+        },
+        {
+          "book": "ISA",
+          "chapter": 63,
+          "verses": [
+            [
+              1,
+              4
+            ]
+          ],
+          "label": "Isaiah 63:1–4"
+        },
+        {
+          "book": "ISA",
+          "chapter": 49,
+          "verses": [
+            [
+              24,
+              26
+            ]
+          ],
+          "label": "Isaiah 49:24–26"
+        },
+        {
+          "book": "PSA",
+          "chapter": 45,
+          "verses": [
+            [
+              3,
+              5
+            ]
+          ],
+          "label": "Psalms 45:3–5"
+        },
+        {
+          "book": "REV",
+          "chapter": 18,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Revelation 18:8"
+        },
+        {
+          "book": "COL",
+          "chapter": 2,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Colossians 2:15"
+        },
+        {
+          "book": "MAT",
+          "chapter": 12,
+          "verses": [
+            [
+              29,
+              29
+            ]
+          ],
+          "label": "Matthew 12:29"
+        },
+        {
+          "book": "1JN",
+          "chapter": 3,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "1 John 3:8"
+        }
+      ]
+    },
+    "psa24-n14": {
+      "marker": "l",
+      "kind": "ref",
+      "anchor": "Lift",
+      "html": "<p class=\"note-refs\">ver. 7.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 24,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Psalms 24:7"
+        }
+      ]
+    },
+    "psa24-n15": {
+      "marker": "n",
+      "kind": "ref",
+      "anchor": "Who",
+      "html": "<p class=\"note-refs\">Ca. 5. 9. Mat. 21. 10.</p>",
+      "citations": [
+        {
+          "book": "SNG",
+          "chapter": 5,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Song of Solomon 5:9"
+        },
+        {
+          "book": "MAT",
+          "chapter": 21,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Matthew 21:10"
+        }
+      ]
+    }
+  },
+  "verseCommentary": {
+    "title": "PSALM XXIV.",
+    "items": [
+      {
+        "heading": "Ver. 1.",
+        "paragraphs": [
+          "Earth is the Lord’s. It is his by right of creation, Jn. 1. 3; it is his by right of redemption, Ep. 1. 14; it is his by right of final victory, 1 Co. 15. 26, of which this psalm is a prophetic celebration. C."
+        ]
+      },
+      {
+        "heading": "Ver. 3.",
+        "paragraphs": [
+          "This is an inquiry after him who has been described, Ps. 23. 6, an abiding priest to make intercession in the holy place. C."
+        ]
+      },
+      {
+        "heading": "Ver. 4.",
+        "paragraphs": [
+          "Here are two positive and two negative characteristics that never belonged to any son of man but Christ. This psalm is therefore a prophetic description of Christ. C."
+        ]
+      },
+      {
+        "heading": "Ver. 6.",
+        "paragraphs": [
+          "This is the generation, that is, they who appear at his right hand to inherit the blessing, and receive the gift of righteousness, when the earth becomes the Lord’s by final victory, 1 Co. 15. 26, and by a new creation, 2 Pe. 3. 13.—O Jacob. Jacob, being interpreted, signifies supplanter; and he supplanted profane Esau by purchasing the blessing. As such, the name is an appropriate title of Christ, who purchased the heirship of all things at the cost of his own blood, 1 Co. 6. 20; 7. 23.—Selah. See note on Ps. 3. 2. C."
+        ]
+      },
+      {
+        "heading": "Ver. 7.",
+        "paragraphs": [
+          "Everlasting doors. This can be no allusion to either tabernacle or temple; for David never imagined their gates or doors to be everlasting. The everlasting gates and doors are those of righteousness, Ps. 118. 19, by which Christ has entered into the heavens, He. 4. 14; 9. 11, 12, 24. C."
+        ]
+      },
+      {
+        "heading": "Ver. 9.",
+        "paragraphs": [
+          "The gates and doors are twice summoned, because Christ has two entrances into glory; one after his resurrection, when he entered alone, ‘mighty in battle,’ ver. 8; the other after the resurrection of his saints, when he enters with them and his angels, ‘Lord of hosts,’ Mat. 16. 27. C."
+        ]
+      }
+    ]
+  },
+  "reflections": {
+    "title": "Chapter XXIV. Reflections.",
+    "paragraphs": [
+      "How great is Christ, who is Lord of all! Surely it is proper that all persons should praise and serve him; and that all things should be received as from his hand and used to his honour. But what change of state and nature—what holiness in heart and life—is necessary to constitute us true members of his church on earth, or inhabitants of his heaven above! There is great need of serious self-examination, lest he at last reject us; for without holiness no man shall see the Lord. But however sincere our hearts, blameless our lives, or fervent our prayers, not these, but a living faith in the Lord Jesus, must found our title to eternal felicity. O how transcendentally glorious is Jesus’ entrance into manhood—his exaltation to heaven—and his entrance into men’s hearts and assemblies on earth! And, in fine, his solemn return to his celestial mansions, attended by all the ransomed millions, after the last judgment!"
+    ],
+    "continues": false
+  },
+  "prev": 23,
+  "next": 25,
+  "source": {
+    "pages": "1000-1001"
+  }
+}

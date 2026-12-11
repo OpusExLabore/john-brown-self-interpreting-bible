@@ -1,0 +1,1876 @@
+{
+  "book": "Job",
+  "bookCode": "JOB",
+  "chapter": 42,
+  "chapterLabel": "XLII",
+  "title": "Job 42",
+  "summary": "<b>1</b> Job submitteth himself unto God. <b>7</b> God, preferring Job’s cause, maketh his three friends submit themselves to him. <b>9</b> He accepteth and blesseth Job. <b>16</b> His age and death.",
+  "verses": [
+    {
+      "n": 1,
+      "html": "Then Job answered the LORD, and said,"
+    },
+    {
+      "n": 2,
+      "html": "I know that [[job42-n01]]thou canst do every <em class=\"supplied\">thing</em>, and <em class=\"supplied\">that</em> [[job42-n02]]no thought can be withholden[[job42-n03]] from thee."
+    },
+    {
+      "n": 3,
+      "html": "Who[[job42-n04]] <em class=\"supplied\">is</em> he that hideth counsel without knowledge?[[job42-n05]] therefore have I uttered that I understood not; things [[job42-n06]]too wonderful for me, which I knew not."
+    },
+    {
+      "n": 4,
+      "html": "Hear, [[job42-n07]]I beseech thee, and I will speak: I will demand[[job42-n08]] of thee, and declare thou unto me."
+    },
+    {
+      "n": 5,
+      "html": "I have [[job42-n09]]heard of thee by the hearing of the ear: but now [[job42-n10]]mine eye seeth thee.[[job42-n11]]"
+    },
+    {
+      "n": 6,
+      "html": "Wherefore[[job42-n12]] I abhor <em class=\"supplied\">myself</em>, and repent in [[job42-n13]]dust and ashes."
+    },
+    {
+      "n": 7,
+      "html": "And it was <em class=\"supplied\">so</em>, that after the LORD had spoken these words unto Job, the LORD said to [[job42-n14]]Eliphaz the Temanite, My wrath is kindled against thee, and against thy two friends: for ye have not [[job42-n15]]spoken of me <em class=\"supplied\">the thing that is</em> right, as my servant Job <em class=\"supplied\">hath</em>.[[job42-n16]]"
+    },
+    {
+      "n": 8,
+      "html": "Therefore take unto you now [[job42-n17]]seven bullocks and seven rams, and [[job42-n18]]go to my servant Job, and offer up for yourselves a burnt offering; and my servant Job shall [[job42-n19]]pray for you: for [[job42-n20]]him will I accept: lest I deal with you [[job42-n21]]<em class=\"supplied\">after your</em> folly, in that ye have not spoken of me <em class=\"supplied\">the thing which is</em> right, like my servant Job."
+    },
+    {
+      "n": 9,
+      "html": "So Eliphaz the Temanite and Bildad the Shuhite <em class=\"supplied\">and</em> Zophar the Naamathite [[job42-n22]]went, and did according as the LORD commanded them: the LORD also accepted [[job42-n23]]Job.[[job42-n24]]"
+    },
+    {
+      "n": 10,
+      "html": "And the LORD [[job42-n25]]turned the captivity of Job, when he prayed for his friends: also the LORD gave[[job42-n26]] Job twice as much as he had before."
+    },
+    {
+      "n": 11,
+      "html": "Then[[job42-n27]] came there unto him all his brethren, and all his sisters, and all they that had been of his acquaintance before, and did eat bread with him in his house: and they bemoaned[[job42-n28]] him, and comforted him over all the evil that the LORD had brought upon him: every man also gave him a piece of money, and every one an earring of gold.[[job42-n29]]"
+    },
+    {
+      "n": 12,
+      "html": "So the LORD [[job42-n30]]blessed the latter end of Job more than his beginning: for he had fourteen thousand sheep, and six thousand camels, and a thousand yoke of oxen, and a thousand she asses."
+    },
+    {
+      "n": 13,
+      "html": "He[[job42-n31]] had also seven sons and three daughters."
+    },
+    {
+      "n": 14,
+      "html": "And he called the name of the first, Jemima;[[job42-n32]] and the name of the second, [[job42-n33]]Kezia; and the name of the third, Keren-happuch.[[job42-n34]]"
+    },
+    {
+      "n": 15,
+      "html": "And in all the land were no women found [[job42-n35]]<em class=\"supplied\">so</em> fair as the daughters of Job: and their father [[job42-n36]]gave them inheritance among their brethren."
+    },
+    {
+      "n": 16,
+      "html": "After this lived Job an [[job42-n37]]hundred and forty years, and [[job42-n38]]saw his sons, and his sons’ sons, <em class=\"supplied\">even</em> four generations."
+    },
+    {
+      "n": 17,
+      "html": "So[[job42-n39]] Job died, <em class=\"supplied\">being</em> old and full of days."
+    }
+  ],
+  "notes": {
+    "job42-n01": {
+      "marker": "a",
+      "kind": "ref",
+      "anchor": "thou",
+      "html": "<p class=\"note-refs\">Ge. 18. 14. Je. 18. 14; 32. 17, 27. Mar. 10. 27; 14. 36. Is. 43. 13. Mat. 19. 26.</p>",
+      "citations": [
+        {
+          "book": "GEN",
+          "chapter": 18,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Genesis 18:14"
+        },
+        {
+          "book": "JER",
+          "chapter": 18,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Jeremiah 18:14"
+        },
+        {
+          "book": "JER",
+          "chapter": 32,
+          "verses": [
+            [
+              17,
+              17
+            ],
+            [
+              27,
+              27
+            ]
+          ],
+          "label": "Jeremiah 32:17, 27"
+        },
+        {
+          "book": "MRK",
+          "chapter": 10,
+          "verses": [
+            [
+              27,
+              27
+            ]
+          ],
+          "label": "Mark 10:27"
+        },
+        {
+          "book": "MRK",
+          "chapter": 14,
+          "verses": [
+            [
+              36,
+              36
+            ]
+          ],
+          "label": "Mark 14:36"
+        },
+        {
+          "book": "ISA",
+          "chapter": 43,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "Isaiah 43:13"
+        },
+        {
+          "book": "MAT",
+          "chapter": 19,
+          "verses": [
+            [
+              26,
+              26
+            ]
+          ],
+          "label": "Matthew 19:26"
+        }
+      ]
+    },
+    "job42-n02": {
+      "marker": "b",
+      "kind": "ref",
+      "anchor": "no",
+      "html": "<p class=\"note-refs\">Ps. 139. 2; 94. 11. He. 4. 13. 1 Ch. 28. 9. Is. 66. 18. Jn. 21. 17.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 139,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Psalms 139:2"
+        },
+        {
+          "book": "PSA",
+          "chapter": 94,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Psalms 94:11"
+        },
+        {
+          "book": "HEB",
+          "chapter": 4,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "Hebrews 4:13"
+        },
+        {
+          "book": "1CH",
+          "chapter": 28,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "1 Chronicles 28:9"
+        },
+        {
+          "book": "ISA",
+          "chapter": 66,
+          "verses": [
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Isaiah 66:18"
+        },
+        {
+          "book": "JHN",
+          "chapter": 21,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "John 21:17"
+        }
+      ]
+    },
+    "job42-n03": {
+      "marker": "1",
+      "kind": "reading",
+      "anchor": "withholden",
+      "html": "<p>Or, <i>no thought of thine can be hindered</i>.</p>",
+      "citations": []
+    },
+    "job42-n04": {
+      "marker": "c",
+      "kind": "ref",
+      "anchor": "Who",
+      "html": "<p class=\"note-refs\">ch. 38. 2, 3.</p>",
+      "citations": [
+        {
+          "book": "JOB",
+          "chapter": 38,
+          "verses": [
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Job 38:2, 3"
+        }
+      ]
+    },
+    "job42-n05": {
+      "marker": "2",
+      "kind": "reading",
+      "anchor": "knowledge",
+      "html": "<p>‘Pretendeth wisdom without knowledge.’—<i>M. Good</i>.</p>",
+      "citations": []
+    },
+    "job42-n06": {
+      "marker": "d",
+      "kind": "ref",
+      "anchor": "too",
+      "html": "<p class=\"note-refs\">Ps. 40. 5; 139. 6; 131. 1; 73. 22. Pr. 30. 2–4. Ro. 11. 33.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 40,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Psalms 40:5"
+        },
+        {
+          "book": "PSA",
+          "chapter": 139,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Psalms 139:6"
+        },
+        {
+          "book": "PSA",
+          "chapter": 131,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Psalms 131:1"
+        },
+        {
+          "book": "PSA",
+          "chapter": 73,
+          "verses": [
+            [
+              22,
+              22
+            ]
+          ],
+          "label": "Psalms 73:22"
+        },
+        {
+          "book": "PRO",
+          "chapter": 30,
+          "verses": [
+            [
+              2,
+              4
+            ]
+          ],
+          "label": "Proverbs 30:2–4"
+        },
+        {
+          "book": "ROM",
+          "chapter": 11,
+          "verses": [
+            [
+              33,
+              33
+            ]
+          ],
+          "label": "Romans 11:33"
+        }
+      ]
+    },
+    "job42-n07": {
+      "marker": "e",
+      "kind": "ref",
+      "anchor": "I",
+      "html": "<p class=\"note-refs\">Ge. 18. 30, 32. Pr. 3. 5, 6. Is. 45. 11, with ch. 40. 7; 38. 3; 34. 31, 32.</p>",
+      "citations": [
+        {
+          "book": "GEN",
+          "chapter": 18,
+          "verses": [
+            [
+              30,
+              30
+            ],
+            [
+              32,
+              32
+            ]
+          ],
+          "label": "Genesis 18:30, 32"
+        },
+        {
+          "book": "PRO",
+          "chapter": 3,
+          "verses": [
+            [
+              5,
+              5
+            ],
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Proverbs 3:5, 6"
+        },
+        {
+          "book": "ISA",
+          "chapter": 45,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Isaiah 45:11"
+        },
+        {
+          "book": "JOB",
+          "chapter": 40,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Job 40:7"
+        },
+        {
+          "book": "JOB",
+          "chapter": 38,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Job 38:3"
+        },
+        {
+          "book": "JOB",
+          "chapter": 34,
+          "verses": [
+            [
+              31,
+              31
+            ],
+            [
+              32,
+              32
+            ]
+          ],
+          "label": "Job 34:31, 32"
+        }
+      ]
+    },
+    "job42-n08": {
+      "marker": "3",
+      "kind": "reading",
+      "anchor": "demand",
+      "html": "<p><i>Ask</i>.—<i>M. Good</i>.</p>",
+      "citations": []
+    },
+    "job42-n09": {
+      "marker": "f",
+      "kind": "ref",
+      "anchor": "heard",
+      "html": "<p class=\"note-refs\">Is. 55. 3. Ro. 10. 17.</p>",
+      "citations": [
+        {
+          "book": "ISA",
+          "chapter": 55,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Isaiah 55:3"
+        },
+        {
+          "book": "ROM",
+          "chapter": 10,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Romans 10:17"
+        }
+      ]
+    },
+    "job42-n10": {
+      "marker": "g",
+      "kind": "ref",
+      "anchor": "mine",
+      "html": "<p class=\"note-refs\">Is. 6. 1. Ac. 7. 56. Ep. 1. 17. Ga. 1. 16.</p>",
+      "citations": [
+        {
+          "book": "ISA",
+          "chapter": 6,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Isaiah 6:1"
+        },
+        {
+          "book": "ACT",
+          "chapter": 7,
+          "verses": [
+            [
+              56,
+              56
+            ]
+          ],
+          "label": "Acts 7:56"
+        },
+        {
+          "book": "EPH",
+          "chapter": 1,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Ephesians 1:17"
+        },
+        {
+          "book": "GAL",
+          "chapter": 1,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Galatians 1:16"
+        }
+      ]
+    },
+    "job42-n11": {
+      "marker": "4",
+      "kind": "note",
+      "anchor": "thee",
+      "html": "<p>This does not indicate a previous knowledge by <i>hearing</i>, and a present attainment by <i>seeing</i>, but a hearing of faith (Ro. 10. 17), which faith, purifying the heart (Ac. 15. 19. Ac. 26. 18), enabled him to see God, Mat. 5. 8. Jn. 14. 7, 9.—C.</p>",
+      "citations": [
+        {
+          "book": "ROM",
+          "chapter": 10,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Romans 10:17"
+        },
+        {
+          "book": "ACT",
+          "chapter": 15,
+          "verses": [
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Acts 15:19"
+        },
+        {
+          "book": "ACT",
+          "chapter": 26,
+          "verses": [
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Acts 26:18"
+        },
+        {
+          "book": "MAT",
+          "chapter": 5,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Matthew 5:8"
+        },
+        {
+          "book": "JHN",
+          "chapter": 14,
+          "verses": [
+            [
+              7,
+              7
+            ],
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "John 14:7, 9"
+        }
+      ]
+    },
+    "job42-n12": {
+      "marker": "h",
+      "kind": "ref",
+      "anchor": "Wherefore",
+      "html": "<p class=\"note-refs\">Is. 6. 5. Ge. 18. 27. Eze. 16. 63; 36. 31. Ps. 51. 17; 73. 22. Lu. 18. 13; 7. 37, 47. Zec. 12. 10. ch. 40. 4. Ezr. 9. 6. Je. 31. 19. Ja. 4. 10. 1 Ti. 1. 13. ch. 2. 8. Jonah 3. 6.</p>",
+      "citations": [
+        {
+          "book": "ISA",
+          "chapter": 6,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Isaiah 6:5"
+        },
+        {
+          "book": "GEN",
+          "chapter": 18,
+          "verses": [
+            [
+              27,
+              27
+            ]
+          ],
+          "label": "Genesis 18:27"
+        },
+        {
+          "book": "EZK",
+          "chapter": 16,
+          "verses": [
+            [
+              63,
+              63
+            ]
+          ],
+          "label": "Ezekiel 16:63"
+        },
+        {
+          "book": "EZK",
+          "chapter": 36,
+          "verses": [
+            [
+              31,
+              31
+            ]
+          ],
+          "label": "Ezekiel 36:31"
+        },
+        {
+          "book": "PSA",
+          "chapter": 51,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Psalms 51:17"
+        },
+        {
+          "book": "PSA",
+          "chapter": 73,
+          "verses": [
+            [
+              22,
+              22
+            ]
+          ],
+          "label": "Psalms 73:22"
+        },
+        {
+          "book": "LUK",
+          "chapter": 18,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "Luke 18:13"
+        },
+        {
+          "book": "LUK",
+          "chapter": 7,
+          "verses": [
+            [
+              37,
+              37
+            ],
+            [
+              47,
+              47
+            ]
+          ],
+          "label": "Luke 7:37, 47"
+        },
+        {
+          "book": "ZEC",
+          "chapter": 12,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Zechariah 12:10"
+        },
+        {
+          "book": "JOB",
+          "chapter": 40,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Job 40:4"
+        },
+        {
+          "book": "EZR",
+          "chapter": 9,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Ezra 9:6"
+        },
+        {
+          "book": "JER",
+          "chapter": 31,
+          "verses": [
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Jeremiah 31:19"
+        },
+        {
+          "book": "JAS",
+          "chapter": 4,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "James 4:10"
+        },
+        {
+          "book": "1TI",
+          "chapter": 1,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "1 Timothy 1:13"
+        },
+        {
+          "book": "JOB",
+          "chapter": 2,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Job 2:8"
+        },
+        {
+          "book": "JON",
+          "chapter": 3,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Jonah 3:6"
+        }
+      ]
+    },
+    "job42-n13": {
+      "marker": "i",
+      "kind": "ref",
+      "anchor": "dust",
+      "html": "<p class=\"note-refs\">Da. 9. 3. Mat. 11. 21.</p>",
+      "citations": [
+        {
+          "book": "DAN",
+          "chapter": 9,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Daniel 9:3"
+        },
+        {
+          "book": "MAT",
+          "chapter": 11,
+          "verses": [
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "Matthew 11:21"
+        }
+      ]
+    },
+    "job42-n14": {
+      "marker": "j",
+      "kind": "ref",
+      "anchor": "Eliphaz",
+      "html": "<p class=\"note-refs\">ch. 2. 11; 4. 1; 8. 1; 11. 1.</p>",
+      "citations": [
+        {
+          "book": "JOB",
+          "chapter": 2,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Job 2:11"
+        },
+        {
+          "book": "JOB",
+          "chapter": 4,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Job 4:1"
+        },
+        {
+          "book": "JOB",
+          "chapter": 8,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Job 8:1"
+        },
+        {
+          "book": "JOB",
+          "chapter": 11,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Job 11:1"
+        }
+      ]
+    },
+    "job42-n15": {
+      "marker": "k",
+      "kind": "ref",
+      "anchor": "spoken",
+      "html": "<p class=\"note-refs\">ch. iv. v. viii. xi. xv. xviii. xx. xxii. Ps. 51. 4.</p>",
+      "citations": [
+        {
+          "book": "JOB",
+          "chapter": 4,
+          "verses": [
+            [
+              1,
+              21
+            ]
+          ],
+          "whole": true,
+          "label": "Job 4"
+        },
+        {
+          "book": "PSA",
+          "chapter": 51,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Psalms 51:4"
+        }
+      ]
+    },
+    "job42-n16": {
+      "marker": "5",
+      "kind": "note",
+      "anchor": "hath",
+      "html": "<p>Job and his friends had all erred in their estimates of Providence; but Job had now confessed his fault to God, and humbled himself in dust and ashes; wherefore God bears witness to the work of grace in his heart, and rebukes the tardiness of his friends in following his example.—C.</p>",
+      "citations": []
+    },
+    "job42-n17": {
+      "marker": "l",
+      "kind": "ref",
+      "anchor": "seven",
+      "html": "<p class=\"note-refs\">Nu. 23. 1. 1 Ch. 15. 26. He. 10. 10, 14. Ep. 5. 2.</p>",
+      "citations": [
+        {
+          "book": "NUM",
+          "chapter": 23,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Numbers 23:1"
+        },
+        {
+          "book": "1CH",
+          "chapter": 15,
+          "verses": [
+            [
+              26,
+              26
+            ]
+          ],
+          "label": "1 Chronicles 15:26"
+        },
+        {
+          "book": "HEB",
+          "chapter": 10,
+          "verses": [
+            [
+              10,
+              10
+            ],
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Hebrews 10:10, 14"
+        },
+        {
+          "book": "EPH",
+          "chapter": 5,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Ephesians 5:2"
+        }
+      ]
+    },
+    "job42-n18": {
+      "marker": "m",
+      "kind": "ref",
+      "anchor": "go",
+      "html": "<p class=\"note-refs\">Mat. 5. 24.</p>",
+      "citations": [
+        {
+          "book": "MAT",
+          "chapter": 5,
+          "verses": [
+            [
+              24,
+              24
+            ]
+          ],
+          "label": "Matthew 5:24"
+        }
+      ]
+    },
+    "job42-n19": {
+      "marker": "n",
+      "kind": "ref",
+      "anchor": "pray",
+      "html": "<p class=\"note-refs\">Eze. 14. 14. Ja. 5. 14, 16. Ge. 20. 17. 1 Jn. 5. 16.</p>",
+      "citations": [
+        {
+          "book": "EZK",
+          "chapter": 14,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Ezekiel 14:14"
+        },
+        {
+          "book": "JAS",
+          "chapter": 5,
+          "verses": [
+            [
+              14,
+              14
+            ],
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "James 5:14, 16"
+        },
+        {
+          "book": "GEN",
+          "chapter": 20,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Genesis 20:17"
+        },
+        {
+          "book": "1JN",
+          "chapter": 5,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "1 John 5:16"
+        }
+      ]
+    },
+    "job42-n20": {
+      "marker": "o",
+      "kind": "reading",
+      "anchor": "him",
+      "html": "<p>Heb. <i>his face or person</i>, ver. 9.</p>",
+      "citations": [
+        {
+          "book": "JOB",
+          "chapter": 42,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Job 42:9"
+        }
+      ]
+    },
+    "job42-n21": {
+      "marker": "p",
+      "kind": "ref",
+      "anchor": "after",
+      "html": "<p class=\"note-refs\">De. 32. 6; 4. 6. Pr. 8. 36.</p>",
+      "citations": [
+        {
+          "book": "DEU",
+          "chapter": 32,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Deuteronomy 32:6"
+        },
+        {
+          "book": "DEU",
+          "chapter": 4,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Deuteronomy 4:6"
+        },
+        {
+          "book": "PRO",
+          "chapter": 8,
+          "verses": [
+            [
+              36,
+              36
+            ]
+          ],
+          "label": "Proverbs 8:36"
+        }
+      ]
+    },
+    "job42-n22": {
+      "marker": "q",
+      "kind": "ref",
+      "anchor": "went",
+      "html": "<p class=\"note-refs\">Ps. 119. 59. ch. 34. 31, 32.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 119,
+          "verses": [
+            [
+              59,
+              59
+            ]
+          ],
+          "label": "Psalms 119:59"
+        },
+        {
+          "book": "JOB",
+          "chapter": 34,
+          "verses": [
+            [
+              31,
+              31
+            ],
+            [
+              32,
+              32
+            ]
+          ],
+          "label": "Job 34:31, 32"
+        }
+      ]
+    },
+    "job42-n23": {
+      "marker": "r",
+      "kind": "reading",
+      "anchor": "Job",
+      "html": "<p>Heb. <i>the face of Job</i>, with Mat. 3. 17. Ep. 1. 6. 1 Pe. 2. 5. Pr. 3. 11, 12.</p>",
+      "citations": [
+        {
+          "book": "MAT",
+          "chapter": 3,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Matthew 3:17"
+        },
+        {
+          "book": "EPH",
+          "chapter": 1,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Ephesians 1:6"
+        },
+        {
+          "book": "1PE",
+          "chapter": 2,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "1 Peter 2:5"
+        },
+        {
+          "book": "PRO",
+          "chapter": 3,
+          "verses": [
+            [
+              11,
+              11
+            ],
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Proverbs 3:11, 12"
+        }
+      ]
+    },
+    "job42-n24": {
+      "marker": "6",
+      "kind": "note",
+      "anchor": "Job",
+      "html": "<p>‘Made him accepted in the Beloved’ (Ep. 1. 6), that Redeemer for whom he waited, ch. 19. 25.—C.</p>",
+      "citations": [
+        {
+          "book": "EPH",
+          "chapter": 1,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Ephesians 1:6"
+        },
+        {
+          "book": "JOB",
+          "chapter": 19,
+          "verses": [
+            [
+              25,
+              25
+            ]
+          ],
+          "label": "Job 19:25"
+        }
+      ]
+    },
+    "job42-n25": {
+      "marker": "s",
+      "kind": "ref",
+      "anchor": "turned",
+      "html": "<p class=\"note-refs\">Ps. 14. 7; 126. 1; 69. 33. Pr. 22. 4. Lu. 14. 11; 23. 34. Ge. 20. 17.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 14,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Psalms 14:7"
+        },
+        {
+          "book": "PSA",
+          "chapter": 126,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Psalms 126:1"
+        },
+        {
+          "book": "PSA",
+          "chapter": 69,
+          "verses": [
+            [
+              33,
+              33
+            ]
+          ],
+          "label": "Psalms 69:33"
+        },
+        {
+          "book": "PRO",
+          "chapter": 22,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Proverbs 22:4"
+        },
+        {
+          "book": "LUK",
+          "chapter": 14,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Luke 14:11"
+        },
+        {
+          "book": "LUK",
+          "chapter": 23,
+          "verses": [
+            [
+              34,
+              34
+            ]
+          ],
+          "label": "Luke 23:34"
+        },
+        {
+          "book": "GEN",
+          "chapter": 20,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Genesis 20:17"
+        }
+      ]
+    },
+    "job42-n26": {
+      "marker": "t",
+      "kind": "reading",
+      "anchor": "gave",
+      "html": "<p>Heb. <i>added all that had been to Job unto the double</i>, Zec. 9. 12.</p>",
+      "citations": [
+        {
+          "book": "ZEC",
+          "chapter": 9,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Zechariah 9:12"
+        }
+      ]
+    },
+    "job42-n27": {
+      "marker": "u",
+      "kind": "ref",
+      "anchor": "Then",
+      "html": "<p class=\"note-refs\">Pr. 16. 7; 14. 20, with ch. 19. 13, 14; 30. 1.</p>",
+      "citations": [
+        {
+          "book": "PRO",
+          "chapter": 16,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Proverbs 16:7"
+        },
+        {
+          "book": "PRO",
+          "chapter": 14,
+          "verses": [
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Proverbs 14:20"
+        },
+        {
+          "book": "JOB",
+          "chapter": 19,
+          "verses": [
+            [
+              13,
+              13
+            ],
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Job 19:13, 14"
+        },
+        {
+          "book": "JOB",
+          "chapter": 30,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Job 30:1"
+        }
+      ]
+    },
+    "job42-n28": {
+      "marker": "x",
+      "kind": "ref",
+      "anchor": "bemoaned",
+      "html": "<p class=\"note-refs\">Ro. 12. 15. He. 13. 1, 3; 12. 12. 1 Th. 5. 14. Is. 35. 3. ch. 2. 11, with Am. 3. 6.</p>",
+      "citations": [
+        {
+          "book": "ROM",
+          "chapter": 12,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Romans 12:15"
+        },
+        {
+          "book": "HEB",
+          "chapter": 13,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Hebrews 13:1, 3"
+        },
+        {
+          "book": "HEB",
+          "chapter": 12,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Hebrews 12:12"
+        },
+        {
+          "book": "1TH",
+          "chapter": 5,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "1 Thessalonians 5:14"
+        },
+        {
+          "book": "ISA",
+          "chapter": 35,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Isaiah 35:3"
+        },
+        {
+          "book": "JOB",
+          "chapter": 2,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Job 2:11"
+        },
+        {
+          "book": "AMO",
+          "chapter": 3,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Amos 3:6"
+        }
+      ]
+    },
+    "job42-n29": {
+      "marker": "7",
+      "kind": "note",
+      "anchor": "gold",
+      "html": "<p>What a picture is this of human character and human society! In sorrow, humiliation, and poverty, friends are few; but when brighter prospects dawn, and when the sun of prosperity shines, swarms of friends fit and flutter in the sunbeams. Presents flow upon the rich; but the poor, though hungry and naked, are overlooked and forgotten.—P.</p>",
+      "citations": []
+    },
+    "job42-n30": {
+      "marker": "y",
+      "kind": "ref",
+      "anchor": "blessed",
+      "html": "<p class=\"note-refs\">ch. 1. 2, 3; 8. 7. Ps. 119. 71. Mat. 19. 29. 1 Ti. 6. 17. Ja. 5. 11. He. 12. 11. Is. 61. 7. Eze. 36. 11. De. 8. 16.</p>",
+      "citations": [
+        {
+          "book": "JOB",
+          "chapter": 1,
+          "verses": [
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Job 1:2, 3"
+        },
+        {
+          "book": "JOB",
+          "chapter": 8,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Job 8:7"
+        },
+        {
+          "book": "PSA",
+          "chapter": 119,
+          "verses": [
+            [
+              71,
+              71
+            ]
+          ],
+          "label": "Psalms 119:71"
+        },
+        {
+          "book": "MAT",
+          "chapter": 19,
+          "verses": [
+            [
+              29,
+              29
+            ]
+          ],
+          "label": "Matthew 19:29"
+        },
+        {
+          "book": "1TI",
+          "chapter": 6,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "1 Timothy 6:17"
+        },
+        {
+          "book": "JAS",
+          "chapter": 5,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "James 5:11"
+        },
+        {
+          "book": "HEB",
+          "chapter": 12,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Hebrews 12:11"
+        },
+        {
+          "book": "ISA",
+          "chapter": 61,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Isaiah 61:7"
+        },
+        {
+          "book": "EZK",
+          "chapter": 36,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Ezekiel 36:11"
+        },
+        {
+          "book": "DEU",
+          "chapter": 8,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Deuteronomy 8:16"
+        }
+      ]
+    },
+    "job42-n31": {
+      "marker": "z",
+      "kind": "ref",
+      "anchor": "He",
+      "html": "<p class=\"note-refs\">Is. 49. 17–21.</p>",
+      "citations": [
+        {
+          "book": "ISA",
+          "chapter": 49,
+          "verses": [
+            [
+              17,
+              21
+            ]
+          ],
+          "label": "Isaiah 49:17–21"
+        }
+      ]
+    },
+    "job42-n32": {
+      "marker": "8",
+      "kind": "reading",
+      "anchor": "Jemima",
+      "html": "<p>Turtle-dove or shining day.</p>",
+      "citations": []
+    },
+    "job42-n33": {
+      "marker": "9",
+      "kind": "reading",
+      "anchor": "Kezia",
+      "html": "<p>Sweet-smelling cassia.</p>",
+      "citations": []
+    },
+    "job42-n34": {
+      "marker": "1",
+      "kind": "reading",
+      "anchor": "Keren-happuch",
+      "html": "<p>Fulness of paint, or ray of a ruby, carbuncle, or emerald.</p>",
+      "citations": []
+    },
+    "job42-n35": {
+      "marker": "a",
+      "kind": "ref",
+      "anchor": "so",
+      "html": "<p class=\"note-refs\">Ps. 144. 12. 1 Ki. 1. 3. Es. 2. 3.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 144,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Psalms 144:12"
+        },
+        {
+          "book": "1KI",
+          "chapter": 1,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "1 Kings 1:3"
+        },
+        {
+          "book": "EST",
+          "chapter": 2,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Esther 2:3"
+        }
+      ]
+    },
+    "job42-n36": {
+      "marker": "b",
+      "kind": "ref",
+      "anchor": "gave",
+      "html": "<p class=\"note-refs\">Nu. 27. 7. Jos. 17. 4.</p>",
+      "citations": [
+        {
+          "book": "NUM",
+          "chapter": 27,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Numbers 27:7"
+        },
+        {
+          "book": "JOS",
+          "chapter": 17,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Joshua 17:4"
+        }
+      ]
+    },
+    "job42-n37": {
+      "marker": "c",
+      "kind": "ref",
+      "anchor": "hundred",
+      "html": "<p class=\"note-refs\">Ps. 91. 16. De. 5. 16; 6. 1, 2. Pr. 3. 16.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 91,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Psalms 91:16"
+        },
+        {
+          "book": "DEU",
+          "chapter": 5,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Deuteronomy 5:16"
+        },
+        {
+          "book": "DEU",
+          "chapter": 6,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Deuteronomy 6:1, 2"
+        },
+        {
+          "book": "PRO",
+          "chapter": 3,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Proverbs 3:16"
+        }
+      ]
+    },
+    "job42-n38": {
+      "marker": "d",
+      "kind": "ref",
+      "anchor": "saw",
+      "html": "<p class=\"note-refs\">Ge. 50. 23. Ps. 128. 6. Pr. 17. 6.</p>",
+      "citations": [
+        {
+          "book": "GEN",
+          "chapter": 50,
+          "verses": [
+            [
+              23,
+              23
+            ]
+          ],
+          "label": "Genesis 50:23"
+        },
+        {
+          "book": "PSA",
+          "chapter": 128,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Psalms 128:6"
+        },
+        {
+          "book": "PRO",
+          "chapter": 17,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Proverbs 17:6"
+        }
+      ]
+    },
+    "job42-n39": {
+      "marker": "e",
+      "kind": "ref",
+      "anchor": "So",
+      "html": "<p class=\"note-refs\">Ge. 15. 15; 25. 8. ch. 5. 26. Pr. 16. 32.</p>",
+      "citations": [
+        {
+          "book": "GEN",
+          "chapter": 15,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Genesis 15:15"
+        },
+        {
+          "book": "GEN",
+          "chapter": 25,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Genesis 25:8"
+        },
+        {
+          "book": "JOB",
+          "chapter": 5,
+          "verses": [
+            [
+              26,
+              26
+            ]
+          ],
+          "label": "Job 5:26"
+        },
+        {
+          "book": "PRO",
+          "chapter": 16,
+          "verses": [
+            [
+              32,
+              32
+            ]
+          ],
+          "label": "Proverbs 16:32"
+        }
+      ]
+    }
+  },
+  "verseCommentary": {
+    "title": "CHAPTER XLII.",
+    "items": [
+      {
+        "heading": "Ver. 3.",
+        "paragraphs": [
+          "[Job here refers to his own previous conduct. He had attempted by his rash statements, and his insinuations of injustice on God’s part, and injured innocence on his own part, to obscure the gracious purpose the Almighty had in view in his afflictions. Now he fully perceives and faithfully and humbly acknowledges all. P.]"
+        ]
+      }
+    ]
+  },
+  "reflections": {
+    "title": "Chapter XLII. Reflections.",
+    "paragraphs": [
+      "How serious and humble fellowship with God makes a soul! And it is a great mercy that, when he demands of us answers of obedience, we may freely demand of him knowledge and grace to answer his requirements. If his gracious convictions render us exceeding vile and loathsome in our own view, let us expect that our deliverance is at hand. Jesus’ blood and grace can more than balance our sins. Whom God humbles and pardons he delights to honour and acknowledge as his own. Yea, tenderly he regards his afflicted saints, notwithstanding their peevish quarrellings with him. He resents in the most humiliating manner the injuries done to them by their angry friends: and he often finds them sadly mistaken who were positive of their being in the right. But it is pleasant to see saints reconciled to one another through Jesus’ death, in order to their enjoyment of comfortable fellowship with God. And our consolation is certainly approaching when our repentance towards God, faith towards our Lord Jesus Christ, and forgiving kindness to and prayer for injurious friends, are become remarkable. God can easily make all things concur for the welfare or enrichment of his people. And it is absurd therefore to despair in distress, when this very book was written for our encouragement in it.—But was not Job a type of our blessed Redeemer? He was infinitely rich and righteous; yet for our sakes he became poor, till he had not where to lay his head. Quickly was he reduced to the depths of abasement: and behold how he lay bearing our sins, and carrying our sorrows, in the stable—in the manger—in the garden—on the cross—and in the grave! Stupendous, and amazing were the troubles, the assaults, he suffered from God—from sinners—from saints! How tempted—how reproached—how afflicted and tormented! But marvellous was his faith, resignation, and patience; and undeserved and powerful his intercession; till at last he arose into illustrious and lasting glory and honour; and a great church of Jewish and Gentile saints succeeded and proceeded from his troubles."
+    ],
+    "continues": false
+  },
+  "prev": 41,
+  "next": null,
+  "source": {
+    "pages": "985-986"
+  }
+}

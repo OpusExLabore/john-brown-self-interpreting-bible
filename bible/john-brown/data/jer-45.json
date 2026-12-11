@@ -1,0 +1,551 @@
+{
+  "book": "Jeremiah",
+  "bookCode": "JER",
+  "chapter": 45,
+  "chapterLabel": "XLV",
+  "title": "Jeremiah 45",
+  "summary": "<b>1</b> Baruch being dismayed, <b>4</b> Jeremiah instructeth and comforteth him.",
+  "verses": [
+    {
+      "n": 1,
+      "html": "The word[[jer45-n01]] that Jeremiah the prophet spake unto Baruch the son of Neriah, [[jer45-n02]]when he had written these words in a book at the mouth of Jeremiah, in the fourth year of Jehoiakim the son of Josiah king of Judah, saying,"
+    },
+    {
+      "n": 2,
+      "html": "Thus[[jer45-n03]] saith the LORD, the God of Israel, unto thee, O Baruch;"
+    },
+    {
+      "n": 3,
+      "html": "Thou didst say, [[jer45-n04]]Woe is me now! for the LORD hath [[jer45-n05]]added grief to my sorrow; I [[jer45-n06]]fainted in my sighing, and I [[jer45-n07]]find no rest."
+    },
+    {
+      "n": 4,
+      "html": "Thus shalt thou say unto him, The LORD saith thus; [[jer45-n08]]Behold, <em class=\"supplied\">that</em> which I have built will I [[jer45-n09]]break down, and that which I have planted I will pluck up, even this whole land."
+    },
+    {
+      "n": 5,
+      "html": "And [[jer45-n10]]seekest thou great things[[jer45-n11]] for thyself? seek <em class=\"supplied\">them</em> not: [[jer45-n12]]for, behold, I will [[jer45-n13]]bring evil upon all flesh, saith the LORD: but thy life will I give unto thee [[jer45-n14]]for a prey in all places whither thou goest."
+    }
+  ],
+  "notes": {
+    "jer45-n01": {
+      "marker": "1",
+      "kind": "note",
+      "anchor": "word",
+      "html": "<p>This utterance belongs in point of time to ch. xxxvi., but is introduced here as an example and encouragement to the few that did still ‘sigh and cry for all the abominations that were done in the land.’ This, and similar dislocations throughout this book, are not to be considered as evidences that the arrangement of the several parts was without any principle of order. The principle is obvious: it is not time, but instruction.—C.</p>",
+      "citations": [
+        {
+          "book": "JER",
+          "chapter": 36,
+          "verses": [
+            [
+              1,
+              32
+            ]
+          ],
+          "whole": true,
+          "label": "Jeremiah 36"
+        }
+      ]
+    },
+    "jer45-n02": {
+      "marker": "a",
+      "kind": "ref",
+      "anchor": "when",
+      "html": "<p class=\"note-refs\">ch. 36. 1, 4, 26, 32.</p>",
+      "citations": [
+        {
+          "book": "JER",
+          "chapter": 36,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              4,
+              4
+            ],
+            [
+              26,
+              26
+            ],
+            [
+              32,
+              32
+            ]
+          ],
+          "label": "Jeremiah 36:1, 4, 26, 32"
+        }
+      ]
+    },
+    "jer45-n03": {
+      "marker": "b",
+      "kind": "ref",
+      "anchor": "Thus",
+      "html": "<p class=\"note-refs\">Is. 50. 4. 2 Co. 1. 4. Is. 63. 9.</p>",
+      "citations": [
+        {
+          "book": "ISA",
+          "chapter": 50,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Isaiah 50:4"
+        },
+        {
+          "book": "2CO",
+          "chapter": 1,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "2 Corinthians 1:4"
+        },
+        {
+          "book": "ISA",
+          "chapter": 63,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Isaiah 63:9"
+        }
+      ]
+    },
+    "jer45-n04": {
+      "marker": "c",
+      "kind": "ref",
+      "anchor": "Woe",
+      "html": "<p class=\"note-refs\">Job 23. 2. Ps. 120. 5, 6; 42. 7; 130. 1.</p>",
+      "citations": [
+        {
+          "book": "JOB",
+          "chapter": 23,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Job 23:2"
+        },
+        {
+          "book": "PSA",
+          "chapter": 120,
+          "verses": [
+            [
+              5,
+              5
+            ],
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Psalms 120:5, 6"
+        },
+        {
+          "book": "PSA",
+          "chapter": 42,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Psalms 42:7"
+        },
+        {
+          "book": "PSA",
+          "chapter": 130,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Psalms 130:1"
+        }
+      ]
+    },
+    "jer45-n05": {
+      "marker": "d",
+      "kind": "ref",
+      "anchor": "added",
+      "html": "<p class=\"note-refs\">ch. 36. 26. Ps. 69. 27. La. 1. 3; 3. 1. Ac. 20. 23.</p>",
+      "citations": [
+        {
+          "book": "JER",
+          "chapter": 36,
+          "verses": [
+            [
+              26,
+              26
+            ]
+          ],
+          "label": "Jeremiah 36:26"
+        },
+        {
+          "book": "PSA",
+          "chapter": 69,
+          "verses": [
+            [
+              27,
+              27
+            ]
+          ],
+          "label": "Psalms 69:27"
+        },
+        {
+          "book": "LAM",
+          "chapter": 1,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Lamentations 1:3"
+        },
+        {
+          "book": "LAM",
+          "chapter": 3,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Lamentations 3:1"
+        },
+        {
+          "book": "ACT",
+          "chapter": 20,
+          "verses": [
+            [
+              23,
+              23
+            ]
+          ],
+          "label": "Acts 20:23"
+        }
+      ]
+    },
+    "jer45-n06": {
+      "marker": "e",
+      "kind": "ref",
+      "anchor": "fainted",
+      "html": "<p class=\"note-refs\">Ps. 27. 13.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 27,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "Psalms 27:13"
+        }
+      ]
+    },
+    "jer45-n07": {
+      "marker": "g",
+      "kind": "ref",
+      "anchor": "find",
+      "html": "<p class=\"note-refs\">Ps. 77. 3, 4.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 77,
+          "verses": [
+            [
+              3,
+              3
+            ],
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Psalms 77:3, 4"
+        }
+      ]
+    },
+    "jer45-n08": {
+      "marker": "h",
+      "kind": "ref",
+      "anchor": "Behold",
+      "html": "<p class=\"note-refs\">Ps. 52. 5. ch. 31. 28.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 52,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Psalms 52:5"
+        },
+        {
+          "book": "JER",
+          "chapter": 31,
+          "verses": [
+            [
+              28,
+              28
+            ]
+          ],
+          "label": "Jeremiah 31:28"
+        }
+      ]
+    },
+    "jer45-n09": {
+      "marker": "i",
+      "kind": "ref",
+      "anchor": "break",
+      "html": "<p class=\"note-refs\">Is. 5. 5.</p>",
+      "citations": [
+        {
+          "book": "ISA",
+          "chapter": 5,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Isaiah 5:5"
+        }
+      ]
+    },
+    "jer45-n10": {
+      "marker": "j",
+      "kind": "ref",
+      "anchor": "seekest",
+      "html": "<p class=\"note-refs\">2 Ki. 5. 26. Ps. 4. 6. Mat. 6. 34. He. 13. 5. 1 Ti. 6. 6.</p>",
+      "citations": [
+        {
+          "book": "2KI",
+          "chapter": 5,
+          "verses": [
+            [
+              26,
+              26
+            ]
+          ],
+          "label": "2 Kings 5:26"
+        },
+        {
+          "book": "PSA",
+          "chapter": 4,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Psalms 4:6"
+        },
+        {
+          "book": "MAT",
+          "chapter": 6,
+          "verses": [
+            [
+              34,
+              34
+            ]
+          ],
+          "label": "Matthew 6:34"
+        },
+        {
+          "book": "HEB",
+          "chapter": 13,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Hebrews 13:5"
+        },
+        {
+          "book": "1TI",
+          "chapter": 6,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "1 Timothy 6:6"
+        }
+      ]
+    },
+    "jer45-n11": {
+      "marker": "2",
+      "kind": "note",
+      "anchor": "things",
+      "html": "<p>The seeking of ‘great things,’ of increase of possessions, honourable rank, or profitable employment, is not the thing forbidden; it is the seeking of ‘great things for thyself’—for a man’s own selfish ends, without any regard to the good of a nation, or of the church, or any view or desire or effort for advancing the glory of God.—C.</p>",
+      "citations": []
+    },
+    "jer45-n12": {
+      "marker": "k",
+      "kind": "ref",
+      "anchor": "for",
+      "html": "<p class=\"note-refs\">Lu. 12. 15. ch. 25. 26. Is. 66. 16; 65. 12, 13.</p>",
+      "citations": [
+        {
+          "book": "LUK",
+          "chapter": 12,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Luke 12:15"
+        },
+        {
+          "book": "JER",
+          "chapter": 25,
+          "verses": [
+            [
+              26,
+              26
+            ]
+          ],
+          "label": "Jeremiah 25:26"
+        },
+        {
+          "book": "ISA",
+          "chapter": 66,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Isaiah 66:16"
+        },
+        {
+          "book": "ISA",
+          "chapter": 65,
+          "verses": [
+            [
+              12,
+              12
+            ],
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "Isaiah 65:12, 13"
+        }
+      ]
+    },
+    "jer45-n13": {
+      "marker": "l",
+      "kind": "ref",
+      "anchor": "bring",
+      "html": "<p class=\"note-refs\">Zep. 3. 8.</p>",
+      "citations": [
+        {
+          "book": "ZEP",
+          "chapter": 3,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Zephaniah 3:8"
+        }
+      ]
+    },
+    "jer45-n14": {
+      "marker": "n",
+      "kind": "ref",
+      "anchor": "for",
+      "html": "<p class=\"note-refs\">ch. 39. 18; 21. 9; 38. 2; 15. 11, 21.</p>",
+      "citations": [
+        {
+          "book": "JER",
+          "chapter": 39,
+          "verses": [
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Jeremiah 39:18"
+        },
+        {
+          "book": "JER",
+          "chapter": 21,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Jeremiah 21:9"
+        },
+        {
+          "book": "JER",
+          "chapter": 38,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Jeremiah 38:2"
+        },
+        {
+          "book": "JER",
+          "chapter": 15,
+          "verses": [
+            [
+              11,
+              11
+            ],
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "Jeremiah 15:11, 21"
+        }
+      ]
+    }
+  },
+  "verseCommentary": {
+    "title": "CHAPTER XLV.",
+    "items": []
+  },
+  "reflections": {
+    "title": "Chapter XLV. Reflections.",
+    "paragraphs": [
+      "Alas, how unwilling our hearts are to take up our cross and follow Christ! Very small difficulties are apt to discourage young beginners in the service of God. And often it is more their unbelieving fears than their real dangers that make them to complain. If we had less desire after and less expectation from creatures, and more faith in Christ’s word and views of the spiritual nature of his kingdom, external events would trouble us less. While therefore God so exactly observes me, let me never seek my own more than the public welfare. Let me never seek great things here, where everything is less than nothing and vanity, and as uncertain as a shadow or a vapour. If God preserve and protect me in evil times, it is more than I deserve, or perhaps could expect."
+    ],
+    "continues": false
+  },
+  "prev": 44,
+  "next": 46,
+  "source": {
+    "pages": "1287-1288"
+  }
+}

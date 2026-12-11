@@ -1,0 +1,891 @@
+/* Base Bible styles copied from /bible/index.html so the John Brown edition
+   matches the existing Bible reader.  Keep this block in sync if the reader
+   styles change. */
+:root {
+      --crimson: #9B1B30;
+      --crimson-dark: #7A1526;
+      --crimson-soft: #FDF2F4;
+      --white: #FFFFFF;
+      --off-white: #FAFAFA;
+      --text: #1A1A1A;
+      --text-muted: #5A5A5A;
+      --border: #E8E0E2;
+      --dirbar-height: 48px;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      background: var(--white);
+      color: var(--text);
+      line-height: 1.65;
+      min-height: 100vh;
+      padding-top: var(--dirbar-height);
+    }
+    button { font: inherit; color: inherit; background: none; border: 0; cursor: pointer; }
+    #dirbar {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      height: var(--dirbar-height);
+      background: var(--white);
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      gap: 1.25rem;
+      padding: 0 1.25rem;
+      z-index: 300;
+    }
+    #dirbar nav {
+      display: flex;
+      align-items: center;
+      gap: 1.25rem;
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+    #dirbar a {
+      color: var(--text-muted);
+      text-decoration: none;
+      padding: 0.2rem 0;
+      border-bottom: 2px solid transparent;
+      white-space: nowrap;
+    }
+    #dirbar a:hover,
+    #dirbar a[aria-current="page"] {
+      color: var(--crimson);
+      border-bottom-color: var(--crimson);
+    }
+
+    .bible-toolbar {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem 1rem;
+      padding: 0.7rem 1.25rem;
+      border-bottom: 1px solid var(--border);
+      background: var(--white);
+      position: sticky;
+      top: var(--dirbar-height);
+      z-index: 40;
+    }
+    .bible-mark {
+      display: flex;
+      flex-direction: column;
+      margin-right: auto;
+      min-width: 0;
+    }
+    .bible-mark h1 {
+      font-family: "EB Garamond", "Palatino Linotype", Palatino, Georgia, serif;
+      font-size: 1.45rem;
+      font-weight: 700;
+      color: var(--crimson);
+      letter-spacing: -0.02em;
+      line-height: 1.1;
+    }
+    .bible-mark p {
+      font-size: 0.68rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      margin-top: 0.15rem;
+    }
+    .bible-toolbar select {
+      font-family: inherit;
+      font-size: 0.875rem;
+      font-weight: 500;
+      color: var(--text);
+      background: var(--off-white);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 0.45rem 0.7rem;
+      cursor: pointer;
+      max-width: 16rem;
+    }
+    .bible-toolbar select:focus {
+      outline: none;
+      border-color: var(--crimson);
+    }
+    .bible-toolbar select:disabled {
+      color: var(--text-muted);
+      cursor: default;
+    }
+
+    .commentary-pick {
+      display: flex;
+      align-items: center;
+      gap: 0.45rem;
+      font-size: 0.68rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      white-space: nowrap;
+    }
+    .commentary-pick select { max-width: 22rem; text-transform: none; letter-spacing: 0; font-size: 0.875rem; font-weight: 500; }
+
+    .bible-columns {
+      display: flex;
+      align-items: stretch;
+    }
+    .bible-view {
+      flex: 1;
+      min-width: 0;
+      padding: 2.25rem 3rem 4rem;
+      max-width: 860px;
+    }
+    .chapter-heading {
+      font-family: "EB Garamond", "Palatino Linotype", Palatino, Georgia, serif;
+      font-size: 2rem;
+      font-weight: 700;
+      color: var(--crimson);
+      letter-spacing: -0.02em;
+      margin-bottom: 1.35rem;
+      padding-bottom: 0.45rem;
+      border-bottom: 1px solid var(--border);
+    }
+    .section-heading {
+      font-family: "EB Garamond", "Palatino Linotype", Palatino, Georgia, serif;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--crimson);
+      margin: 1.35rem 0 0.55rem;
+    }
+    .verse {
+      font-family: "EB Garamond", "Palatino Linotype", Palatino, Georgia, serif;
+      font-size: 1.18rem;
+      line-height: 1.65;
+      margin-bottom: 0.55rem;
+    }
+    .verse em.supplied { font-style: italic; }
+    .verse-num {
+      font-family: 'Inter', system-ui, sans-serif;
+      font-size: 0.68rem;
+      font-weight: 600;
+      color: var(--crimson);
+      vertical-align: super;
+      margin-right: 0.35rem;
+      letter-spacing: 0.02em;
+    }
+    .chapter-pager {
+      display: flex;
+      justify-content: space-between;
+      gap: 1rem;
+      margin-top: 2.25rem;
+      padding-top: 1rem;
+      border-top: 1px solid var(--border);
+    }
+    .chapter-pager button {
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--crimson);
+      padding: 0.35rem 0;
+    }
+    .chapter-pager button:hover:not(:disabled) { color: var(--crimson-dark); }
+    .chapter-pager button:disabled {
+      color: var(--text-muted);
+      opacity: 0.45;
+      cursor: default;
+    }
+    .empty-state {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+      padding: 2.5rem 0;
+    }
+
+    .commentary-view[hidden] { display: none !important; }
+    .bible-columns.is-split .bible-view { max-width: none; }
+    .commentary-view {
+      width: min(440px, 42%);
+      flex-shrink: 0;
+      border-left: 1px solid var(--border);
+      background: var(--off-white);
+      padding: 1.35rem 1.25rem 2.5rem;
+    }
+    .commentary-title {
+      font-size: 0.7rem;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 0.55rem;
+      margin-bottom: 1rem;
+    }
+    .mh-section { margin: 0 0 1.15rem; }
+    .mh-kicker {
+      font-family: 'Inter', system-ui, sans-serif;
+      font-size: 0.68rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--crimson);
+      margin-bottom: 0.2rem;
+    }
+    .mh-heading {
+      font-family: "EB Garamond", "Palatino Linotype", Palatino, Georgia, serif;
+      font-size: 1.28rem;
+      font-weight: 700;
+      color: var(--crimson);
+      line-height: 1.25;
+      margin: 0 0 0.45rem;
+    }
+    .mh-lead, .mh-intro, .mh-preface, .mh-section {
+      font-family: "EB Garamond", "Palatino Linotype", Palatino, Georgia, serif;
+    }
+    .mh-p, .mh-passage {
+      font-size: 1.05rem;
+      line-height: 1.55;
+      margin: 0 0 0.7rem;
+      overflow-wrap: break-word;
+    }
+    .mh-passage {
+      color: var(--text-muted);
+      border-left: 2px solid var(--border);
+      padding-left: 0.7rem;
+    }
+    .mh-intro {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 0.55rem 0.85rem 0.2rem;
+      margin-bottom: 1rem;
+    }
+    .mh-intro summary {
+      cursor: pointer;
+      font-family: 'Inter', system-ui, sans-serif;
+      font-size: 0.68rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--crimson);
+      margin-bottom: 0.55rem;
+    }
+    .mh-preface {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 0.55rem 0.85rem 0.2rem;
+      margin-bottom: 1rem;
+    }
+    .mh-preface summary {
+      cursor: pointer;
+      font-family: 'Inter', system-ui, sans-serif;
+      font-size: 0.68rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--crimson);
+      margin-bottom: 0.55rem;
+    }
+    .cal-note {
+      margin: 0 0 0.75rem;
+      padding-left: 0.7rem;
+      border-left: 2px solid var(--border);
+    }
+    .cal-note .mh-p {
+      font-size: 0.95rem;
+      color: var(--text-muted);
+    }
+    .mh-credit {
+      font-family: 'Inter', system-ui, sans-serif;
+      font-size: 0.72rem;
+      line-height: 1.45;
+      color: var(--text-muted);
+      margin-top: 0.4rem;
+      padding-top: 0.75rem;
+      border-top: 1px solid var(--border);
+    }
+
+    @media (min-width: 901px) {
+      body { height: 100vh; overflow: hidden; display: flex; flex-direction: column; }
+      .bible-columns { flex: 1; min-height: 0; }
+      .bible-view, .commentary-view { overflow-y: auto; }
+    }
+    @media (max-width: 900px) {
+      .bible-toolbar { flex-wrap: wrap; }
+      .bible-mark { width: 100%; }
+      .bible-toolbar select { flex: 1; min-width: 0; max-width: none; }
+      .commentary-pick { flex: 1 1 100%; }
+      .commentary-pick select { flex: 1; max-width: none; }
+      .bible-view { padding: 1.25rem 1rem 2rem; max-width: none; }
+      body.has-commentary { height: 100vh; overflow: hidden; display: flex; flex-direction: column; }
+      body.has-commentary .bible-columns { flex: 1; min-height: 0; flex-direction: row; }
+      body.has-commentary .bible-view,
+      body.has-commentary .commentary-view { overflow-y: auto; }
+      body.has-commentary .bible-view { flex: 1.15; padding: 1rem 0.75rem 1.5rem; }
+      body.has-commentary .commentary-view {
+        width: 46%;
+        padding: 0.85rem 0.65rem 1.5rem;
+        border-left: 1px solid var(--border);
+        border-top: 0;
+      }
+      #dirbar { padding: 0 0.85rem; gap: 0.75rem; }
+      #dirbar nav { gap: 0.9rem; }
+    }
+
+/* ---------- John Brown edition ---------- */
+
+/* ---------- John Brown edition ---------- */
+
+.jb-entry,
+.jb-toolbar-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-family: 'Inter', system-ui, sans-serif;
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--crimson);
+  text-decoration: none;
+  white-space: nowrap;
+  padding: 0.45rem 0.7rem;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: var(--white);
+  transition: border-color 0.15s, background 0.15s;
+}
+
+.jb-entry:hover,
+.jb-toolbar-link:hover {
+  border-color: var(--crimson);
+  background: var(--crimson-soft);
+}
+
+.jb-kicker {
+  font-family: 'Inter', system-ui, sans-serif;
+  font-size: 0.66rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--crimson);
+  margin: 0 0 0.35rem;
+}
+
+.jb-summary {
+  font-family: "EB Garamond", "Palatino Linotype", Palatino, Georgia, serif;
+  font-size: 1.02rem;
+  line-height: 1.55;
+  font-style: italic;
+  color: var(--text-muted);
+  margin: 0 0 0.9rem;
+  padding-left: 0.75rem;
+  border-left: 2px solid var(--border);
+}
+
+.jb-summary b {
+  color: var(--text);
+  font-style: normal;
+}
+
+.jb-hint {
+  font-family: 'Inter', system-ui, sans-serif;
+  font-size: 0.66rem;
+  font-weight: 600;
+  letter-spacing: 0.07em;
+  line-height: 1.5;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  margin: 0 0 1.1rem;
+}
+
+.jb-hint::before {
+  content: "☞";
+  color: var(--crimson);
+  margin-right: 0.35rem;
+  font-size: 0.9em;
+}
+
+/* the small letters and figures in the text */
+.jb-note {
+  position: relative;
+  font-family: "EB Garamond", "Palatino Linotype", Palatino, Georgia, serif;
+  font-size: 0.72rem;
+  font-style: italic;
+  font-weight: 500;
+  line-height: 0;
+  vertical-align: super;
+  color: var(--crimson);
+  background: transparent;
+  border: 0;
+  border-radius: 2px;
+  text-decoration: none;
+  padding: 0 0.1em;
+  margin: 0 0.04em;
+  cursor: help;
+  transition: background 0.12s;
+}
+
+.jb-note::before {
+  content: "";
+  position: absolute;
+  inset: -0.45em -0.3em;
+}
+
+.jb-note--num {
+  font-family: 'Inter', system-ui, sans-serif;
+  font-size: 0.6rem;
+  font-style: normal;
+  font-weight: 600;
+}
+
+.jb-note:hover,
+.jb-note:focus-visible {
+  background: var(--crimson-soft);
+  outline: none;
+}
+
+.jb-note:focus-visible {
+  outline: 2px solid var(--crimson);
+  outline-offset: 1px;
+}
+
+.jb-note[aria-expanded="true"] {
+  background: var(--crimson-soft);
+}
+
+/* the reflections are part of the printed chapter, not a commentary panel */
+.jb-reflections {
+  margin-top: 2.4rem;
+  padding-top: 1.4rem;
+  border-top: 1px solid var(--border);
+}
+
+.jb-reflections .section-heading {
+  margin-top: 0;
+}
+
+.jb-reflections__text {
+  font-family: "EB Garamond", "Palatino Linotype", Palatino, Georgia, serif;
+  font-size: 1.02rem;
+  line-height: 1.6;
+  color: var(--text);
+  column-count: 2;
+  column-gap: 2.2rem;
+  column-rule: 1px solid var(--border);
+}
+
+.jb-reflections__text p {
+  margin: 0 0 0.75rem;
+  break-inside: avoid;
+}
+
+.jb-reflections__cont {
+  margin-top: 0.6rem !important;
+  font-family: 'Inter', system-ui, sans-serif;
+  font-size: 0.66rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+.chapter-pager a {
+  font-family: 'Inter', system-ui, sans-serif;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--crimson);
+  text-decoration: none;
+  padding: 0.35rem 0;
+}
+
+.chapter-pager a:hover {
+  color: var(--crimson-dark);
+}
+
+/* ---------- note popover ---------- */
+
+.jb-pop {
+  position: fixed;
+  z-index: 500;
+  width: min(30rem, calc(100vw - 1.5rem));
+  max-height: min(74vh, 42rem);
+  display: flex;
+  flex-direction: column;
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  box-shadow:
+    0 18px 48px rgba(26, 26, 26, 0.16),
+    0 3px 12px rgba(26, 26, 26, 0.08);
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(5px);
+  transition: opacity 0.13s ease, transform 0.13s ease, visibility 0s linear 0.13s;
+  pointer-events: none;
+}
+
+.jb-pop.is-open {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+  transition: opacity 0.13s ease, transform 0.13s ease, visibility 0s;
+  pointer-events: auto;
+}
+
+.jb-pop__head {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.65rem;
+  padding: 0.8rem 0.95rem 0.7rem;
+  border-bottom: 1px solid var(--border);
+  background: var(--white);
+  border-radius: 10px 10px 0 0;
+}
+
+.jb-pop__key {
+  flex: 0 0 auto;
+  min-width: 1.55rem;
+  height: 1.55rem;
+  padding: 0 0.3rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgba(155, 27, 48, 0.35);
+  border-radius: 3px;
+  background: var(--crimson-soft);
+  color: var(--crimson);
+  font-family: "EB Garamond", Georgia, serif;
+  font-size: 0.86rem;
+  font-style: italic;
+  line-height: 1;
+}
+
+.jb-pop__key--num {
+  font-family: 'Inter', system-ui, sans-serif;
+  font-size: 0.68rem;
+  font-style: normal;
+  font-weight: 600;
+}
+
+.jb-pop__cite {
+  margin: 0;
+  font-family: 'Inter', system-ui, sans-serif;
+  font-size: 0.66rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--crimson);
+}
+
+.jb-pop__kind {
+  margin: 0.16rem 0 0;
+  font-family: "EB Garamond", Georgia, serif;
+  font-size: 0.78rem;
+  font-style: italic;
+  color: var(--text-muted);
+}
+
+.jb-pop__scroll {
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 0.9rem 0.95rem 1rem;
+}
+
+.jb-pop__body {
+  font-family: "EB Garamond", "Palatino Linotype", Palatino, Georgia, serif;
+  font-size: 1.03rem;
+  line-height: 1.55;
+  color: var(--text);
+}
+
+.jb-pop__body p {
+  margin: 0 0 0.55rem;
+}
+
+.jb-pop__body p:last-child {
+  margin-bottom: 0;
+}
+
+.jb-pop__body .attrib {
+  color: var(--text-muted);
+  font-size: 0.9em;
+  letter-spacing: 0.03em;
+  white-space: nowrap;
+}
+
+.jb-pop__body .note-refs {
+  font-family: "EB Garamond", Georgia, serif;
+  color: var(--text);
+}
+
+.jb-pop__body i,
+.jb-pop__body em {
+  font-style: italic;
+}
+
+/* full text of the cited passages */
+.jb-cited {
+  margin-top: 1rem;
+  padding-top: 0.85rem;
+  border-top: 1px solid var(--border);
+}
+
+.jb-cited__heading {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin: 0 0 0.65rem;
+  font-family: 'Inter', system-ui, sans-serif;
+  font-size: 0.62rem;
+  font-weight: 600;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+.jb-cited__heading span {
+  color: var(--crimson);
+  letter-spacing: 0.06em;
+}
+
+.jb-cited__item {
+  margin: 0 0 0.9rem;
+  padding-left: 0.7rem;
+  border-left: 2px solid var(--border);
+}
+
+.jb-cited__item:last-child {
+  margin-bottom: 0;
+}
+
+.jb-cited__ref {
+  margin: 0 0 0.18rem;
+  font-family: 'Inter', system-ui, sans-serif;
+  font-size: 0.65rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--crimson);
+}
+
+.jb-cited__text {
+  margin: 0;
+  font-family: "EB Garamond", "Palatino Linotype", Palatino, Georgia, serif;
+  font-size: 1rem;
+  line-height: 1.55;
+  color: var(--text);
+}
+
+.jb-cited__v {
+  font-family: 'Inter', system-ui, sans-serif;
+  font-size: 0.58rem;
+  font-weight: 600;
+  color: var(--crimson);
+  vertical-align: super;
+  margin-right: 0.22rem;
+}
+
+.jb-cited__loading,
+.jb-cited__error {
+  margin: 0;
+  font-family: "EB Garamond", Georgia, serif;
+  font-size: 0.92rem;
+  font-style: italic;
+  color: var(--text-muted);
+}
+
+.jb-cited__error {
+  color: var(--crimson-dark);
+}
+
+/* landing page */
+.jb-landing {
+  max-width: 760px;
+}
+
+.jb-landing__title {
+  font-family: "EB Garamond", "Palatino Linotype", Palatino, Georgia, serif;
+  font-size: 2.25rem;
+  font-weight: 700;
+  color: var(--crimson);
+  letter-spacing: -0.02em;
+  line-height: 1.15;
+  margin: 0 0 0.5rem;
+}
+
+.jb-landing__sub {
+  font-family: "EB Garamond", Georgia, serif;
+  font-size: 1.15rem;
+  font-style: italic;
+  color: var(--text-muted);
+  margin: 0 0 1.5rem;
+}
+
+.jb-landing__intro {
+  font-family: "EB Garamond", Georgia, serif;
+  font-size: 1.08rem;
+  line-height: 1.6;
+  margin: 0 0 1.5rem;
+}
+
+.jb-chapter-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  border-top: 1px solid var(--border);
+}
+
+.jb-chapter-list li {
+  border-bottom: 1px solid var(--border);
+}
+
+.jb-chapter-list a {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.85rem 0.15rem;
+  text-decoration: none;
+  color: var(--text);
+}
+
+.jb-chapter-list a:hover {
+  color: var(--crimson);
+}
+
+.jb-chapter-list .jb-chapter-name {
+  font-family: "EB Garamond", Georgia, serif;
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+.jb-chapter-list .jb-chapter-meta {
+  font-family: 'Inter', system-ui, sans-serif;
+  font-size: 0.66rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+@media (max-width: 700px) {
+  .jb-reflections__text {
+    column-count: 1;
+  }
+}
+
+@media (max-width: 900px) {
+  .jb-pop {
+    width: calc(100vw - 1.2rem);
+    max-height: 70vh;
+  }
+}
+
+
+/* the chapter reflections sit in the normal commentary panel */
+.jb-commentary {
+  width: min(440px, 42%);
+  flex: 0 0 min(440px, 42%);
+}
+
+.jb-commentary .commentary-title {
+  color: var(--crimson);
+  border-bottom-color: var(--border);
+}
+
+.jb-commentary .mh-heading {
+  margin-bottom: 0.7rem;
+}
+
+.jb-commentary .mh-p {
+  font-size: 1.03rem;
+  line-height: 1.58;
+}
+
+.jb-commentary .jb-reflections__cont {
+  margin-top: 1rem !important;
+  padding-top: 0.8rem;
+  border-top: 1px solid var(--border);
+  line-height: 1.45;
+}
+
+@media (max-width: 900px) {
+  .jb-columns {
+    flex-direction: column;
+  }
+
+  .jb-commentary {
+    width: 100%;
+    flex: 0 0 auto;
+    border-left: 0;
+    border-top: 1px solid var(--border);
+    padding: 1.1rem 1rem 2rem;
+  }
+}
+
+
+
+/* Verse-by-verse (Ver.) commentary in side panel */
+.jb-vc__head {
+  font-family: Inter, sans-serif;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin: 1.1em 0 0.35em;
+  color: var(--text-muted, #6b6259);
+}
+.jb-vc__head:first-of-type { margin-top: 0.2em; }
+
+
+/* Book opening introduction / concluding remarks (main column) */
+.jb-bookremarks {
+  margin: 0 0 1.4em;
+  padding: 1em 1.2em;
+  border: 1px solid var(--border, #ddd);
+  border-radius: 6px;
+  background: var(--panel-bg, #faf7f2);
+}
+.jb-bookremarks--concl { margin-top: 1.6em; }
+.jb-bookremarks__title {
+  font-family: Inter, sans-serif;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  margin: 0 0 0.7em;
+}
+
+
+.jb-bookremarks p {
+  font-family: 'EB Garamond', Georgia, serif;
+  font-size: 1.08rem;
+  line-height: 1.55;
+  color: var(--text, #26221e);
+  margin: 0 0 0.7em;
+}
+.jb-bookremarks p:last-child { margin-bottom: 0; }
+.jb-plates { margin-top: 2em; }
+.jb-plates__title {
+  font-family: Inter, sans-serif;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  margin: 0 0 0.9em;
+}
+.jb-plate { margin: 0 0 1.6em; }
+.jb-plate img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  border: 1px solid var(--border, #ddd);
+}
+.jb-plate figcaption {
+  font-family: 'EB Garamond', Georgia, serif;
+  font-size: 0.98rem;
+  line-height: 1.5;
+  color: var(--text, #26221e);
+  margin-top: 0.5em;
+}
+

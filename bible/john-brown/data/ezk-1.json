@@ -1,0 +1,4262 @@
+{
+  "book": "Ezekiel",
+  "bookCode": "EZK",
+  "chapter": 1,
+  "chapterLabel": "I",
+  "title": "Ezekiel 1",
+  "bookIntroduction": {
+    "title": "THE BOOK OF THE PROPHET EZEKIEL.",
+    "paragraphs": [
+      "Ezekiel was also a priest; and prophesied among the captives in Chaldea while Jeremiah prophesied in Judea and Egypt. His predictions, especially the first and last nine chapters, are extremely figurative. But if we search them with reverence, humility, and diligence, we may from them find much encouragement to our faith and hope in God; even as in natural things we may reap much benefit from those, the nature, connections, and influences of which we do not well understand. We have in them (1) His divine call to his prophetical office, i.–iii. (2) His visions and messages of reproof and threatening to the Jews, iv.–xxiv. xxxiii. (3) His predictions of ruin to the enemies of the Jews; particularly the Ammonites, Moabites, Edomites, Philistines, Tyrians, Egyptians, and Turks, xxv.–xxxii. xxxv. xxxviii. xxxix. (4) Promises of mercy to the Jews after their captivity in Babylon and their present dispersion; which are likewise typical of the glorious privileges of the gospel church, xxxiv. xxxvi.–xlviii.",
+      "[Ezekiel and Jeremiah were both priests; were contemporaries, and prophesied mostly of the same events. Ezekiel, however, was carried captive to Babylon, and dwelt on the banks of the Chebar, a tributary of the Euphrates. Jeremiah remained in Judea, so that, in each country, God had his faithful witness. The prophecies of Ezekiel extend to a wide field, including not merely the Jews, but also the Ammonites, Moabites, Edomites, Philistines, Tyrians, Egyptians, and the northern nations, governed by Gog, designated the chief prince of Meshech and Tubal. Like the other prophets, he sets forth under various emblems the times and the glories of Messiah. He began to prophesy in the fifth year of his captivity, and continued in the faithful discharge of his duties for about twenty years. C.",
+      "Ezekiel was among the captives taken to Babylon with Jehoiachin in B.C. 599, when Nebuchadnezzar captured Jerusalem and carried away the treasures of the temple. His residence was at Tell Abib, on the banks of the river Chebar, in Mesopotamia. His prophetic mission began in the fifth year of his captivity (B.C. 594), and continued, so far as we have any record, to the twenty-seventh year (see ch. 29. 17). Ezekiel was a priest, and had studied deeply the ritualistic and symbolic lore of his people. He also appears to have been minutely acquainted with the sacred rites and strange idolatry of those among whom he dwelt. His brilliant imagination was thus prepared for decking his prophetic visions in a gorgeous symbolism without parallel elsewhere in Scripture. The events of his life are unknown, and we have no record of the date or manner of his death. P.]"
+    ]
+  },
+  "summary": "<b>1</b> The time of Ezekiel’s prophecy by the river Chebar. <b>4</b> His vision of four cherubims, <b>15</b> of the four wheels, <b>26</b> and of the glory of God.",
+  "verses": [
+    {
+      "n": 1,
+      "html": "Now it came to pass in the thirtieth [[ez1-n01]]year,[[ez1-n02]] in the fourth <em class=\"supplied\">month</em>, in the fifth <em class=\"supplied\">day</em> of the month, as [[ez1-n03]]I <em class=\"supplied\">was</em> among the captives[[ez1-n04]] by the river of [[ez1-n05]]Chebar,[[ez1-n06]] <em class=\"supplied\">that</em> [[ez1-n07]]the heavens were opened, and [[ez1-n08]]I saw visions of God."
+    },
+    {
+      "n": 2,
+      "html": "In the fifth <em class=\"supplied\">day</em> of the month, which <em class=\"supplied\">was</em> the[[ez1-n09]] fifth year[[ez1-n10]] of king Jehoiachin’s captivity,"
+    },
+    {
+      "n": 3,
+      "html": "The[[ez1-n11]] word of the LORD came expressly unto Ezekiel[[ez1-n12]] the priest, the son of Buzi, [[ez1-n13]]in the land of the Chaldeans by the river Chebar; and the[[ez1-n14]] hand of the LORD was there upon him.[[ez1-n15]]"
+    },
+    {
+      "n": 4,
+      "html": "And I looked, and, behold, a [[ez1-n16]]whirlwind came out of the north, [[ez1-n17]]a great cloud, and a fire infolding[[ez1-n18]] itself, and a brightness <em class=\"supplied\">was</em> about it, and out of the midst thereof as [[ez1-n19]]the colour of amber, out of the midst of the fire."
+    },
+    {
+      "n": 5,
+      "html": "Also out of the midst thereof <em class=\"supplied\">came</em> the likeness of [[ez1-n20]]four living creatures. And this <em class=\"supplied\">was</em> their appearance; they had the likeness of a man."
+    },
+    {
+      "n": 6,
+      "html": "And every one had [[ez1-n21]]four faces, and every one had [[ez1-n22]]four wings."
+    },
+    {
+      "n": 7,
+      "html": "And[[ez1-n23]] their feet <em class=\"supplied\">were</em> straight feet;[[ez1-n24]] and the sole of their feet <em class=\"supplied\">was</em> like [[ez1-n25]]the sole of a calf’s foot: and they sparkled like the colour of [[ez1-n26]]burnished brass."
+    },
+    {
+      "n": 8,
+      "html": "And <em class=\"supplied\">they had</em> [[ez1-n27]]the hands of a man[[ez1-n28]] under their wings on their four sides; and they four had their faces and their wings."
+    },
+    {
+      "n": 9,
+      "html": "Their wings <em class=\"supplied\">were</em> [[ez1-n29]]joined one to another; [[ez1-n30]]they turned not when they went; they went every one straight forward."
+    },
+    {
+      "n": 10,
+      "html": "As for the likeness of their faces, they four[[ez1-n31]] had the face of a man, and the face of a lion, on the right side: and they four had the face of an ox on the left side; they four also had the face of an eagle.[[ez1-n32]]"
+    },
+    {
+      "n": 11,
+      "html": "Thus <em class=\"supplied\">were</em> their faces: and their wings <em class=\"supplied\">were</em>[[ez1-n33]] stretched upward;[[ez1-n34]] two <em class=\"supplied\">wings</em> of every one <em class=\"supplied\">were</em> joined one to another, and two [[ez1-n35]]covered their bodies."
+    },
+    {
+      "n": 12,
+      "html": "And [[ez1-n36]]they went every one straight forward: [[ez1-n37]]whither the spirit was to go, they went; <em class=\"supplied\">and</em> they turned not when they went."
+    },
+    {
+      "n": 13,
+      "html": "As for the likeness of the living creatures, their appearance <em class=\"supplied\">was</em> [[ez1-n38]]like burning coals of fire, <em class=\"supplied\">and</em> like the appearance of lamps: [[ez1-n39]]it went up and down among the living creatures; and the fire was bright, and out of the fire went forth lightning."
+    },
+    {
+      "n": 14,
+      "html": "And the living creatures [[ez1-n40]]ran and returned as the appearance of a flash of lightning."
+    },
+    {
+      "n": 15,
+      "html": "Now as I beheld the living creatures, behold [[ez1-n41]]one wheel[[ez1-n42]] upon[[ez1-n43]] the earth by the living creatures, with his [[ez1-n44]]four faces."
+    },
+    {
+      "n": 16,
+      "html": "The appearance of the wheels[[ez1-n45]] and their work <em class=\"supplied\">was</em> like unto [[ez1-n46]]the colour of a beryl: and they four [[ez1-n47]]had one likeness: and their appearance and their work <em class=\"supplied\">was</em> as it were [[ez1-n48]]a wheel in the middle of a wheel."
+    },
+    {
+      "n": 17,
+      "html": "When they went, they went upon their four sides: <em class=\"supplied\">and</em> [[ez1-n49]]they turned not when they went."
+    },
+    {
+      "n": 18,
+      "html": "As for their rings, [[ez1-n50]]they were so high that they were dreadful; and their rings[[ez1-n51]] <em class=\"supplied\">were</em> [[ez1-n52]]full of eyes round about them four."
+    },
+    {
+      "n": 19,
+      "html": "And[[ez1-n53]] when the living creatures went, the wheels went by them: and when the living creatures were lifted up from the earth, the wheels were lifted up."
+    },
+    {
+      "n": 20,
+      "html": "Whithersoever[[ez1-n54]] the spirit was to go,[[ez1-n55]] they went, thither <em class=\"supplied\">was their</em> spirit to go; and the wheels were lifted up over against them: for [[ez1-n56]]the spirit of the living creature[[ez1-n57]] <em class=\"supplied\">was</em> in the wheels."
+    },
+    {
+      "n": 21,
+      "html": "When[[ez1-n58]] those went, <em class=\"supplied\">these</em> went; and when those stood, <em class=\"supplied\">these</em> stood; and when those were lifted up from the earth, the wheels were lifted up over against them: for the spirit of the living creature[[ez1-n59]] <em class=\"supplied\">was</em> in the wheels."
+    },
+    {
+      "n": 22,
+      "html": "And[[ez1-n60]] the likeness of the firmament upon the heads of the living creature <em class=\"supplied\">was</em> as the colour of the [[ez1-n61]]terrible crystal, stretched forth [[ez1-n62]]over their heads above."
+    },
+    {
+      "n": 23,
+      "html": "And under the firmament <em class=\"supplied\">were</em> [[ez1-n63]]their wings straight, the one toward the other: [[ez1-n64]]every one had two, which covered on this side, and every one had two, which covered on that side, their bodies."
+    },
+    {
+      "n": 24,
+      "html": "And when they went, [[ez1-n65]]I heard [[ez1-n66]]the noise of their wings, like the noise of great waters, as the [[ez1-n67]]voice of the Almighty, the voice of speech, as the noise of an [[ez1-n68]]host: when they [[ez1-n69]]stood, they let down their wings."
+    },
+    {
+      "n": 25,
+      "html": "And there was [[ez1-n70]]a voice[[ez1-n71]] from the firmament that <em class=\"supplied\">was</em> over their heads, when they stood, <em class=\"supplied\">and</em> had let down their wings."
+    },
+    {
+      "n": 26,
+      "html": "And above the firmament that <em class=\"supplied\">was</em>[[ez1-n72]] over their heads <em class=\"supplied\">was</em> the likeness of [[ez1-n73]]a throne, as the appearance of a sapphire stone: and upon the likeness of the throne <em class=\"supplied\">was</em> the likeness as the appearance of [[ez1-n74]]a man[[ez1-n75]] above upon it."
+    },
+    {
+      "n": 27,
+      "html": "And I saw [[ez1-n76]]as the colour of amber, as the appearance of fire round about within it, from the appearance of his loins even upward, and from the appearance of his loins even downward, I saw as it were the appearance of fire, and it had brightness round about."
+    },
+    {
+      "n": 28,
+      "html": "As[[ez1-n77]] the appearance of the bow[[ez1-n78]] that is in the cloud in the day of rain, so <em class=\"supplied\">was</em> the appearance of the brightness round about. This <em class=\"supplied\">was</em> the appearance of the [[ez1-n79]]likeness of the glory of the LORD. And when I saw <em class=\"supplied\">it</em>, I [[ez1-n80]]fell upon my face, and [[ez1-n81]]I heard a voice of one that spake."
+    }
+  ],
+  "notes": {
+    "ez1-n01": {
+      "marker": "1",
+      "kind": "note",
+      "anchor": "year",
+      "html": "<p>From Josiah’s covenanting, 2 Ki. 22. 8; 23. 3, with ch. 4. 6.</p>",
+      "citations": [
+        {
+          "book": "2KI",
+          "chapter": 22,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "2 Kings 22:8"
+        },
+        {
+          "book": "2KI",
+          "chapter": 23,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "2 Kings 23:3"
+        },
+        {
+          "book": "EZK",
+          "chapter": 4,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Ezekiel 4:6"
+        }
+      ]
+    },
+    "ez1-n02": {
+      "marker": "2",
+      "kind": "note",
+      "anchor": "year",
+      "html": "<p>It is probable that the date is from the commencement of the reign of Nebopolassar, in B.C. 625, which was adopted as the Babylonian era. It was natural for the prophet, living in that country, to adopt its chronology.—P.</p>",
+      "citations": []
+    },
+    "ez1-n03": {
+      "marker": "a",
+      "kind": "ref",
+      "anchor": "I",
+      "html": "<p class=\"note-refs\">Ec. 9. 1, 2. Da. 1. 6. 1 Pe. 5. 9. ver. 3; ch. 3. 15, 23.</p>",
+      "citations": [
+        {
+          "book": "ECC",
+          "chapter": 9,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Ecclesiastes 9:1, 2"
+        },
+        {
+          "book": "DAN",
+          "chapter": 1,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Daniel 1:6"
+        },
+        {
+          "book": "1PE",
+          "chapter": 5,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "1 Peter 5:9"
+        },
+        {
+          "book": "EZK",
+          "chapter": 1,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Ezekiel 1:3"
+        },
+        {
+          "book": "EZK",
+          "chapter": 3,
+          "verses": [
+            [
+              15,
+              15
+            ],
+            [
+              23,
+              23
+            ]
+          ],
+          "label": "Ezekiel 3:15, 23"
+        }
+      ]
+    },
+    "ez1-n04": {
+      "marker": "3",
+      "kind": "reading",
+      "anchor": "captives",
+      "html": "<p>Heb. <i>captivity</i>.</p>",
+      "citations": []
+    },
+    "ez1-n05": {
+      "marker": "b",
+      "kind": "ref",
+      "anchor": "Chebar",
+      "html": "<p class=\"note-refs\">ch. 3. 15, 23.</p>",
+      "citations": [
+        {
+          "book": "EZK",
+          "chapter": 3,
+          "verses": [
+            [
+              15,
+              15
+            ],
+            [
+              23,
+              23
+            ]
+          ],
+          "label": "Ezekiel 3:15, 23"
+        }
+      ]
+    },
+    "ez1-n06": {
+      "marker": "4",
+      "kind": "note",
+      "anchor": "Chebar",
+      "html": "<p>Now called Khabour, the only stream of importance that enters the Euphrates, which it does from Mesopotamia.—C.</p>",
+      "citations": []
+    },
+    "ez1-n07": {
+      "marker": "c",
+      "kind": "ref",
+      "anchor": "the",
+      "html": "<p class=\"note-refs\">Mat. 3. 16. Ac. 7. 56; 10. 1. Jn. 1. 51. Re. 19. 11.</p>",
+      "citations": [
+        {
+          "book": "MAT",
+          "chapter": 3,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Matthew 3:16"
+        },
+        {
+          "book": "ACT",
+          "chapter": 7,
+          "verses": [
+            [
+              56,
+              56
+            ]
+          ],
+          "label": "Acts 7:56"
+        },
+        {
+          "book": "ACT",
+          "chapter": 10,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Acts 10:1"
+        },
+        {
+          "book": "JHN",
+          "chapter": 1,
+          "verses": [
+            [
+              51,
+              51
+            ]
+          ],
+          "label": "John 1:51"
+        },
+        {
+          "book": "REV",
+          "chapter": 19,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Revelation 19:11"
+        }
+      ]
+    },
+    "ez1-n08": {
+      "marker": "d",
+      "kind": "ref",
+      "anchor": "I",
+      "html": "<p class=\"note-refs\">Ge. 15. 1. Nu. 12. 6. He. 1. 1. ch. 8. 3; ver. 28.</p>",
+      "citations": [
+        {
+          "book": "GEN",
+          "chapter": 15,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Genesis 15:1"
+        },
+        {
+          "book": "NUM",
+          "chapter": 12,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Numbers 12:6"
+        },
+        {
+          "book": "HEB",
+          "chapter": 1,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Hebrews 1:1"
+        },
+        {
+          "book": "EZK",
+          "chapter": 8,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Ezekiel 8:3"
+        },
+        {
+          "book": "EZK",
+          "chapter": 1,
+          "verses": [
+            [
+              28,
+              28
+            ]
+          ],
+          "label": "Ezekiel 1:28"
+        }
+      ]
+    },
+    "ez1-n09": {
+      "marker": "e",
+      "kind": "ref",
+      "anchor": "the",
+      "html": "<p class=\"note-refs\">ch. 8. 1; 20. 1; 29. 1, 17; 31. 1; 33. 1; 40. 1, with 2 Ki. 24. 12–15.</p>",
+      "citations": [
+        {
+          "book": "EZK",
+          "chapter": 8,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Ezekiel 8:1"
+        },
+        {
+          "book": "EZK",
+          "chapter": 20,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Ezekiel 20:1"
+        },
+        {
+          "book": "EZK",
+          "chapter": 29,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Ezekiel 29:1, 17"
+        },
+        {
+          "book": "EZK",
+          "chapter": 31,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Ezekiel 31:1"
+        },
+        {
+          "book": "EZK",
+          "chapter": 33,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Ezekiel 33:1"
+        },
+        {
+          "book": "EZK",
+          "chapter": 40,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Ezekiel 40:1"
+        },
+        {
+          "book": "2KI",
+          "chapter": 24,
+          "verses": [
+            [
+              12,
+              15
+            ]
+          ],
+          "label": "2 Kings 24:12–15"
+        }
+      ]
+    },
+    "ez1-n10": {
+      "marker": "5",
+      "kind": "note",
+      "anchor": "year",
+      "html": "<p>The 13th of Nebuchadnezzar; for Jehoiachin was captured in the 8th, 2 Ki. 24. 12.—C.</p>",
+      "citations": [
+        {
+          "book": "2KI",
+          "chapter": 24,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "2 Kings 24:12"
+        }
+      ]
+    },
+    "ez1-n11": {
+      "marker": "g",
+      "kind": "ref",
+      "anchor": "The",
+      "html": "<p class=\"note-refs\">He. 5. 4. Je. 1. 2, 4. Ho. 1. 1. Joel 1. 1. Jonah 1. 1. Mi. 1. 1. ch. 2. 3.</p>",
+      "citations": [
+        {
+          "book": "HEB",
+          "chapter": 5,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Hebrews 5:4"
+        },
+        {
+          "book": "JER",
+          "chapter": 1,
+          "verses": [
+            [
+              2,
+              2
+            ],
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Jeremiah 1:2, 4"
+        },
+        {
+          "book": "HOS",
+          "chapter": 1,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Hosea 1:1"
+        },
+        {
+          "book": "JOL",
+          "chapter": 1,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Joel 1:1"
+        },
+        {
+          "book": "JON",
+          "chapter": 1,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Jonah 1:1"
+        },
+        {
+          "book": "MIC",
+          "chapter": 1,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Micah 1:1"
+        },
+        {
+          "book": "EZK",
+          "chapter": 2,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Ezekiel 2:3"
+        }
+      ]
+    },
+    "ez1-n12": {
+      "marker": "6",
+      "kind": "reading",
+      "anchor": "Ezekiel",
+      "html": "<p>Heb. <i>Jehezkel</i>.</p>",
+      "citations": []
+    },
+    "ez1-n13": {
+      "marker": "h",
+      "kind": "ref",
+      "anchor": "in",
+      "html": "<p class=\"note-refs\">2 Ti. 4. 17. He. 13. 5.</p>",
+      "citations": [
+        {
+          "book": "2TI",
+          "chapter": 4,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "2 Timothy 4:17"
+        },
+        {
+          "book": "HEB",
+          "chapter": 13,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Hebrews 13:5"
+        }
+      ]
+    },
+    "ez1-n14": {
+      "marker": "i",
+      "kind": "ref",
+      "anchor": "the",
+      "html": "<p class=\"note-refs\">ch. 8. 1; 33. 22; 37. 1; 40. 1; 3. 8, 14, 22. 1 Ki. 18. 46. 2 Ki. 3. 15. Ac. 11. 21. Re. 1. 10. Ju. 13. 25.</p>",
+      "citations": [
+        {
+          "book": "EZK",
+          "chapter": 8,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Ezekiel 8:1"
+        },
+        {
+          "book": "EZK",
+          "chapter": 33,
+          "verses": [
+            [
+              22,
+              22
+            ]
+          ],
+          "label": "Ezekiel 33:22"
+        },
+        {
+          "book": "EZK",
+          "chapter": 37,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Ezekiel 37:1"
+        },
+        {
+          "book": "EZK",
+          "chapter": 40,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Ezekiel 40:1"
+        },
+        {
+          "book": "EZK",
+          "chapter": 3,
+          "verses": [
+            [
+              8,
+              8
+            ],
+            [
+              14,
+              14
+            ],
+            [
+              22,
+              22
+            ]
+          ],
+          "label": "Ezekiel 3:8, 14, 22"
+        },
+        {
+          "book": "1KI",
+          "chapter": 18,
+          "verses": [
+            [
+              46,
+              46
+            ]
+          ],
+          "label": "1 Kings 18:46"
+        },
+        {
+          "book": "2KI",
+          "chapter": 3,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "2 Kings 3:15"
+        },
+        {
+          "book": "ACT",
+          "chapter": 11,
+          "verses": [
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "Acts 11:21"
+        },
+        {
+          "book": "REV",
+          "chapter": 1,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Revelation 1:10"
+        },
+        {
+          "book": "JDG",
+          "chapter": 13,
+          "verses": [
+            [
+              25,
+              25
+            ]
+          ],
+          "label": "Judges 13:25"
+        }
+      ]
+    },
+    "ez1-n15": {
+      "marker": "7",
+      "kind": "note",
+      "anchor": "him",
+      "html": "<p>The expression signifies not merely a gift of divine power, but a special outpouring of the Holy Spirit by which divine truth was communicated to the prophet’s mind, and divine grace was conferred to enable him to record that truth with infallible accuracy. Ezekiel was inspired, in fact; <i>i.e.</i> he was employed as an agent of Jehovah, and as such could not err in the work assigned to him.—P.</p>",
+      "citations": []
+    },
+    "ez1-n16": {
+      "marker": "j",
+      "kind": "ref",
+      "anchor": "whirlwind",
+      "html": "<p class=\"note-refs\">Is. 21. 1. Ps. 58. 9; 83. 15. Na. 1. 3. Je. 23. 19; 25. 32; 1. 13; 4. 6; 6. 1.</p>",
+      "citations": [
+        {
+          "book": "ISA",
+          "chapter": 21,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Isaiah 21:1"
+        },
+        {
+          "book": "PSA",
+          "chapter": 58,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Psalms 58:9"
+        },
+        {
+          "book": "PSA",
+          "chapter": 83,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Psalms 83:15"
+        },
+        {
+          "book": "NAM",
+          "chapter": 1,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Nahum 1:3"
+        },
+        {
+          "book": "JER",
+          "chapter": 23,
+          "verses": [
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Jeremiah 23:19"
+        },
+        {
+          "book": "JER",
+          "chapter": 25,
+          "verses": [
+            [
+              32,
+              32
+            ]
+          ],
+          "label": "Jeremiah 25:32"
+        },
+        {
+          "book": "JER",
+          "chapter": 1,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "Jeremiah 1:13"
+        },
+        {
+          "book": "JER",
+          "chapter": 4,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Jeremiah 4:6"
+        },
+        {
+          "book": "JER",
+          "chapter": 6,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Jeremiah 6:1"
+        }
+      ]
+    },
+    "ez1-n17": {
+      "marker": "k",
+      "kind": "ref",
+      "anchor": "a",
+      "html": "<p class=\"note-refs\">Ps. 18. 12; 50. 3; 97. 2, 3. Zep. 1. 15. De. 4. 24. ch. 39. 9. Is. 60. 8.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 18,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Psalms 18:12"
+        },
+        {
+          "book": "PSA",
+          "chapter": 50,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Psalms 50:3"
+        },
+        {
+          "book": "PSA",
+          "chapter": 97,
+          "verses": [
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Psalms 97:2, 3"
+        },
+        {
+          "book": "ZEP",
+          "chapter": 1,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Zephaniah 1:15"
+        },
+        {
+          "book": "DEU",
+          "chapter": 4,
+          "verses": [
+            [
+              24,
+              24
+            ]
+          ],
+          "label": "Deuteronomy 4:24"
+        },
+        {
+          "book": "EZK",
+          "chapter": 39,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Ezekiel 39:9"
+        },
+        {
+          "book": "ISA",
+          "chapter": 60,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Isaiah 60:8"
+        }
+      ]
+    },
+    "ez1-n18": {
+      "marker": "8",
+      "kind": "reading",
+      "anchor": "infolding",
+      "html": "<p>Heb. <i>catching</i>.</p>",
+      "citations": []
+    },
+    "ez1-n19": {
+      "marker": "l",
+      "kind": "ref",
+      "anchor": "the",
+      "html": "<p class=\"note-refs\">ver. 13, 27; ch. 8. 2. Re. 1. 15.</p>",
+      "citations": [
+        {
+          "book": "EZK",
+          "chapter": 1,
+          "verses": [
+            [
+              13,
+              13
+            ],
+            [
+              27,
+              27
+            ]
+          ],
+          "label": "Ezekiel 1:13, 27"
+        },
+        {
+          "book": "EZK",
+          "chapter": 8,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Ezekiel 8:2"
+        },
+        {
+          "book": "REV",
+          "chapter": 1,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Revelation 1:15"
+        }
+      ]
+    },
+    "ez1-n20": {
+      "marker": "n",
+      "kind": "ref",
+      "anchor": "four",
+      "html": "<p class=\"note-refs\">Re. 4. 6–9; 5. 6, 11, 14. ch. 10. 1, 8. He. 1. 14. Zec. 6. 1. 2 Ki. 6. 17.</p>",
+      "citations": [
+        {
+          "book": "REV",
+          "chapter": 4,
+          "verses": [
+            [
+              6,
+              9
+            ]
+          ],
+          "label": "Revelation 4:6–9"
+        },
+        {
+          "book": "REV",
+          "chapter": 5,
+          "verses": [
+            [
+              6,
+              6
+            ],
+            [
+              11,
+              11
+            ],
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Revelation 5:6, 11, 14"
+        },
+        {
+          "book": "EZK",
+          "chapter": 10,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Ezekiel 10:1, 8"
+        },
+        {
+          "book": "HEB",
+          "chapter": 1,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Hebrews 1:14"
+        },
+        {
+          "book": "ZEC",
+          "chapter": 6,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Zechariah 6:1"
+        },
+        {
+          "book": "2KI",
+          "chapter": 6,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "2 Kings 6:17"
+        }
+      ]
+    },
+    "ez1-n21": {
+      "marker": "o",
+      "kind": "ref",
+      "anchor": "four",
+      "html": "<p class=\"note-refs\">ver. 10; ch. 14. 21. Re. 4. 7. 1 Ki. 6. 24. Ex. 25. 17, 20.</p>",
+      "citations": [
+        {
+          "book": "EZK",
+          "chapter": 1,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Ezekiel 1:10"
+        },
+        {
+          "book": "EZK",
+          "chapter": 14,
+          "verses": [
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "Ezekiel 14:21"
+        },
+        {
+          "book": "REV",
+          "chapter": 4,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Revelation 4:7"
+        },
+        {
+          "book": "1KI",
+          "chapter": 6,
+          "verses": [
+            [
+              24,
+              24
+            ]
+          ],
+          "label": "1 Kings 6:24"
+        },
+        {
+          "book": "EXO",
+          "chapter": 25,
+          "verses": [
+            [
+              17,
+              17
+            ],
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Exodus 25:17, 20"
+        }
+      ]
+    },
+    "ez1-n22": {
+      "marker": "p",
+      "kind": "ref",
+      "anchor": "four",
+      "html": "<p class=\"note-refs\">Is. 6. 2. Re. 4. 8. ver. 11. Da. 9. 21. Ps. 18. 10.</p>",
+      "citations": [
+        {
+          "book": "ISA",
+          "chapter": 6,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Isaiah 6:2"
+        },
+        {
+          "book": "REV",
+          "chapter": 4,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Revelation 4:8"
+        },
+        {
+          "book": "EZK",
+          "chapter": 1,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Ezekiel 1:11"
+        },
+        {
+          "book": "DAN",
+          "chapter": 9,
+          "verses": [
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "Daniel 9:21"
+        },
+        {
+          "book": "PSA",
+          "chapter": 18,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Psalms 18:10"
+        }
+      ]
+    },
+    "ez1-n23": {
+      "marker": "q",
+      "kind": "ref",
+      "anchor": "And",
+      "html": "<p class=\"note-refs\">He. 12. 13. Ps. 103. 20. 2 Co. 1. 12. 1 Th. 2. 10.</p>",
+      "citations": [
+        {
+          "book": "HEB",
+          "chapter": 12,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "Hebrews 12:13"
+        },
+        {
+          "book": "PSA",
+          "chapter": 103,
+          "verses": [
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Psalms 103:20"
+        },
+        {
+          "book": "2CO",
+          "chapter": 1,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "2 Corinthians 1:12"
+        },
+        {
+          "book": "1TH",
+          "chapter": 2,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "1 Thessalonians 2:10"
+        }
+      ]
+    },
+    "ez1-n24": {
+      "marker": "9",
+      "kind": "reading",
+      "anchor": "feet",
+      "html": "<p>Heb. <i>a straight foot</i>.</p>",
+      "citations": []
+    },
+    "ez1-n25": {
+      "marker": "r",
+      "kind": "ref",
+      "anchor": "the",
+      "html": "<p class=\"note-refs\">ch. 10. 14. Ga. 6. 9.</p>",
+      "citations": [
+        {
+          "book": "EZK",
+          "chapter": 10,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Ezekiel 10:14"
+        },
+        {
+          "book": "GAL",
+          "chapter": 6,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Galatians 6:9"
+        }
+      ]
+    },
+    "ez1-n26": {
+      "marker": "s",
+      "kind": "ref",
+      "anchor": "burnished",
+      "html": "<p class=\"note-refs\">Da. 10. 6. Re. 1. 15. Ps. 104. 4. ver. 13. Ps. 69. 9.</p>",
+      "citations": [
+        {
+          "book": "DAN",
+          "chapter": 10,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Daniel 10:6"
+        },
+        {
+          "book": "REV",
+          "chapter": 1,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Revelation 1:15"
+        },
+        {
+          "book": "PSA",
+          "chapter": 104,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Psalms 104:4"
+        },
+        {
+          "book": "EZK",
+          "chapter": 1,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "Ezekiel 1:13"
+        },
+        {
+          "book": "PSA",
+          "chapter": 69,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Psalms 69:9"
+        }
+      ]
+    },
+    "ez1-n27": {
+      "marker": "t",
+      "kind": "ref",
+      "anchor": "the",
+      "html": "<p class=\"note-refs\">Ec. 9. 10. ch. 10. 8. Is. 6. 6. 1 Co. 15. 58. Ju. 13. 18. Ps. 115. 1.</p>",
+      "citations": [
+        {
+          "book": "ECC",
+          "chapter": 9,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Ecclesiastes 9:10"
+        },
+        {
+          "book": "EZK",
+          "chapter": 10,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Ezekiel 10:8"
+        },
+        {
+          "book": "ISA",
+          "chapter": 6,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Isaiah 6:6"
+        },
+        {
+          "book": "1CO",
+          "chapter": 15,
+          "verses": [
+            [
+              58,
+              58
+            ]
+          ],
+          "label": "1 Corinthians 15:58"
+        },
+        {
+          "book": "JDG",
+          "chapter": 13,
+          "verses": [
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Judges 13:18"
+        },
+        {
+          "book": "PSA",
+          "chapter": 115,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Psalms 115:1"
+        }
+      ]
+    },
+    "ez1-n28": {
+      "marker": "1",
+      "kind": "note",
+      "anchor": "man",
+      "html": "<p><i>Hands of a man</i>. The hand is the chief servant of the intellect—the emblem of practised skill and power.—C.</p>",
+      "citations": []
+    },
+    "ez1-n29": {
+      "marker": "u",
+      "kind": "ref",
+      "anchor": "joined",
+      "html": "<p class=\"note-refs\">ver. 11. Ps. 122. 3; 133. 1. 1 Co. 1. 10. Ep. 4. 2–16. Col. 2. 19. Ac. 4. 32.</p>",
+      "citations": [
+        {
+          "book": "EZK",
+          "chapter": 1,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Ezekiel 1:11"
+        },
+        {
+          "book": "PSA",
+          "chapter": 122,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Psalms 122:3"
+        },
+        {
+          "book": "PSA",
+          "chapter": 133,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Psalms 133:1"
+        },
+        {
+          "book": "1CO",
+          "chapter": 1,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "1 Corinthians 1:10"
+        },
+        {
+          "book": "EPH",
+          "chapter": 4,
+          "verses": [
+            [
+              2,
+              16
+            ]
+          ],
+          "label": "Ephesians 4:2–16"
+        },
+        {
+          "book": "COL",
+          "chapter": 2,
+          "verses": [
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Colossians 2:19"
+        },
+        {
+          "book": "ACT",
+          "chapter": 4,
+          "verses": [
+            [
+              32,
+              32
+            ]
+          ],
+          "label": "Acts 4:32"
+        }
+      ]
+    },
+    "ez1-n30": {
+      "marker": "v",
+      "kind": "ref",
+      "anchor": "they",
+      "html": "<p class=\"note-refs\">ver. 12; ch. 10. 11. Lu. 9. 62.</p>",
+      "citations": [
+        {
+          "book": "EZK",
+          "chapter": 1,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Ezekiel 1:12"
+        },
+        {
+          "book": "EZK",
+          "chapter": 10,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Ezekiel 10:11"
+        },
+        {
+          "book": "LUK",
+          "chapter": 9,
+          "verses": [
+            [
+              62,
+              62
+            ]
+          ],
+          "label": "Luke 9:62"
+        }
+      ]
+    },
+    "ez1-n31": {
+      "marker": "x",
+      "kind": "ref",
+      "anchor": "four",
+      "html": "<p class=\"note-refs\">ver. 15, 19, 20; ch. 10. 11. Re. 4. 7, with Lu. 15. 10. 2 Ki. 19. 35. Ps. 103. 20. Pr. 14. 4. 1 Pe. 1. 12. Ps. 18. 10, with Nu. 2. 3, 10, 18, 25.</p>",
+      "citations": [
+        {
+          "book": "EZK",
+          "chapter": 1,
+          "verses": [
+            [
+              15,
+              15
+            ],
+            [
+              19,
+              19
+            ],
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Ezekiel 1:15, 19, 20"
+        },
+        {
+          "book": "EZK",
+          "chapter": 10,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Ezekiel 10:11"
+        },
+        {
+          "book": "REV",
+          "chapter": 4,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Revelation 4:7"
+        },
+        {
+          "book": "LUK",
+          "chapter": 15,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Luke 15:10"
+        },
+        {
+          "book": "2KI",
+          "chapter": 19,
+          "verses": [
+            [
+              35,
+              35
+            ]
+          ],
+          "label": "2 Kings 19:35"
+        },
+        {
+          "book": "PSA",
+          "chapter": 103,
+          "verses": [
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Psalms 103:20"
+        },
+        {
+          "book": "PRO",
+          "chapter": 14,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Proverbs 14:4"
+        },
+        {
+          "book": "1PE",
+          "chapter": 1,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "1 Peter 1:12"
+        },
+        {
+          "book": "PSA",
+          "chapter": 18,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Psalms 18:10"
+        },
+        {
+          "book": "NUM",
+          "chapter": 2,
+          "verses": [
+            [
+              3,
+              3
+            ],
+            [
+              10,
+              10
+            ],
+            [
+              18,
+              18
+            ],
+            [
+              25,
+              25
+            ]
+          ],
+          "label": "Numbers 2:3, 10, 18, 25"
+        }
+      ]
+    },
+    "ez1-n32": {
+      "marker": "2",
+      "kind": "note",
+      "anchor": "eagle",
+      "html": "<p>See note * below.</p><p>* The student of Assyrian antiquities cannot fail to observe in the cherubim here described by the prophet a general resemblance to those remarkable sculptures recently excavated from the mounds of Nineveh and Babylon. The details differ, but the general features are the same. We have on those sculptures four distinct faces as here:—the face of a man, of a lion, of a bull, and of an eagle. We have also the wings, and the ‘<i>straight feet</i>,’ like a calf’s feet. All these were no doubt symbolical, but the symbolism was borrowed from that which was known to the Assyrians. God’s universal sovereignty &amp; omnipotent power were represented. The head of man symbolized intellect and rule over all rational beings; the lion, as king of wild beasts, symbolized God’s rule over them; the ox over domestic animals; and the eagle over the fowls of heaven.—P.</p>",
+      "citations": []
+    },
+    "ez1-n33": {
+      "marker": "y",
+      "kind": "ref",
+      "anchor": "were",
+      "html": "<p class=\"note-refs\">ver. 23, 24; ch. 10. 16. Is. 6. 2.</p>",
+      "citations": [
+        {
+          "book": "EZK",
+          "chapter": 1,
+          "verses": [
+            [
+              23,
+              23
+            ],
+            [
+              24,
+              24
+            ]
+          ],
+          "label": "Ezekiel 1:23, 24"
+        },
+        {
+          "book": "EZK",
+          "chapter": 10,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Ezekiel 10:16"
+        },
+        {
+          "book": "ISA",
+          "chapter": 6,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Isaiah 6:2"
+        }
+      ]
+    },
+    "ez1-n34": {
+      "marker": "3",
+      "kind": "reading",
+      "anchor": "upward",
+      "html": "<p>Or, <i>divided above</i>.</p>",
+      "citations": []
+    },
+    "ez1-n35": {
+      "marker": "z",
+      "kind": "ref",
+      "anchor": "covered",
+      "html": "<p class=\"note-refs\">ch. 10. 19. Is. 6. 2.</p>",
+      "citations": [
+        {
+          "book": "EZK",
+          "chapter": 10,
+          "verses": [
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Ezekiel 10:19"
+        },
+        {
+          "book": "ISA",
+          "chapter": 6,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Isaiah 6:2"
+        }
+      ]
+    },
+    "ez1-n36": {
+      "marker": "a",
+      "kind": "ref",
+      "anchor": "they",
+      "html": "<p class=\"note-refs\">See ver. 9, 12, 17. 2 Co. 1. 12. Lu. 9. 62. He. 10. 38, 39.</p>",
+      "citations": [
+        {
+          "book": "EZK",
+          "chapter": 1,
+          "verses": [
+            [
+              9,
+              9
+            ],
+            [
+              12,
+              12
+            ],
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Ezekiel 1:9, 12, 17"
+        },
+        {
+          "book": "2CO",
+          "chapter": 1,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "2 Corinthians 1:12"
+        },
+        {
+          "book": "LUK",
+          "chapter": 9,
+          "verses": [
+            [
+              62,
+              62
+            ]
+          ],
+          "label": "Luke 9:62"
+        },
+        {
+          "book": "HEB",
+          "chapter": 10,
+          "verses": [
+            [
+              38,
+              38
+            ],
+            [
+              39,
+              39
+            ]
+          ],
+          "label": "Hebrews 10:38, 39"
+        }
+      ]
+    },
+    "ez1-n37": {
+      "marker": "b",
+      "kind": "ref",
+      "anchor": "whither",
+      "html": "<p class=\"note-refs\">ver. 20. Zec. 4. 6. Mat. 4. 1, 11. He. 1. 14.</p>",
+      "citations": [
+        {
+          "book": "EZK",
+          "chapter": 1,
+          "verses": [
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Ezekiel 1:20"
+        },
+        {
+          "book": "ZEC",
+          "chapter": 4,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Zechariah 4:6"
+        },
+        {
+          "book": "MAT",
+          "chapter": 4,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Matthew 4:1, 11"
+        },
+        {
+          "book": "HEB",
+          "chapter": 1,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Hebrews 1:14"
+        }
+      ]
+    },
+    "ez1-n38": {
+      "marker": "c",
+      "kind": "ref",
+      "anchor": "like",
+      "html": "<p class=\"note-refs\">ver. 4, 7; ch. 10. 2. Ps. 18. 12. Mat. 28. 2, 3. Re. 4. 5. Da. 10. 6.</p>",
+      "citations": [
+        {
+          "book": "EZK",
+          "chapter": 1,
+          "verses": [
+            [
+              4,
+              4
+            ],
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Ezekiel 1:4, 7"
+        },
+        {
+          "book": "EZK",
+          "chapter": 10,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Ezekiel 10:2"
+        },
+        {
+          "book": "PSA",
+          "chapter": 18,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Psalms 18:12"
+        },
+        {
+          "book": "MAT",
+          "chapter": 28,
+          "verses": [
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Matthew 28:2, 3"
+        },
+        {
+          "book": "REV",
+          "chapter": 4,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Revelation 4:5"
+        },
+        {
+          "book": "DAN",
+          "chapter": 10,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Daniel 10:6"
+        }
+      ]
+    },
+    "ez1-n39": {
+      "marker": "d",
+      "kind": "ref",
+      "anchor": "it",
+      "html": "<p class=\"note-refs\">Ge. 15. 17. ver. 12, 20, 21. Zec. 4. 6. Jn. 15. 5.</p>",
+      "citations": [
+        {
+          "book": "GEN",
+          "chapter": 15,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Genesis 15:17"
+        },
+        {
+          "book": "EZK",
+          "chapter": 1,
+          "verses": [
+            [
+              12,
+              12
+            ],
+            [
+              20,
+              20
+            ],
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "Ezekiel 1:12, 20, 21"
+        },
+        {
+          "book": "ZEC",
+          "chapter": 4,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Zechariah 4:6"
+        },
+        {
+          "book": "JHN",
+          "chapter": 15,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "John 15:5"
+        }
+      ]
+    },
+    "ez1-n40": {
+      "marker": "e",
+      "kind": "ref",
+      "anchor": "ran",
+      "html": "<p class=\"note-refs\">Ps. 103. 20; 147. 15. Da. 9. 21. Mat. 24. 27, 31. Zec. 4. 10; 2. 4.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 103,
+          "verses": [
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Psalms 103:20"
+        },
+        {
+          "book": "PSA",
+          "chapter": 147,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Psalms 147:15"
+        },
+        {
+          "book": "DAN",
+          "chapter": 9,
+          "verses": [
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "Daniel 9:21"
+        },
+        {
+          "book": "MAT",
+          "chapter": 24,
+          "verses": [
+            [
+              27,
+              27
+            ],
+            [
+              31,
+              31
+            ]
+          ],
+          "label": "Matthew 24:27, 31"
+        },
+        {
+          "book": "ZEC",
+          "chapter": 4,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Zechariah 4:10"
+        },
+        {
+          "book": "ZEC",
+          "chapter": 2,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Zechariah 2:4"
+        }
+      ]
+    },
+    "ez1-n41": {
+      "marker": "g",
+      "kind": "ref",
+      "anchor": "one",
+      "html": "<p class=\"note-refs\">ver. 16, 19, 20; ch. 10. 9.</p>",
+      "citations": [
+        {
+          "book": "EZK",
+          "chapter": 1,
+          "verses": [
+            [
+              16,
+              16
+            ],
+            [
+              19,
+              19
+            ],
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Ezekiel 1:16, 19, 20"
+        },
+        {
+          "book": "EZK",
+          "chapter": 10,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Ezekiel 10:9"
+        }
+      ]
+    },
+    "ez1-n42": {
+      "marker": "4",
+      "kind": "note",
+      "anchor": "wheel",
+      "html": "<p><i>One wheel</i>, &amp;c. That is, one wheel by each of the ‘<i>living creatures</i>,’ see ver. 16.—C.</p>",
+      "citations": [
+        {
+          "book": "EZK",
+          "chapter": 1,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Ezekiel 1:16"
+        }
+      ]
+    },
+    "ez1-n43": {
+      "marker": "h",
+      "kind": "ref",
+      "anchor": "upon",
+      "html": "<p class=\"note-refs\">With ver. 20, 21; ch. 10. 17.</p>",
+      "citations": [
+        {
+          "book": "EZK",
+          "chapter": 1,
+          "verses": [
+            [
+              20,
+              20
+            ],
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "Ezekiel 1:20, 21"
+        },
+        {
+          "book": "EZK",
+          "chapter": 10,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Ezekiel 10:17"
+        }
+      ]
+    },
+    "ez1-n44": {
+      "marker": "i",
+      "kind": "ref",
+      "anchor": "four",
+      "html": "<p class=\"note-refs\">With ver. 6, 10. Re. 4. 7.</p>",
+      "citations": [
+        {
+          "book": "EZK",
+          "chapter": 1,
+          "verses": [
+            [
+              6,
+              6
+            ],
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Ezekiel 1:6, 10"
+        },
+        {
+          "book": "REV",
+          "chapter": 4,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Revelation 4:7"
+        }
+      ]
+    },
+    "ez1-n45": {
+      "marker": "5",
+      "kind": "note",
+      "anchor": "wheels",
+      "html": "<p><i>Wheels</i>. The emblems of the revolutions of time, the progressive rise and fall of kingdoms; the onward but providential movements of events.—C.</p>",
+      "citations": []
+    },
+    "ez1-n46": {
+      "marker": "j",
+      "kind": "ref",
+      "anchor": "the",
+      "html": "<p class=\"note-refs\">Da. 10. 6. ch. 10. 9, 10.</p>",
+      "citations": [
+        {
+          "book": "DAN",
+          "chapter": 10,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Daniel 10:6"
+        },
+        {
+          "book": "EZK",
+          "chapter": 10,
+          "verses": [
+            [
+              9,
+              9
+            ],
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Ezekiel 10:9, 10"
+        }
+      ]
+    },
+    "ez1-n47": {
+      "marker": "k",
+      "kind": "ref",
+      "anchor": "had",
+      "html": "<p class=\"note-refs\">Ps. 145. 17. Ro. 8. 28. Ho. 2. 21, 22. Am. 3. 6.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 145,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Psalms 145:17"
+        },
+        {
+          "book": "ROM",
+          "chapter": 8,
+          "verses": [
+            [
+              28,
+              28
+            ]
+          ],
+          "label": "Romans 8:28"
+        },
+        {
+          "book": "HOS",
+          "chapter": 2,
+          "verses": [
+            [
+              21,
+              21
+            ],
+            [
+              22,
+              22
+            ]
+          ],
+          "label": "Hosea 2:21, 22"
+        },
+        {
+          "book": "AMO",
+          "chapter": 3,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Amos 3:6"
+        }
+      ]
+    },
+    "ez1-n48": {
+      "marker": "l",
+      "kind": "ref",
+      "anchor": "a",
+      "html": "<p class=\"note-refs\">Ps. 104. 24. Ro. 11. 33. Ps. 36. 6; 92. 5.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 104,
+          "verses": [
+            [
+              24,
+              24
+            ]
+          ],
+          "label": "Psalms 104:24"
+        },
+        {
+          "book": "ROM",
+          "chapter": 11,
+          "verses": [
+            [
+              33,
+              33
+            ]
+          ],
+          "label": "Romans 11:33"
+        },
+        {
+          "book": "PSA",
+          "chapter": 36,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Psalms 36:6"
+        },
+        {
+          "book": "PSA",
+          "chapter": 92,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Psalms 92:5"
+        }
+      ]
+    },
+    "ez1-n49": {
+      "marker": "n",
+      "kind": "ref",
+      "anchor": "they",
+      "html": "<p class=\"note-refs\">ver. 9, 12; ch. 10. 11. Is. 55. 11, with 2 Ki. 19. 33.</p>",
+      "citations": [
+        {
+          "book": "EZK",
+          "chapter": 1,
+          "verses": [
+            [
+              9,
+              9
+            ],
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Ezekiel 1:9, 12"
+        },
+        {
+          "book": "EZK",
+          "chapter": 10,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Ezekiel 10:11"
+        },
+        {
+          "book": "ISA",
+          "chapter": 55,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Isaiah 55:11"
+        },
+        {
+          "book": "2KI",
+          "chapter": 19,
+          "verses": [
+            [
+              33,
+              33
+            ]
+          ],
+          "label": "2 Kings 19:33"
+        }
+      ]
+    },
+    "ez1-n50": {
+      "marker": "o",
+      "kind": "ref",
+      "anchor": "they",
+      "html": "<p class=\"note-refs\">Is. 55. 9. Ro. 11. 33. Ps. 36. 6. Job 21. 7–17. Hab. 1. 2, 3.</p>",
+      "citations": [
+        {
+          "book": "ISA",
+          "chapter": 55,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Isaiah 55:9"
+        },
+        {
+          "book": "ROM",
+          "chapter": 11,
+          "verses": [
+            [
+              33,
+              33
+            ]
+          ],
+          "label": "Romans 11:33"
+        },
+        {
+          "book": "PSA",
+          "chapter": 36,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Psalms 36:6"
+        },
+        {
+          "book": "JOB",
+          "chapter": 21,
+          "verses": [
+            [
+              7,
+              17
+            ]
+          ],
+          "label": "Job 21:7–17"
+        },
+        {
+          "book": "HAB",
+          "chapter": 1,
+          "verses": [
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Habakkuk 1:2, 3"
+        }
+      ]
+    },
+    "ez1-n51": {
+      "marker": "6",
+      "kind": "reading",
+      "anchor": "rings",
+      "html": "<p>Or, <i>strakes</i>.</p>",
+      "citations": []
+    },
+    "ez1-n52": {
+      "marker": "p",
+      "kind": "ref",
+      "anchor": "full",
+      "html": "<p class=\"note-refs\">ch. 10. 12. Re. 4. 6. 2 Ch. 16. 9. Pr. 15. 3. Zec. 4. 10.</p>",
+      "citations": [
+        {
+          "book": "EZK",
+          "chapter": 10,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Ezekiel 10:12"
+        },
+        {
+          "book": "REV",
+          "chapter": 4,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Revelation 4:6"
+        },
+        {
+          "book": "2CH",
+          "chapter": 16,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "2 Chronicles 16:9"
+        },
+        {
+          "book": "PRO",
+          "chapter": 15,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Proverbs 15:3"
+        },
+        {
+          "book": "ZEC",
+          "chapter": 4,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Zechariah 4:10"
+        }
+      ]
+    },
+    "ez1-n53": {
+      "marker": "q",
+      "kind": "ref",
+      "anchor": "And",
+      "html": "<p class=\"note-refs\">ch. 10. 16, 17; ver. 15, 20. Ezr. 1. 5. Is. 55. 11. ch. 37. 10. Zec. 11. 8; 4. 6.</p>",
+      "citations": [
+        {
+          "book": "EZK",
+          "chapter": 10,
+          "verses": [
+            [
+              16,
+              16
+            ],
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Ezekiel 10:16, 17"
+        },
+        {
+          "book": "EZK",
+          "chapter": 1,
+          "verses": [
+            [
+              15,
+              15
+            ],
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Ezekiel 1:15, 20"
+        },
+        {
+          "book": "EZR",
+          "chapter": 1,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Ezra 1:5"
+        },
+        {
+          "book": "ISA",
+          "chapter": 55,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Isaiah 55:11"
+        },
+        {
+          "book": "EZK",
+          "chapter": 37,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Ezekiel 37:10"
+        },
+        {
+          "book": "ZEC",
+          "chapter": 11,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Zechariah 11:8"
+        },
+        {
+          "book": "ZEC",
+          "chapter": 4,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Zechariah 4:6"
+        }
+      ]
+    },
+    "ez1-n54": {
+      "marker": "r",
+      "kind": "ref",
+      "anchor": "Whithersoever",
+      "html": "<p class=\"note-refs\">ver. 12. 1 Co. 14. 32.</p>",
+      "citations": [
+        {
+          "book": "EZK",
+          "chapter": 1,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Ezekiel 1:12"
+        },
+        {
+          "book": "1CO",
+          "chapter": 14,
+          "verses": [
+            [
+              32,
+              32
+            ]
+          ],
+          "label": "1 Corinthians 14:32"
+        }
+      ]
+    },
+    "ez1-n55": {
+      "marker": "7",
+      "kind": "note",
+      "anchor": "go",
+      "html": "<p>Where God’s Spirit leads, the spirit of his servants follows.—C.</p>",
+      "citations": []
+    },
+    "ez1-n56": {
+      "marker": "s",
+      "kind": "ref",
+      "anchor": "the",
+      "html": "<p class=\"note-refs\">1 Co. 3. 5. Ep. 1. 11. Col. 3. 11. 1 Sa. 10. 6. Ro. 8. 2.</p>",
+      "citations": [
+        {
+          "book": "1CO",
+          "chapter": 3,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "1 Corinthians 3:5"
+        },
+        {
+          "book": "EPH",
+          "chapter": 1,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Ephesians 1:11"
+        },
+        {
+          "book": "COL",
+          "chapter": 3,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Colossians 3:11"
+        },
+        {
+          "book": "1SA",
+          "chapter": 10,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "1 Samuel 10:6"
+        },
+        {
+          "book": "ROM",
+          "chapter": 8,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Romans 8:2"
+        }
+      ]
+    },
+    "ez1-n57": {
+      "marker": "8",
+      "kind": "reading",
+      "anchor": "creature",
+      "html": "<p>Or, <i>of life</i>.</p>",
+      "citations": []
+    },
+    "ez1-n58": {
+      "marker": "t",
+      "kind": "ref",
+      "anchor": "When",
+      "html": "<p class=\"note-refs\">ver. 19, 20. Ps. 103. 20. ch. 10. 17. Zec. 6. 1–8; 4. 6.</p>",
+      "citations": [
+        {
+          "book": "EZK",
+          "chapter": 1,
+          "verses": [
+            [
+              19,
+              19
+            ],
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Ezekiel 1:19, 20"
+        },
+        {
+          "book": "PSA",
+          "chapter": 103,
+          "verses": [
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Psalms 103:20"
+        },
+        {
+          "book": "EZK",
+          "chapter": 10,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Ezekiel 10:17"
+        },
+        {
+          "book": "ZEC",
+          "chapter": 6,
+          "verses": [
+            [
+              1,
+              8
+            ]
+          ],
+          "label": "Zechariah 6:1–8"
+        },
+        {
+          "book": "ZEC",
+          "chapter": 4,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Zechariah 4:6"
+        }
+      ]
+    },
+    "ez1-n59": {
+      "marker": "9",
+      "kind": "reading",
+      "anchor": "creature",
+      "html": "<p>Or, <i>of life</i>.</p>",
+      "citations": []
+    },
+    "ez1-n60": {
+      "marker": "u",
+      "kind": "ref",
+      "anchor": "And",
+      "html": "<p class=\"note-refs\">ch. 10. 1, 15, 20; ver. 26. Re. 4. 2, 3. 1 Ti. 6. 16. Ex. 24. 10.</p>",
+      "citations": [
+        {
+          "book": "EZK",
+          "chapter": 10,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              15,
+              15
+            ],
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Ezekiel 10:1, 15, 20"
+        },
+        {
+          "book": "EZK",
+          "chapter": 1,
+          "verses": [
+            [
+              26,
+              26
+            ]
+          ],
+          "label": "Ezekiel 1:26"
+        },
+        {
+          "book": "REV",
+          "chapter": 4,
+          "verses": [
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Revelation 4:2, 3"
+        },
+        {
+          "book": "1TI",
+          "chapter": 6,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "1 Timothy 6:16"
+        },
+        {
+          "book": "EXO",
+          "chapter": 24,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Exodus 24:10"
+        }
+      ]
+    },
+    "ez1-n61": {
+      "marker": "v",
+      "kind": "ref",
+      "anchor": "terrible",
+      "html": "<p class=\"note-refs\">Job 37. 22.</p>",
+      "citations": [
+        {
+          "book": "JOB",
+          "chapter": 37,
+          "verses": [
+            [
+              22,
+              22
+            ]
+          ],
+          "label": "Job 37:22"
+        }
+      ]
+    },
+    "ez1-n62": {
+      "marker": "x",
+      "kind": "ref",
+      "anchor": "over",
+      "html": "<p class=\"note-refs\">Ep. 1. 10, 22. Phi. 2. 9. 1 Pe. 3. 22. He. 4. 15.</p>",
+      "citations": [
+        {
+          "book": "EPH",
+          "chapter": 1,
+          "verses": [
+            [
+              10,
+              10
+            ],
+            [
+              22,
+              22
+            ]
+          ],
+          "label": "Ephesians 1:10, 22"
+        },
+        {
+          "book": "PHP",
+          "chapter": 2,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Philippians 2:9"
+        },
+        {
+          "book": "1PE",
+          "chapter": 3,
+          "verses": [
+            [
+              22,
+              22
+            ]
+          ],
+          "label": "1 Peter 3:22"
+        },
+        {
+          "book": "HEB",
+          "chapter": 4,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Hebrews 4:15"
+        }
+      ]
+    },
+    "ez1-n63": {
+      "marker": "y",
+      "kind": "ref",
+      "anchor": "their",
+      "html": "<p class=\"note-refs\">ver. 11, 12, 24.</p>",
+      "citations": [
+        {
+          "book": "EZK",
+          "chapter": 1,
+          "verses": [
+            [
+              11,
+              11
+            ],
+            [
+              12,
+              12
+            ],
+            [
+              24,
+              24
+            ]
+          ],
+          "label": "Ezekiel 1:11, 12, 24"
+        }
+      ]
+    },
+    "ez1-n64": {
+      "marker": "z",
+      "kind": "ref",
+      "anchor": "every",
+      "html": "<p class=\"note-refs\">Is. 6. 2. Ps. 89. 7. Job 4. 18. Lu. 17. 10.</p>",
+      "citations": [
+        {
+          "book": "ISA",
+          "chapter": 6,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Isaiah 6:2"
+        },
+        {
+          "book": "PSA",
+          "chapter": 89,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Psalms 89:7"
+        },
+        {
+          "book": "JOB",
+          "chapter": 4,
+          "verses": [
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Job 4:18"
+        },
+        {
+          "book": "LUK",
+          "chapter": 17,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Luke 17:10"
+        }
+      ]
+    },
+    "ez1-n65": {
+      "marker": "a",
+      "kind": "ref",
+      "anchor": "I",
+      "html": "<p class=\"note-refs\">Ho. 14. 9. Mat. 13. 11. Re. 2. 7. ch. 3. 27.</p>",
+      "citations": [
+        {
+          "book": "HOS",
+          "chapter": 14,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Hosea 14:9"
+        },
+        {
+          "book": "MAT",
+          "chapter": 13,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Matthew 13:11"
+        },
+        {
+          "book": "REV",
+          "chapter": 2,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Revelation 2:7"
+        },
+        {
+          "book": "EZK",
+          "chapter": 3,
+          "verses": [
+            [
+              27,
+              27
+            ]
+          ],
+          "label": "Ezekiel 3:27"
+        }
+      ]
+    },
+    "ez1-n66": {
+      "marker": "b",
+      "kind": "ref",
+      "anchor": "the",
+      "html": "<p class=\"note-refs\">ch. 10. 5; 43. 2. Da. 10. 6. Re. 1. 15, with Ps. 18. 13. Mi. 6. 9. Is. 26. 9, 11.</p>",
+      "citations": [
+        {
+          "book": "EZK",
+          "chapter": 10,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Ezekiel 10:5"
+        },
+        {
+          "book": "EZK",
+          "chapter": 43,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Ezekiel 43:2"
+        },
+        {
+          "book": "DAN",
+          "chapter": 10,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Daniel 10:6"
+        },
+        {
+          "book": "REV",
+          "chapter": 1,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Revelation 1:15"
+        },
+        {
+          "book": "PSA",
+          "chapter": 18,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "Psalms 18:13"
+        },
+        {
+          "book": "MIC",
+          "chapter": 6,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Micah 6:9"
+        },
+        {
+          "book": "ISA",
+          "chapter": 26,
+          "verses": [
+            [
+              9,
+              9
+            ],
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Isaiah 26:9, 11"
+        }
+      ]
+    },
+    "ez1-n67": {
+      "marker": "c",
+      "kind": "ref",
+      "anchor": "voice",
+      "html": "<p class=\"note-refs\">Job 37. 2–5. Ps. 29. 3, 4; 68. 33.</p>",
+      "citations": [
+        {
+          "book": "JOB",
+          "chapter": 37,
+          "verses": [
+            [
+              2,
+              5
+            ]
+          ],
+          "label": "Job 37:2–5"
+        },
+        {
+          "book": "PSA",
+          "chapter": 29,
+          "verses": [
+            [
+              3,
+              3
+            ],
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Psalms 29:3, 4"
+        },
+        {
+          "book": "PSA",
+          "chapter": 68,
+          "verses": [
+            [
+              33,
+              33
+            ]
+          ],
+          "label": "Psalms 68:33"
+        }
+      ]
+    },
+    "ez1-n68": {
+      "marker": "d",
+      "kind": "ref",
+      "anchor": "host",
+      "html": "<p class=\"note-refs\">2 Ki. 7. 6.</p>",
+      "citations": [
+        {
+          "book": "2KI",
+          "chapter": 7,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "2 Kings 7:6"
+        }
+      ]
+    },
+    "ez1-n69": {
+      "marker": "e",
+      "kind": "ref",
+      "anchor": "stood",
+      "html": "<p class=\"note-refs\">Ps. 103. 20. ver. 25.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 103,
+          "verses": [
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Psalms 103:20"
+        },
+        {
+          "book": "EZK",
+          "chapter": 1,
+          "verses": [
+            [
+              25,
+              25
+            ]
+          ],
+          "label": "Ezekiel 1:25"
+        }
+      ]
+    },
+    "ez1-n70": {
+      "marker": "g",
+      "kind": "ref",
+      "anchor": "a",
+      "html": "<p class=\"note-refs\">ver. 28; ch. 2. 1–3.</p>",
+      "citations": [
+        {
+          "book": "EZK",
+          "chapter": 1,
+          "verses": [
+            [
+              28,
+              28
+            ]
+          ],
+          "label": "Ezekiel 1:28"
+        },
+        {
+          "book": "EZK",
+          "chapter": 2,
+          "verses": [
+            [
+              1,
+              3
+            ]
+          ],
+          "label": "Ezekiel 2:1–3"
+        }
+      ]
+    },
+    "ez1-n71": {
+      "marker": "1",
+      "kind": "note",
+      "anchor": "voice",
+      "html": "<p>The voice of the Son of God, saying, ‘Well done, good and faithful servants.’—C.</p>",
+      "citations": []
+    },
+    "ez1-n72": {
+      "marker": "h",
+      "kind": "ref",
+      "anchor": "was",
+      "html": "<p class=\"note-refs\">Mat. 28. 18. Ep. 1. 21, 22. Phi. 2. 9–11. 1 Pe. 3. 22. ch. 10. 1.</p>",
+      "citations": [
+        {
+          "book": "MAT",
+          "chapter": 28,
+          "verses": [
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Matthew 28:18"
+        },
+        {
+          "book": "EPH",
+          "chapter": 1,
+          "verses": [
+            [
+              21,
+              21
+            ],
+            [
+              22,
+              22
+            ]
+          ],
+          "label": "Ephesians 1:21, 22"
+        },
+        {
+          "book": "PHP",
+          "chapter": 2,
+          "verses": [
+            [
+              9,
+              11
+            ]
+          ],
+          "label": "Philippians 2:9–11"
+        },
+        {
+          "book": "1PE",
+          "chapter": 3,
+          "verses": [
+            [
+              22,
+              22
+            ]
+          ],
+          "label": "1 Peter 3:22"
+        },
+        {
+          "book": "EZK",
+          "chapter": 10,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Ezekiel 10:1"
+        }
+      ]
+    },
+    "ez1-n73": {
+      "marker": "i",
+      "kind": "ref",
+      "anchor": "a",
+      "html": "<p class=\"note-refs\">Ps. 45. 6. Da. 7. 9. Is. 6. 1. ch. 10. 1. Mat. 25. 31. He. 1. 8; 8. 1; 12. 2. Re. 4. 2, 3. Ex. 24. 10.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 45,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Psalms 45:6"
+        },
+        {
+          "book": "DAN",
+          "chapter": 7,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Daniel 7:9"
+        },
+        {
+          "book": "ISA",
+          "chapter": 6,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Isaiah 6:1"
+        },
+        {
+          "book": "EZK",
+          "chapter": 10,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Ezekiel 10:1"
+        },
+        {
+          "book": "MAT",
+          "chapter": 25,
+          "verses": [
+            [
+              31,
+              31
+            ]
+          ],
+          "label": "Matthew 25:31"
+        },
+        {
+          "book": "HEB",
+          "chapter": 1,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Hebrews 1:8"
+        },
+        {
+          "book": "HEB",
+          "chapter": 8,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Hebrews 8:1"
+        },
+        {
+          "book": "HEB",
+          "chapter": 12,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Hebrews 12:2"
+        },
+        {
+          "book": "REV",
+          "chapter": 4,
+          "verses": [
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Revelation 4:2, 3"
+        },
+        {
+          "book": "EXO",
+          "chapter": 24,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Exodus 24:10"
+        }
+      ]
+    },
+    "ez1-n74": {
+      "marker": "j",
+      "kind": "ref",
+      "anchor": "a",
+      "html": "<p class=\"note-refs\">Is. 6. 1. Re. 1. 13; 3. 21; 4. 2, 3; 14. 14. Da. 10. 5. ch. 40. 3. Ps. 110. 1. Is. 9. 6, 7.</p>",
+      "citations": [
+        {
+          "book": "ISA",
+          "chapter": 6,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Isaiah 6:1"
+        },
+        {
+          "book": "REV",
+          "chapter": 1,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "Revelation 1:13"
+        },
+        {
+          "book": "REV",
+          "chapter": 3,
+          "verses": [
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "Revelation 3:21"
+        },
+        {
+          "book": "REV",
+          "chapter": 4,
+          "verses": [
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Revelation 4:2, 3"
+        },
+        {
+          "book": "REV",
+          "chapter": 14,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Revelation 14:14"
+        },
+        {
+          "book": "DAN",
+          "chapter": 10,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Daniel 10:5"
+        },
+        {
+          "book": "EZK",
+          "chapter": 40,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Ezekiel 40:3"
+        },
+        {
+          "book": "PSA",
+          "chapter": 110,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Psalms 110:1"
+        },
+        {
+          "book": "ISA",
+          "chapter": 9,
+          "verses": [
+            [
+              6,
+              6
+            ],
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Isaiah 9:6, 7"
+        }
+      ]
+    },
+    "ez1-n75": {
+      "marker": "2",
+      "kind": "note",
+      "anchor": "man",
+      "html": "<p>‘God manifest in the flesh,’ by whom and for whom all things were created and governed.—C.</p>",
+      "citations": []
+    },
+    "ez1-n76": {
+      "marker": "k",
+      "kind": "ref",
+      "anchor": "as",
+      "html": "<p class=\"note-refs\">ver. 4. De. 4. 24. He. 12. 29. Is. 59. 17, 18. ch. 8. 2. Ps. 50. 3; 97. 2, 3. 2 Th. 1. 8.</p>",
+      "citations": [
+        {
+          "book": "EZK",
+          "chapter": 1,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Ezekiel 1:4"
+        },
+        {
+          "book": "DEU",
+          "chapter": 4,
+          "verses": [
+            [
+              24,
+              24
+            ]
+          ],
+          "label": "Deuteronomy 4:24"
+        },
+        {
+          "book": "HEB",
+          "chapter": 12,
+          "verses": [
+            [
+              29,
+              29
+            ]
+          ],
+          "label": "Hebrews 12:29"
+        },
+        {
+          "book": "ISA",
+          "chapter": 59,
+          "verses": [
+            [
+              17,
+              17
+            ],
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Isaiah 59:17, 18"
+        },
+        {
+          "book": "EZK",
+          "chapter": 8,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Ezekiel 8:2"
+        },
+        {
+          "book": "PSA",
+          "chapter": 50,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Psalms 50:3"
+        },
+        {
+          "book": "PSA",
+          "chapter": 97,
+          "verses": [
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Psalms 97:2, 3"
+        },
+        {
+          "book": "2TH",
+          "chapter": 1,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "2 Thessalonians 1:8"
+        }
+      ]
+    },
+    "ez1-n77": {
+      "marker": "l",
+      "kind": "ref",
+      "anchor": "As",
+      "html": "<p class=\"note-refs\">Re. 4. 3; 10. 1, with Ge. 9. 13–16. Is. 54. 8–10.</p>",
+      "citations": [
+        {
+          "book": "REV",
+          "chapter": 4,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Revelation 4:3"
+        },
+        {
+          "book": "REV",
+          "chapter": 10,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Revelation 10:1"
+        },
+        {
+          "book": "GEN",
+          "chapter": 9,
+          "verses": [
+            [
+              13,
+              16
+            ]
+          ],
+          "label": "Genesis 9:13–16"
+        },
+        {
+          "book": "ISA",
+          "chapter": 54,
+          "verses": [
+            [
+              8,
+              10
+            ]
+          ],
+          "label": "Isaiah 54:8–10"
+        }
+      ]
+    },
+    "ez1-n78": {
+      "marker": "3",
+      "kind": "note",
+      "anchor": "bow",
+      "html": "<p><i>The bow</i>. The emblem of the covenant of grace as confirmed to Noah.—C.</p>",
+      "citations": []
+    },
+    "ez1-n79": {
+      "marker": "n",
+      "kind": "ref",
+      "anchor": "likeness",
+      "html": "<p class=\"note-refs\">1 Ki. 8. 10, 11. Ex. 16. 7, 10; 24. 16, 17; 33. 20–23. Nu. 12. 8. ch. 3. 28. 1 Co. 13. 12.</p>",
+      "citations": [
+        {
+          "book": "1KI",
+          "chapter": 8,
+          "verses": [
+            [
+              10,
+              10
+            ],
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "1 Kings 8:10, 11"
+        },
+        {
+          "book": "EXO",
+          "chapter": 16,
+          "verses": [
+            [
+              7,
+              7
+            ],
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Exodus 16:7, 10"
+        },
+        {
+          "book": "EXO",
+          "chapter": 24,
+          "verses": [
+            [
+              16,
+              16
+            ],
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Exodus 24:16, 17"
+        },
+        {
+          "book": "EXO",
+          "chapter": 33,
+          "verses": [
+            [
+              20,
+              23
+            ]
+          ],
+          "label": "Exodus 33:20–23"
+        },
+        {
+          "book": "NUM",
+          "chapter": 12,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Numbers 12:8"
+        },
+        {
+          "book": "1CO",
+          "chapter": 13,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "1 Corinthians 13:12"
+        }
+      ]
+    },
+    "ez1-n80": {
+      "marker": "o",
+      "kind": "ref",
+      "anchor": "fell",
+      "html": "<p class=\"note-refs\">ch. 11. 2; 3. 23. Da. 8. 17. Ac. 9. 4. Re. 1. 17, 18. Job 42. 5, 6. Is. 6. 5. Mat. 17. 6. Le. 9. 24, with Ge. 17. 3. Nu. 14. 5.</p>",
+      "citations": [
+        {
+          "book": "EZK",
+          "chapter": 11,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Ezekiel 11:2"
+        },
+        {
+          "book": "EZK",
+          "chapter": 3,
+          "verses": [
+            [
+              23,
+              23
+            ]
+          ],
+          "label": "Ezekiel 3:23"
+        },
+        {
+          "book": "DAN",
+          "chapter": 8,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Daniel 8:17"
+        },
+        {
+          "book": "ACT",
+          "chapter": 9,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Acts 9:4"
+        },
+        {
+          "book": "REV",
+          "chapter": 1,
+          "verses": [
+            [
+              17,
+              17
+            ],
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Revelation 1:17, 18"
+        },
+        {
+          "book": "JOB",
+          "chapter": 42,
+          "verses": [
+            [
+              5,
+              5
+            ],
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Job 42:5, 6"
+        },
+        {
+          "book": "ISA",
+          "chapter": 6,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Isaiah 6:5"
+        },
+        {
+          "book": "MAT",
+          "chapter": 17,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Matthew 17:6"
+        },
+        {
+          "book": "LEV",
+          "chapter": 9,
+          "verses": [
+            [
+              24,
+              24
+            ]
+          ],
+          "label": "Leviticus 9:24"
+        },
+        {
+          "book": "GEN",
+          "chapter": 17,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Genesis 17:3"
+        },
+        {
+          "book": "NUM",
+          "chapter": 14,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Numbers 14:5"
+        }
+      ]
+    },
+    "ez1-n81": {
+      "marker": "p",
+      "kind": "ref",
+      "anchor": "I",
+      "html": "<p class=\"note-refs\">Ac. 9. 4, with Mat. 5. 4; 11. 28.</p>",
+      "citations": [
+        {
+          "book": "ACT",
+          "chapter": 9,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Acts 9:4"
+        },
+        {
+          "book": "MAT",
+          "chapter": 5,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Matthew 5:4"
+        },
+        {
+          "book": "MAT",
+          "chapter": 11,
+          "verses": [
+            [
+              28,
+              28
+            ]
+          ],
+          "label": "Matthew 11:28"
+        }
+      ]
+    }
+  },
+  "verseCommentary": {
+    "title": "CHAPTER I.",
+    "items": [
+      {
+        "heading": "Ver. 4–28.",
+        "paragraphs": [
+          "These living creatures may denote angels, as ministering in the dispensations of Providence, and ministers, as serving in the church. Their being living, denotes their own life and liveliness, and the quickening influence of their work: their being four, denotes their sufficiency for all the ends of the earth, and under all the empires of it; their four faces—viz. of a man, denotes their wisdom, prudence, and tender compassion;—of a lion, their courage, boldness and might;—of an ox, their indefatigable labour and patience;—of an eagle, their clear and piercing knowledge, high contemplations, and holy affections. Their four wings, covering their bodies, stretched upwards, and joined to their fellows, denote their diligence, speedy success, consciousness of their own infirmities, and mutual harmony and love. Their straight feet, like those of a calf, and sparkling, denote their upright, steady, persevering, pure, and glorious ministrations and behaviour. Their many hands under their wings, denote their great but prudently directed and humble activity in their whole work. Their fiery appearance, denotes their ardent love and holy zeal. The Spirit moving among them, denotes the Holy Ghost as calling them and qualifying them for, and directing and actuating them in, their work; and all directed by the voice of the Almighty, who is enthroned in heaven. 15–25. The four wheels, with four faces each, and coloured like beryl, mysterious in their form, dreadfully high in their rings, full of eyes, and moved by the living creatures straight forward, may denote the manifold, precious, glorious, mysterious, dreadful, wise, and prudent providences of God, perseveringly, self-consistently, and righteously conducted by the ministration of angels in all parts of the world: or they may denote the churches of Christ, mysterious in their form, uniform in their appearances, perseveringly advancing to the everlasting state, precious and shining in their oracles, ordinances, and true members, fearing God, and dreadful to their enemies, intelligent, prudent, and watchful, and directed and actuated by the Spirit of God, through the instrumentality of ministers, according to the word of an enthroned Redeemer. 26–28. This man, amber-coloured, and fiery in appearance, enthroned in heaven over the wheels and animals, and encircled with a rainbow, represents Jesus Christ, in our nature, as terrible to his enemies, but full of love to and zeal for his people, exalted to his Father’s right hand, to be the Head and Director of angels and ministers, and ever attending to and administering the covenant of grace to the world."
+        ]
+      },
+      {
+        "heading": "Ver. 4.",
+        "paragraphs": [
+          "A whirlwind is the emblem of speedy judgment and total ruin, Job 11. 9. The north, the seat of the invading nations. The cloud, the fire, and the brightness, are the same emblems of divine presence, energy, and judgment that appeared on Sinai; indicating that the same God was present to inflict deserved punishment upon the rebellious transgressors of his law and the idolatrous apostates from his worship. C."
+        ]
+      },
+      {
+        "heading": "Ver. 5.",
+        "paragraphs": [
+          "Four living creatures. As ‘seven’ is the emblem of perfection originating in time and work, so ‘four’ is the emblem of perfection originating in place and form. See Ge. 2. 10; Ex. 27. 1; De. 22. 12; 1 Ki. 6. 33; Eze. 37. 9; Da. 7. 2; Mat. 24. 31; Re. 7. 1; 21. 16. The other applications of the term seem all derivable from this original.—Living creatures, to distinguish them from agents of judgment by natural laws—as famine, pestilence, drought, &c.—Likeness of a man. Beings intelligent, but passionate. C."
+        ]
+      },
+      {
+        "heading": "Ver. 6.",
+        "paragraphs": [
+          "Four faces. The principal organs of sense being situated in the face, and these being the chief servants of the intellect, ‘four faces’ indicate perfection of the senses and understanding.—Wings, emblems of celerity in fulfilling the divine will. C."
+        ]
+      },
+      {
+        "heading": "Ver. 7.",
+        "paragraphs": [
+          "Straight feet—indicating straightness in the way of obedience. See Jos. 6. 5; 1 Sa. 6. 12; Is. 40. 3; Je. 31. 9.—A calf’s foot—indicative of youth, of ceremonial cleanness, of suitableness for sacrifice, Le. 9. 2, and promise of growth, Mal. 4. 2.—Burnished brass—indicative of strength and splendour. C."
+        ]
+      },
+      {
+        "heading": "Ver. 9.",
+        "paragraphs": [
+          "Wings joined. Perfect consent of spirit, and unity of effort.—They needed not to ‘turn;’ having every one four faces, they lost no time in preparing for action; no enemy could come behind them. God’s providential purposes cannot be eluded. C."
+        ]
+      },
+      {
+        "heading": "Ver. 10.",
+        "paragraphs": [
+          "A man—intellect with passion.—A lion—strength and readiness to assail, 2 Sa. 1. 23; Ps. 7. 2.—An ox—labour, productiveness, De. 25. 4; Pr. 14. 4.—An eagle—soaring aloft, yet finding the prey, Is. 4. 31; Mat. 24. 28. C."
+        ]
+      },
+      {
+        "heading": "Ver. 17.",
+        "paragraphs": [
+          "Went upon their four sides. All moving together, by one consent and energy.—Turned not—to mark that God is never turned back from his purposes of grace or judgment. C."
+        ]
+      },
+      {
+        "heading": "Ver. 18.",
+        "paragraphs": [
+          "Their rings were so high. The designs of Providence are vast; reaching not merely from earth, but from hell to heaven, from everlasting to everlasting.—Full of eyes. No events dependent upon blind chance; all guided by certain foreknowledge and unerring design. C."
+        ]
+      },
+      {
+        "heading": "Ver. 20.",
+        "paragraphs": [
+          "The living God guides the spirit of the obedient, and controls and restrains the spirit of the refractory and rebellious, and so directs every movement of providence, according to the counsel of his sovereign and gracious will. C."
+        ]
+      },
+      {
+        "heading": "Ver. 22.",
+        "paragraphs": [
+          "To denote the inferiority of all agents to God, the firmament is ‘upon their heads.’ Terrible crystal—dazzling the eyes with its lustre, and so ‘terrible’ to the weakness of the organ. In this sense the sun is ‘terrible.’ But nothing is so terrible as to gaze upon the wheel of Providence reaching from the lowest hell to the highest heaven, and the firmament of his power over the heads of all his creatures, and the wonders of his omnipresence whereby, while here on earth, he is yet exalted ‘far above the heavens.’ C."
+        ]
+      },
+      {
+        "heading": "Ver. 23.",
+        "paragraphs": [
+          "Covered their bodies. When the purpose of Providence is most rapidly in progress, from the eyes of worldly men the agent is totally hid: and when they search for the origin of their disasters, even the true second causes they seldom discover; and the great cause of all—God judging them for their sins—the blindness of their eyes, and the hardness of their hearts, will not permit them to see. C."
+        ]
+      },
+      {
+        "heading": "Ver. 24.",
+        "paragraphs": [
+          "When a providential work is accomplished his servants have rest: Stephen ‘fell asleep’ in Jesus: when Paul had ‘finished his course’ he saw the crown waiting for him in the hand of his Lord. C."
+        ]
+      },
+      {
+        "heading": "Ver. 27.",
+        "paragraphs": [
+          "The appearance of fire. The manifested baptism of the Holy Ghost with fire, Mat. 4. 11; which baptism is seen perfect in Christ, from whom it is dispensed in measure to his disciples, Jn. 3. 34; 1 Co. 12. 11. C."
+        ]
+      }
+    ]
+  },
+  "plates": [
+    {
+      "sourcePdf": "vol3",
+      "pdfPage": 183,
+      "orientation": "cw",
+      "caption": "SITE OF THE ACADEMY—WHERE PLATO HAD VISIONS THE TRUEST EVER RECORDED OUTSIDE OF THOSE INSPIRED BY THE SPIRIT OF GOD. [EZEKIEL, i.]—The first chapter of Ezekiel opens with a glorious vision of God. Ezekiel was among the captives, and exiled from his native land in a strange, depressing atmosphere, and yet we have evidences throughout his work of his deep spiritual insight. The book of Ezekiel may be called a song which the poet learned in sorrow. In some respects his work is the most imaginative and remarkable in the Scripture. We give a picture above of the site of the Academy where another seer lived and taught. It was amid the olive groves of the Academy that Plato had his visions of God, and which are nearer to those of the prophets than any others that ever took form among heathen writers. When Ezekiel was writing by the river Chebar in Babylon, Solon introduced a new standard of coinage in Athens whereby he reduced debts secured by mortgage 27 per cent. It is an interesting fact thus to know that Ezekiel the seer and Solon the wise man of Greece lived and wrought in the same age of the world’s history.",
+      "ref": "Ezekiel 1",
+      "image": "plates/vol3-p183.jpg"
+    }
+  ],
+  "reflections": {
+    "title": "Chapter I. Reflections.",
+    "paragraphs": [
+      "Wherever God has a people he will find ministers for them. And there is great need that these should have a clear and distinct call from him to their work, considering the important dangers attending, and the awful issues and accounts thereof. All discoveries of God ought to fill our minds with deep awe and reverence of him. May I then, like these living creatures, be endowed with the Holy Ghost, filled with spiritual knowledge and prudence, and be uniformly active and upright in the Lord’s way; always under his direction and influence, and making my light so to shine before men as that they may see my good works, and glorify my Father which is in heaven. However strange and intricate the form of ordinances, churches, and providences be, let me revere them, as framed and managed by God for his own glory; and always look, above all, to his infinitely glorious self, particularly as manifested in my nature, and the Lamb as it had been slain in the midst of the throne."
+    ],
+    "continues": false
+  },
+  "prev": null,
+  "next": 2,
+  "source": {
+    "pages": "1311-1312, 1314"
+  }
+}

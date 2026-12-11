@@ -1,0 +1,747 @@
+{
+  "book": "1 Samuel",
+  "bookCode": "1SA",
+  "chapter": 29,
+  "chapterLabel": "XXIX",
+  "title": "1 Samuel 29",
+  "summary": "<b>1</b> David marcheth with the Philistines: their princes are offended therewith. <b>6</b> Achish dismisseth him, with commendations of his fidelity.",
+  "verses": [
+    {
+      "n": 1,
+      "html": "Now the Philistines gathered together all their armies to [[1sa29-n01]]Aphek:[[1sa29-n02]] and the Israelites pitched by a fountain which <em class=\"supplied\">is</em> in Jezreel."
+    },
+    {
+      "n": 2,
+      "html": "And the lords of the Philistines passed on by hundreds, and by thousands:[[1sa29-n03]] but [[1sa29-n04]]David and his men passed on in the rereward with Achish.[[1sa29-n05]]"
+    },
+    {
+      "n": 3,
+      "html": "Then said the princes of the Philistines, What <em class=\"supplied\">do</em> these Hebrews[[1sa29-n06]] <em class=\"supplied\">here</em>? And Achish said unto the princes of the Philistines, <em class=\"supplied\">Is</em> not this David, the servant of Saul the king of Israel, which hath been with me [[1sa29-n07]]these days, or these years, and I have found [[1sa29-n08]]no fault in him since he fell <em class=\"supplied\">unto me</em> unto this day?"
+    },
+    {
+      "n": 4,
+      "html": "And the princes of the Philistines were wroth with him; and the princes of the Philistines said unto him, [[1sa29-n09]]Make this fellow return, that he may go again to his place which thou hast appointed him, and let him not go down with us to battle, lest in the battle he be an adversary to us: for wherewith should he reconcile himself[[1sa29-n10]] unto his master? <em class=\"supplied\">should it</em> not <em class=\"supplied\">be</em> with the heads of these men?"
+    },
+    {
+      "n": 5,
+      "html": "<em class=\"supplied\">Is</em> not this David, of whom they sang one to another in dances, saying, [[1sa29-n11]]Saul slew his thousands, and David his ten thousands?"
+    },
+    {
+      "n": 6,
+      "html": "Then Achish called David, and said unto him, Surely, <em class=\"supplied\">as</em> [[1sa29-n12]]the LORD[[1sa29-n13]] liveth, [[1sa29-n14]]thou hast been upright, and thy going out and thy coming in with me in the host <em class=\"supplied\">is</em> good in my sight: for I have not found evil in thee since the day of thy coming unto me unto this day: nevertheless the lords favour thee not.[[1sa29-n15]]"
+    },
+    {
+      "n": 7,
+      "html": "Wherefore now return, and go in peace, that thou displease not the lords[[1sa29-n16]] of the Philistines."
+    },
+    {
+      "n": 8,
+      "html": "And David said unto Achish, [[1sa29-n17]]But what have I done? and what hast thou found in thy servant so long as I have been with thee[[1sa29-n18]] unto this day, [[1sa29-n19]]that I may not go fight against the enemies of my lord the king?[[1sa29-n20]]"
+    },
+    {
+      "n": 9,
+      "html": "And Achish answered and said to David, I know that thou <em class=\"supplied\">art</em> good in my sight, [[1sa29-n21]]as an angel of God: notwithstanding the princes of the Philistines have said, He shall not go up with us to the battle."
+    },
+    {
+      "n": 10,
+      "html": "Wherefore now rise up early in the morning with thy master’s servants that are come with thee: and as soon as ye be up early in the morning, and have light, depart.[[1sa29-n22]]"
+    },
+    {
+      "n": 11,
+      "html": "So David and his men rose up early to depart[[1sa29-n23]] in the morning, to return into the land of the Philistines. And the Philistines went up to Jezreel."
+    }
+  ],
+  "notes": {
+    "1sa29-n01": {
+      "marker": "a",
+      "kind": "ref",
+      "anchor": "Aphek",
+      "html": "<p class=\"note-refs\">Jos. 19. 18, 30. 1 Ki. 20. 30. ch. 28. 4; 4. 1.</p>",
+      "citations": [
+        {
+          "book": "JOS",
+          "chapter": 19,
+          "verses": [
+            [
+              18,
+              18
+            ],
+            [
+              30,
+              30
+            ]
+          ],
+          "label": "Joshua 19:18, 30"
+        },
+        {
+          "book": "1KI",
+          "chapter": 20,
+          "verses": [
+            [
+              30,
+              30
+            ]
+          ],
+          "label": "1 Kings 20:30"
+        },
+        {
+          "book": "1SA",
+          "chapter": 28,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "1 Samuel 28:4"
+        },
+        {
+          "book": "1SA",
+          "chapter": 4,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "1 Samuel 4:1"
+        }
+      ]
+    },
+    "1sa29-n02": {
+      "marker": "1",
+      "kind": "note",
+      "anchor": "Aphek",
+      "html": "<p>There is one Aphek situated in Asher, near the Sidonian territory, about 8 miles from Tyre. A second was situated in Judah, 1 Sa. 4. 1, and supposed to be the same as Aphekah, Jos. 15. 53. The Aphek in the text was a city of Issachar in the valley of Jezreel. A fourth city of the same name was situated in Syria, 1 Ki. 20. 26. The word signifies a rapid stream, or strength; two meanings, either of which will fully account for the frequency of the name.—C.</p>",
+      "citations": [
+        {
+          "book": "1SA",
+          "chapter": 4,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "1 Samuel 4:1"
+        },
+        {
+          "book": "JOS",
+          "chapter": 15,
+          "verses": [
+            [
+              53,
+              53
+            ]
+          ],
+          "label": "Joshua 15:53"
+        },
+        {
+          "book": "1KI",
+          "chapter": 20,
+          "verses": [
+            [
+              26,
+              26
+            ]
+          ],
+          "label": "1 Kings 20:26"
+        }
+      ]
+    },
+    "1sa29-n03": {
+      "marker": "2",
+      "kind": "note",
+      "anchor": "thousands",
+      "html": "<p>This denotes the number of the companies, each with its own captain.—I.</p>",
+      "citations": []
+    },
+    "1sa29-n04": {
+      "marker": "b",
+      "kind": "ref",
+      "anchor": "David",
+      "html": "<p class=\"note-refs\">ch. 28. 2.</p>",
+      "citations": [
+        {
+          "book": "1SA",
+          "chapter": 28,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "1 Samuel 28:2"
+        }
+      ]
+    },
+    "1sa29-n05": {
+      "marker": "3",
+      "kind": "note",
+      "anchor": "Achish",
+      "html": "<p>Who was chosen general of the army.</p>",
+      "citations": []
+    },
+    "1sa29-n06": {
+      "marker": "4",
+      "kind": "note",
+      "anchor": "Hebrews",
+      "html": "<p>The word thus rendered, had occurred twice in the former verse in the sense of ‘passing on,’ hence the Gr. Syr. and Arab. versions translate, ‘Who are these passing on?’—I.</p>",
+      "citations": []
+    },
+    "1sa29-n07": {
+      "marker": "c",
+      "kind": "ref",
+      "anchor": "these",
+      "html": "<p class=\"note-refs\">ch. 27. 7.</p>",
+      "citations": [
+        {
+          "book": "1SA",
+          "chapter": 27,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "1 Samuel 27:7"
+        }
+      ]
+    },
+    "1sa29-n08": {
+      "marker": "d",
+      "kind": "ref",
+      "anchor": "no",
+      "html": "<p class=\"note-refs\">Da. 6. 4, 5. Ro. 12. 17. Phi. 2. 15. Col. 4. 5. 1 Pe. 3. 15, 16.</p>",
+      "citations": [
+        {
+          "book": "DAN",
+          "chapter": 6,
+          "verses": [
+            [
+              4,
+              4
+            ],
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Daniel 6:4, 5"
+        },
+        {
+          "book": "ROM",
+          "chapter": 12,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Romans 12:17"
+        },
+        {
+          "book": "PHP",
+          "chapter": 2,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Philippians 2:15"
+        },
+        {
+          "book": "COL",
+          "chapter": 4,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Colossians 4:5"
+        },
+        {
+          "book": "1PE",
+          "chapter": 3,
+          "verses": [
+            [
+              15,
+              15
+            ],
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "1 Peter 3:15, 16"
+        }
+      ]
+    },
+    "1sa29-n09": {
+      "marker": "e",
+      "kind": "ref",
+      "anchor": "Make",
+      "html": "<p class=\"note-refs\">1 Ch. 12. 19. ch. 14. 21.</p>",
+      "citations": [
+        {
+          "book": "1CH",
+          "chapter": 12,
+          "verses": [
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "1 Chronicles 12:19"
+        },
+        {
+          "book": "1SA",
+          "chapter": 14,
+          "verses": [
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "1 Samuel 14:21"
+        }
+      ]
+    },
+    "1sa29-n10": {
+      "marker": "5",
+      "kind": "note",
+      "anchor": "himself",
+      "html": "<p>No doubt he would have fought on the side of the Hebrews.</p>",
+      "citations": []
+    },
+    "1sa29-n11": {
+      "marker": "f",
+      "kind": "ref",
+      "anchor": "Saul",
+      "html": "<p class=\"note-refs\">ch. 18. 7; 21. 11.</p>",
+      "citations": [
+        {
+          "book": "1SA",
+          "chapter": 18,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "1 Samuel 18:7"
+        },
+        {
+          "book": "1SA",
+          "chapter": 21,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "1 Samuel 21:11"
+        }
+      ]
+    },
+    "1sa29-n12": {
+      "marker": "g",
+      "kind": "ref",
+      "anchor": "the",
+      "html": "<p class=\"note-refs\">ch. 6. 2; 20. 10; 28. 3.</p>",
+      "citations": [
+        {
+          "book": "1SA",
+          "chapter": 6,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "1 Samuel 6:2"
+        },
+        {
+          "book": "1SA",
+          "chapter": 20,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "1 Samuel 20:10"
+        },
+        {
+          "book": "1SA",
+          "chapter": 28,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "1 Samuel 28:3"
+        }
+      ]
+    },
+    "1sa29-n13": {
+      "marker": "6",
+      "kind": "note",
+      "anchor": "LORD",
+      "html": "<p>How does Achish, a Philistine idolater, come thus to acknowledge the deity of Jehovah? Either because he was, to some extent, a convert to the truth, or because, like other heathens, he did not deny the deity of the gods of other people, but merely insisted on the absolute superiority or local government of his own. The total denial of deity to idols and false gods has ever been the point upon which has been founded the hatred of heathens against Judaism and Christianity.—C.</p>",
+      "citations": []
+    },
+    "1sa29-n14": {
+      "marker": "h",
+      "kind": "ref",
+      "anchor": "thou",
+      "html": "<p class=\"note-refs\">Mat. 5. 16. 1 Pe. 3. 15. Ps. 121. 8. ver. 9.</p>",
+      "citations": [
+        {
+          "book": "MAT",
+          "chapter": 5,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Matthew 5:16"
+        },
+        {
+          "book": "1PE",
+          "chapter": 3,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "1 Peter 3:15"
+        },
+        {
+          "book": "PSA",
+          "chapter": 121,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Psalms 121:8"
+        },
+        {
+          "book": "1SA",
+          "chapter": 29,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "1 Samuel 29:9"
+        }
+      ]
+    },
+    "1sa29-n15": {
+      "marker": "7",
+      "kind": "reading",
+      "anchor": "not",
+      "html": "<p>Heb. <i>thou art not good in the eyes of the lords</i>.</p>",
+      "citations": []
+    },
+    "1sa29-n16": {
+      "marker": "8",
+      "kind": "reading",
+      "anchor": "lords",
+      "html": "<p>Heb. <i>do not evil in the eyes of the lords</i>.</p>",
+      "citations": []
+    },
+    "1sa29-n17": {
+      "marker": "i",
+      "kind": "ref",
+      "anchor": "But",
+      "html": "<p class=\"note-refs\">ch. 20. 8; 26. 18; 12. 3.</p>",
+      "citations": [
+        {
+          "book": "1SA",
+          "chapter": 20,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "1 Samuel 20:8"
+        },
+        {
+          "book": "1SA",
+          "chapter": 26,
+          "verses": [
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "1 Samuel 26:18"
+        },
+        {
+          "book": "1SA",
+          "chapter": 12,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "1 Samuel 12:3"
+        }
+      ]
+    },
+    "1sa29-n18": {
+      "marker": "9",
+      "kind": "reading",
+      "anchor": "thee",
+      "html": "<p>Heb. <i>before thee</i>.</p>",
+      "citations": []
+    },
+    "1sa29-n19": {
+      "marker": "k",
+      "kind": "ref",
+      "anchor": "that",
+      "html": "<p class=\"note-refs\">Ps. 34. 13, 14; 25. 21; 119. 29. 2 Sa. 14. 17. Col. 3. 9. Ep. 4. 25.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 34,
+          "verses": [
+            [
+              13,
+              13
+            ],
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Psalms 34:13, 14"
+        },
+        {
+          "book": "PSA",
+          "chapter": 25,
+          "verses": [
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "Psalms 25:21"
+        },
+        {
+          "book": "PSA",
+          "chapter": 119,
+          "verses": [
+            [
+              29,
+              29
+            ]
+          ],
+          "label": "Psalms 119:29"
+        },
+        {
+          "book": "2SA",
+          "chapter": 14,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "2 Samuel 14:17"
+        },
+        {
+          "book": "COL",
+          "chapter": 3,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Colossians 3:9"
+        },
+        {
+          "book": "EPH",
+          "chapter": 4,
+          "verses": [
+            [
+              25,
+              25
+            ]
+          ],
+          "label": "Ephesians 4:25"
+        }
+      ]
+    },
+    "1sa29-n20": {
+      "marker": "1",
+      "kind": "note",
+      "anchor": "king",
+      "html": "<p>Whether David would, or would not, have fought against Saul does not appear; but as he had now, in modern phrase, renounced his allegiance, a course permitted by the laws of all nations, there was nothing but regard to his country to prevent him.—C.</p>",
+      "citations": []
+    },
+    "1sa29-n21": {
+      "marker": "l",
+      "kind": "ref",
+      "anchor": "as",
+      "html": "<p class=\"note-refs\">2 Sa. 14. 17, 20; 19. 27.</p>",
+      "citations": [
+        {
+          "book": "2SA",
+          "chapter": 14,
+          "verses": [
+            [
+              17,
+              17
+            ],
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "2 Samuel 14:17, 20"
+        },
+        {
+          "book": "2SA",
+          "chapter": 19,
+          "verses": [
+            [
+              27,
+              27
+            ]
+          ],
+          "label": "2 Samuel 19:27"
+        }
+      ]
+    },
+    "1sa29-n22": {
+      "marker": "2",
+      "kind": "note",
+      "anchor": "depart",
+      "html": "<p>Thus God delivered him from the snare in which he had rashly entangled himself. — [‘The princes reasoned wisely according to the common practice of mankind, and it was well ordered by Providence that they refused to let David go to this battle, in which he must have been either an enemy to his country or false to his trust. Had he fought for the Philistines he would have fought against God and his country; and had he in the battle gone over to the Israelites, he would have deceived and betrayed the hospitable Achish. God therefore delivered him from such disgrace, and by the same kind Providence he was sent back to rescue his wives, and the wives and children of his people.’—Greenfield and Clarke.]</p>",
+      "citations": []
+    },
+    "1sa29-n23": {
+      "marker": "m",
+      "kind": "ref",
+      "anchor": "depart",
+      "html": "<p class=\"note-refs\">Ge. 22. 14. 1 Co. 10. 13. 1 Ch. 12. 19, 20. ch. 30. 1, 2. Ps. 37. 23; 46. 1.</p>",
+      "citations": [
+        {
+          "book": "GEN",
+          "chapter": 22,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Genesis 22:14"
+        },
+        {
+          "book": "1CO",
+          "chapter": 10,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "1 Corinthians 10:13"
+        },
+        {
+          "book": "1CH",
+          "chapter": 12,
+          "verses": [
+            [
+              19,
+              19
+            ],
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "1 Chronicles 12:19, 20"
+        },
+        {
+          "book": "1SA",
+          "chapter": 30,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "1 Samuel 30:1, 2"
+        },
+        {
+          "book": "PSA",
+          "chapter": 37,
+          "verses": [
+            [
+              23,
+              23
+            ]
+          ],
+          "label": "Psalms 37:23"
+        },
+        {
+          "book": "PSA",
+          "chapter": 46,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Psalms 46:1"
+        }
+      ]
+    }
+  },
+  "verseCommentary": {
+    "title": "CHAPTER XXIX.",
+    "items": []
+  },
+  "plates": [
+    {
+      "sourcePdf": "vol2",
+      "pdfPage": 102,
+      "orientation": "cw",
+      "caption": "FAMILY CONVEYANCE, SYRIA—A PICTURE TAKEN NEAR JEZREEL WHERE AHAB LIVED [I. SAMUEL, xxix:1]—“Now the Philistines gathered together all their armies to Aphek: and the Israelites pitched by a fountain which is in Jezreel.” This picture was taken in May, 1894, near Jezreel. It illustrates for us the method of traveling in Palestine. There are very few roads over which a carriage or a buggy can pass in the Holy Land. In going from Jerusalem to Nazareth there is nothing but a path. Tourists even have in many places to ride in single file. So rocky is this single pathway that it often becomes necessary in going down steep hills to alight from the saddle and walk. The horses and mules are very sure footed, and appear to have learned from many generations of experience how to pick their way among the rocks, and to hold their footing even on the side of the steepest and roughest mountains. In the above conveyance the family of the man who leads the horse are balanced and packed away in the covered boxes you see strapped to the horse’s back.",
+      "ref": "1 Samuel 29:1",
+      "image": "plates/vol2-p102.jpg"
+    }
+  ],
+  "reflections": {
+    "title": "Chapter XXIX. Reflections.",
+    "paragraphs": [
+      "Unbelieving fears often plunge the people of God at last into the most perplexing circumstances.",
+      "David is now upon the point of either proving a murderer of the Israelites, whom God had anointed him to save, or a traitor to the Philistines, who had so kindly protected him. But God takes more care to preserve his people’s integrity and honour than they do themselves; and often gives them a decent escape from the nets in which they had sinfully entangled themselves. That which is intended for our disgrace often proves a distinguishing mercy; and it is honourable if the messengers of our disgrace are able and ready to witness for our uprightness."
+    ],
+    "continues": false
+  },
+  "prev": 28,
+  "next": 30,
+  "source": {
+    "pages": "671, 673"
+  }
+}

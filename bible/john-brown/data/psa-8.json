@@ -1,0 +1,735 @@
+{
+  "book": "Psalms",
+  "bookCode": "PSA",
+  "chapter": 8,
+  "chapterLabel": "VIII",
+  "title": "Psalms 8",
+  "summary": "God’s glory is magnified by his works, and by his love to man.",
+  "verses": [
+    {
+      "n": 1,
+      "html": "O LORD our Lord, [[psa8-n01]]how excellent <em class=\"supplied\">is</em> thy name in all the earth! who hast set thy glory above the heavens."
+    },
+    {
+      "n": 2,
+      "html": "Out[[psa8-n02]] of the mouth of babes and sucklings hast thou ordained[[psa8-n03]] strength because of thine enemies, that thou mightest [[psa8-n04]]still the enemy and the avenger."
+    },
+    {
+      "n": 3,
+      "html": "When I [[psa8-n05]]consider thy heavens, the work of thy fingers, the moon and the stars, which thou hast ordained;[[psa8-n06]]"
+    },
+    {
+      "n": 4,
+      "html": "What[[psa8-n07]] is man, that thou art mindful of him? and the son of man, that thou visitest him?"
+    },
+    {
+      "n": 5,
+      "html": "For[[psa8-n08]] thou hast made him a little lower than the angels, and hast crowned him with glory and honour."
+    },
+    {
+      "n": 6,
+      "html": "Thou[[psa8-n09]] madest him to have dominion over the works of thy hands; thou hast put all <em class=\"supplied\">things</em> under his feet:"
+    },
+    {
+      "n": 7,
+      "html": "All sheep and oxen,[[psa8-n10]] yea, and the beasts of the field;[[psa8-n11]]"
+    },
+    {
+      "n": 8,
+      "html": "The fowl of the air, and the fish of the sea, <em class=\"supplied\">and whatsoever</em> passeth through the paths of the seas."
+    },
+    {
+      "n": 9,
+      "html": "O LORD our Lord, [[psa8-n12]]how excellent <em class=\"supplied\">is</em> thy name in all the earth!"
+    }
+  ],
+  "notes": {
+    "psa8-n01": {
+      "marker": "b",
+      "kind": "ref",
+      "anchor": "how",
+      "html": "<p class=\"note-refs\">Ex. 34. 6, 7. De. 28. 58. Is. 12. 4, 5. Ps. 72. 17–19; 113. 4–6; 148. 13. Phi. 2. 9–11.</p>",
+      "citations": [
+        {
+          "book": "EXO",
+          "chapter": 34,
+          "verses": [
+            [
+              6,
+              6
+            ],
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Exodus 34:6, 7"
+        },
+        {
+          "book": "DEU",
+          "chapter": 28,
+          "verses": [
+            [
+              58,
+              58
+            ]
+          ],
+          "label": "Deuteronomy 28:58"
+        },
+        {
+          "book": "ISA",
+          "chapter": 12,
+          "verses": [
+            [
+              4,
+              4
+            ],
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Isaiah 12:4, 5"
+        },
+        {
+          "book": "PSA",
+          "chapter": 72,
+          "verses": [
+            [
+              17,
+              19
+            ]
+          ],
+          "label": "Psalms 72:17–19"
+        },
+        {
+          "book": "PSA",
+          "chapter": 113,
+          "verses": [
+            [
+              4,
+              6
+            ]
+          ],
+          "label": "Psalms 113:4–6"
+        },
+        {
+          "book": "PSA",
+          "chapter": 148,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "Psalms 148:13"
+        },
+        {
+          "book": "PHP",
+          "chapter": 2,
+          "verses": [
+            [
+              9,
+              11
+            ]
+          ],
+          "label": "Philippians 2:9–11"
+        }
+      ]
+    },
+    "psa8-n02": {
+      "marker": "c",
+      "kind": "ref",
+      "anchor": "Out",
+      "html": "<p class=\"note-refs\">Mat. 21. 16; 11. 25; 19. 14. 1 Co. 1. 26, 27.</p>",
+      "citations": [
+        {
+          "book": "MAT",
+          "chapter": 21,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Matthew 21:16"
+        },
+        {
+          "book": "MAT",
+          "chapter": 11,
+          "verses": [
+            [
+              25,
+              25
+            ]
+          ],
+          "label": "Matthew 11:25"
+        },
+        {
+          "book": "MAT",
+          "chapter": 19,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Matthew 19:14"
+        },
+        {
+          "book": "1CO",
+          "chapter": 1,
+          "verses": [
+            [
+              26,
+              26
+            ],
+            [
+              27,
+              27
+            ]
+          ],
+          "label": "1 Corinthians 1:26, 27"
+        }
+      ]
+    },
+    "psa8-n03": {
+      "marker": "1",
+      "kind": "reading",
+      "anchor": "ordained",
+      "html": "<p>Heb. <i>founded</i>.</p>",
+      "citations": []
+    },
+    "psa8-n04": {
+      "marker": "d",
+      "kind": "ref",
+      "anchor": "still",
+      "html": "<p class=\"note-refs\">Ps. 44. 16; 46. 10. Re. 6. 12–17; 19. 11–21.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 44,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Psalms 44:16"
+        },
+        {
+          "book": "PSA",
+          "chapter": 46,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Psalms 46:10"
+        },
+        {
+          "book": "REV",
+          "chapter": 6,
+          "verses": [
+            [
+              12,
+              17
+            ]
+          ],
+          "label": "Revelation 6:12–17"
+        },
+        {
+          "book": "REV",
+          "chapter": 19,
+          "verses": [
+            [
+              11,
+              21
+            ]
+          ],
+          "label": "Revelation 19:11–21"
+        }
+      ]
+    },
+    "psa8-n05": {
+      "marker": "e",
+      "kind": "ref",
+      "anchor": "consider",
+      "html": "<p class=\"note-refs\">Ps. 111. 2; 19. 1–6. Job 36. 24. Ge. 2. 1.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 111,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Psalms 111:2"
+        },
+        {
+          "book": "PSA",
+          "chapter": 19,
+          "verses": [
+            [
+              1,
+              6
+            ]
+          ],
+          "label": "Psalms 19:1–6"
+        },
+        {
+          "book": "JOB",
+          "chapter": 36,
+          "verses": [
+            [
+              24,
+              24
+            ]
+          ],
+          "label": "Job 36:24"
+        },
+        {
+          "book": "GEN",
+          "chapter": 2,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Genesis 2:1"
+        }
+      ]
+    },
+    "psa8-n06": {
+      "marker": "2",
+      "kind": "note",
+      "anchor": "ordained",
+      "html": "<p>The pure air and cloudless sky of Palestine make the starry heaven a scene of wondrous beauty and glory. We cannot in this country form any just conception of the brilliancy of the stars and the soft mellow radiance of the moon. David was a shepherd. During the mild nights of summer he watched his flocks in the wilderness of Judah. How natural then that he, in these noble odes, should celebrate the splendour of the starry skies!—P.</p>",
+      "citations": []
+    },
+    "psa8-n07": {
+      "marker": "g",
+      "kind": "ref",
+      "anchor": "What",
+      "html": "<p class=\"note-refs\">Job 7. 17. Ps. 144. 3; 80. 17. He. 2. 6–9. Is. 40. 17; 64. 6. Da. 7. 13.</p>",
+      "citations": [
+        {
+          "book": "JOB",
+          "chapter": 7,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Job 7:17"
+        },
+        {
+          "book": "PSA",
+          "chapter": 144,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Psalms 144:3"
+        },
+        {
+          "book": "PSA",
+          "chapter": 80,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Psalms 80:17"
+        },
+        {
+          "book": "HEB",
+          "chapter": 2,
+          "verses": [
+            [
+              6,
+              9
+            ]
+          ],
+          "label": "Hebrews 2:6–9"
+        },
+        {
+          "book": "ISA",
+          "chapter": 40,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Isaiah 40:17"
+        },
+        {
+          "book": "ISA",
+          "chapter": 64,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Isaiah 64:6"
+        },
+        {
+          "book": "DAN",
+          "chapter": 7,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "Daniel 7:13"
+        }
+      ]
+    },
+    "psa8-n08": {
+      "marker": "h",
+      "kind": "ref",
+      "anchor": "For",
+      "html": "<p class=\"note-refs\">Ge. 1. 26–29; 2. 7–25. He. 2. 7–9. 1 Pe. 1. 20, 21. Phi. 2. 6–11.</p>",
+      "citations": [
+        {
+          "book": "GEN",
+          "chapter": 1,
+          "verses": [
+            [
+              26,
+              29
+            ]
+          ],
+          "label": "Genesis 1:26–29"
+        },
+        {
+          "book": "GEN",
+          "chapter": 2,
+          "verses": [
+            [
+              7,
+              25
+            ]
+          ],
+          "label": "Genesis 2:7–25"
+        },
+        {
+          "book": "HEB",
+          "chapter": 2,
+          "verses": [
+            [
+              7,
+              9
+            ]
+          ],
+          "label": "Hebrews 2:7–9"
+        },
+        {
+          "book": "1PE",
+          "chapter": 1,
+          "verses": [
+            [
+              20,
+              20
+            ],
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "1 Peter 1:20, 21"
+        },
+        {
+          "book": "PHP",
+          "chapter": 2,
+          "verses": [
+            [
+              6,
+              11
+            ]
+          ],
+          "label": "Philippians 2:6–11"
+        }
+      ]
+    },
+    "psa8-n09": {
+      "marker": "i",
+      "kind": "ref",
+      "anchor": "Thou",
+      "html": "<p class=\"note-refs\">Ge. 1. 28. Mat. 11. 27; 28. 18. 1 Co. 15. 27. Ep. 1. 20–22. 1 Pe. 3. 22. He. 1. 2. Jn. 3. 35; 17. 2.</p>",
+      "citations": [
+        {
+          "book": "GEN",
+          "chapter": 1,
+          "verses": [
+            [
+              28,
+              28
+            ]
+          ],
+          "label": "Genesis 1:28"
+        },
+        {
+          "book": "MAT",
+          "chapter": 11,
+          "verses": [
+            [
+              27,
+              27
+            ]
+          ],
+          "label": "Matthew 11:27"
+        },
+        {
+          "book": "MAT",
+          "chapter": 28,
+          "verses": [
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Matthew 28:18"
+        },
+        {
+          "book": "1CO",
+          "chapter": 15,
+          "verses": [
+            [
+              27,
+              27
+            ]
+          ],
+          "label": "1 Corinthians 15:27"
+        },
+        {
+          "book": "EPH",
+          "chapter": 1,
+          "verses": [
+            [
+              20,
+              22
+            ]
+          ],
+          "label": "Ephesians 1:20–22"
+        },
+        {
+          "book": "1PE",
+          "chapter": 3,
+          "verses": [
+            [
+              22,
+              22
+            ]
+          ],
+          "label": "1 Peter 3:22"
+        },
+        {
+          "book": "HEB",
+          "chapter": 1,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Hebrews 1:2"
+        },
+        {
+          "book": "JHN",
+          "chapter": 3,
+          "verses": [
+            [
+              35,
+              35
+            ]
+          ],
+          "label": "John 3:35"
+        },
+        {
+          "book": "JHN",
+          "chapter": 17,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "John 17:2"
+        }
+      ]
+    },
+    "psa8-n10": {
+      "marker": "3",
+      "kind": "reading",
+      "anchor": "oxen",
+      "html": "<p>Heb. <i>Flocks and oxen all of them</i>. All animals, wild and tame.</p>",
+      "citations": []
+    },
+    "psa8-n11": {
+      "marker": "4",
+      "kind": "note",
+      "anchor": "field",
+      "html": "<p>Here again the reminiscences of shepherd life show themselves. The sheep and the oxen of the flocks and herds were subject to man; and even the wild beasts which preyed upon the flocks, but which the shepherd by his watchfulness and courage was able to drive away.—P.</p>",
+      "citations": []
+    },
+    "psa8-n12": {
+      "marker": "j",
+      "kind": "ref",
+      "anchor": "how",
+      "html": "<p class=\"note-refs\">Ps. 35. 10; 36. 7; 86. 8; 104. 24; 72. 17–19. Ex. 15. 10. De. 32. 31; 33. 26. Job 11. 7. Zec. 9. 17.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 35,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Psalms 35:10"
+        },
+        {
+          "book": "PSA",
+          "chapter": 36,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Psalms 36:7"
+        },
+        {
+          "book": "PSA",
+          "chapter": 86,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Psalms 86:8"
+        },
+        {
+          "book": "PSA",
+          "chapter": 104,
+          "verses": [
+            [
+              24,
+              24
+            ]
+          ],
+          "label": "Psalms 104:24"
+        },
+        {
+          "book": "PSA",
+          "chapter": 72,
+          "verses": [
+            [
+              17,
+              19
+            ]
+          ],
+          "label": "Psalms 72:17–19"
+        },
+        {
+          "book": "EXO",
+          "chapter": 15,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Exodus 15:10"
+        },
+        {
+          "book": "DEU",
+          "chapter": 32,
+          "verses": [
+            [
+              31,
+              31
+            ]
+          ],
+          "label": "Deuteronomy 32:31"
+        },
+        {
+          "book": "DEU",
+          "chapter": 33,
+          "verses": [
+            [
+              26,
+              26
+            ]
+          ],
+          "label": "Deuteronomy 33:26"
+        },
+        {
+          "book": "JOB",
+          "chapter": 11,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Job 11:7"
+        },
+        {
+          "book": "ZEC",
+          "chapter": 9,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Zechariah 9:17"
+        }
+      ]
+    }
+  },
+  "verseCommentary": {
+    "title": "PSALM VIII.",
+    "items": [
+      {
+        "heading": "Ver. 1.",
+        "paragraphs": [
+          "The excellence of the name of God always appears in its full development of such grace as the believer requires under his peculiar circumstances. Thus to Abraham (Ge. 17. 1) it was ‘the Almighty God,’ when his defenceless state constantly suggested the need of protection. Again to Moses in the solitudes of Horeb (Ex. 3. 14) it was ‘I AM,’ when the changes of years suggested the excellence of an unchanging God. But to that same Moses, in the midst of the ‘thousands of Israel,’ the name is expanded, as it were, to embrace all the necessities of the time, and assure the faith of Moses in discharge of his arduous duties, Ex. 34. 6, 7. And when, in the fulness of the time, God hath sent forth his Son (Ga. 4. 4), and the Spirit of his Son (Ga. 4. 6), the excellence of his name is still further manifested in the baptismal title and the apostolical benediction, revealing and glorifying Father, Son, and Holy Spirit, Mat. 28. 19; 2 Co. 13. 14. C."
+        ]
+      },
+      {
+        "heading": "Ver. 5.",
+        "paragraphs": [
+          "A little lower than the angels. The quotation of ver. 2 by our Lord, Mat. 11. 25; He. 2. 6, 7, evidences, beyond all doubt, that it is a description of Christ. C."
+        ]
+      }
+    ]
+  },
+  "reflections": {
+    "title": "Chapter VIII. Reflections.",
+    "paragraphs": [
+      "How glorious is the name of our exalted IMMANUEL, and of God in him! Quickly shall his kingdom fill both heaven and earth, however despicable its oracles, ordinances, and professors now appear to a carnal world. By the weakest instruments he accomplishes his greatest purposes, displays his power and grace, and treads and triumphs over Satan and his votaries. The glories of nature, but especially the graces of redemption, should continually lead our hearts to the contemplation of their glorious Author. How astonishing is it to see so many creatures subjected to miserable man; and especially to behold them all subjected to the once lowly Christ!"
+    ],
+    "continues": false
+  },
+  "prev": 7,
+  "next": 9,
+  "source": {
+    "pages": "991-992"
+  }
+}

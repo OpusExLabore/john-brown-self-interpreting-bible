@@ -1,0 +1,808 @@
+{
+  "book": "Psalms",
+  "bookCode": "PSA",
+  "chapter": 3,
+  "chapterLabel": "III",
+  "title": "Psalms 3",
+  "summary": "The security of God’s protection.",
+  "verses": [
+    {
+      "n": 1,
+      "html": "A Psalm of David, [[psa3-n01]]when he fled from Absalom his son. LORD, how[[psa3-n02]] <em class=\"supplied\">are</em> they increased that trouble me! many <em class=\"supplied\">are</em> they that rise up against me.[[psa3-n03]]"
+    },
+    {
+      "n": 2,
+      "html": "Many <em class=\"supplied\">there be</em> which say of my soul, [[psa3-n04]]<em class=\"supplied\">There is</em> no help for him in God. [[psa3-n05]]Selah."
+    },
+    {
+      "n": 3,
+      "html": "But thou, O LORD, <em class=\"supplied\">art</em> [[psa3-n06]]a shield for[[psa3-n07]] me; my [[psa3-n08]]glory, and the [[psa3-n09]]lifter up of mine head."
+    },
+    {
+      "n": 4,
+      "html": "I[[psa3-n10]] cried unto the LORD with my voice, and he heard me out of his holy hill. Selah."
+    },
+    {
+      "n": 5,
+      "html": "I[[psa3-n11]] laid me down and slept; I awaked; for the LORD sustained me."
+    },
+    {
+      "n": 6,
+      "html": "I[[psa3-n12]] will not be afraid of ten thousands of people, that have set <em class=\"supplied\">themselves</em> against me round about."
+    },
+    {
+      "n": 7,
+      "html": "Arise,[[psa3-n13]] O LORD; save me, O my God: for thou hast [[psa3-n14]]smitten all mine enemies <em class=\"supplied\">upon</em> the cheek bone; thou hast broken the teeth of the ungodly."
+    },
+    {
+      "n": 8,
+      "html": "Salvation[[psa3-n15]] <em class=\"supplied\">belongeth</em> unto the LORD: [[psa3-n16]]thy blessing <em class=\"supplied\">is</em> upon thy people. Selah."
+    }
+  ],
+  "notes": {
+    "psa3-n01": {
+      "marker": "a",
+      "kind": "ref",
+      "anchor": "when",
+      "html": "<p class=\"note-refs\">2 Sa. xv.–xviii.</p>",
+      "citations": [
+        {
+          "book": "2SA",
+          "chapter": 15,
+          "verses": [
+            [
+              1,
+              37
+            ]
+          ],
+          "whole": true,
+          "label": "2 Samuel 15"
+        }
+      ]
+    },
+    "psa3-n02": {
+      "marker": "b",
+      "kind": "ref",
+      "anchor": "how",
+      "html": "<p class=\"note-refs\">2 Sa. 15. 12; 17. 11–24.</p>",
+      "citations": [
+        {
+          "book": "2SA",
+          "chapter": 15,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "2 Samuel 15:12"
+        },
+        {
+          "book": "2SA",
+          "chapter": 17,
+          "verses": [
+            [
+              11,
+              24
+            ]
+          ],
+          "label": "2 Samuel 17:11–24"
+        }
+      ]
+    },
+    "psa3-n03": {
+      "marker": "1",
+      "kind": "note",
+      "anchor": "me",
+      "html": "<p>If this psalm was written, as the title states, when David fled from Absalom, it exhibits in a noble light the character of the psalmist. In the midst of an unnatural rebellion, when to human eye all seemed lost, David declares his implicit faith in God, and his conviction of the final triumph of truth, and the welfare of God’s people.—P.</p>",
+      "citations": []
+    },
+    "psa3-n04": {
+      "marker": "c",
+      "kind": "ref",
+      "anchor": "There",
+      "html": "<p class=\"note-refs\">Ps. 71. 11. 2 Sa. 16. 8.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 71,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Psalms 71:11"
+        },
+        {
+          "book": "2SA",
+          "chapter": 16,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "2 Samuel 16:8"
+        }
+      ]
+    },
+    "psa3-n05": {
+      "marker": "d",
+      "kind": "ref",
+      "anchor": "Selah",
+      "html": "<p class=\"note-refs\">ver. 4, 8; Ps. 4. 2, 4.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 3,
+          "verses": [
+            [
+              4,
+              4
+            ],
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Psalms 3:4, 8"
+        },
+        {
+          "book": "PSA",
+          "chapter": 4,
+          "verses": [
+            [
+              2,
+              2
+            ],
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Psalms 4:2, 4"
+        }
+      ]
+    },
+    "psa3-n06": {
+      "marker": "e",
+      "kind": "ref",
+      "anchor": "a",
+      "html": "<p class=\"note-refs\">Ge. 15. 1. De. 33. 29. Ps. 84. 9, 11; 91. 2, 3.</p>",
+      "citations": [
+        {
+          "book": "GEN",
+          "chapter": 15,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Genesis 15:1"
+        },
+        {
+          "book": "DEU",
+          "chapter": 33,
+          "verses": [
+            [
+              29,
+              29
+            ]
+          ],
+          "label": "Deuteronomy 33:29"
+        },
+        {
+          "book": "PSA",
+          "chapter": 84,
+          "verses": [
+            [
+              9,
+              9
+            ],
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Psalms 84:9, 11"
+        },
+        {
+          "book": "PSA",
+          "chapter": 91,
+          "verses": [
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Psalms 91:2, 3"
+        }
+      ]
+    },
+    "psa3-n07": {
+      "marker": "2",
+      "kind": "reading",
+      "anchor": "for",
+      "html": "<p>Or, <i>about</i>.</p>",
+      "citations": []
+    },
+    "psa3-n08": {
+      "marker": "g",
+      "kind": "ref",
+      "anchor": "glory",
+      "html": "<p class=\"note-refs\">Is. 60. 19; 45. 25.</p>",
+      "citations": [
+        {
+          "book": "ISA",
+          "chapter": 60,
+          "verses": [
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Isaiah 60:19"
+        },
+        {
+          "book": "ISA",
+          "chapter": 45,
+          "verses": [
+            [
+              25,
+              25
+            ]
+          ],
+          "label": "Isaiah 45:25"
+        }
+      ]
+    },
+    "psa3-n09": {
+      "marker": "h",
+      "kind": "ref",
+      "anchor": "lifter",
+      "html": "<p class=\"note-refs\">Ps. 27. 6; 110. 7. Ge. 40. 15. 2 Ki. 25. 27.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 27,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Psalms 27:6"
+        },
+        {
+          "book": "PSA",
+          "chapter": 110,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Psalms 110:7"
+        },
+        {
+          "book": "GEN",
+          "chapter": 40,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Genesis 40:15"
+        },
+        {
+          "book": "2KI",
+          "chapter": 25,
+          "verses": [
+            [
+              27,
+              27
+            ]
+          ],
+          "label": "2 Kings 25:27"
+        }
+      ]
+    },
+    "psa3-n10": {
+      "marker": "i",
+      "kind": "ref",
+      "anchor": "I",
+      "html": "<p class=\"note-refs\">Ps. 50. 15; 91. 15; 99. 6; 18. 6; 116. 1–8.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 50,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Psalms 50:15"
+        },
+        {
+          "book": "PSA",
+          "chapter": 91,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Psalms 91:15"
+        },
+        {
+          "book": "PSA",
+          "chapter": 99,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Psalms 99:6"
+        },
+        {
+          "book": "PSA",
+          "chapter": 18,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Psalms 18:6"
+        },
+        {
+          "book": "PSA",
+          "chapter": 116,
+          "verses": [
+            [
+              1,
+              8
+            ]
+          ],
+          "label": "Psalms 116:1–8"
+        }
+      ]
+    },
+    "psa3-n11": {
+      "marker": "j",
+      "kind": "ref",
+      "anchor": "I",
+      "html": "<p class=\"note-refs\">Ps. 4. 8; 127. 2. Pr. 3. 24. Le. 26. 6. Job 11. 18, 19. Eze. 34. 25.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 4,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Psalms 4:8"
+        },
+        {
+          "book": "PSA",
+          "chapter": 127,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Psalms 127:2"
+        },
+        {
+          "book": "PRO",
+          "chapter": 3,
+          "verses": [
+            [
+              24,
+              24
+            ]
+          ],
+          "label": "Proverbs 3:24"
+        },
+        {
+          "book": "LEV",
+          "chapter": 26,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Leviticus 26:6"
+        },
+        {
+          "book": "JOB",
+          "chapter": 11,
+          "verses": [
+            [
+              18,
+              18
+            ],
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Job 11:18, 19"
+        },
+        {
+          "book": "EZK",
+          "chapter": 34,
+          "verses": [
+            [
+              25,
+              25
+            ]
+          ],
+          "label": "Ezekiel 34:25"
+        }
+      ]
+    },
+    "psa3-n12": {
+      "marker": "k",
+      "kind": "ref",
+      "anchor": "I",
+      "html": "<p class=\"note-refs\">Ps. 27. 1–3; 118. 6–12.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 27,
+          "verses": [
+            [
+              1,
+              3
+            ]
+          ],
+          "label": "Psalms 27:1–3"
+        },
+        {
+          "book": "PSA",
+          "chapter": 118,
+          "verses": [
+            [
+              6,
+              12
+            ]
+          ],
+          "label": "Psalms 118:6–12"
+        }
+      ]
+    },
+    "psa3-n13": {
+      "marker": "l",
+      "kind": "ref",
+      "anchor": "Arise",
+      "html": "<p class=\"note-refs\">Is. 51. 9. De. 32. 36. Ps. 40. 17; 43. 1; 44. 26.</p>",
+      "citations": [
+        {
+          "book": "ISA",
+          "chapter": 51,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Isaiah 51:9"
+        },
+        {
+          "book": "DEU",
+          "chapter": 32,
+          "verses": [
+            [
+              36,
+              36
+            ]
+          ],
+          "label": "Deuteronomy 32:36"
+        },
+        {
+          "book": "PSA",
+          "chapter": 40,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Psalms 40:17"
+        },
+        {
+          "book": "PSA",
+          "chapter": 43,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Psalms 43:1"
+        },
+        {
+          "book": "PSA",
+          "chapter": 44,
+          "verses": [
+            [
+              26,
+              26
+            ]
+          ],
+          "label": "Psalms 44:26"
+        }
+      ]
+    },
+    "psa3-n14": {
+      "marker": "n",
+      "kind": "ref",
+      "anchor": "smitten",
+      "html": "<p class=\"note-refs\">Job 16. 10. Ps. 58. 6. 1 Ki. 22. 24. Mi. 5. 1. La. 3. 30.</p>",
+      "citations": [
+        {
+          "book": "JOB",
+          "chapter": 16,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Job 16:10"
+        },
+        {
+          "book": "PSA",
+          "chapter": 58,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Psalms 58:6"
+        },
+        {
+          "book": "1KI",
+          "chapter": 22,
+          "verses": [
+            [
+              24,
+              24
+            ]
+          ],
+          "label": "1 Kings 22:24"
+        },
+        {
+          "book": "MIC",
+          "chapter": 5,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Micah 5:1"
+        },
+        {
+          "book": "LAM",
+          "chapter": 3,
+          "verses": [
+            [
+              30,
+              30
+            ]
+          ],
+          "label": "Lamentations 3:30"
+        }
+      ]
+    },
+    "psa3-n15": {
+      "marker": "o",
+      "kind": "ref",
+      "anchor": "Salvation",
+      "html": "<p class=\"note-refs\">Is. 43. 11. Jonah 2. 9. Pr. 21. 31. Ho. 13. 4. Re. 7. 10; 19. 1, 7, 9. Ac. 4. 12.</p>",
+      "citations": [
+        {
+          "book": "ISA",
+          "chapter": 43,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Isaiah 43:11"
+        },
+        {
+          "book": "JON",
+          "chapter": 2,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Jonah 2:9"
+        },
+        {
+          "book": "PRO",
+          "chapter": 21,
+          "verses": [
+            [
+              31,
+              31
+            ]
+          ],
+          "label": "Proverbs 21:31"
+        },
+        {
+          "book": "HOS",
+          "chapter": 13,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Hosea 13:4"
+        },
+        {
+          "book": "REV",
+          "chapter": 7,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Revelation 7:10"
+        },
+        {
+          "book": "REV",
+          "chapter": 19,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              7,
+              7
+            ],
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Revelation 19:1, 7, 9"
+        },
+        {
+          "book": "ACT",
+          "chapter": 4,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Acts 4:12"
+        }
+      ]
+    },
+    "psa3-n16": {
+      "marker": "p",
+      "kind": "ref",
+      "anchor": "thy",
+      "html": "<p class=\"note-refs\">Ps. 115. 13; 72. 17; 28. 9. Ep. 1. 3. He. 6. 14, 17, 18.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 115,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "Psalms 115:13"
+        },
+        {
+          "book": "PSA",
+          "chapter": 72,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Psalms 72:17"
+        },
+        {
+          "book": "PSA",
+          "chapter": 28,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Psalms 28:9"
+        },
+        {
+          "book": "EPH",
+          "chapter": 1,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Ephesians 1:3"
+        },
+        {
+          "book": "HEB",
+          "chapter": 6,
+          "verses": [
+            [
+              14,
+              14
+            ],
+            [
+              17,
+              17
+            ],
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Hebrews 6:14, 17, 18"
+        }
+      ]
+    }
+  },
+  "verseCommentary": {
+    "title": "PSALM III.",
+    "items": [
+      {
+        "heading": "Ver. 2.",
+        "paragraphs": [
+          "Selah. Though this word occurs upwards of seventy times in the Psalms, its meaning is much disputed. By some it has been reckoned a musical pause, by others a mark of attention; by others a repetition; by others as equivalent to Amen! while some consider it indicative of the eternal value of the preceding passage. C."
+        ]
+      },
+      {
+        "heading": "Ver. 7.",
+        "paragraphs": [
+          "This was never true of David the son of Jesse, hence it must be interpreted of the final victory of David’s Lord. The parallelism of this with the second Psalm clearly refers it to Christ. C.—Allusion is probably made to wild beasts, to which David compares his enemies. God disarms them as one would disarm a lion or tiger, by breaking its jaw, or dashing out its teeth. P."
+        ]
+      }
+    ]
+  },
+  "reflections": {
+    "title": "Chapter III. Reflections.",
+    "paragraphs": [
+      "Whilst I here behold Jesus conflicting, crying, and conquering, and entering into his glory, let me think how often the greatest trials spring from whence we least expected them! from our own house, our near relations! How numerous the seed of the serpent; and how furious their opposition to Christ and his people! But if troubles drive us to our God and our duty, we shall be effectually protected and honourably exalted. Our cries of faith shall be speedily answered from his temple, his heaven, his Christ. Confederacies of foes unnumbered, and savage as wild beasts, shall but enhance and sweeten our salvation and blessings, and shall bring upon themselves fearful and lasting ruin."
+    ],
+    "continues": false
+  },
+  "prev": 2,
+  "next": 4,
+  "source": {
+    "pages": "988, 990"
+  }
+}

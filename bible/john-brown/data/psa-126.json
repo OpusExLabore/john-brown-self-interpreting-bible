@@ -1,0 +1,589 @@
+{
+  "book": "Psalms",
+  "bookCode": "PSA",
+  "chapter": 126,
+  "chapterLabel": "CXXVI",
+  "title": "Psalms 126",
+  "summary": "<b>1</b> The church, celebrating her incredible return out of captivity, <b>4</b> prayeth for, and prophesieth her own future joyfulness.",
+  "verses": [
+    {
+      "n": 1,
+      "html": "When the LORD turned again the captivity of Zion,[[psa126-n01]] we[[psa126-n02]] were like them that dream."
+    },
+    {
+      "n": 2,
+      "html": "Then[[psa126-n03]] was our mouth filled with laughter, and our tongue with singing: then [[psa126-n04]]said they among the heathen, The LORD hath done great things for them.[[psa126-n05]]"
+    },
+    {
+      "n": 3,
+      "html": "The[[psa126-n06]] LORD hath done great things for us; <em class=\"supplied\">whereof</em> we are glad."
+    },
+    {
+      "n": 4,
+      "html": "Turn[[psa126-n07]] again our captivity, O LORD, as the streams in the [[psa126-n08]]south.[[psa126-n09]]"
+    },
+    {
+      "n": 5,
+      "html": "They[[psa126-n10]] that sow in tears shall reap in joy.[[psa126-n11]]"
+    },
+    {
+      "n": 6,
+      "html": "He[[psa126-n12]] that goeth forth and weepeth, bearing precious seed,[[psa126-n13]] shall doubtless come again with rejoicing, bringing his sheaves <em class=\"supplied\">with him</em>."
+    }
+  ],
+  "notes": {
+    "psa126-n01": {
+      "marker": "1",
+      "kind": "reading",
+      "anchor": "Zion",
+      "html": "<p>Heb. <i>returned the returning of Zion</i>, Ezr. 1. Ps. 53. 6; 85. 1.</p>",
+      "citations": [
+        {
+          "book": "EZR",
+          "chapter": 1,
+          "verses": [
+            [
+              1,
+              11
+            ]
+          ],
+          "whole": true,
+          "label": "Ezra 1"
+        },
+        {
+          "book": "PSA",
+          "chapter": 53,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Psalms 53:6"
+        },
+        {
+          "book": "PSA",
+          "chapter": 85,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Psalms 85:1"
+        }
+      ]
+    },
+    "psa126-n02": {
+      "marker": "b",
+      "kind": "ref",
+      "anchor": "we",
+      "html": "<p class=\"note-refs\">Ac. 12. 9. Lu. 24. 11. Ge. 45. 26.</p>",
+      "citations": [
+        {
+          "book": "ACT",
+          "chapter": 12,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Acts 12:9"
+        },
+        {
+          "book": "LUK",
+          "chapter": 24,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Luke 24:11"
+        },
+        {
+          "book": "GEN",
+          "chapter": 45,
+          "verses": [
+            [
+              26,
+              26
+            ]
+          ],
+          "label": "Genesis 45:26"
+        }
+      ]
+    },
+    "psa126-n03": {
+      "marker": "c",
+      "kind": "ref",
+      "anchor": "Then",
+      "html": "<p class=\"note-refs\">Ps. 14. 7; 53. 6. Job 8. 21. Is. 35. 10. Re. 14. 3; 19. 1–7; 18. 20.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 14,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Psalms 14:7"
+        },
+        {
+          "book": "PSA",
+          "chapter": 53,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Psalms 53:6"
+        },
+        {
+          "book": "JOB",
+          "chapter": 8,
+          "verses": [
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "Job 8:21"
+        },
+        {
+          "book": "ISA",
+          "chapter": 35,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Isaiah 35:10"
+        },
+        {
+          "book": "REV",
+          "chapter": 14,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Revelation 14:3"
+        },
+        {
+          "book": "REV",
+          "chapter": 19,
+          "verses": [
+            [
+              1,
+              7
+            ]
+          ],
+          "label": "Revelation 19:1–7"
+        },
+        {
+          "book": "REV",
+          "chapter": 18,
+          "verses": [
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Revelation 18:20"
+        }
+      ]
+    },
+    "psa126-n04": {
+      "marker": "d",
+      "kind": "ref",
+      "anchor": "said",
+      "html": "<p class=\"note-refs\">Ps. 58. 10; 64. 9. Eze. 36. 35–36; 37. 21, 28.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 58,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Psalms 58:10"
+        },
+        {
+          "book": "PSA",
+          "chapter": 64,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Psalms 64:9"
+        },
+        {
+          "book": "EZK",
+          "chapter": 36,
+          "verses": [
+            [
+              35,
+              36
+            ]
+          ],
+          "label": "Ezekiel 36:35–36"
+        },
+        {
+          "book": "EZK",
+          "chapter": 37,
+          "verses": [
+            [
+              21,
+              21
+            ],
+            [
+              28,
+              28
+            ]
+          ],
+          "label": "Ezekiel 37:21, 28"
+        }
+      ]
+    },
+    "psa126-n05": {
+      "marker": "2",
+      "kind": "reading",
+      "anchor": "them",
+      "html": "<p>Heb. <i>hath magnified to do with them</i>.</p>",
+      "citations": []
+    },
+    "psa126-n06": {
+      "marker": "e",
+      "kind": "ref",
+      "anchor": "The",
+      "html": "<p class=\"note-refs\">Ps. 18. 50; 72. 18. Re. 19. 18–20; 18. 20; 12. 10.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 18,
+          "verses": [
+            [
+              50,
+              50
+            ]
+          ],
+          "label": "Psalms 18:50"
+        },
+        {
+          "book": "PSA",
+          "chapter": 72,
+          "verses": [
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Psalms 72:18"
+        },
+        {
+          "book": "REV",
+          "chapter": 19,
+          "verses": [
+            [
+              18,
+              20
+            ]
+          ],
+          "label": "Revelation 19:18–20"
+        },
+        {
+          "book": "REV",
+          "chapter": 18,
+          "verses": [
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Revelation 18:20"
+        },
+        {
+          "book": "REV",
+          "chapter": 12,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Revelation 12:10"
+        }
+      ]
+    },
+    "psa126-n07": {
+      "marker": "g",
+      "kind": "ref",
+      "anchor": "Turn",
+      "html": "<p class=\"note-refs\">Ps. 85. 4. Ho. 1. 11. Je. 3. 18. Is. 41. 18; 43. 19; 32. 2.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 85,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Psalms 85:4"
+        },
+        {
+          "book": "HOS",
+          "chapter": 1,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Hosea 1:11"
+        },
+        {
+          "book": "JER",
+          "chapter": 3,
+          "verses": [
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Jeremiah 3:18"
+        },
+        {
+          "book": "ISA",
+          "chapter": 41,
+          "verses": [
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Isaiah 41:18"
+        },
+        {
+          "book": "ISA",
+          "chapter": 43,
+          "verses": [
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Isaiah 43:19"
+        },
+        {
+          "book": "ISA",
+          "chapter": 32,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Isaiah 32:2"
+        }
+      ]
+    },
+    "psa126-n08": {
+      "marker": "3",
+      "kind": "note",
+      "anchor": "south",
+      "html": "<p>As the Nile in the south, which, when wasted to a narrow stream, receives fresh supplies from distant lands, and again overspreads and fertilizes as it flows.—C.</p>",
+      "citations": []
+    },
+    "psa126-n09": {
+      "marker": "4",
+      "kind": "note",
+      "anchor": "south",
+      "html": "<p>Literally, ‘Turn our captivity, O Jehovah, as the torrents in the Negeb.’ <i>Negeb</i> was the proper name for that section of Palestine which embraced the southern slopes of the range of Judea, and the border land of the great wilderness about Beersheba. Its streams were all winter torrents. They flowed only whilst the winter rains were falling, and in early summer they became completely dry, remaining so till the early rains of autumn. The idea here is—The stream of exiles returning to Palestine is now dry; let it become full like the streams of the Negeb at the time of the winter rains.—P.</p>",
+      "citations": []
+    },
+    "psa126-n10": {
+      "marker": "h",
+      "kind": "ref",
+      "anchor": "They",
+      "html": "<p class=\"note-refs\">Ps. 137. 1; 97. 11. Je. 31. 5–26. Ho. 6. 1, 2.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 137,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Psalms 137:1"
+        },
+        {
+          "book": "PSA",
+          "chapter": 97,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Psalms 97:11"
+        },
+        {
+          "book": "JER",
+          "chapter": 31,
+          "verses": [
+            [
+              5,
+              26
+            ]
+          ],
+          "label": "Jeremiah 31:5–26"
+        },
+        {
+          "book": "HOS",
+          "chapter": 6,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Hosea 6:1, 2"
+        }
+      ]
+    },
+    "psa126-n11": {
+      "marker": "5",
+      "kind": "reading",
+      "anchor": "joy",
+      "html": "<p>Or, <i>singing</i>.</p>",
+      "citations": []
+    },
+    "psa126-n12": {
+      "marker": "i",
+      "kind": "ref",
+      "anchor": "He",
+      "html": "<p class=\"note-refs\">Ps. 30. 5. Mat. 5. 4. Is. 61. 3. Je. 50. 4, 5. Ho. 10. 12. 1 Co. 15. 58.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 30,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Psalms 30:5"
+        },
+        {
+          "book": "MAT",
+          "chapter": 5,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Matthew 5:4"
+        },
+        {
+          "book": "ISA",
+          "chapter": 61,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Isaiah 61:3"
+        },
+        {
+          "book": "JER",
+          "chapter": 50,
+          "verses": [
+            [
+              4,
+              4
+            ],
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Jeremiah 50:4, 5"
+        },
+        {
+          "book": "HOS",
+          "chapter": 10,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Hosea 10:12"
+        },
+        {
+          "book": "1CO",
+          "chapter": 15,
+          "verses": [
+            [
+              58,
+              58
+            ]
+          ],
+          "label": "1 Corinthians 15:58"
+        }
+      ]
+    },
+    "psa126-n13": {
+      "marker": "6",
+      "kind": "reading",
+      "anchor": "seed",
+      "html": "<p>Or, <i>seed basket</i>.</p>",
+      "citations": []
+    }
+  },
+  "verseCommentary": {
+    "title": "PSALM CXXVI.",
+    "items": [
+      {
+        "heading": "Ver. 1.",
+        "paragraphs": [
+          "When. The when in this verse, like the now in Ps. 124. 1, is confined to no special period; for the whole history of Israel, from the moment they became a people, has been a history of captivities in the hands of enemies, and merciful deliverances by the hand of their God. C."
+        ]
+      }
+    ]
+  },
+  "reflections": {
+    "title": "Chapter CXXVI. Reflections.",
+    "paragraphs": [
+      "God’s church is often in great tribulation for a time: and no deliverance comes till God himself effect it. Noted deliverances make observers to wonder, and saints to rejoice. But the more his people are now exercised in spiritual mourning, the more remarkable shall be their fruits of holiness and joy."
+    ],
+    "continues": false
+  },
+  "prev": 125,
+  "next": 127,
+  "source": {
+    "pages": "1071"
+  }
+}

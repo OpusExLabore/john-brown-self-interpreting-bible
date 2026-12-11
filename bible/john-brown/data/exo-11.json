@@ -1,0 +1,1181 @@
+{
+  "book": "Exodus",
+  "bookCode": "EXO",
+  "chapter": 11,
+  "chapterLabel": "XI",
+  "title": "Exodus 11",
+  "summary": "<b>1</b> God’s message to the Israelites to borrow jewels of their neighbours. <b>4</b> Moses threateneth Pharaoh with the death of the first-born. <b>9</b> Pharaoh is still hardened.",
+  "verses": [
+    {
+      "n": 1,
+      "html": "And the LORD said unto Moses, Yet will I bring one plague <em class=\"supplied\">more</em> upon Pharaoh, and upon Egypt; afterwards he will let you go hence: when he shall let <em class=\"supplied\">you</em> go, he shall surely [[ex11-n01]]thrust you out hence altogether."
+    },
+    {
+      "n": 2,
+      "html": "Speak now in the ears of the people, and let every man [[ex11-n02]]borrow of his neighbour, and every woman of her neighbour, jewels of silver, and jewels of gold."
+    },
+    {
+      "n": 3,
+      "html": "And the LORD [[ex11-n03]]gave the people favour in the sight of the Egyptians. Moreover the man Moses <em class=\"supplied\">was</em> [[ex11-n04]]very great in the land of Egypt, in the sight of Pharaoh’s servants, and in the sight of the people.[[ex11-n05]]"
+    },
+    {
+      "n": 4,
+      "html": "And Moses said, [[ex11-n06]]Thus saith the LORD, [[ex11-n07]]About midnight will I go out into the midst of Egypt:"
+    },
+    {
+      "n": 5,
+      "html": "And all the firstborn in the land of Egypt shall die, from the firstborn of Pharaoh that sitteth upon his throne, even unto the firstborn of the maidservant that <em class=\"supplied\">is</em> [[ex11-n08]]behind the mill; and all the firstborn of beasts."
+    },
+    {
+      "n": 6,
+      "html": "And there shall be a [[ex11-n09]]great cry throughout all the land of Egypt, such as there was none like it, nor shall be like it any more."
+    },
+    {
+      "n": 7,
+      "html": "But against any of the children of Israel [[ex11-n10]]shall not a dog[[ex11-n11]] move his tongue, against man or beast: that ye may know [[ex11-n12]]how that the LORD doth put a difference between the Egyptians and Israel."
+    },
+    {
+      "n": 8,
+      "html": "And all these [[ex11-n13]]thy servants shall come down unto me, and bow down themselves unto me, saying, Get thee out, and all the people that follow[[ex11-n14]] thee: and after that I will go out. And he went out from Pharaoh in [[ex11-n15]]a great anger."
+    },
+    {
+      "n": 9,
+      "html": "And the LORD said unto Moses, [[ex11-n16]]Pharaoh shall not hearken unto you; that my wonders may be multiplied in the land of Egypt."
+    },
+    {
+      "n": 10,
+      "html": "And Moses and Aaron did all these wonders before Pharaoh: and the LORD [[ex11-n17]]hardened Pharaoh’s heart,[[ex11-n18]] so that he would not let the children of Israel go out of his land."
+    }
+  ],
+  "notes": {
+    "ex11-n01": {
+      "marker": "a",
+      "kind": "ref",
+      "anchor": "thrust",
+      "html": "<p class=\"note-refs\">Ge. 15. 14. ch. 12. 31, 33, 39.</p>",
+      "citations": [
+        {
+          "book": "GEN",
+          "chapter": 15,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Genesis 15:14"
+        },
+        {
+          "book": "EXO",
+          "chapter": 12,
+          "verses": [
+            [
+              31,
+              31
+            ],
+            [
+              33,
+              33
+            ],
+            [
+              39,
+              39
+            ]
+          ],
+          "label": "Exodus 12:31, 33, 39"
+        }
+      ]
+    },
+    "ex11-n02": {
+      "marker": "b",
+      "kind": "reading",
+      "anchor": "borrow",
+      "html": "<p>Heb. <i>ask</i>, ch. 3. 22; 12. 35, 36. Ps. 105. 37.</p>",
+      "citations": [
+        {
+          "book": "EXO",
+          "chapter": 3,
+          "verses": [
+            [
+              22,
+              22
+            ]
+          ],
+          "label": "Exodus 3:22"
+        },
+        {
+          "book": "EXO",
+          "chapter": 12,
+          "verses": [
+            [
+              35,
+              35
+            ],
+            [
+              36,
+              36
+            ]
+          ],
+          "label": "Exodus 12:35, 36"
+        },
+        {
+          "book": "PSA",
+          "chapter": 105,
+          "verses": [
+            [
+              37,
+              37
+            ]
+          ],
+          "label": "Psalms 105:37"
+        }
+      ]
+    },
+    "ex11-n03": {
+      "marker": "c",
+      "kind": "ref",
+      "anchor": "gave",
+      "html": "<p class=\"note-refs\">Ge. 39. 21. ch. 3. 21; 12. 36. Ps. 106. 46.</p>",
+      "citations": [
+        {
+          "book": "GEN",
+          "chapter": 39,
+          "verses": [
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "Genesis 39:21"
+        },
+        {
+          "book": "EXO",
+          "chapter": 3,
+          "verses": [
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "Exodus 3:21"
+        },
+        {
+          "book": "EXO",
+          "chapter": 12,
+          "verses": [
+            [
+              36,
+              36
+            ]
+          ],
+          "label": "Exodus 12:36"
+        },
+        {
+          "book": "PSA",
+          "chapter": 106,
+          "verses": [
+            [
+              46,
+              46
+            ]
+          ],
+          "label": "Psalms 106:46"
+        }
+      ]
+    },
+    "ex11-n04": {
+      "marker": "d",
+      "kind": "ref",
+      "anchor": "very great",
+      "html": "<p class=\"note-refs\">Ac. 7. 22. 2 Sa. 7. 9. Es. 9. 4, with Lu. 24. 19.</p>",
+      "citations": [
+        {
+          "book": "ACT",
+          "chapter": 7,
+          "verses": [
+            [
+              22,
+              22
+            ]
+          ],
+          "label": "Acts 7:22"
+        },
+        {
+          "book": "2SA",
+          "chapter": 7,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "2 Samuel 7:9"
+        },
+        {
+          "book": "EST",
+          "chapter": 9,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Esther 9:4"
+        },
+        {
+          "book": "LUK",
+          "chapter": 24,
+          "verses": [
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Luke 24:19"
+        }
+      ]
+    },
+    "ex11-n05": {
+      "marker": "7",
+      "kind": "note",
+      "anchor": "people",
+      "html": "<p>The meaning and force of this verse ought to be noted. It assigns two reasons for the profuse liberality of the Egyptians to the Hebrews:—1. God gave his people favour; and 2. The power of Moses was seen and acknowledged to be paramount. Nothing was beyond his reach. By a word he could destroy in a moment the fruits of the field, the cattle, the industry, and even the life of man. The Egyptians fearing his power were willing to propitiate him with any sacrifices however costly.—P.</p>",
+      "citations": []
+    },
+    "ex11-n06": {
+      "marker": "e",
+      "kind": "ref",
+      "anchor": "Thus saith",
+      "html": "<p class=\"note-refs\">To Pharaoh, ch. 4. 22; 5. 1; 10. 29; ver. 8.</p>",
+      "citations": [
+        {
+          "book": "EXO",
+          "chapter": 4,
+          "verses": [
+            [
+              22,
+              22
+            ]
+          ],
+          "label": "Exodus 4:22"
+        },
+        {
+          "book": "EXO",
+          "chapter": 5,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Exodus 5:1"
+        },
+        {
+          "book": "EXO",
+          "chapter": 10,
+          "verses": [
+            [
+              29,
+              29
+            ]
+          ],
+          "label": "Exodus 10:29"
+        },
+        {
+          "book": "EXO",
+          "chapter": 11,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Exodus 11:8"
+        }
+      ]
+    },
+    "ex11-n07": {
+      "marker": "f",
+      "kind": "ref",
+      "anchor": "About midnight",
+      "html": "<p class=\"note-refs\">Am. 5. 17. Job 34. 20. 1 Th. 5. 3. Is. 13. 8. Je. 13. 21. Pr. 27. 1. ch. 4. 23; 12. 12, 29, 30; 13. 15. Ps. 78. 51; 105. 36; 135. 8; 136. 10.</p>",
+      "citations": [
+        {
+          "book": "AMO",
+          "chapter": 5,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Amos 5:17"
+        },
+        {
+          "book": "JOB",
+          "chapter": 34,
+          "verses": [
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Job 34:20"
+        },
+        {
+          "book": "1TH",
+          "chapter": 5,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "1 Thessalonians 5:3"
+        },
+        {
+          "book": "ISA",
+          "chapter": 13,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Isaiah 13:8"
+        },
+        {
+          "book": "JER",
+          "chapter": 13,
+          "verses": [
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "Jeremiah 13:21"
+        },
+        {
+          "book": "PRO",
+          "chapter": 27,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Proverbs 27:1"
+        },
+        {
+          "book": "EXO",
+          "chapter": 4,
+          "verses": [
+            [
+              23,
+              23
+            ]
+          ],
+          "label": "Exodus 4:23"
+        },
+        {
+          "book": "EXO",
+          "chapter": 12,
+          "verses": [
+            [
+              12,
+              12
+            ],
+            [
+              29,
+              29
+            ],
+            [
+              30,
+              30
+            ]
+          ],
+          "label": "Exodus 12:12, 29, 30"
+        },
+        {
+          "book": "EXO",
+          "chapter": 13,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Exodus 13:15"
+        },
+        {
+          "book": "PSA",
+          "chapter": 78,
+          "verses": [
+            [
+              51,
+              51
+            ]
+          ],
+          "label": "Psalms 78:51"
+        },
+        {
+          "book": "PSA",
+          "chapter": 105,
+          "verses": [
+            [
+              36,
+              36
+            ]
+          ],
+          "label": "Psalms 105:36"
+        },
+        {
+          "book": "PSA",
+          "chapter": 135,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Psalms 135:8"
+        },
+        {
+          "book": "PSA",
+          "chapter": 136,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Psalms 136:10"
+        }
+      ]
+    },
+    "ex11-n08": {
+      "marker": "g",
+      "kind": "ref",
+      "anchor": "behind",
+      "html": "<p class=\"note-refs\">Mat. 24. 41. Ju. 16. 21. Is. 47. 1, 2. La. 5. 13.</p>",
+      "citations": [
+        {
+          "book": "MAT",
+          "chapter": 24,
+          "verses": [
+            [
+              41,
+              41
+            ]
+          ],
+          "label": "Matthew 24:41"
+        },
+        {
+          "book": "JDG",
+          "chapter": 16,
+          "verses": [
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "Judges 16:21"
+        },
+        {
+          "book": "ISA",
+          "chapter": 47,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Isaiah 47:1, 2"
+        },
+        {
+          "book": "LAM",
+          "chapter": 5,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "Lamentations 5:13"
+        }
+      ]
+    },
+    "ex11-n09": {
+      "marker": "h",
+      "kind": "ref",
+      "anchor": "great cry",
+      "html": "<p class=\"note-refs\">Is. 15. 4, 5. ch. 9. 24; 12. 30. Da. 12. 1.</p>",
+      "citations": [
+        {
+          "book": "ISA",
+          "chapter": 15,
+          "verses": [
+            [
+              4,
+              4
+            ],
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Isaiah 15:4, 5"
+        },
+        {
+          "book": "EXO",
+          "chapter": 9,
+          "verses": [
+            [
+              24,
+              24
+            ]
+          ],
+          "label": "Exodus 9:24"
+        },
+        {
+          "book": "EXO",
+          "chapter": 12,
+          "verses": [
+            [
+              30,
+              30
+            ]
+          ],
+          "label": "Exodus 12:30"
+        },
+        {
+          "book": "DAN",
+          "chapter": 12,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Daniel 12:1"
+        }
+      ]
+    },
+    "ex11-n10": {
+      "marker": "i",
+      "kind": "ref",
+      "anchor": "shall",
+      "html": "<p class=\"note-refs\">Jos. 10. 21. Job 5. 16, 23. Eze. 34. 25. Ho. 2. 18.</p>",
+      "citations": [
+        {
+          "book": "JOS",
+          "chapter": 10,
+          "verses": [
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "Joshua 10:21"
+        },
+        {
+          "book": "JOB",
+          "chapter": 5,
+          "verses": [
+            [
+              16,
+              16
+            ],
+            [
+              23,
+              23
+            ]
+          ],
+          "label": "Job 5:16, 23"
+        },
+        {
+          "book": "EZK",
+          "chapter": 34,
+          "verses": [
+            [
+              25,
+              25
+            ]
+          ],
+          "label": "Ezekiel 34:25"
+        },
+        {
+          "book": "HOS",
+          "chapter": 2,
+          "verses": [
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Hosea 2:18"
+        }
+      ]
+    },
+    "ex11-n11": {
+      "marker": "8",
+      "kind": "note",
+      "anchor": "dog",
+      "html": "<p>The <i>dog</i>, by the law of Moses, was pronounced unclean, and held in great contempt by the Jews, 1 Sa. 17. 43; 24. 14. 2 Sa. 9. 8. 2 Ki. 7. 13. Yet the <i>dog</i> was a god with the Egyptians. <i>Anubis</i>, the dog god, was worshipped, and had temples and priests; and <i>Cynopolis</i>, the modern Minieh, was built to his honour. The announcement of Moses, that ‘not a dog shall move his tongue against man or beast,’ was therefore an expression of righteous contempt for the Egyptian idolatry, as well as a prophetic assertion of the uninterrupted <i>exodus</i> of Israel.—<i>Note.</i> When a man’s ways please the Lord, he maketh even his enemies to be at peace with him, Pr. 16. 7.—C.</p>",
+      "citations": [
+        {
+          "book": "1SA",
+          "chapter": 17,
+          "verses": [
+            [
+              43,
+              43
+            ]
+          ],
+          "label": "1 Samuel 17:43"
+        },
+        {
+          "book": "1SA",
+          "chapter": 24,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "1 Samuel 24:14"
+        },
+        {
+          "book": "2SA",
+          "chapter": 9,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "2 Samuel 9:8"
+        },
+        {
+          "book": "2KI",
+          "chapter": 7,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "2 Kings 7:13"
+        },
+        {
+          "book": "PRO",
+          "chapter": 16,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Proverbs 16:7"
+        }
+      ]
+    },
+    "ex11-n12": {
+      "marker": "k",
+      "kind": "ref",
+      "anchor": "how",
+      "html": "<p class=\"note-refs\">ch. 8. 22. Mal. 3. 18. Ps. 4. 3; 91. 1–10. Job 5. 15–23.</p>",
+      "citations": [
+        {
+          "book": "EXO",
+          "chapter": 8,
+          "verses": [
+            [
+              22,
+              22
+            ]
+          ],
+          "label": "Exodus 8:22"
+        },
+        {
+          "book": "MAL",
+          "chapter": 3,
+          "verses": [
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Malachi 3:18"
+        },
+        {
+          "book": "PSA",
+          "chapter": 4,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Psalms 4:3"
+        },
+        {
+          "book": "PSA",
+          "chapter": 91,
+          "verses": [
+            [
+              1,
+              10
+            ]
+          ],
+          "label": "Psalms 91:1–10"
+        },
+        {
+          "book": "JOB",
+          "chapter": 5,
+          "verses": [
+            [
+              15,
+              23
+            ]
+          ],
+          "label": "Job 5:15–23"
+        }
+      ]
+    },
+    "ex11-n13": {
+      "marker": "l",
+      "kind": "ref",
+      "anchor": "thy servants",
+      "html": "<p class=\"note-refs\">ch. 12. 31, 33. Is. 49. 23.</p>",
+      "citations": [
+        {
+          "book": "EXO",
+          "chapter": 12,
+          "verses": [
+            [
+              31,
+              31
+            ],
+            [
+              33,
+              33
+            ]
+          ],
+          "label": "Exodus 12:31, 33"
+        },
+        {
+          "book": "ISA",
+          "chapter": 49,
+          "verses": [
+            [
+              23,
+              23
+            ]
+          ],
+          "label": "Isaiah 49:23"
+        }
+      ]
+    },
+    "ex11-n14": {
+      "marker": "m",
+      "kind": "reading",
+      "anchor": "follow",
+      "html": "<p>Heb. <i>are at thy feet</i>, Ju. 4. 10; 8. 5. 1 Ki. 20. 10. 2 Ki. 3. 9.</p>",
+      "citations": [
+        {
+          "book": "JDG",
+          "chapter": 4,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Judges 4:10"
+        },
+        {
+          "book": "JDG",
+          "chapter": 8,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Judges 8:5"
+        },
+        {
+          "book": "1KI",
+          "chapter": 20,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "1 Kings 20:10"
+        },
+        {
+          "book": "2KI",
+          "chapter": 3,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "2 Kings 3:9"
+        }
+      ]
+    },
+    "ex11-n15": {
+      "marker": "n",
+      "kind": "ref",
+      "anchor": "a great anger",
+      "html": "<p class=\"note-refs\">Ps. 69. 9. Mar. 3. 5. Ep. 4. 26.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 69,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Psalms 69:9"
+        },
+        {
+          "book": "MRK",
+          "chapter": 3,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Mark 3:5"
+        },
+        {
+          "book": "EPH",
+          "chapter": 4,
+          "verses": [
+            [
+              26,
+              26
+            ]
+          ],
+          "label": "Ephesians 4:26"
+        }
+      ]
+    },
+    "ex11-n16": {
+      "marker": "o",
+      "kind": "ref",
+      "anchor": "Pharaoh",
+      "html": "<p class=\"note-refs\">ch. 3. 19; 4. 21; 10. 1; 7. 3. Ro. 9. 16, 17.</p>",
+      "citations": [
+        {
+          "book": "EXO",
+          "chapter": 3,
+          "verses": [
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Exodus 3:19"
+        },
+        {
+          "book": "EXO",
+          "chapter": 4,
+          "verses": [
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "Exodus 4:21"
+        },
+        {
+          "book": "EXO",
+          "chapter": 10,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Exodus 10:1"
+        },
+        {
+          "book": "EXO",
+          "chapter": 7,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Exodus 7:3"
+        },
+        {
+          "book": "ROM",
+          "chapter": 9,
+          "verses": [
+            [
+              16,
+              16
+            ],
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Romans 9:16, 17"
+        }
+      ]
+    },
+    "ex11-n17": {
+      "marker": "p",
+      "kind": "ref",
+      "anchor": "hardened",
+      "html": "<p class=\"note-refs\">ch. 7. 3, 13; 6. 1; 9. 7, 12, 34, 35; 8. 9, 15; 10. 1, 20, 27; 14. 4, 14, 17. De. 2. 30. 1 Sa. 6. 6. Job 9. 4. Ps. 81. 12. 2 Th. 2. 11, 12.</p>",
+      "citations": [
+        {
+          "book": "EXO",
+          "chapter": 7,
+          "verses": [
+            [
+              3,
+              3
+            ],
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "Exodus 7:3, 13"
+        },
+        {
+          "book": "EXO",
+          "chapter": 6,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Exodus 6:1"
+        },
+        {
+          "book": "EXO",
+          "chapter": 9,
+          "verses": [
+            [
+              7,
+              7
+            ],
+            [
+              12,
+              12
+            ],
+            [
+              34,
+              34
+            ],
+            [
+              35,
+              35
+            ]
+          ],
+          "label": "Exodus 9:7, 12, 34, 35"
+        },
+        {
+          "book": "EXO",
+          "chapter": 8,
+          "verses": [
+            [
+              9,
+              9
+            ],
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Exodus 8:9, 15"
+        },
+        {
+          "book": "EXO",
+          "chapter": 10,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              20,
+              20
+            ],
+            [
+              27,
+              27
+            ]
+          ],
+          "label": "Exodus 10:1, 20, 27"
+        },
+        {
+          "book": "EXO",
+          "chapter": 14,
+          "verses": [
+            [
+              4,
+              4
+            ],
+            [
+              14,
+              14
+            ],
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Exodus 14:4, 14, 17"
+        },
+        {
+          "book": "DEU",
+          "chapter": 2,
+          "verses": [
+            [
+              30,
+              30
+            ]
+          ],
+          "label": "Deuteronomy 2:30"
+        },
+        {
+          "book": "1SA",
+          "chapter": 6,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "1 Samuel 6:6"
+        },
+        {
+          "book": "JOB",
+          "chapter": 9,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Job 9:4"
+        },
+        {
+          "book": "PSA",
+          "chapter": 81,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Psalms 81:12"
+        },
+        {
+          "book": "2TH",
+          "chapter": 2,
+          "verses": [
+            [
+              11,
+              11
+            ],
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "2 Thessalonians 2:11, 12"
+        }
+      ]
+    },
+    "ex11-n18": {
+      "marker": "7",
+      "kind": "note",
+      "anchor": "heart",
+      "html": "<p>See note on ch. 4. 21.—C.</p>",
+      "citations": [
+        {
+          "book": "EXO",
+          "chapter": 4,
+          "verses": [
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "Exodus 4:21"
+        }
+      ]
+    }
+  },
+  "verseCommentary": {
+    "title": "CHAPTER XI.",
+    "items": [
+      {
+        "heading": "Ver. 3.",
+        "paragraphs": [
+          "Moses was very great; was much honoured, as one who could bring upon them fearful judgments, and remove them at his pleasure."
+        ]
+      },
+      {
+        "heading": "Ver. 4.",
+        "paragraphs": [
+          "I will go out; manifest my powerful and just purpose in an eminent and extensive manner."
+        ]
+      },
+      {
+        "heading": "Ver. 7.",
+        "paragraphs": [
+          "They shall not meet with the smallest opposition or disturbance in their departure from Egypt."
+        ]
+      },
+      {
+        "heading": "Ver. 8.",
+        "paragraphs": [
+          "Moses’ great anger manifested his detestation of Pharaoh’s incurable obstinacy, and represented the terrible displeasure of God against him."
+        ]
+      },
+      {
+        "heading": "Ver. 10.",
+        "paragraphs": [
+          "[Out of his land. The refusal of liberty to emigrate is one of those infringements of natural rights that will be clearly comprehended by the inhabitants of free states; and when it is recollected that Moses was instructed merely to ask time and liberty for the worship of God—that is, liberty of conscience—the picture of Egyptian bondage is complete. Yet is not the history of Pharaoh’s oppression an accurate emblem of that more cruel tyranny which sin exercises over unconverted men? ‘Whosoever committeth sin is the servant (bond-slave) of sin.’ Lord, let the Son make us free, then we shall be free indeed! C.]"
+        ]
+      }
+    ]
+  },
+  "reflections": {
+    "title": "Chapter XI. Reflections.",
+    "paragraphs": [
+      "How extensive is the justice of God! When life is over the consequences of our deeds come upon us in exact proportion to their sinfulness. Of this the guilty sinner has now warning; may the goodness of God lead him to repentance; lest his righteousness be manifested in his awful judgment!",
+      "Meanwhile, by increasing his strokes of wrath, he can force men to fulfil his gracious purposes and kind promises to his people, if they refuse to do it willingly; and will make his children perfectly safe, even in the midst of their enemies. Nay, he will effectually redress the grievances and repay the wages of his people in his own time and manner, and maintain the honour of his faithful servants, in despite of whatever hell and earth can do to oppose them! But what a bitter grief to the ministers of Christ is the hardness and obstinacy of sinners against the Lord and his Christ! And when sin is the object of our indignation, we may be angry and sin not."
+    ],
+    "continues": false
+  },
+  "prev": 10,
+  "next": 12,
+  "source": {
+    "pages": "329-330"
+  }
+}

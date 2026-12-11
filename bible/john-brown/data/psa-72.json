@@ -1,0 +1,1948 @@
+{
+  "book": "Psalms",
+  "bookCode": "PSA",
+  "chapter": 72,
+  "chapterLabel": "LXXII",
+  "title": "Psalms 72",
+  "summary": "<b>1</b> David, praying for Solomon, showeth the happiness, justice, and glory of his reign, and of Christ’s kingdom under that type. <b>18</b> He blesseth God.",
+  "verses": [
+    {
+      "n": 1,
+      "html": "Give [[psa72-n01]]the king thy judgments, O God, and thy righteousness unto the king’s son."
+    },
+    {
+      "n": 2,
+      "html": "He[[psa72-n02]] shall judge thy people with righteousness, and thy poor with judgment."
+    },
+    {
+      "n": 3,
+      "html": "The[[psa72-n03]] mountains shall bring peace to the people, and the little hills, by righteousness."
+    },
+    {
+      "n": 4,
+      "html": "He[[psa72-n04]] shall judge the poor of the people, he shall save the children of the needy, and [[psa72-n05]]shall break in pieces the oppressor."
+    },
+    {
+      "n": 5,
+      "html": "They[[psa72-n06]] shall fear thee as long as the sun and moon endure, throughout all generations."
+    },
+    {
+      "n": 6,
+      "html": "He[[psa72-n07]] shall come down like rain upon the mown grass: as showers <em class=\"supplied\">that</em> water the earth."
+    },
+    {
+      "n": 7,
+      "html": "In[[psa72-n08]] his days shall the righteous flourish; and abundance of peace so long as the moon endureth.[[psa72-n09]]"
+    },
+    {
+      "n": 8,
+      "html": "He[[psa72-n10]] shall have dominion also from sea to sea, and from the river unto the ends of the earth."
+    },
+    {
+      "n": 9,
+      "html": "They[[psa72-n11]] that dwell in the wilderness shall bow before him; and his enemies shall lick the dust."
+    },
+    {
+      "n": 10,
+      "html": "The [[psa72-n12]]kings of Tarshish and of the isles shall bring presents: the kings of Sheba and Seba shall offer gifts."
+    },
+    {
+      "n": 11,
+      "html": "Yea, [[psa72-n13]]all kings shall fall down before him: all nations shall serve him."
+    },
+    {
+      "n": 12,
+      "html": "For[[psa72-n14]] he shall deliver the needy when he crieth; the poor also, and <em class=\"supplied\">him</em> that hath no helper."
+    },
+    {
+      "n": 13,
+      "html": "He[[psa72-n15]] shall spare the poor and needy, and shall save the souls of the needy."
+    },
+    {
+      "n": 14,
+      "html": "He[[psa72-n16]] shall redeem their soul from deceit and violence: and precious shall their blood be in his sight."
+    },
+    {
+      "n": 15,
+      "html": "And[[psa72-n17]] he shall live, and to him[[psa72-n18]] shall be given of [[psa72-n19]]the gold of Sheba: [[psa72-n20]]prayer also shall be made for him continually;[[psa72-n21]] <em class=\"supplied\">and</em> daily shall he be praised."
+    },
+    {
+      "n": 16,
+      "html": "There[[psa72-n22]] shall be an handful of corn in the earth upon the top of the mountains; the fruit thereof shall shake like Lebanon: [[psa72-n23]]and <em class=\"supplied\">they</em> of the city shall flourish like grass of the earth.[[psa72-n24]]"
+    },
+    {
+      "n": 17,
+      "html": "His[[psa72-n25]] name shall endure[[psa72-n26]] for ever: his name shall be continued as long as the [[psa72-n27]]sun: [[psa72-n28]]and <em class=\"supplied\">men</em> shall be blessed in him: all nations shall call him blessed."
+    },
+    {
+      "n": 18,
+      "html": "Blessed[[psa72-n29]] <em class=\"supplied\">be</em> the LORD God, the God of Israel, who only doeth wondrous things."
+    },
+    {
+      "n": 19,
+      "html": "And blessed <em class=\"supplied\">be</em> his glorious name for ever: and let [[psa72-n30]]the whole earth be filled <em class=\"supplied\">with</em> his glory; Amen, and Amen."
+    },
+    {
+      "n": 20,
+      "html": "The[[psa72-n31]] prayers of David the son of Jesse are ended.[[psa72-n32]]"
+    }
+  ],
+  "notes": {
+    "psa72-n01": {
+      "marker": "a",
+      "kind": "ref",
+      "anchor": "the",
+      "html": "<p class=\"note-refs\">1 Ki. 1. 36, 37. 1 Ch. 29. 19. 2 Ch. 1. 10. Is. 11. 2. Jn. 3. 34. He. 7. 26; 1. 8.</p>",
+      "citations": [
+        {
+          "book": "1KI",
+          "chapter": 1,
+          "verses": [
+            [
+              36,
+              36
+            ],
+            [
+              37,
+              37
+            ]
+          ],
+          "label": "1 Kings 1:36, 37"
+        },
+        {
+          "book": "1CH",
+          "chapter": 29,
+          "verses": [
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "1 Chronicles 29:19"
+        },
+        {
+          "book": "2CH",
+          "chapter": 1,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "2 Chronicles 1:10"
+        },
+        {
+          "book": "ISA",
+          "chapter": 11,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Isaiah 11:2"
+        },
+        {
+          "book": "JHN",
+          "chapter": 3,
+          "verses": [
+            [
+              34,
+              34
+            ]
+          ],
+          "label": "John 3:34"
+        },
+        {
+          "book": "HEB",
+          "chapter": 7,
+          "verses": [
+            [
+              26,
+              26
+            ]
+          ],
+          "label": "Hebrews 7:26"
+        },
+        {
+          "book": "HEB",
+          "chapter": 1,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Hebrews 1:8"
+        }
+      ]
+    },
+    "psa72-n02": {
+      "marker": "b",
+      "kind": "ref",
+      "anchor": "He",
+      "html": "<p class=\"note-refs\">Is. 11. 2–5; 32. 1, 17. ver. 12–14. Ps. 82. 3, 4.</p>",
+      "citations": [
+        {
+          "book": "ISA",
+          "chapter": 11,
+          "verses": [
+            [
+              2,
+              5
+            ]
+          ],
+          "label": "Isaiah 11:2–5"
+        },
+        {
+          "book": "ISA",
+          "chapter": 32,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Isaiah 32:1, 17"
+        },
+        {
+          "book": "PSA",
+          "chapter": 72,
+          "verses": [
+            [
+              12,
+              14
+            ]
+          ],
+          "label": "Psalms 72:12–14"
+        },
+        {
+          "book": "PSA",
+          "chapter": 82,
+          "verses": [
+            [
+              3,
+              3
+            ],
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Psalms 82:3, 4"
+        }
+      ]
+    },
+    "psa72-n03": {
+      "marker": "c",
+      "kind": "ref",
+      "anchor": "The",
+      "html": "<p class=\"note-refs\">Ps. 85. 10, 11. Is. 52. 7; 32. 16, 17. Joel 3. 18. Je. 31. 11. Eze. 34. 13, 14, 26.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 85,
+          "verses": [
+            [
+              10,
+              10
+            ],
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Psalms 85:10, 11"
+        },
+        {
+          "book": "ISA",
+          "chapter": 52,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Isaiah 52:7"
+        },
+        {
+          "book": "ISA",
+          "chapter": 32,
+          "verses": [
+            [
+              16,
+              16
+            ],
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Isaiah 32:16, 17"
+        },
+        {
+          "book": "JOL",
+          "chapter": 3,
+          "verses": [
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Joel 3:18"
+        },
+        {
+          "book": "JER",
+          "chapter": 31,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Jeremiah 31:11"
+        },
+        {
+          "book": "EZK",
+          "chapter": 34,
+          "verses": [
+            [
+              13,
+              13
+            ],
+            [
+              14,
+              14
+            ],
+            [
+              26,
+              26
+            ]
+          ],
+          "label": "Ezekiel 34:13, 14, 26"
+        }
+      ]
+    },
+    "psa72-n04": {
+      "marker": "d",
+      "kind": "ref",
+      "anchor": "He",
+      "html": "<p class=\"note-refs\">ver. 12–14. Is. 11. 4. Mat. 11. 5. Ps. 109. 31.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 72,
+          "verses": [
+            [
+              12,
+              14
+            ]
+          ],
+          "label": "Psalms 72:12–14"
+        },
+        {
+          "book": "ISA",
+          "chapter": 11,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Isaiah 11:4"
+        },
+        {
+          "book": "MAT",
+          "chapter": 11,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Matthew 11:5"
+        },
+        {
+          "book": "PSA",
+          "chapter": 109,
+          "verses": [
+            [
+              31,
+              31
+            ]
+          ],
+          "label": "Psalms 109:31"
+        }
+      ]
+    },
+    "psa72-n05": {
+      "marker": "e",
+      "kind": "ref",
+      "anchor": "shall",
+      "html": "<p class=\"note-refs\">Is. 51. 12, 13. Pr. 20. 26. Re. 12. 10; 17. 14; 6. 12–17.</p>",
+      "citations": [
+        {
+          "book": "ISA",
+          "chapter": 51,
+          "verses": [
+            [
+              12,
+              12
+            ],
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "Isaiah 51:12, 13"
+        },
+        {
+          "book": "PRO",
+          "chapter": 20,
+          "verses": [
+            [
+              26,
+              26
+            ]
+          ],
+          "label": "Proverbs 20:26"
+        },
+        {
+          "book": "REV",
+          "chapter": 12,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Revelation 12:10"
+        },
+        {
+          "book": "REV",
+          "chapter": 17,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Revelation 17:14"
+        },
+        {
+          "book": "REV",
+          "chapter": 6,
+          "verses": [
+            [
+              12,
+              17
+            ]
+          ],
+          "label": "Revelation 6:12–17"
+        }
+      ]
+    },
+    "psa72-n06": {
+      "marker": "g",
+      "kind": "ref",
+      "anchor": "They",
+      "html": "<p class=\"note-refs\">1 Ki. 3. 28. Is. 9. 7. Ps. 89. 36, 37. Da. 7. 14. Lu. 1. 32, 33. Re. 11. 15, 17.</p>",
+      "citations": [
+        {
+          "book": "1KI",
+          "chapter": 3,
+          "verses": [
+            [
+              28,
+              28
+            ]
+          ],
+          "label": "1 Kings 3:28"
+        },
+        {
+          "book": "ISA",
+          "chapter": 9,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Isaiah 9:7"
+        },
+        {
+          "book": "PSA",
+          "chapter": 89,
+          "verses": [
+            [
+              36,
+              36
+            ],
+            [
+              37,
+              37
+            ]
+          ],
+          "label": "Psalms 89:36, 37"
+        },
+        {
+          "book": "DAN",
+          "chapter": 7,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Daniel 7:14"
+        },
+        {
+          "book": "LUK",
+          "chapter": 1,
+          "verses": [
+            [
+              32,
+              32
+            ],
+            [
+              33,
+              33
+            ]
+          ],
+          "label": "Luke 1:32, 33"
+        },
+        {
+          "book": "REV",
+          "chapter": 11,
+          "verses": [
+            [
+              15,
+              15
+            ],
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Revelation 11:15, 17"
+        }
+      ]
+    },
+    "psa72-n07": {
+      "marker": "h",
+      "kind": "ref",
+      "anchor": "He",
+      "html": "<p class=\"note-refs\">2 Sa. 23. 4. Pr. 16. 15; 19. 12. De. 32. 2. Ho. 6. 3; 14. 5. Is. 43. 3–5.</p>",
+      "citations": [
+        {
+          "book": "2SA",
+          "chapter": 23,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "2 Samuel 23:4"
+        },
+        {
+          "book": "PRO",
+          "chapter": 16,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Proverbs 16:15"
+        },
+        {
+          "book": "PRO",
+          "chapter": 19,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Proverbs 19:12"
+        },
+        {
+          "book": "DEU",
+          "chapter": 32,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Deuteronomy 32:2"
+        },
+        {
+          "book": "HOS",
+          "chapter": 6,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Hosea 6:3"
+        },
+        {
+          "book": "HOS",
+          "chapter": 14,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Hosea 14:5"
+        },
+        {
+          "book": "ISA",
+          "chapter": 43,
+          "verses": [
+            [
+              3,
+              5
+            ]
+          ],
+          "label": "Isaiah 43:3–5"
+        }
+      ]
+    },
+    "psa72-n08": {
+      "marker": "i",
+      "kind": "ref",
+      "anchor": "In",
+      "html": "<p class=\"note-refs\">Ps. 92. 13–15. Is. 9. 7; xlix. lx. Lu. 2. 14. Jn. 14. 27.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 92,
+          "verses": [
+            [
+              13,
+              15
+            ]
+          ],
+          "label": "Psalms 92:13–15"
+        },
+        {
+          "book": "ISA",
+          "chapter": 9,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Isaiah 9:7"
+        },
+        {
+          "book": "LUK",
+          "chapter": 2,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Luke 2:14"
+        },
+        {
+          "book": "JHN",
+          "chapter": 14,
+          "verses": [
+            [
+              27,
+              27
+            ]
+          ],
+          "label": "John 14:27"
+        }
+      ]
+    },
+    "psa72-n09": {
+      "marker": "3",
+      "kind": "reading",
+      "anchor": "endureth",
+      "html": "<p>Heb. <i>till there be no moon</i>.</p>",
+      "citations": []
+    },
+    "psa72-n10": {
+      "marker": "j",
+      "kind": "ref",
+      "anchor": "He",
+      "html": "<p class=\"note-refs\">1 Ki. 4. 20–24. Is. 11. 9, 10. Re. 11. 15. Ps. 22. 27–31; 67. 3, 7; 89. 25, 36. Zec. 9. 10.</p>",
+      "citations": [
+        {
+          "book": "1KI",
+          "chapter": 4,
+          "verses": [
+            [
+              20,
+              24
+            ]
+          ],
+          "label": "1 Kings 4:20–24"
+        },
+        {
+          "book": "ISA",
+          "chapter": 11,
+          "verses": [
+            [
+              9,
+              9
+            ],
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Isaiah 11:9, 10"
+        },
+        {
+          "book": "REV",
+          "chapter": 11,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Revelation 11:15"
+        },
+        {
+          "book": "PSA",
+          "chapter": 22,
+          "verses": [
+            [
+              27,
+              31
+            ]
+          ],
+          "label": "Psalms 22:27–31"
+        },
+        {
+          "book": "PSA",
+          "chapter": 67,
+          "verses": [
+            [
+              3,
+              3
+            ],
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Psalms 67:3, 7"
+        },
+        {
+          "book": "PSA",
+          "chapter": 89,
+          "verses": [
+            [
+              25,
+              25
+            ],
+            [
+              36,
+              36
+            ]
+          ],
+          "label": "Psalms 89:25, 36"
+        },
+        {
+          "book": "ZEC",
+          "chapter": 9,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Zechariah 9:10"
+        }
+      ]
+    },
+    "psa72-n11": {
+      "marker": "k",
+      "kind": "ref",
+      "anchor": "They",
+      "html": "<p class=\"note-refs\">1 Ki. 4. 34; 9. 20, 21. Ps. 110. 1–7. Is. 49. 23.</p>",
+      "citations": [
+        {
+          "book": "1KI",
+          "chapter": 4,
+          "verses": [
+            [
+              34,
+              34
+            ]
+          ],
+          "label": "1 Kings 4:34"
+        },
+        {
+          "book": "1KI",
+          "chapter": 9,
+          "verses": [
+            [
+              20,
+              20
+            ],
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "1 Kings 9:20, 21"
+        },
+        {
+          "book": "PSA",
+          "chapter": 110,
+          "verses": [
+            [
+              1,
+              7
+            ]
+          ],
+          "label": "Psalms 110:1–7"
+        },
+        {
+          "book": "ISA",
+          "chapter": 49,
+          "verses": [
+            [
+              23,
+              23
+            ]
+          ],
+          "label": "Isaiah 49:23"
+        }
+      ]
+    },
+    "psa72-n12": {
+      "marker": "l",
+      "kind": "ref",
+      "anchor": "kings",
+      "html": "<p class=\"note-refs\">2 Ch. 9. 21. Mat. 2. 11. 1 Ki. 10. 2, 22–25. Ps. 45. 12; 68. 29. Is. 60. 6; 43. 6.</p>",
+      "citations": [
+        {
+          "book": "2CH",
+          "chapter": 9,
+          "verses": [
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "2 Chronicles 9:21"
+        },
+        {
+          "book": "MAT",
+          "chapter": 2,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Matthew 2:11"
+        },
+        {
+          "book": "1KI",
+          "chapter": 10,
+          "verses": [
+            [
+              2,
+              2
+            ],
+            [
+              22,
+              25
+            ]
+          ],
+          "label": "1 Kings 10:2, 22–25"
+        },
+        {
+          "book": "PSA",
+          "chapter": 45,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Psalms 45:12"
+        },
+        {
+          "book": "PSA",
+          "chapter": 68,
+          "verses": [
+            [
+              29,
+              29
+            ]
+          ],
+          "label": "Psalms 68:29"
+        },
+        {
+          "book": "ISA",
+          "chapter": 60,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Isaiah 60:6"
+        },
+        {
+          "book": "ISA",
+          "chapter": 43,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Isaiah 43:6"
+        }
+      ]
+    },
+    "psa72-n13": {
+      "marker": "n",
+      "kind": "ref",
+      "anchor": "all",
+      "html": "<p class=\"note-refs\">Is. 49. 7, 23. Re. 21. 24; 11. 15. Da. 2. 44. Ps. 2. 8–12; 22. 27–31.</p>",
+      "citations": [
+        {
+          "book": "ISA",
+          "chapter": 49,
+          "verses": [
+            [
+              7,
+              7
+            ],
+            [
+              23,
+              23
+            ]
+          ],
+          "label": "Isaiah 49:7, 23"
+        },
+        {
+          "book": "REV",
+          "chapter": 21,
+          "verses": [
+            [
+              24,
+              24
+            ]
+          ],
+          "label": "Revelation 21:24"
+        },
+        {
+          "book": "REV",
+          "chapter": 11,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Revelation 11:15"
+        },
+        {
+          "book": "DAN",
+          "chapter": 2,
+          "verses": [
+            [
+              44,
+              44
+            ]
+          ],
+          "label": "Daniel 2:44"
+        },
+        {
+          "book": "PSA",
+          "chapter": 2,
+          "verses": [
+            [
+              8,
+              12
+            ]
+          ],
+          "label": "Psalms 2:8–12"
+        },
+        {
+          "book": "PSA",
+          "chapter": 22,
+          "verses": [
+            [
+              27,
+              31
+            ]
+          ],
+          "label": "Psalms 22:27–31"
+        }
+      ]
+    },
+    "psa72-n14": {
+      "marker": "o",
+      "kind": "ref",
+      "anchor": "For",
+      "html": "<p class=\"note-refs\">Job 29. 12. Ps. 102. 17, 20; 109. 31. Is. 41. 17. Zec. 11. 7, 11. Lu. 19. 10. He. 7. 25.</p>",
+      "citations": [
+        {
+          "book": "JOB",
+          "chapter": 29,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Job 29:12"
+        },
+        {
+          "book": "PSA",
+          "chapter": 102,
+          "verses": [
+            [
+              17,
+              17
+            ],
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Psalms 102:17, 20"
+        },
+        {
+          "book": "PSA",
+          "chapter": 109,
+          "verses": [
+            [
+              31,
+              31
+            ]
+          ],
+          "label": "Psalms 109:31"
+        },
+        {
+          "book": "ISA",
+          "chapter": 41,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Isaiah 41:17"
+        },
+        {
+          "book": "ZEC",
+          "chapter": 11,
+          "verses": [
+            [
+              7,
+              7
+            ],
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Zechariah 11:7, 11"
+        },
+        {
+          "book": "LUK",
+          "chapter": 19,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Luke 19:10"
+        },
+        {
+          "book": "HEB",
+          "chapter": 7,
+          "verses": [
+            [
+              25,
+              25
+            ]
+          ],
+          "label": "Hebrews 7:25"
+        }
+      ]
+    },
+    "psa72-n15": {
+      "marker": "p",
+      "kind": "ref",
+      "anchor": "He",
+      "html": "<p class=\"note-refs\">He. 2. 17. Mat. 11. 5; 18. 11; 9. 13; 22. 9.</p>",
+      "citations": [
+        {
+          "book": "HEB",
+          "chapter": 2,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Hebrews 2:17"
+        },
+        {
+          "book": "MAT",
+          "chapter": 11,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Matthew 11:5"
+        },
+        {
+          "book": "MAT",
+          "chapter": 18,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Matthew 18:11"
+        },
+        {
+          "book": "MAT",
+          "chapter": 9,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "Matthew 9:13"
+        },
+        {
+          "book": "MAT",
+          "chapter": 22,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Matthew 22:9"
+        }
+      ]
+    },
+    "psa72-n16": {
+      "marker": "q",
+      "kind": "ref",
+      "anchor": "He",
+      "html": "<p class=\"note-refs\">Ps. 130. 8; 25. 22; 116. 15. Mat. 20. 28. Tit. 2. 14. Re. 5. 9.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 130,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Psalms 130:8"
+        },
+        {
+          "book": "PSA",
+          "chapter": 25,
+          "verses": [
+            [
+              22,
+              22
+            ]
+          ],
+          "label": "Psalms 25:22"
+        },
+        {
+          "book": "PSA",
+          "chapter": 116,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Psalms 116:15"
+        },
+        {
+          "book": "MAT",
+          "chapter": 20,
+          "verses": [
+            [
+              28,
+              28
+            ]
+          ],
+          "label": "Matthew 20:28"
+        },
+        {
+          "book": "TIT",
+          "chapter": 2,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Titus 2:14"
+        },
+        {
+          "book": "REV",
+          "chapter": 5,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Revelation 5:9"
+        }
+      ]
+    },
+    "psa72-n17": {
+      "marker": "r",
+      "kind": "ref",
+      "anchor": "And",
+      "html": "<p class=\"note-refs\">Re. 1. 18. He. 7. 25. Jn. 11. 25.</p>",
+      "citations": [
+        {
+          "book": "REV",
+          "chapter": 1,
+          "verses": [
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Revelation 1:18"
+        },
+        {
+          "book": "HEB",
+          "chapter": 7,
+          "verses": [
+            [
+              25,
+              25
+            ]
+          ],
+          "label": "Hebrews 7:25"
+        },
+        {
+          "book": "JHN",
+          "chapter": 11,
+          "verses": [
+            [
+              25,
+              25
+            ]
+          ],
+          "label": "John 11:25"
+        }
+      ]
+    },
+    "psa72-n18": {
+      "marker": "4",
+      "kind": "reading",
+      "anchor": "him",
+      "html": "<p>Heb. <i>one shall give</i>.</p>",
+      "citations": []
+    },
+    "psa72-n19": {
+      "marker": "s",
+      "kind": "ref",
+      "anchor": "the",
+      "html": "<p class=\"note-refs\">2 Ch. 9. 1. 1 Ki. 10. 15. Mat. 2. 11.</p>",
+      "citations": [
+        {
+          "book": "2CH",
+          "chapter": 9,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "2 Chronicles 9:1"
+        },
+        {
+          "book": "1KI",
+          "chapter": 10,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "1 Kings 10:15"
+        },
+        {
+          "book": "MAT",
+          "chapter": 2,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Matthew 2:11"
+        }
+      ]
+    },
+    "psa72-n20": {
+      "marker": "t",
+      "kind": "ref",
+      "anchor": "prayer",
+      "html": "<p class=\"note-refs\">He. 10. 19–22. ver. 19. Mat. 6. 10. Re. 22. 20. Jude 25.</p>",
+      "citations": [
+        {
+          "book": "HEB",
+          "chapter": 10,
+          "verses": [
+            [
+              19,
+              22
+            ]
+          ],
+          "label": "Hebrews 10:19–22"
+        },
+        {
+          "book": "PSA",
+          "chapter": 72,
+          "verses": [
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Psalms 72:19"
+        },
+        {
+          "book": "MAT",
+          "chapter": 6,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Matthew 6:10"
+        },
+        {
+          "book": "REV",
+          "chapter": 22,
+          "verses": [
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Revelation 22:20"
+        },
+        {
+          "book": "JUD",
+          "chapter": 1,
+          "verses": [
+            [
+              25,
+              25
+            ]
+          ],
+          "label": "Jude 1:25"
+        }
+      ]
+    },
+    "psa72-n21": {
+      "marker": "5",
+      "kind": "note",
+      "anchor": "continually",
+      "html": "<p>Prayer is made for Christ continually when we say, as taught by our Lord himself, ‘Thy kingdom come.’—C.</p>",
+      "citations": []
+    },
+    "psa72-n22": {
+      "marker": "u",
+      "kind": "ref",
+      "anchor": "There",
+      "html": "<p class=\"note-refs\">Mar. 16. 15. Is. 2. 2, 3; 44. 3–5. 2 Th. 3. 1. Re. 7. 4, 9. Zec. 8. 23.</p>",
+      "citations": [
+        {
+          "book": "MRK",
+          "chapter": 16,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Mark 16:15"
+        },
+        {
+          "book": "ISA",
+          "chapter": 2,
+          "verses": [
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Isaiah 2:2, 3"
+        },
+        {
+          "book": "ISA",
+          "chapter": 44,
+          "verses": [
+            [
+              3,
+              5
+            ]
+          ],
+          "label": "Isaiah 44:3–5"
+        },
+        {
+          "book": "2TH",
+          "chapter": 3,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "2 Thessalonians 3:1"
+        },
+        {
+          "book": "REV",
+          "chapter": 7,
+          "verses": [
+            [
+              4,
+              4
+            ],
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Revelation 7:4, 9"
+        },
+        {
+          "book": "ZEC",
+          "chapter": 8,
+          "verses": [
+            [
+              23,
+              23
+            ]
+          ],
+          "label": "Zechariah 8:23"
+        }
+      ]
+    },
+    "psa72-n23": {
+      "marker": "v",
+      "kind": "ref",
+      "anchor": "and",
+      "html": "<p class=\"note-refs\">Ho. 14. 5–7.</p>",
+      "citations": [
+        {
+          "book": "HOS",
+          "chapter": 14,
+          "verses": [
+            [
+              5,
+              7
+            ]
+          ],
+          "label": "Hosea 14:5–7"
+        }
+      ]
+    },
+    "psa72-n24": {
+      "marker": "6",
+      "kind": "note",
+      "anchor": "earth",
+      "html": "<p>The small beginning of Christ’s kingdom, and its ultimate extension and triumph, are here set forth. Like a handful of grain sown upon a mountain top, in the most unlikely place, among rocks and stones, was the church in its infancy. It gradually increased, until at length, like the vast cedar forests of Lebanon, its abundant fruit bowed before the blast.—P.</p>",
+      "citations": []
+    },
+    "psa72-n25": {
+      "marker": "x",
+      "kind": "ref",
+      "anchor": "His",
+      "html": "<p class=\"note-refs\">Is. 9. 6, 7; 7. 14. Je. 23. 6. Ps. 89. 36. Phi. 2. 9.</p>",
+      "citations": [
+        {
+          "book": "ISA",
+          "chapter": 9,
+          "verses": [
+            [
+              6,
+              6
+            ],
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Isaiah 9:6, 7"
+        },
+        {
+          "book": "ISA",
+          "chapter": 7,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Isaiah 7:14"
+        },
+        {
+          "book": "JER",
+          "chapter": 23,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Jeremiah 23:6"
+        },
+        {
+          "book": "PSA",
+          "chapter": 89,
+          "verses": [
+            [
+              36,
+              36
+            ]
+          ],
+          "label": "Psalms 89:36"
+        },
+        {
+          "book": "PHP",
+          "chapter": 2,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Philippians 2:9"
+        }
+      ]
+    },
+    "psa72-n26": {
+      "marker": "7",
+      "kind": "reading",
+      "anchor": "endure",
+      "html": "<p>Heb. <i>shall be</i>.</p>",
+      "citations": []
+    },
+    "psa72-n27": {
+      "marker": "8",
+      "kind": "reading",
+      "anchor": "sun",
+      "html": "<p>Heb. <i>be sonned, or produce children before the face of the sun</i>, Ps. 45. 16, 17; 22. 27–31. Is. 2. 2, 3.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 45,
+          "verses": [
+            [
+              16,
+              16
+            ],
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Psalms 45:16, 17"
+        },
+        {
+          "book": "PSA",
+          "chapter": 22,
+          "verses": [
+            [
+              27,
+              31
+            ]
+          ],
+          "label": "Psalms 22:27–31"
+        },
+        {
+          "book": "ISA",
+          "chapter": 2,
+          "verses": [
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Isaiah 2:2, 3"
+        }
+      ]
+    },
+    "psa72-n28": {
+      "marker": "y",
+      "kind": "ref",
+      "anchor": "and",
+      "html": "<p class=\"note-refs\">Ge. 12. 3; 22. 18. Ep. 1. 3. Je. 4. 2.</p>",
+      "citations": [
+        {
+          "book": "GEN",
+          "chapter": 12,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Genesis 12:3"
+        },
+        {
+          "book": "GEN",
+          "chapter": 22,
+          "verses": [
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Genesis 22:18"
+        },
+        {
+          "book": "EPH",
+          "chapter": 1,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Ephesians 1:3"
+        },
+        {
+          "book": "JER",
+          "chapter": 4,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Jeremiah 4:2"
+        }
+      ]
+    },
+    "psa72-n29": {
+      "marker": "z",
+      "kind": "ref",
+      "anchor": "Blessed",
+      "html": "<p class=\"note-refs\">Ge. 9. 26. 1 Ch. 29. 10. Ps. 136. 4; 86. 8; 89. 6, 8. Ex. 15. 11.</p>",
+      "citations": [
+        {
+          "book": "GEN",
+          "chapter": 9,
+          "verses": [
+            [
+              26,
+              26
+            ]
+          ],
+          "label": "Genesis 9:26"
+        },
+        {
+          "book": "1CH",
+          "chapter": 29,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "1 Chronicles 29:10"
+        },
+        {
+          "book": "PSA",
+          "chapter": 136,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Psalms 136:4"
+        },
+        {
+          "book": "PSA",
+          "chapter": 86,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Psalms 86:8"
+        },
+        {
+          "book": "PSA",
+          "chapter": 89,
+          "verses": [
+            [
+              6,
+              6
+            ],
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Psalms 89:6, 8"
+        },
+        {
+          "book": "EXO",
+          "chapter": 15,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Exodus 15:11"
+        }
+      ]
+    },
+    "psa72-n30": {
+      "marker": "a",
+      "kind": "ref",
+      "anchor": "the",
+      "html": "<p class=\"note-refs\">Nu. 14. 21. Is. 11. 9, 10. Hab. 2. 14. Da. 2. 35, 44. Zec. 14. 9. Re. 5. 13; 11. 15.</p>",
+      "citations": [
+        {
+          "book": "NUM",
+          "chapter": 14,
+          "verses": [
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "Numbers 14:21"
+        },
+        {
+          "book": "ISA",
+          "chapter": 11,
+          "verses": [
+            [
+              9,
+              9
+            ],
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Isaiah 11:9, 10"
+        },
+        {
+          "book": "HAB",
+          "chapter": 2,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Habakkuk 2:14"
+        },
+        {
+          "book": "DAN",
+          "chapter": 2,
+          "verses": [
+            [
+              35,
+              35
+            ],
+            [
+              44,
+              44
+            ]
+          ],
+          "label": "Daniel 2:35, 44"
+        },
+        {
+          "book": "ZEC",
+          "chapter": 14,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Zechariah 14:9"
+        },
+        {
+          "book": "REV",
+          "chapter": 5,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "Revelation 5:13"
+        },
+        {
+          "book": "REV",
+          "chapter": 11,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Revelation 11:15"
+        }
+      ]
+    },
+    "psa72-n31": {
+      "marker": "b",
+      "kind": "ref",
+      "anchor": "The",
+      "html": "<p class=\"note-refs\">Job 31. 40. Je. 51. 64, with 1 Ki. 2. 10.</p>",
+      "citations": [
+        {
+          "book": "JOB",
+          "chapter": 31,
+          "verses": [
+            [
+              40,
+              40
+            ]
+          ],
+          "label": "Job 31:40"
+        },
+        {
+          "book": "JER",
+          "chapter": 51,
+          "verses": [
+            [
+              64,
+              64
+            ]
+          ],
+          "label": "Jeremiah 51:64"
+        },
+        {
+          "book": "1KI",
+          "chapter": 2,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "1 Kings 2:10"
+        }
+      ]
+    },
+    "psa72-n32": {
+      "marker": "9",
+      "kind": "note",
+      "anchor": "ended",
+      "html": "<p>This concluding verse is of doubtful authenticity. It does not seem to have been written by the author of the psalm, but to have been added at a later period.—P.</p>",
+      "citations": []
+    }
+  },
+  "plates": [
+    {
+      "sourcePdf": "vol2",
+      "pdfPage": 477,
+      "orientation": "cw",
+      "caption": "ALTAR OF LATIN CHURCH, NAZARETH—ON THE SITE OF THE HOUSE WHERE CHRIST LIVED. [PSALMS, lxxii:8.]—“He shall have dominion also from sea to sea, and from the river unto the ends of the earth.” It seems as if the prophecies quoted from the above Psalm have been fulfilled when we remember that churches now stand in nearly all of the great cities of the world. The Latin church in Nazareth is called the Church of the Annunciation. The modern city of Nazareth consists of stone houses with flat roofs. The Church of the Annunciation is small, but it is decorated with pictures of great beauty and with finely wrought marble. It is said to stand on the site of the house of Mary. The church was begun in 1620 out of materials which remained from the ruins of former structures of a similar character. It was destroyed by an earthquake in 1837, but has been rebuilt. The name of Nazareth does not occur in the Old Testament nor in Josephus.",
+      "ref": "Psalms 72:8",
+      "image": "plates/vol2-p477.jpg"
+    }
+  ],
+  "verseCommentary": {
+    "title": "PSALM LXXII.",
+    "items": [
+      {
+        "heading": "Ver. 1.",
+        "paragraphs": [
+          "The strict parallelism of the opening of this with Ps. ii., and the New Testament application of that psalm to Christ, necessarily leads to a similar application here. Christ was King, as chosen, sent, and exalted of the Father; he was also the King’s Son, as, according to the flesh, he was the Son of David. C."
+        ]
+      },
+      {
+        "heading": "Ver. 5.",
+        "paragraphs": [
+          "This exemplifies an important principle of interpretation, viz. what cannot be true of David or any other mere man, but is true of Messiah, is not to be applied to any mere man, but to ‘the Word that was God,’ and was, for our salvation, ‘made flesh,’ and of whom the description is strictly accurate. See also ver. 7. C."
+        ]
+      },
+      {
+        "heading": "Ver. 7.",
+        "paragraphs": [
+          "The moon is here introduced as the emblem of successive change of aspect, with permanence of nature, and faithfulness of service; the measuring out of the returning periods for renovated joy, in which she places before the world at once the character both of providence and grace. C."
+        ]
+      },
+      {
+        "heading": "Ver. 11.",
+        "paragraphs": [
+          "This can only be true of Messiah, never of David or Solomon, whose kingdom, in its highest splendour, was of very limited extent and of brief duration. C."
+        ]
+      },
+      {
+        "heading": "Ver. 17.",
+        "paragraphs": [
+          "The marks of Messiah are here so distinct, that they must be acknowledged. How sweet the name of Jesus to the ear, how glorious to the eye—it is the theme of heaven’s loudest song, it is the light of heaven’s brightest sun, ‘and blessed be his glorious name to all eternity. The whole earth let his glory fill. Amen! so let it be!’ C."
+        ]
+      }
+    ]
+  },
+  "reflections": {
+    "title": "Chapter LXXII. Reflections.",
+    "paragraphs": [
+      "Behold how Jesus Christ, endowed with the Holy Ghost above measure, and with all power in heaven and earth, reigns over his gospel church! In infinite equity and wisdom he conducts his whole administration. By his righteousness he secured, by his intercession he procures, and by his word, ordinances, and Spirit, he confers on men peace with God, peace in the conscience, and with one another. Poor destitute sinners he supplies from his fulness of blessings, and delivers them from the hand of sin, Satan, and the world, their oppressors. His spiritual influences, coming down in their season, shall render believers flourishing and fruitful in holiness. And how extensive his gospel church, comprehending both Jews and Gentiles—the wildest Arabs and most distant islanders not excepted! In it persons of every station, but chiefly of the poor, submit to his yoke, and devote themselves and all that they have to his service. Earnest are their prayers for his presence and power in his ordinances, and for his coming in the clouds; and high their songs of praise to his name. What commendations of him are in the word of the gospel! From him the corn of wheat, sown in death upon Calvary, and from the handful of gospel truth, sown among hardened hearts, shall proceed converts, strong and tall in grace as the cedars of Lebanon, and numerous as the piles of grass. How lasting is his kingdom, and how certainly useful for diffusing every spiritual blessing among those who accept Jesus Christ! United to his person, and sharing of his benefits, let us wish well to his interests and honour, and admire, adore, and praise JEHOVAH in him, as the author of all the wonders of providence and grace."
+    ],
+    "continues": false
+  },
+  "prev": 71,
+  "next": 73,
+  "source": {
+    "pages": "1031-1032"
+  }
+}

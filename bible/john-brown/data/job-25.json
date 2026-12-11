@@ -1,0 +1,571 @@
+{
+  "book": "Job",
+  "bookCode": "JOB",
+  "chapter": 25,
+  "chapterLabel": "XXV",
+  "title": "Job 25",
+  "summary": "Bildad asserteth the sovereignty of God, before whom man cannot be justified.",
+  "verses": [
+    {
+      "n": 1,
+      "html": "Then answered Bildad the Shuhite, and said,"
+    },
+    {
+      "n": 2,
+      "html": "Dominion[[job25-n01]] and fear <em class=\"supplied\">are</em> with him, he [[job25-n02]]maketh peace in his high places.[[job25-n03]]"
+    },
+    {
+      "n": 3,
+      "html": "Is there any [[job25-n04]]number of his armies? and [[job25-n05]]upon whom doth not his light arise?[[job25-n06]]"
+    },
+    {
+      "n": 4,
+      "html": "How [[job25-n07]]then can man be justified with God? or how can he be [[job25-n08]]clean <em class=\"supplied\">that is</em> born of a woman?"
+    },
+    {
+      "n": 5,
+      "html": "Behold [[job25-n09]]even to the moon, and it shineth not; yea, the stars are not pure in his sight."
+    },
+    {
+      "n": 6,
+      "html": "How [[job25-n10]]much less man, <em class=\"supplied\">that is</em> a worm? and the son of man, <em class=\"supplied\">which is</em> a worm?"
+    }
+  ],
+  "notes": {
+    "job25-n01": {
+      "marker": "a",
+      "kind": "ref",
+      "anchor": "Dominion",
+      "html": "<p class=\"note-refs\">Da. 4. 3, 34. Mat. 28. 18. Je. 10. 7. Re. 6. 16. ch. 22. 4. Jude 25.</p>",
+      "citations": [
+        {
+          "book": "DAN",
+          "chapter": 4,
+          "verses": [
+            [
+              3,
+              3
+            ],
+            [
+              34,
+              34
+            ]
+          ],
+          "label": "Daniel 4:3, 34"
+        },
+        {
+          "book": "MAT",
+          "chapter": 28,
+          "verses": [
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Matthew 28:18"
+        },
+        {
+          "book": "JER",
+          "chapter": 10,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Jeremiah 10:7"
+        },
+        {
+          "book": "REV",
+          "chapter": 6,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Revelation 6:16"
+        },
+        {
+          "book": "JOB",
+          "chapter": 22,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Job 22:4"
+        },
+        {
+          "book": "JUD",
+          "chapter": 1,
+          "verses": [
+            [
+              25,
+              25
+            ]
+          ],
+          "label": "Jude 1:25"
+        }
+      ]
+    },
+    "job25-n02": {
+      "marker": "b",
+      "kind": "ref",
+      "anchor": "maketh",
+      "html": "<p class=\"note-refs\">Ep. 1. 10. Col. 1. 20.</p>",
+      "citations": [
+        {
+          "book": "EPH",
+          "chapter": 1,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Ephesians 1:10"
+        },
+        {
+          "book": "COL",
+          "chapter": 1,
+          "verses": [
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Colossians 1:20"
+        }
+      ]
+    },
+    "job25-n03": {
+      "marker": "1",
+      "kind": "note",
+      "anchor": "places",
+      "html": "<p>Amongst the high and mighty of the earth he causes wars to cease when he pleases. See Ps. 46. 9.—C.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 46,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Psalms 46:9"
+        }
+      ]
+    },
+    "job25-n04": {
+      "marker": "c",
+      "kind": "ref",
+      "anchor": "number",
+      "html": "<p class=\"note-refs\">Da. 7. 10. Re. 5. 11, 13. Ge. 2. 1; 32. 1, 2. Ps. 68. 17. Joel 2. 11. Ju. 5. 20.</p>",
+      "citations": [
+        {
+          "book": "DAN",
+          "chapter": 7,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Daniel 7:10"
+        },
+        {
+          "book": "REV",
+          "chapter": 5,
+          "verses": [
+            [
+              11,
+              11
+            ],
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "Revelation 5:11, 13"
+        },
+        {
+          "book": "GEN",
+          "chapter": 2,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Genesis 2:1"
+        },
+        {
+          "book": "GEN",
+          "chapter": 32,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Genesis 32:1, 2"
+        },
+        {
+          "book": "PSA",
+          "chapter": 68,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Psalms 68:17"
+        },
+        {
+          "book": "JOL",
+          "chapter": 2,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Joel 2:11"
+        },
+        {
+          "book": "JDG",
+          "chapter": 5,
+          "verses": [
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Judges 5:20"
+        }
+      ]
+    },
+    "job25-n05": {
+      "marker": "d",
+      "kind": "ref",
+      "anchor": "upon",
+      "html": "<p class=\"note-refs\">Mat. 5. 45. Jn. 1. 4, 9. Ja. 1. 17.</p>",
+      "citations": [
+        {
+          "book": "MAT",
+          "chapter": 5,
+          "verses": [
+            [
+              45,
+              45
+            ]
+          ],
+          "label": "Matthew 5:45"
+        },
+        {
+          "book": "JHN",
+          "chapter": 1,
+          "verses": [
+            [
+              4,
+              4
+            ],
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "John 1:4, 9"
+        },
+        {
+          "book": "JAS",
+          "chapter": 1,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "James 1:17"
+        }
+      ]
+    },
+    "job25-n06": {
+      "marker": "2",
+      "kind": "note",
+      "anchor": "arise",
+      "html": "<p>The glory of our empire is, that the sun never sets upon its dominions. Remember, O Britain, that this is thy praise! but seek rather that ‘the Sun of righteousness’ never set upon thee, that Sun which ariseth with healing in his wings.—C.</p>",
+      "citations": []
+    },
+    "job25-n07": {
+      "marker": "e",
+      "kind": "ref",
+      "anchor": "then",
+      "html": "<p class=\"note-refs\">ch. 4. 12–19; 15. 14–16; 14. 4. Ps. 130. 3; 143. 2; 51. 5. Ro. 5. 1, 21.</p>",
+      "citations": [
+        {
+          "book": "JOB",
+          "chapter": 4,
+          "verses": [
+            [
+              12,
+              19
+            ]
+          ],
+          "label": "Job 4:12–19"
+        },
+        {
+          "book": "JOB",
+          "chapter": 15,
+          "verses": [
+            [
+              14,
+              16
+            ]
+          ],
+          "label": "Job 15:14–16"
+        },
+        {
+          "book": "JOB",
+          "chapter": 14,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Job 14:4"
+        },
+        {
+          "book": "PSA",
+          "chapter": 130,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Psalms 130:3"
+        },
+        {
+          "book": "PSA",
+          "chapter": 143,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Psalms 143:2"
+        },
+        {
+          "book": "PSA",
+          "chapter": 51,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Psalms 51:5"
+        },
+        {
+          "book": "ROM",
+          "chapter": 5,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "Romans 5:1, 21"
+        }
+      ]
+    },
+    "job25-n08": {
+      "marker": "f",
+      "kind": "ref",
+      "anchor": "clean",
+      "html": "<p class=\"note-refs\">Zec. 13. 1. 1 Co. 6. 11. 1 Jn. 1. 9. Re. 1. 5.</p>",
+      "citations": [
+        {
+          "book": "ZEC",
+          "chapter": 13,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Zechariah 13:1"
+        },
+        {
+          "book": "1CO",
+          "chapter": 6,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "1 Corinthians 6:11"
+        },
+        {
+          "book": "1JN",
+          "chapter": 1,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "1 John 1:9"
+        },
+        {
+          "book": "REV",
+          "chapter": 1,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Revelation 1:5"
+        }
+      ]
+    },
+    "job25-n09": {
+      "marker": "g",
+      "kind": "ref",
+      "anchor": "even",
+      "html": "<p class=\"note-refs\">ch. 15. 15; 4. 17–19. Is. 24. 23.</p>",
+      "citations": [
+        {
+          "book": "JOB",
+          "chapter": 15,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Job 15:15"
+        },
+        {
+          "book": "JOB",
+          "chapter": 4,
+          "verses": [
+            [
+              17,
+              19
+            ]
+          ],
+          "label": "Job 4:17–19"
+        },
+        {
+          "book": "ISA",
+          "chapter": 24,
+          "verses": [
+            [
+              23,
+              23
+            ]
+          ],
+          "label": "Isaiah 24:23"
+        }
+      ]
+    },
+    "job25-n10": {
+      "marker": "h",
+      "kind": "ref",
+      "anchor": "much",
+      "html": "<p class=\"note-refs\">ch. 4. 19; 15. 16. Ps. 22. 6. Is. 41. 14.</p>",
+      "citations": [
+        {
+          "book": "JOB",
+          "chapter": 4,
+          "verses": [
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Job 4:19"
+        },
+        {
+          "book": "JOB",
+          "chapter": 15,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Job 15:16"
+        },
+        {
+          "book": "PSA",
+          "chapter": 22,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Psalms 22:6"
+        },
+        {
+          "book": "ISA",
+          "chapter": 41,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Isaiah 41:14"
+        }
+      ]
+    }
+  },
+  "verseCommentary": {
+    "title": "CHAPTER XXV.",
+    "items": [
+      {
+        "heading": "Ver. 1–6.",
+        "paragraphs": [
+          "Bildad replied, 2. To God belongs that supreme authority over all things in heaven and earth, and that infinite majesty which strikes every beholder into solemn awe. In perfect quietness and order he rules all the luminaries in the firmament, and all the angels and glorified saints above. Why then darest thou pretend to find fault with him? 3. His creatures are absolutely innumerable to us, and every one shares of his light, his benefits of nature or grace;—why then contend with him? 4. And how then can a poor wretched man stand as righteous before God? And he that is born of a sinful woman be pure before him? 5. In his view the bright luminaries of heaven are spotted and dark. 6. How mean and vile then must the frail and dying children of a corrupted progenitor and federal head be in his sight!"
+        ]
+      },
+      {
+        "heading": "Ver. 6.",
+        "paragraphs": [
+          "[This closing speech of Bildad is beautiful and true, but it does not touch the point at issue. The friends had argued that Job was punished because of his sin—his sin was great, though concealed beneath a cloak of hypocrisy, therefore his punishment was great. In reply Job affirmed a great fact, namely, that the ungodly often live happily and prosperous; and from this he argues with conclusive force that punishment does not always overtake the sinner. Consequently the fact of his being greatly afflicted was no certain proof of his having grievously sinned. P.—Worm. This word rather signifies a maggot, a creature bred of corruption. C.]"
+        ]
+      }
+    ]
+  },
+  "reflections": {
+    "title": "Chapter XXV. Reflections.",
+    "paragraphs": [
+      "After long and hot disputing, people often come to see that there was less difference between them than they thought. Job’s friends were obliged to acknowledge that wicked persons might prosper for a time, and Job owned that they would be destroyed at last. It were a great mercy for religious disputants to have their hearts always filled with awful thoughts of God and humble thoughts of themselves. But how infinite is the condescension of God to hold fellowship with men, so mean, so loathsome! Let me never forget how JEHOVAH assumed my nature, and in it, for me, became a worm and no man; a reproach of men, and despised of the people! What manner of love hath the Father bestowed on us in thus sending forth his own Son in the likeness of sinful flesh, that we, sinful worms, might, through his blood, become the sons of God!"
+    ],
+    "continues": false
+  },
+  "prev": 24,
+  "next": 26,
+  "source": {
+    "pages": "967"
+  }
+}

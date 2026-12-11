@@ -1,0 +1,982 @@
+{
+  "book": "Joshua",
+  "bookCode": "JOS",
+  "chapter": 16,
+  "chapterLabel": "XVI",
+  "title": "Joshua 16",
+  "summary": "<b>1</b> The general borders of the sons of Joseph. <b>5</b> The border of the inheritance of Ephraim. <b>10</b> The Canaanites not conquered, but become tributaries.",
+  "verses": [
+    {
+      "n": 1,
+      "html": "And the lot of the children of Joseph [[jos16-n01]]fell from Jordan by [[jos16-n02]]Jericho, unto the water of Jericho on the east, to the [[jos16-n03]]wilderness that goeth up from Jericho throughout mount Beth-el,"
+    },
+    {
+      "n": 2,
+      "html": "And goeth out from [[jos16-n04]]Beth-el to Luz,[[jos16-n05]] and passeth along unto the borders of [[jos16-n06]]Archi to [[jos16-n07]]Ataroth,"
+    },
+    {
+      "n": 3,
+      "html": "And goeth down westward to the coast of Japhleti, unto the coast of [[jos16-n08]]Beth-horon the nether,[[jos16-n09]] and to Gezer: and the goings out thereof are at the [[jos16-n10]]sea.[[jos16-n11]]"
+    },
+    {
+      "n": 4,
+      "html": "So [[jos16-n12]]the children of Joseph, Manasseh and Ephraim, took their inheritance."
+    },
+    {
+      "n": 5,
+      "html": "And the border of the children of Ephraim according to their families was <em class=\"supplied\">thus:</em> even the border of their inheritance on the east side was [[jos16-n13]]Ataroth-addar, unto Beth-horon the upper;"
+    },
+    {
+      "n": 6,
+      "html": "And the border went out toward [[jos16-n14]]the sea to Michmethah on the north side; [[jos16-n15]]and the border went about eastward unto [[jos16-n16]]Taanath-shiloh, and passed by it on the east to Janohah;"
+    },
+    {
+      "n": 7,
+      "html": "And it went down from Janohah to [[jos16-n17]]Ataroth, and to [[jos16-n18]]Naarath, and came to [[jos16-n19]]Jericho, and went out at Jordan."
+    },
+    {
+      "n": 8,
+      "html": "The border went out from [[jos16-n20]]Tappuah westward unto the [[jos16-n21]]river Kanah; and the goings out thereof were at the [[jos16-n22]]sea. This <em class=\"supplied\">is</em> the inheritance of the tribe of the children of Ephraim by their families."
+    },
+    {
+      "n": 9,
+      "html": "And the [[jos16-n23]]separate cities for the children of Ephraim <em class=\"supplied\">were</em> among the inheritance of the children of Manasseh, all the cities with their villages."
+    },
+    {
+      "n": 10,
+      "html": "And [[jos16-n24]]they drave not out the Canaanites that dwelt in [[jos16-n25]]Gezer: but the Canaanites dwell among the Ephraimites unto this day, and serve under tribute."
+    }
+  ],
+  "notes": {
+    "jos16-n01": {
+      "marker": "a",
+      "kind": "reading",
+      "anchor": "fell",
+      "html": "<p>Heb. <i>went forth</i>, Ge. 13. 10. De. 1. 1. ch. iii. iv.</p>",
+      "citations": [
+        {
+          "book": "GEN",
+          "chapter": 13,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Genesis 13:10"
+        },
+        {
+          "book": "DEU",
+          "chapter": 1,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Deuteronomy 1:1"
+        },
+        {
+          "book": "JOS",
+          "chapter": 3,
+          "verses": [
+            [
+              1,
+              17
+            ]
+          ],
+          "whole": true,
+          "label": "Joshua 3"
+        }
+      ]
+    },
+    "jos16-n02": {
+      "marker": "b",
+      "kind": "ref",
+      "anchor": "Jericho",
+      "html": "<p class=\"note-refs\">ch. ii. vi.</p>",
+      "citations": [
+        {
+          "book": "JOS",
+          "chapter": 2,
+          "verses": [
+            [
+              1,
+              24
+            ]
+          ],
+          "whole": true,
+          "label": "Joshua 2"
+        }
+      ]
+    },
+    "jos16-n03": {
+      "marker": "c",
+      "kind": "ref",
+      "anchor": "wilderness",
+      "html": "<p class=\"note-refs\">ch. 8. 15; 18. 12; 15. 61. Mal. 3. 1; 4. 1.</p>",
+      "citations": [
+        {
+          "book": "JOS",
+          "chapter": 8,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Joshua 8:15"
+        },
+        {
+          "book": "JOS",
+          "chapter": 18,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Joshua 18:12"
+        },
+        {
+          "book": "JOS",
+          "chapter": 15,
+          "verses": [
+            [
+              61,
+              61
+            ]
+          ],
+          "label": "Joshua 15:61"
+        },
+        {
+          "book": "MAL",
+          "chapter": 3,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Malachi 3:1"
+        },
+        {
+          "book": "MAL",
+          "chapter": 4,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Malachi 4:1"
+        }
+      ]
+    },
+    "jos16-n04": {
+      "marker": "d",
+      "kind": "ref",
+      "anchor": "Beth-el",
+      "html": "<p class=\"note-refs\">Ge. 28. 19; 12. 8. Ju. 1. 26. ch. 4. 9; 7. 2.</p>",
+      "citations": [
+        {
+          "book": "GEN",
+          "chapter": 28,
+          "verses": [
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Genesis 28:19"
+        },
+        {
+          "book": "GEN",
+          "chapter": 12,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Genesis 12:8"
+        },
+        {
+          "book": "JDG",
+          "chapter": 1,
+          "verses": [
+            [
+              26,
+              26
+            ]
+          ],
+          "label": "Judges 1:26"
+        },
+        {
+          "book": "JOS",
+          "chapter": 4,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Joshua 4:9"
+        },
+        {
+          "book": "JOS",
+          "chapter": 7,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Joshua 7:2"
+        }
+      ]
+    },
+    "jos16-n05": {
+      "marker": "1",
+      "kind": "note",
+      "anchor": "Luz",
+      "html": "<p>It would seem that Bethel and Luz were originally distinct, though very close to each other. Eventually their suburbs met, the separate villages became one town, and the Canaanitish name Luz was superseded by the more distinguished Hebrew Bethel.—P.</p>",
+      "citations": []
+    },
+    "jos16-n06": {
+      "marker": "e",
+      "kind": "ref",
+      "anchor": "Archi",
+      "html": "<p class=\"note-refs\">2 Sa. 16. 16. 1 Ch. 27. 33.</p>",
+      "citations": [
+        {
+          "book": "2SA",
+          "chapter": 16,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "2 Samuel 16:16"
+        },
+        {
+          "book": "1CH",
+          "chapter": 27,
+          "verses": [
+            [
+              33,
+              33
+            ]
+          ],
+          "label": "1 Chronicles 27:33"
+        }
+      ]
+    },
+    "jos16-n07": {
+      "marker": "f",
+      "kind": "ref",
+      "anchor": "Ataroth",
+      "html": "<p class=\"note-refs\">Not that Nu. 32. 3.</p>",
+      "citations": [
+        {
+          "book": "NUM",
+          "chapter": 32,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Numbers 32:3"
+        }
+      ]
+    },
+    "jos16-n08": {
+      "marker": "g",
+      "kind": "ref",
+      "anchor": "Beth-horon",
+      "html": "<p class=\"note-refs\">1 Ki. 9. 16, 17. ch. 10. 10, 18. 13. 2 Ch. 8. 5.</p>",
+      "citations": [
+        {
+          "book": "1KI",
+          "chapter": 9,
+          "verses": [
+            [
+              16,
+              16
+            ],
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "1 Kings 9:16, 17"
+        },
+        {
+          "book": "JOS",
+          "chapter": 10,
+          "verses": [
+            [
+              10,
+              10
+            ],
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Joshua 10:10, 18"
+        },
+        {
+          "book": "JOS",
+          "chapter": 13,
+          "verses": [
+            [
+              1,
+              33
+            ]
+          ],
+          "whole": true,
+          "label": "Joshua 13"
+        },
+        {
+          "book": "2CH",
+          "chapter": 8,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "2 Chronicles 8:5"
+        }
+      ]
+    },
+    "jos16-n09": {
+      "marker": "2",
+      "kind": "note",
+      "anchor": "nether",
+      "html": "<p>There were two Bethhorons; one, the <i>upper</i>, situated on a projecting brow of the mountain range, commanding a splendid view of the western plain; the other at the foot of a steep and difficult pass, about three miles westward.—P.</p>",
+      "citations": []
+    },
+    "jos16-n10": {
+      "marker": "h",
+      "kind": "note",
+      "anchor": "sea",
+      "html": "<p>Nu. 34. 5, 6. ch. 15. 11, 12. The Mediterranean Sea on the west.</p>",
+      "citations": [
+        {
+          "book": "NUM",
+          "chapter": 34,
+          "verses": [
+            [
+              5,
+              5
+            ],
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Numbers 34:5, 6"
+        },
+        {
+          "book": "JOS",
+          "chapter": 15,
+          "verses": [
+            [
+              11,
+              11
+            ],
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Joshua 15:11, 12"
+        }
+      ]
+    },
+    "jos16-n11": {
+      "marker": "3",
+      "kind": "note",
+      "anchor": "sea",
+      "html": "<p>This describes the southern boundary of the common inheritance of the two tribes.—C.</p>",
+      "citations": []
+    },
+    "jos16-n12": {
+      "marker": "i",
+      "kind": "ref",
+      "anchor": "the",
+      "html": "<p class=\"note-refs\">ch. 17. 14. 1 Ch. 7. 28, 29. Ge. 41. 50–52; 46. 20; 48. 5, 20; 49. 22–26. De. 33. 13–17.</p>",
+      "citations": [
+        {
+          "book": "JOS",
+          "chapter": 17,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Joshua 17:14"
+        },
+        {
+          "book": "1CH",
+          "chapter": 7,
+          "verses": [
+            [
+              28,
+              28
+            ],
+            [
+              29,
+              29
+            ]
+          ],
+          "label": "1 Chronicles 7:28, 29"
+        },
+        {
+          "book": "GEN",
+          "chapter": 41,
+          "verses": [
+            [
+              50,
+              52
+            ]
+          ],
+          "label": "Genesis 41:50–52"
+        },
+        {
+          "book": "GEN",
+          "chapter": 46,
+          "verses": [
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Genesis 46:20"
+        },
+        {
+          "book": "GEN",
+          "chapter": 48,
+          "verses": [
+            [
+              5,
+              5
+            ],
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Genesis 48:5, 20"
+        },
+        {
+          "book": "GEN",
+          "chapter": 49,
+          "verses": [
+            [
+              22,
+              26
+            ]
+          ],
+          "label": "Genesis 49:22–26"
+        },
+        {
+          "book": "DEU",
+          "chapter": 33,
+          "verses": [
+            [
+              13,
+              17
+            ]
+          ],
+          "label": "Deuteronomy 33:13–17"
+        }
+      ]
+    },
+    "jos16-n13": {
+      "marker": "k",
+      "kind": "ref",
+      "anchor": "Ataroth-addar",
+      "html": "<p class=\"note-refs\">ch. 18. 13; 10. 10; ver. 2, 3.</p>",
+      "citations": [
+        {
+          "book": "JOS",
+          "chapter": 18,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "Joshua 18:13"
+        },
+        {
+          "book": "JOS",
+          "chapter": 10,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Joshua 10:10"
+        },
+        {
+          "book": "JOS",
+          "chapter": 16,
+          "verses": [
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Joshua 16:2, 3"
+        }
+      ]
+    },
+    "jos16-n14": {
+      "marker": "l",
+      "kind": "ref",
+      "anchor": "the",
+      "html": "<p class=\"note-refs\">ch. 15. 11, 12; ver. 3. Nu. 34. 5, 6.</p>",
+      "citations": [
+        {
+          "book": "JOS",
+          "chapter": 15,
+          "verses": [
+            [
+              11,
+              11
+            ],
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Joshua 15:11, 12"
+        },
+        {
+          "book": "JOS",
+          "chapter": 16,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Joshua 16:3"
+        },
+        {
+          "book": "NUM",
+          "chapter": 34,
+          "verses": [
+            [
+              5,
+              5
+            ],
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Numbers 34:5, 6"
+        }
+      ]
+    },
+    "jos16-n15": {
+      "marker": "m",
+      "kind": "ref",
+      "anchor": "and",
+      "html": "<p class=\"note-refs\">ch. 17. 7.</p>",
+      "citations": [
+        {
+          "book": "JOS",
+          "chapter": 17,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Joshua 17:7"
+        }
+      ]
+    },
+    "jos16-n16": {
+      "marker": "n",
+      "kind": "ref",
+      "anchor": "Taanath-shiloh",
+      "html": "<p class=\"note-refs\">ch. 18. 1.</p>",
+      "citations": [
+        {
+          "book": "JOS",
+          "chapter": 18,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Joshua 18:1"
+        }
+      ]
+    },
+    "jos16-n17": {
+      "marker": "o",
+      "kind": "ref",
+      "anchor": "Ataroth",
+      "html": "<p class=\"note-refs\">ver. 2, 5.</p>",
+      "citations": [
+        {
+          "book": "JOS",
+          "chapter": 16,
+          "verses": [
+            [
+              2,
+              2
+            ],
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Joshua 16:2, 5"
+        }
+      ]
+    },
+    "jos16-n18": {
+      "marker": "p",
+      "kind": "ref",
+      "anchor": "Naarath",
+      "html": "<p class=\"note-refs\">1 Ch. 7. 28.</p>",
+      "citations": [
+        {
+          "book": "1CH",
+          "chapter": 7,
+          "verses": [
+            [
+              28,
+              28
+            ]
+          ],
+          "label": "1 Chronicles 7:28"
+        }
+      ]
+    },
+    "jos16-n19": {
+      "marker": "q",
+      "kind": "ref",
+      "anchor": "Jericho",
+      "html": "<p class=\"note-refs\">Nu. 33. 48. ch. 3. 16; 6. 1.</p>",
+      "citations": [
+        {
+          "book": "NUM",
+          "chapter": 33,
+          "verses": [
+            [
+              48,
+              48
+            ]
+          ],
+          "label": "Numbers 33:48"
+        },
+        {
+          "book": "JOS",
+          "chapter": 3,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Joshua 3:16"
+        },
+        {
+          "book": "JOS",
+          "chapter": 6,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Joshua 6:1"
+        }
+      ]
+    },
+    "jos16-n20": {
+      "marker": "r",
+      "kind": "ref",
+      "anchor": "Tappuah",
+      "html": "<p class=\"note-refs\">ch. 12. 17; 17. 8.</p>",
+      "citations": [
+        {
+          "book": "JOS",
+          "chapter": 12,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Joshua 12:17"
+        },
+        {
+          "book": "JOS",
+          "chapter": 17,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Joshua 17:8"
+        }
+      ]
+    },
+    "jos16-n21": {
+      "marker": "s",
+      "kind": "ref",
+      "anchor": "river",
+      "html": "<p class=\"note-refs\">ch. 17. 9; 19. 28.</p>",
+      "citations": [
+        {
+          "book": "JOS",
+          "chapter": 17,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Joshua 17:9"
+        },
+        {
+          "book": "JOS",
+          "chapter": 19,
+          "verses": [
+            [
+              28,
+              28
+            ]
+          ],
+          "label": "Joshua 19:28"
+        }
+      ]
+    },
+    "jos16-n22": {
+      "marker": "t",
+      "kind": "ref",
+      "anchor": "sea",
+      "html": "<p class=\"note-refs\">ver. 3, 6; ch. 15. 11, 12. Nu. 34. 5, 6.</p>",
+      "citations": [
+        {
+          "book": "JOS",
+          "chapter": 16,
+          "verses": [
+            [
+              3,
+              3
+            ],
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Joshua 16:3, 6"
+        },
+        {
+          "book": "JOS",
+          "chapter": 15,
+          "verses": [
+            [
+              11,
+              11
+            ],
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Joshua 15:11, 12"
+        },
+        {
+          "book": "NUM",
+          "chapter": 34,
+          "verses": [
+            [
+              5,
+              5
+            ],
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Numbers 34:5, 6"
+        }
+      ]
+    },
+    "jos16-n23": {
+      "marker": "u",
+      "kind": "ref",
+      "anchor": "separate",
+      "html": "<p class=\"note-refs\">ch. 17. 9.</p>",
+      "citations": [
+        {
+          "book": "JOS",
+          "chapter": 17,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Joshua 17:9"
+        }
+      ]
+    },
+    "jos16-n24": {
+      "marker": "x",
+      "kind": "ref",
+      "anchor": "they",
+      "html": "<p class=\"note-refs\">Ju. 1. 29. 1 Ki. 9. 16. ch. 15. 63. De. 7. 2, 16. Nu. 33. 52, 55.</p>",
+      "citations": [
+        {
+          "book": "JDG",
+          "chapter": 1,
+          "verses": [
+            [
+              29,
+              29
+            ]
+          ],
+          "label": "Judges 1:29"
+        },
+        {
+          "book": "1KI",
+          "chapter": 9,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "1 Kings 9:16"
+        },
+        {
+          "book": "JOS",
+          "chapter": 15,
+          "verses": [
+            [
+              63,
+              63
+            ]
+          ],
+          "label": "Joshua 15:63"
+        },
+        {
+          "book": "DEU",
+          "chapter": 7,
+          "verses": [
+            [
+              2,
+              2
+            ],
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Deuteronomy 7:2, 16"
+        },
+        {
+          "book": "NUM",
+          "chapter": 33,
+          "verses": [
+            [
+              52,
+              52
+            ],
+            [
+              55,
+              55
+            ]
+          ],
+          "label": "Numbers 33:52, 55"
+        }
+      ]
+    },
+    "jos16-n25": {
+      "marker": "y",
+      "kind": "ref",
+      "anchor": "Gezer",
+      "html": "<p class=\"note-refs\">ver. 3; ch. 10. 33; 21. 21.</p>",
+      "citations": [
+        {
+          "book": "JOS",
+          "chapter": 16,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Joshua 16:3"
+        },
+        {
+          "book": "JOS",
+          "chapter": 10,
+          "verses": [
+            [
+              33,
+              33
+            ]
+          ],
+          "label": "Joshua 10:33"
+        },
+        {
+          "book": "JOS",
+          "chapter": 21,
+          "verses": [
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "Joshua 21:21"
+        }
+      ]
+    }
+  },
+  "reflections": {
+    "title": "Chapter XVI. Reflections.",
+    "paragraphs": [],
+    "continues": false
+  },
+  "prev": 15,
+  "next": 17,
+  "source": {
+    "pages": "564"
+  },
+  "verseCommentary": {
+    "title": "CHAPTER XVI.",
+    "items": [
+      {
+        "heading": "[Ver. 5. The border of the children of Ephraim.",
+        "paragraphs": [
+          "This is confessedly one of the greatest geographical difficulties in the whole Bible: and our attempt at solution is offered with much diffidence. The commencing point is Ataroth-adar, which, as we learn from ch. 18. 13, was near to Nether Beth-horon, which was not far west of Jerusalem. Following the translation of Boothroyd—‘The boundary of their inheritance went on the east side of Ataroth-adar, to Upper Beth-horon; from which point the boundary, passing on the north side of Michmethah—which town we conceive to be situate in the southern and not in the northern border, according to the maps—extends westward to the Mediterranean. From the same point at Ataroth-adar, the boundary line eastward passes by Taanath-shiloh, turning a little way south, so as to leave it on the east, and reaching Janohah, resumes its easterly course by Ataroth, Naarath, Jericho, to Jordan. Then, omitting the eastern boundary, the Jordan, the line commences at Tappuah in the north, and passing on westward to Kanah, thence makes its way to the sea. C.]"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,531 @@
+{
+  "book": "Joshua",
+  "bookCode": "JOS",
+  "chapter": 20,
+  "chapterLabel": "XX",
+  "title": "Joshua 20",
+  "summary": "<b>1</b> God commandeth, <b>7</b> and the children of Israel appoint the six cities of refuge.",
+  "verses": [
+    {
+      "n": 1,
+      "html": "The LORD[[jos20-n01]] also spake unto Joshua, saying,"
+    },
+    {
+      "n": 2,
+      "html": "Speak to the children of Israel, saying, [[jos20-n02]]Appoint out for you cities of refuge, whereof I spake unto you by the hand of Moses:"
+    },
+    {
+      "n": 3,
+      "html": "That the slayer that killeth <em class=\"supplied\">any</em> person unawares <em class=\"supplied\">and</em> unwittingly[[jos20-n03]] may flee thither: and they shall be your refuge from the avenger of blood."
+    },
+    {
+      "n": 4,
+      "html": "And when he that doth flee unto one of those cities shall stand [[jos20-n04]]at the entering of the gate of the city, and shall declare his cause in the ears of the elders of that city, they shall [[jos20-n05]]take him into the city unto them, and give him a place, that he may dwell among them."
+    },
+    {
+      "n": 5,
+      "html": "And if the avenger of blood pursue after him, then they shall not deliver the slayer up into his hand; because he smote his neighbour unwittingly, and hated him not beforetime."
+    },
+    {
+      "n": 6,
+      "html": "And he shall dwell in that city, [[jos20-n06]]until he stand before the congregation for judgment, <em class=\"supplied\">and</em> until the death of the high priest that shall be in those days: then shall the slayer return, and come unto his own city, and unto his own house, unto the city from whence he fled."
+    },
+    {
+      "n": 7,
+      "html": "And they [[jos20-n07]]appointed [[jos20-n08]]Kedesh in Galilee in mount Naphtali, and Shechem in mount Ephraim, and Kirjath-arba, which <em class=\"supplied\">is</em> Hebron, in the mountain of Judah."
+    },
+    {
+      "n": 8,
+      "html": "And on the other side Jordan by Jericho eastward, [[jos20-n09]]they assigned Bezer in the wilderness upon the plain out of the tribe of Reuben, and Ramoth in Gilead out of the tribe of Gad, and Golan in Bashan out of the tribe of Manasseh."
+    },
+    {
+      "n": 9,
+      "html": "These were the cities appointed for all the children of Israel, and for the stranger that sojourneth among them, that whosoever killeth <em class=\"supplied\">any</em> person at unawares might flee thither,[[jos20-n10]] and not die by the hand of the avenger of blood, until he stood before the congregation.[[jos20-n11]]"
+    }
+  ],
+  "notes": {
+    "jos20-n01": {
+      "marker": "a",
+      "kind": "ref",
+      "anchor": "LORD",
+      "html": "<p class=\"note-refs\">ch. 5. 14; 1. 1, 2; 6. 2; 7. 10; 13. 1, 7.</p>",
+      "citations": [
+        {
+          "book": "JOS",
+          "chapter": 5,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Joshua 5:14"
+        },
+        {
+          "book": "JOS",
+          "chapter": 1,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Joshua 1:1, 2"
+        },
+        {
+          "book": "JOS",
+          "chapter": 6,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Joshua 6:2"
+        },
+        {
+          "book": "JOS",
+          "chapter": 7,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Joshua 7:10"
+        },
+        {
+          "book": "JOS",
+          "chapter": 13,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Joshua 13:1, 7"
+        }
+      ]
+    },
+    "jos20-n02": {
+      "marker": "b",
+      "kind": "ref",
+      "anchor": "Appoint",
+      "html": "<p class=\"note-refs\">Ex. 21. 13, 14. Nu. 35. 6, 11, 12, 14. De. 19. 2–6. He. 6. 18, 19. 1 Ti. 1. 13. Ro. 8. 1, 33, 34.</p>",
+      "citations": [
+        {
+          "book": "EXO",
+          "chapter": 21,
+          "verses": [
+            [
+              13,
+              13
+            ],
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Exodus 21:13, 14"
+        },
+        {
+          "book": "NUM",
+          "chapter": 35,
+          "verses": [
+            [
+              6,
+              6
+            ],
+            [
+              11,
+              11
+            ],
+            [
+              12,
+              12
+            ],
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Numbers 35:6, 11, 12, 14"
+        },
+        {
+          "book": "DEU",
+          "chapter": 19,
+          "verses": [
+            [
+              2,
+              6
+            ]
+          ],
+          "label": "Deuteronomy 19:2–6"
+        },
+        {
+          "book": "HEB",
+          "chapter": 6,
+          "verses": [
+            [
+              18,
+              18
+            ],
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Hebrews 6:18, 19"
+        },
+        {
+          "book": "1TI",
+          "chapter": 1,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "1 Timothy 1:13"
+        },
+        {
+          "book": "ROM",
+          "chapter": 8,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              33,
+              33
+            ],
+            [
+              34,
+              34
+            ]
+          ],
+          "label": "Romans 8:1, 33, 34"
+        }
+      ]
+    },
+    "jos20-n03": {
+      "marker": "1",
+      "kind": "note",
+      "anchor": "unwittingly",
+      "html": "<p>These words are not synonymous, but convey two very distinct meanings, appropriate to the occasion. ‘Unawares’ signifies <i>unexpectedly</i>, without previous plan to kill, while yet the act may be intentional—as if one in the dark, intending to give a salutary medicine, give instead a deleterious drug. ‘Unwittingly’ signifies that the action is done without <i>consciousness</i> that the injured person was in the way—as if one in the dark, necessitated to run speedily, believing his way clear, should inflict a deadly injury upon a child, of whose presence he was perfectly unconscious. The meanings, however, though distinct, may both meet in the same disaster, as in case of an injury inflicted by a person in the delirium of fever—C.</p>",
+      "citations": []
+    },
+    "jos20-n04": {
+      "marker": "c",
+      "kind": "note",
+      "anchor": "at",
+      "html": "<p>Job 5. 4. Je. 38. 7. He was tried by the elders of the city of refuge, and, if need were, also by those of his own city.</p>",
+      "citations": [
+        {
+          "book": "JOB",
+          "chapter": 5,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Job 5:4"
+        },
+        {
+          "book": "JER",
+          "chapter": 38,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Jeremiah 38:7"
+        }
+      ]
+    },
+    "jos20-n05": {
+      "marker": "d",
+      "kind": "reading",
+      "anchor": "take",
+      "html": "<p>Heb. <i>gather</i>, Nu. 11. 16. Ps. 26. 9.</p>",
+      "citations": [
+        {
+          "book": "NUM",
+          "chapter": 11,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Numbers 11:16"
+        },
+        {
+          "book": "PSA",
+          "chapter": 26,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Psalms 26:9"
+        }
+      ]
+    },
+    "jos20-n06": {
+      "marker": "e",
+      "kind": "ref",
+      "anchor": "until",
+      "html": "<p class=\"note-refs\">Nu. 35. 12, 24, 25. He. 7. 24, 25. Ps. 110. 4. Is. 45. 17. Jn. 8. 36.</p>",
+      "citations": [
+        {
+          "book": "NUM",
+          "chapter": 35,
+          "verses": [
+            [
+              12,
+              12
+            ],
+            [
+              24,
+              24
+            ],
+            [
+              25,
+              25
+            ]
+          ],
+          "label": "Numbers 35:12, 24, 25"
+        },
+        {
+          "book": "HEB",
+          "chapter": 7,
+          "verses": [
+            [
+              24,
+              24
+            ],
+            [
+              25,
+              25
+            ]
+          ],
+          "label": "Hebrews 7:24, 25"
+        },
+        {
+          "book": "PSA",
+          "chapter": 110,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Psalms 110:4"
+        },
+        {
+          "book": "ISA",
+          "chapter": 45,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Isaiah 45:17"
+        },
+        {
+          "book": "JHN",
+          "chapter": 8,
+          "verses": [
+            [
+              36,
+              36
+            ]
+          ],
+          "label": "John 8:36"
+        }
+      ]
+    },
+    "jos20-n07": {
+      "marker": "2",
+      "kind": "reading",
+      "anchor": "appointed",
+      "html": "<p>Heb. <i>sanctified</i>.</p>",
+      "citations": []
+    },
+    "jos20-n08": {
+      "marker": "f",
+      "kind": "ref",
+      "anchor": "Kedesh",
+      "html": "<p class=\"note-refs\">De. 19. 3, 7. ch. 21. 13, 21, 32. Ge. 33. 19. Lu. 1. 39.</p>",
+      "citations": [
+        {
+          "book": "DEU",
+          "chapter": 19,
+          "verses": [
+            [
+              3,
+              3
+            ],
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Deuteronomy 19:3, 7"
+        },
+        {
+          "book": "JOS",
+          "chapter": 21,
+          "verses": [
+            [
+              13,
+              13
+            ],
+            [
+              21,
+              21
+            ],
+            [
+              32,
+              32
+            ]
+          ],
+          "label": "Joshua 21:13, 21, 32"
+        },
+        {
+          "book": "GEN",
+          "chapter": 33,
+          "verses": [
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Genesis 33:19"
+        },
+        {
+          "book": "LUK",
+          "chapter": 1,
+          "verses": [
+            [
+              39,
+              39
+            ]
+          ],
+          "label": "Luke 1:39"
+        }
+      ]
+    },
+    "jos20-n09": {
+      "marker": "g",
+      "kind": "note",
+      "anchor": "they",
+      "html": "<p>De. 4. 43. 1 Ch. 6. 78, 80. ch. 21. 27, 36, 38. Their names signify, Kedesh, <i>holiness</i>; Shechem, <i>shoulder</i>; Hebron, <i>fellowship</i>; Bezer, <i>fortress</i>; Ramoth, <i>elevation</i>; Golan, <i>manifestation or joy</i>.</p>",
+      "citations": [
+        {
+          "book": "DEU",
+          "chapter": 4,
+          "verses": [
+            [
+              43,
+              43
+            ]
+          ],
+          "label": "Deuteronomy 4:43"
+        },
+        {
+          "book": "1CH",
+          "chapter": 6,
+          "verses": [
+            [
+              78,
+              78
+            ],
+            [
+              80,
+              80
+            ]
+          ],
+          "label": "1 Chronicles 6:78, 80"
+        },
+        {
+          "book": "JOS",
+          "chapter": 21,
+          "verses": [
+            [
+              27,
+              27
+            ],
+            [
+              36,
+              36
+            ],
+            [
+              38,
+              38
+            ]
+          ],
+          "label": "Joshua 21:27, 36, 38"
+        }
+      ]
+    },
+    "jos20-n10": {
+      "marker": "3",
+      "kind": "note",
+      "anchor": "thither",
+      "html": "<p>For the uses of these cities in criminal law, together with their typical character, see note on Nu. 35. 6. It is useless to describe their positions, as they cannot be comprehended without a map, and those who are furnished with that important companion to the study of the Bible do not need descriptions. It is, however, important to observe, that they were so dispersed throughout the land, that the manslayer in any part of the land might reach one of them in twelve hours or less.—C.</p>",
+      "citations": [
+        {
+          "book": "NUM",
+          "chapter": 35,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Numbers 35:6"
+        }
+      ]
+    },
+    "jos20-n11": {
+      "marker": "4",
+      "kind": "note",
+      "anchor": "congregation",
+      "html": "<p>And was condemned as a murderer.</p>",
+      "citations": []
+    }
+  },
+  "reflections": {
+    "title": "Chapter XX. Reflections.",
+    "paragraphs": [
+      "In these cities let me behold Jesus, God’s holy One, made of God unto us sanctification; Jesus, on whose shoulder the government is laid, and who bears and carries his people on his everlasting arms; Jesus, through whom we have access to and fellowship with God, even the Father; Jesus, our stronghold, to such as trust in him; Jesus, our elevated Propitiation and exalted Prince and Saviour; Jesus, who was made manifest in the flesh, that he might be our joy and consolation.",
+      "Let me behold him as a divinely appointed, a near, an accessible, ever-open, large, well furnished, and eternally safe refuge from the power and deep guilt of sin, the destructive and awful remorse of sin, the fury of a raging devil, and the ruinous challenges of a guilty conscience—a refuge to sinners of mankind, who have ignorantly, and in unbelief, spiritually murdered themselves, their neighbours, and even the great God their Saviour!",
+      "And, oh, what profitable instruction and complete peace we have in him! Haste then, my soul; escape to him for thy life; tarry not in all the plain, lest the avenger of blood overtake thee. And never, never, while Jesus our great High-priest lives, dare to be found without."
+    ],
+    "continues": false
+  },
+  "prev": 19,
+  "next": 21,
+  "source": {
+    "pages": "592-593"
+  },
+  "verseCommentary": {
+    "title": "CHAPTER XX.",
+    "items": []
+  }
+}

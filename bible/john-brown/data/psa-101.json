@@ -1,0 +1,924 @@
+{
+  "book": "Psalms",
+  "bookCode": "PSA",
+  "chapter": 101,
+  "chapterLabel": "CI",
+  "title": "Psalms 101",
+  "summary": "David maketh a vow and profession of godliness.",
+  "verses": [
+    {
+      "n": 1,
+      "html": "I will [[psa101-n01]]sing of mercy and judgment: unto thee, O LORD, will I sing."
+    },
+    {
+      "n": 2,
+      "html": "I[[psa101-n02]] will behave myself wisely in a perfect way. [[psa101-n03]]O when wilt thou come unto me? [[psa101-n04]]I will walk within my house with a perfect heart."
+    },
+    {
+      "n": 3,
+      "html": "I[[psa101-n05]] will set no wicked thing[[psa101-n06]] before mine eyes: I [[psa101-n07]]hate the work of them that [[psa101-n08]]turn aside; <em class=\"supplied\">it</em> shall not cleave to me."
+    },
+    {
+      "n": 4,
+      "html": "A[[psa101-n09]] froward heart shall depart from me; I will not [[psa101-n10]]know[[psa101-n11]] a wicked <em class=\"supplied\">person</em>."
+    },
+    {
+      "n": 5,
+      "html": "Whoso[[psa101-n12]] privily slandereth his neighbour, him will I cut off:[[psa101-n13]] him [[psa101-n14]]that hath an high look, and a proud heart, will not I suffer."
+    },
+    {
+      "n": 6,
+      "html": "Mine[[psa101-n15]] eyes <em class=\"supplied\">shall be</em> upon the faithful of the land, that they may dwell with me: he that walketh in a perfect way,[[psa101-n16]] he shall serve me."
+    },
+    {
+      "n": 7,
+      "html": "He[[psa101-n17]] that worketh deceit shall not dwell within my house: he that telleth lies shall not tarry in my sight.[[psa101-n18]]"
+    },
+    {
+      "n": 8,
+      "html": "I[[psa101-n19]] will early destroy all the wicked of the land;[[psa101-n20]] that I may cut off all wicked doers from the [[psa101-n21]]city of the LORD."
+    }
+  ],
+  "notes": {
+    "psa101-n01": {
+      "marker": "a",
+      "kind": "ref",
+      "anchor": "sing",
+      "html": "<p class=\"note-refs\">Ps. 89. 1; 48. 11; 97. 8; 103. 1–17; 105. 1–45; 107. 1–42. Re. 15. 3, 4; 19. 1–7.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 89,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Psalms 89:1"
+        },
+        {
+          "book": "PSA",
+          "chapter": 48,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Psalms 48:11"
+        },
+        {
+          "book": "PSA",
+          "chapter": 97,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Psalms 97:8"
+        },
+        {
+          "book": "PSA",
+          "chapter": 103,
+          "verses": [
+            [
+              1,
+              17
+            ]
+          ],
+          "label": "Psalms 103:1–17"
+        },
+        {
+          "book": "PSA",
+          "chapter": 105,
+          "verses": [
+            [
+              1,
+              45
+            ]
+          ],
+          "label": "Psalms 105:1–45"
+        },
+        {
+          "book": "PSA",
+          "chapter": 107,
+          "verses": [
+            [
+              1,
+              42
+            ]
+          ],
+          "label": "Psalms 107:1–42"
+        },
+        {
+          "book": "REV",
+          "chapter": 15,
+          "verses": [
+            [
+              3,
+              3
+            ],
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Revelation 15:3, 4"
+        },
+        {
+          "book": "REV",
+          "chapter": 19,
+          "verses": [
+            [
+              1,
+              7
+            ]
+          ],
+          "label": "Revelation 19:1–7"
+        }
+      ]
+    },
+    "psa101-n02": {
+      "marker": "b",
+      "kind": "ref",
+      "anchor": "I",
+      "html": "<p class=\"note-refs\">1 Sa. 18. 14. Ps. 75. 2.</p>",
+      "citations": [
+        {
+          "book": "1SA",
+          "chapter": 18,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "1 Samuel 18:14"
+        },
+        {
+          "book": "PSA",
+          "chapter": 75,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Psalms 75:2"
+        }
+      ]
+    },
+    "psa101-n03": {
+      "marker": "c",
+      "kind": "ref",
+      "anchor": "O",
+      "html": "<p class=\"note-refs\">Ps. 40. 17; 70. 5; 143. 7.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 40,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Psalms 40:17"
+        },
+        {
+          "book": "PSA",
+          "chapter": 70,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Psalms 70:5"
+        },
+        {
+          "book": "PSA",
+          "chapter": 143,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Psalms 143:7"
+        }
+      ]
+    },
+    "psa101-n04": {
+      "marker": "d",
+      "kind": "ref",
+      "anchor": "I",
+      "html": "<p class=\"note-refs\">1 Ki. 9. 4. 2 Sa. 23. 3. 1 Ti. 3. 4, 5.</p>",
+      "citations": [
+        {
+          "book": "1KI",
+          "chapter": 9,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "1 Kings 9:4"
+        },
+        {
+          "book": "2SA",
+          "chapter": 23,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "2 Samuel 23:3"
+        },
+        {
+          "book": "1TI",
+          "chapter": 3,
+          "verses": [
+            [
+              4,
+              4
+            ],
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "1 Timothy 3:4, 5"
+        }
+      ]
+    },
+    "psa101-n05": {
+      "marker": "e",
+      "kind": "ref",
+      "anchor": "I",
+      "html": "<p class=\"note-refs\">Is. 33. 15. Job 31. 1. Ps. 39. 1; 18. 21–23.</p>",
+      "citations": [
+        {
+          "book": "ISA",
+          "chapter": 33,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Isaiah 33:15"
+        },
+        {
+          "book": "JOB",
+          "chapter": 31,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Job 31:1"
+        },
+        {
+          "book": "PSA",
+          "chapter": 39,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Psalms 39:1"
+        },
+        {
+          "book": "PSA",
+          "chapter": 18,
+          "verses": [
+            [
+              21,
+              23
+            ]
+          ],
+          "label": "Psalms 18:21–23"
+        }
+      ]
+    },
+    "psa101-n06": {
+      "marker": "1",
+      "kind": "reading",
+      "anchor": "thing",
+      "html": "<p>Heb. <i>thing of Belial</i>.</p>",
+      "citations": []
+    },
+    "psa101-n07": {
+      "marker": "g",
+      "kind": "ref",
+      "anchor": "hate",
+      "html": "<p class=\"note-refs\">Ps. 97. 10; 119. 104, 113.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 97,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Psalms 97:10"
+        },
+        {
+          "book": "PSA",
+          "chapter": 119,
+          "verses": [
+            [
+              104,
+              104
+            ],
+            [
+              113,
+              113
+            ]
+          ],
+          "label": "Psalms 119:104, 113"
+        }
+      ]
+    },
+    "psa101-n08": {
+      "marker": "h",
+      "kind": "ref",
+      "anchor": "turn",
+      "html": "<p class=\"note-refs\">Ps. 125. 5; 78. 57.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 125,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Psalms 125:5"
+        },
+        {
+          "book": "PSA",
+          "chapter": 78,
+          "verses": [
+            [
+              57,
+              57
+            ]
+          ],
+          "label": "Psalms 78:57"
+        }
+      ]
+    },
+    "psa101-n09": {
+      "marker": "i",
+      "kind": "ref",
+      "anchor": "A",
+      "html": "<p class=\"note-refs\">Pr. 2. 12, 15; 3. 32. Ps. 18. 26. De. 32. 20.</p>",
+      "citations": [
+        {
+          "book": "PRO",
+          "chapter": 2,
+          "verses": [
+            [
+              12,
+              12
+            ],
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Proverbs 2:12, 15"
+        },
+        {
+          "book": "PRO",
+          "chapter": 3,
+          "verses": [
+            [
+              32,
+              32
+            ]
+          ],
+          "label": "Proverbs 3:32"
+        },
+        {
+          "book": "PSA",
+          "chapter": 18,
+          "verses": [
+            [
+              26,
+              26
+            ]
+          ],
+          "label": "Psalms 18:26"
+        },
+        {
+          "book": "DEU",
+          "chapter": 32,
+          "verses": [
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Deuteronomy 32:20"
+        }
+      ]
+    },
+    "psa101-n10": {
+      "marker": "j",
+      "kind": "ref",
+      "anchor": "know",
+      "html": "<p class=\"note-refs\">1 Co. 15. 33. Ps. 6. 8; 119. 115. Pr. 6. 9. Mat. 7. 23.</p>",
+      "citations": [
+        {
+          "book": "1CO",
+          "chapter": 15,
+          "verses": [
+            [
+              33,
+              33
+            ]
+          ],
+          "label": "1 Corinthians 15:33"
+        },
+        {
+          "book": "PSA",
+          "chapter": 6,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Psalms 6:8"
+        },
+        {
+          "book": "PSA",
+          "chapter": 119,
+          "verses": [
+            [
+              115,
+              115
+            ]
+          ],
+          "label": "Psalms 119:115"
+        },
+        {
+          "book": "PRO",
+          "chapter": 6,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Proverbs 6:9"
+        },
+        {
+          "book": "MAT",
+          "chapter": 7,
+          "verses": [
+            [
+              23,
+              23
+            ]
+          ],
+          "label": "Matthew 7:23"
+        }
+      ]
+    },
+    "psa101-n11": {
+      "marker": "2",
+      "kind": "note",
+      "anchor": "know",
+      "html": "<p><i>Know</i>—I will not acknowledge as mine any hypocritical pretender to Christianity, Mat. 7. 23.—C.</p>",
+      "citations": [
+        {
+          "book": "MAT",
+          "chapter": 7,
+          "verses": [
+            [
+              23,
+              23
+            ]
+          ],
+          "label": "Matthew 7:23"
+        }
+      ]
+    },
+    "psa101-n12": {
+      "marker": "k",
+      "kind": "ref",
+      "anchor": "Whoso",
+      "html": "<p class=\"note-refs\">Pr. 25. 23. 1 Co. 5. 11.</p>",
+      "citations": [
+        {
+          "book": "PRO",
+          "chapter": 25,
+          "verses": [
+            [
+              23,
+              23
+            ]
+          ],
+          "label": "Proverbs 25:23"
+        },
+        {
+          "book": "1CO",
+          "chapter": 5,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "1 Corinthians 5:11"
+        }
+      ]
+    },
+    "psa101-n13": {
+      "marker": "3",
+      "kind": "note",
+      "anchor": "off",
+      "html": "<p><i>Cut off</i>—excommunicate from my church, and exclude from my kingdom, 2 Co. 12. 20; 13. 2. Re. 22. 15.—C.</p>",
+      "citations": [
+        {
+          "book": "2CO",
+          "chapter": 12,
+          "verses": [
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "2 Corinthians 12:20"
+        },
+        {
+          "book": "2CO",
+          "chapter": 13,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "2 Corinthians 13:2"
+        },
+        {
+          "book": "REV",
+          "chapter": 22,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Revelation 22:15"
+        }
+      ]
+    },
+    "psa101-n14": {
+      "marker": "l",
+      "kind": "ref",
+      "anchor": "that",
+      "html": "<p class=\"note-refs\">Pr. 6. 16–19; 30. 13. Ps. 138. 6. Job 40. 11, 12.</p>",
+      "citations": [
+        {
+          "book": "PRO",
+          "chapter": 6,
+          "verses": [
+            [
+              16,
+              19
+            ]
+          ],
+          "label": "Proverbs 6:16–19"
+        },
+        {
+          "book": "PRO",
+          "chapter": 30,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "Proverbs 30:13"
+        },
+        {
+          "book": "PSA",
+          "chapter": 138,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Psalms 138:6"
+        },
+        {
+          "book": "JOB",
+          "chapter": 40,
+          "verses": [
+            [
+              11,
+              11
+            ],
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Job 40:11, 12"
+        }
+      ]
+    },
+    "psa101-n15": {
+      "marker": "n",
+      "kind": "ref",
+      "anchor": "Mine",
+      "html": "<p class=\"note-refs\">Ps. 15. 4; 119. 63. Ro. 13. 4. Re. 17. 14.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 15,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Psalms 15:4"
+        },
+        {
+          "book": "PSA",
+          "chapter": 119,
+          "verses": [
+            [
+              63,
+              63
+            ]
+          ],
+          "label": "Psalms 119:63"
+        },
+        {
+          "book": "ROM",
+          "chapter": 13,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Romans 13:4"
+        },
+        {
+          "book": "REV",
+          "chapter": 17,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Revelation 17:14"
+        }
+      ]
+    },
+    "psa101-n16": {
+      "marker": "4",
+      "kind": "reading",
+      "anchor": "way",
+      "html": "<p>Or, <i>perfect in the way</i>, Ps. 119. 1.—[That is, he that walketh in Christ Jesus, the only way to the Father. Col. 2. 6.—C.]</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 119,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Psalms 119:1"
+        },
+        {
+          "book": "COL",
+          "chapter": 2,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Colossians 2:6"
+        }
+      ]
+    },
+    "psa101-n17": {
+      "marker": "o",
+      "kind": "ref",
+      "anchor": "He",
+      "html": "<p class=\"note-refs\">Ps. 55. 3; 58. 2, 3. Pr. 29. 12; 20. 8, 26; 16. 12. Re. 21. 27.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 55,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Psalms 55:3"
+        },
+        {
+          "book": "PSA",
+          "chapter": 58,
+          "verses": [
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Psalms 58:2, 3"
+        },
+        {
+          "book": "PRO",
+          "chapter": 29,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Proverbs 29:12"
+        },
+        {
+          "book": "PRO",
+          "chapter": 20,
+          "verses": [
+            [
+              8,
+              8
+            ],
+            [
+              26,
+              26
+            ]
+          ],
+          "label": "Proverbs 20:8, 26"
+        },
+        {
+          "book": "PRO",
+          "chapter": 16,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Proverbs 16:12"
+        },
+        {
+          "book": "REV",
+          "chapter": 21,
+          "verses": [
+            [
+              27,
+              27
+            ]
+          ],
+          "label": "Revelation 21:27"
+        }
+      ]
+    },
+    "psa101-n18": {
+      "marker": "5",
+      "kind": "reading",
+      "anchor": "sight",
+      "html": "<p>Heb. <i>shall not be established</i>.</p>",
+      "citations": []
+    },
+    "psa101-n19": {
+      "marker": "p",
+      "kind": "ref",
+      "anchor": "I",
+      "html": "<p class=\"note-refs\">Ps. 75. 10. Je. 21. 12.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 75,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Psalms 75:10"
+        },
+        {
+          "book": "JER",
+          "chapter": 21,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Jeremiah 21:12"
+        }
+      ]
+    },
+    "psa101-n20": {
+      "marker": "6",
+      "kind": "note",
+      "anchor": "land",
+      "html": "<p>This resolve can be true in the lips of Christ alone; and though wicked men deem him ‘slack concerning his promise,’ his promise will be fulfilled at a time they think not of.—C.</p>",
+      "citations": []
+    },
+    "psa101-n21": {
+      "marker": "q",
+      "kind": "ref",
+      "anchor": "city",
+      "html": "<p class=\"note-refs\">Ps. 48. 2, 8. 2 Ch. 6. 6. Ho. 9. 3.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 48,
+          "verses": [
+            [
+              2,
+              2
+            ],
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Psalms 48:2, 8"
+        },
+        {
+          "book": "2CH",
+          "chapter": 6,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "2 Chronicles 6:6"
+        },
+        {
+          "book": "HOS",
+          "chapter": 9,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Hosea 9:3"
+        }
+      ]
+    }
+  },
+  "verseCommentary": {
+    "title": "PSALM CI.",
+    "items": [
+      {
+        "heading": "Ver. 2.",
+        "paragraphs": [
+          "In a perfect way . . . with a perfect heart. Surely he that so resolves, if he do it not in self-ignorance, as Peter resolved never to forsake his Master, must be the Christ. C.—This is a noble resolution, well worthy of ‘the man after God’s own heart.’ Wisdom, divine wisdom, should guide him in everything. His principles and motives would be wise; his conduct and acts in all the relations of life, private as well as public, would be regulated by wisdom; his words and his very thoughts would be wise; his companions and friends would be selected wisely. In the verses which follow, the psalmist shows how he was resolved to carry out his noble resolution. What a lesson does this psalm teach us! P."
+        ]
+      }
+    ]
+  },
+  "reflections": {
+    "title": "Chapter CI. Reflections.",
+    "paragraphs": [
+      "The lot of saints on earth is a strange mixture of mercies and judgments. But all of them, taken in their connection and tendency, are to be improved as matter of praise and thanksgiving. Fellowship with and influences from God must strengthen and animate us to every holy practice. Serious godliness is the most substantial wisdom; and to act for God in the religious management of families, kingdoms, or in other relative stations, is a noted branch of it. With the utmost care ought men, by whatever power they have, to discourage everything wicked, and to encourage everything virtuous and holy. But it is in vain to attempt instructing or reforming others if we do not set them an example in our own practice."
+    ],
+    "continues": false
+  },
+  "prev": 100,
+  "next": 102,
+  "source": {
+    "pages": "1052-1053"
+  }
+}

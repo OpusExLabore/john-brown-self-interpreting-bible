@@ -1,0 +1,1040 @@
+{
+  "book": "Psalms",
+  "bookCode": "PSA",
+  "chapter": 4,
+  "chapterLabel": "IV",
+  "title": "Psalms 4",
+  "summary": "<b>1</b> David prayeth God to hear him. <b>2</b> He reproveth and exhorteth his enemies. <b>6</b> Man’s happiness consisteth in God’s favour.",
+  "verses": [
+    {
+      "n": 1,
+      "html": "Hear me when I call, O [[psa4-n01]]God of my righteousness:[[psa4-n02]] thou [[psa4-n03]]hast enlarged me <em class=\"supplied\">when I was</em> in distress;[[psa4-n04]] have mercy upon me,[[psa4-n05]] and hear my prayer."
+    },
+    {
+      "n": 2,
+      "html": "O ye [[psa4-n06]]sons of men, how long <em class=\"supplied\">will ye turn</em> my [[psa4-n07]]glory[[psa4-n08]] into shame? <em class=\"supplied\">how long</em> [[psa4-n09]]will ye love vanity, <em class=\"supplied\">and</em> seek after leasing? Selah."
+    },
+    {
+      "n": 3,
+      "html": "But know that the LORD [[psa4-n10]]hath set apart him that is godly for himself: the LORD [[psa4-n11]]will hear when I call unto him."
+    },
+    {
+      "n": 4,
+      "html": "Stand[[psa4-n12]] in awe, and sin not: [[psa4-n13]]commune with your own heart upon your bed, and be still. Selah."
+    },
+    {
+      "n": 5,
+      "html": "Offer [[psa4-n14]]the sacrifices of righteousness, and put[[psa4-n15]] your trust in the LORD."
+    },
+    {
+      "n": 6,
+      "html": "<em class=\"supplied\">There be</em> [[psa4-n16]]many that say, Who will shew us <em class=\"supplied\">any</em> good? LORD, [[psa4-n17]]lift thou up the light of thy countenance upon us."
+    },
+    {
+      "n": 7,
+      "html": "Thou [[psa4-n18]]hast put gladness in my heart, more than in the time <em class=\"supplied\">that</em> their corn and their wine increased."
+    },
+    {
+      "n": 8,
+      "html": "I [[psa4-n19]]will both lay me down in peace, and sleep: for thou, LORD, only makest me dwell in safety."
+    }
+  ],
+  "notes": {
+    "psa4-n01": {
+      "marker": "b",
+      "kind": "ref",
+      "anchor": "God",
+      "html": "<p class=\"note-refs\">Jn. 1. 29. 2 Co. 5. 21. Ps. 26. 1, 2. Is. 45. 24.</p>",
+      "citations": [
+        {
+          "book": "JHN",
+          "chapter": 1,
+          "verses": [
+            [
+              29,
+              29
+            ]
+          ],
+          "label": "John 1:29"
+        },
+        {
+          "book": "2CO",
+          "chapter": 5,
+          "verses": [
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "2 Corinthians 5:21"
+        },
+        {
+          "book": "PSA",
+          "chapter": 26,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Psalms 26:1, 2"
+        },
+        {
+          "book": "ISA",
+          "chapter": 45,
+          "verses": [
+            [
+              24,
+              24
+            ]
+          ],
+          "label": "Isaiah 45:24"
+        }
+      ]
+    },
+    "psa4-n02": {
+      "marker": "2",
+      "kind": "note",
+      "anchor": "righteousness",
+      "html": "<p>None but Christ hath righteousness (comp. Ro. 3. 10, with 5. 17), therefore he who can call upon the ‘God of his righteousness’ is Christ.—C.</p>",
+      "citations": [
+        {
+          "book": "ROM",
+          "chapter": 3,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Romans 3:10"
+        },
+        {
+          "book": "ROM",
+          "chapter": 3,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Romans 3:17"
+        }
+      ]
+    },
+    "psa4-n03": {
+      "marker": "c",
+      "kind": "ref",
+      "anchor": "hast",
+      "html": "<p class=\"note-refs\">Job 36. 16. Ps. 18. 19; 40. 1–3; 116. 16.</p>",
+      "citations": [
+        {
+          "book": "JOB",
+          "chapter": 36,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Job 36:16"
+        },
+        {
+          "book": "PSA",
+          "chapter": 18,
+          "verses": [
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Psalms 18:19"
+        },
+        {
+          "book": "PSA",
+          "chapter": 40,
+          "verses": [
+            [
+              1,
+              3
+            ]
+          ],
+          "label": "Psalms 40:1–3"
+        },
+        {
+          "book": "PSA",
+          "chapter": 116,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Psalms 116:16"
+        }
+      ]
+    },
+    "psa4-n04": {
+      "marker": "3",
+      "kind": "note",
+      "anchor": "distress",
+      "html": "<p>The psalmist has had experience of divine mercy and power exercised on his behalf. Past experience begets present confidence, and in the sequel he predicts his triumph.—P.</p>",
+      "citations": []
+    },
+    "psa4-n05": {
+      "marker": "4",
+      "kind": "reading",
+      "anchor": "me",
+      "html": "<p>Or, <i>be gracious unto me</i>, Ps. 57. 1–3; 56. 1; 106. 4, 5.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 57,
+          "verses": [
+            [
+              1,
+              3
+            ]
+          ],
+          "label": "Psalms 57:1–3"
+        },
+        {
+          "book": "PSA",
+          "chapter": 56,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Psalms 56:1"
+        },
+        {
+          "book": "PSA",
+          "chapter": 106,
+          "verses": [
+            [
+              4,
+              4
+            ],
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Psalms 106:4, 5"
+        }
+      ]
+    },
+    "psa4-n06": {
+      "marker": "d",
+      "kind": "ref",
+      "anchor": "sons",
+      "html": "<p class=\"note-refs\">Ps. 58. 1; 82. 1, 6.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 58,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Psalms 58:1"
+        },
+        {
+          "book": "PSA",
+          "chapter": 82,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Psalms 82:1, 6"
+        }
+      ]
+    },
+    "psa4-n07": {
+      "marker": "e",
+      "kind": "ref",
+      "anchor": "glory",
+      "html": "<p class=\"note-refs\">Ps. 3. 3; 30. 12. Job 29. 20.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 3,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Psalms 3:3"
+        },
+        {
+          "book": "PSA",
+          "chapter": 30,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Psalms 30:12"
+        },
+        {
+          "book": "JOB",
+          "chapter": 29,
+          "verses": [
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Job 29:20"
+        }
+      ]
+    },
+    "psa4-n08": {
+      "marker": "5",
+      "kind": "note",
+      "anchor": "glory",
+      "html": "<p>The glory of Christ was his Godhead manifested in the flesh (Jn. 17. 5), with the ministration of the Spirit promised to his church, 2 Co. 3. 7. The shame was the cross to which he was condemned, and which is still an object of reproach to Jew and Gentile, 1 Co. 1. 23. He. 12. 2, 13, 14.—C.</p>",
+      "citations": [
+        {
+          "book": "JHN",
+          "chapter": 17,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "John 17:5"
+        },
+        {
+          "book": "2CO",
+          "chapter": 3,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "2 Corinthians 3:7"
+        },
+        {
+          "book": "1CO",
+          "chapter": 1,
+          "verses": [
+            [
+              23,
+              23
+            ]
+          ],
+          "label": "1 Corinthians 1:23"
+        },
+        {
+          "book": "HEB",
+          "chapter": 12,
+          "verses": [
+            [
+              2,
+              2
+            ],
+            [
+              13,
+              13
+            ],
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Hebrews 12:2, 13, 14"
+        }
+      ]
+    },
+    "psa4-n09": {
+      "marker": "g",
+      "kind": "ref",
+      "anchor": "will",
+      "html": "<p class=\"note-refs\">Jonah 2. 8. Ps. 2. 1, 2.</p>",
+      "citations": [
+        {
+          "book": "JON",
+          "chapter": 2,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Jonah 2:8"
+        },
+        {
+          "book": "PSA",
+          "chapter": 2,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Psalms 2:1, 2"
+        }
+      ]
+    },
+    "psa4-n10": {
+      "marker": "h",
+      "kind": "ref",
+      "anchor": "hath",
+      "html": "<p class=\"note-refs\">2 Ti. 2. 19. 2 Sa. 7. 16. Ex. 33. 16. 2 Ch. 16. 9. Ep. 1. 4.</p>",
+      "citations": [
+        {
+          "book": "2TI",
+          "chapter": 2,
+          "verses": [
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "2 Timothy 2:19"
+        },
+        {
+          "book": "2SA",
+          "chapter": 7,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "2 Samuel 7:16"
+        },
+        {
+          "book": "EXO",
+          "chapter": 33,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Exodus 33:16"
+        },
+        {
+          "book": "2CH",
+          "chapter": 16,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "2 Chronicles 16:9"
+        },
+        {
+          "book": "EPH",
+          "chapter": 1,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Ephesians 1:4"
+        }
+      ]
+    },
+    "psa4-n11": {
+      "marker": "i",
+      "kind": "ref",
+      "anchor": "will",
+      "html": "<p class=\"note-refs\">Ps. 3. 4; 34. 4, 6, 15.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 3,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Psalms 3:4"
+        },
+        {
+          "book": "PSA",
+          "chapter": 34,
+          "verses": [
+            [
+              4,
+              4
+            ],
+            [
+              6,
+              6
+            ],
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Psalms 34:4, 6, 15"
+        }
+      ]
+    },
+    "psa4-n12": {
+      "marker": "j",
+      "kind": "ref",
+      "anchor": "Stand",
+      "html": "<p class=\"note-refs\">Ep. 4. 26. Je. 5. 22.</p>",
+      "citations": [
+        {
+          "book": "EPH",
+          "chapter": 4,
+          "verses": [
+            [
+              26,
+              26
+            ]
+          ],
+          "label": "Ephesians 4:26"
+        },
+        {
+          "book": "JER",
+          "chapter": 5,
+          "verses": [
+            [
+              22,
+              22
+            ]
+          ],
+          "label": "Jeremiah 5:22"
+        }
+      ]
+    },
+    "psa4-n13": {
+      "marker": "k",
+      "kind": "ref",
+      "anchor": "commune",
+      "html": "<p class=\"note-refs\">Ps. 77. 6; 63. 6. 2 Co. 1. 3–5.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 77,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Psalms 77:6"
+        },
+        {
+          "book": "PSA",
+          "chapter": 63,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Psalms 63:6"
+        },
+        {
+          "book": "2CO",
+          "chapter": 1,
+          "verses": [
+            [
+              3,
+              5
+            ]
+          ],
+          "label": "2 Corinthians 1:3–5"
+        }
+      ]
+    },
+    "psa4-n14": {
+      "marker": "l",
+      "kind": "ref",
+      "anchor": "the",
+      "html": "<p class=\"note-refs\">Ps. 50. 14; 51. 19. De. 33. 19. Mal. 1. 11, 14. Is. 61. 8.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 50,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Psalms 50:14"
+        },
+        {
+          "book": "PSA",
+          "chapter": 51,
+          "verses": [
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Psalms 51:19"
+        },
+        {
+          "book": "DEU",
+          "chapter": 33,
+          "verses": [
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Deuteronomy 33:19"
+        },
+        {
+          "book": "MAL",
+          "chapter": 1,
+          "verses": [
+            [
+              11,
+              11
+            ],
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Malachi 1:11, 14"
+        },
+        {
+          "book": "ISA",
+          "chapter": 61,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Isaiah 61:8"
+        }
+      ]
+    },
+    "psa4-n15": {
+      "marker": "n",
+      "kind": "ref",
+      "anchor": "put",
+      "html": "<p class=\"note-refs\">Ps. 2. 12; 115. 9–15. Is. 26. 4. Job 13. 15.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 2,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Psalms 2:12"
+        },
+        {
+          "book": "PSA",
+          "chapter": 115,
+          "verses": [
+            [
+              9,
+              15
+            ]
+          ],
+          "label": "Psalms 115:9–15"
+        },
+        {
+          "book": "ISA",
+          "chapter": 26,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Isaiah 26:4"
+        },
+        {
+          "book": "JOB",
+          "chapter": 13,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Job 13:15"
+        }
+      ]
+    },
+    "psa4-n16": {
+      "marker": "o",
+      "kind": "ref",
+      "anchor": "many",
+      "html": "<p class=\"note-refs\">Phi. 3. 18, 19; 2. 21. Ps. 17. 14.</p>",
+      "citations": [
+        {
+          "book": "PHP",
+          "chapter": 3,
+          "verses": [
+            [
+              18,
+              18
+            ],
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Philippians 3:18, 19"
+        },
+        {
+          "book": "PHP",
+          "chapter": 2,
+          "verses": [
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "Philippians 2:21"
+        },
+        {
+          "book": "PSA",
+          "chapter": 17,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Psalms 17:14"
+        }
+      ]
+    },
+    "psa4-n17": {
+      "marker": "p",
+      "kind": "ref",
+      "anchor": "lift",
+      "html": "<p class=\"note-refs\">Ps. 80. 3, 7, 19; 119. 135; 21. 6; 44. 3; 67. 1. Nu. 6. 25, 26. Job 29. 3.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 80,
+          "verses": [
+            [
+              3,
+              3
+            ],
+            [
+              7,
+              7
+            ],
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Psalms 80:3, 7, 19"
+        },
+        {
+          "book": "PSA",
+          "chapter": 119,
+          "verses": [
+            [
+              135,
+              135
+            ]
+          ],
+          "label": "Psalms 119:135"
+        },
+        {
+          "book": "PSA",
+          "chapter": 21,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Psalms 21:6"
+        },
+        {
+          "book": "PSA",
+          "chapter": 44,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Psalms 44:3"
+        },
+        {
+          "book": "PSA",
+          "chapter": 67,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Psalms 67:1"
+        },
+        {
+          "book": "NUM",
+          "chapter": 6,
+          "verses": [
+            [
+              25,
+              25
+            ],
+            [
+              26,
+              26
+            ]
+          ],
+          "label": "Numbers 6:25, 26"
+        },
+        {
+          "book": "JOB",
+          "chapter": 29,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Job 29:3"
+        }
+      ]
+    },
+    "psa4-n18": {
+      "marker": "q",
+      "kind": "ref",
+      "anchor": "hast",
+      "html": "<p class=\"note-refs\">1 Pe. 1. 8. Is. 61. 10. Ps. 43. 4, with Ju. 9. 27. Is. 9. 3. Je. 48. 33.</p>",
+      "citations": [
+        {
+          "book": "1PE",
+          "chapter": 1,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "1 Peter 1:8"
+        },
+        {
+          "book": "ISA",
+          "chapter": 61,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Isaiah 61:10"
+        },
+        {
+          "book": "PSA",
+          "chapter": 43,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Psalms 43:4"
+        },
+        {
+          "book": "JDG",
+          "chapter": 9,
+          "verses": [
+            [
+              27,
+              27
+            ]
+          ],
+          "label": "Judges 9:27"
+        },
+        {
+          "book": "ISA",
+          "chapter": 9,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Isaiah 9:3"
+        },
+        {
+          "book": "JER",
+          "chapter": 48,
+          "verses": [
+            [
+              33,
+              33
+            ]
+          ],
+          "label": "Jeremiah 48:33"
+        }
+      ]
+    },
+    "psa4-n19": {
+      "marker": "r",
+      "kind": "ref",
+      "anchor": "will",
+      "html": "<p class=\"note-refs\">Job 11. 18. Ps. 3. 5. Le. 25. 18; 26. 5. De. 12. 10; 33. 27–29. Eze. 34. 25. Ho. 2. 18. Pr. 3. 24.</p>",
+      "citations": [
+        {
+          "book": "JOB",
+          "chapter": 11,
+          "verses": [
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Job 11:18"
+        },
+        {
+          "book": "PSA",
+          "chapter": 3,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Psalms 3:5"
+        },
+        {
+          "book": "LEV",
+          "chapter": 25,
+          "verses": [
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Leviticus 25:18"
+        },
+        {
+          "book": "LEV",
+          "chapter": 26,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Leviticus 26:5"
+        },
+        {
+          "book": "DEU",
+          "chapter": 12,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Deuteronomy 12:10"
+        },
+        {
+          "book": "DEU",
+          "chapter": 33,
+          "verses": [
+            [
+              27,
+              29
+            ]
+          ],
+          "label": "Deuteronomy 33:27–29"
+        },
+        {
+          "book": "EZK",
+          "chapter": 34,
+          "verses": [
+            [
+              25,
+              25
+            ]
+          ],
+          "label": "Ezekiel 34:25"
+        },
+        {
+          "book": "HOS",
+          "chapter": 2,
+          "verses": [
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Hosea 2:18"
+        },
+        {
+          "book": "PRO",
+          "chapter": 3,
+          "verses": [
+            [
+              24,
+              24
+            ]
+          ],
+          "label": "Proverbs 3:24"
+        }
+      ]
+    }
+  },
+  "verseCommentary": {
+    "title": "PSALM IV.",
+    "items": [
+      {
+        "heading": "Ver. 6.",
+        "paragraphs": [
+          "Who will show us. The word us here discovers the believing church offering the only ‘sacrifices of righteousness,’ a confident reliance upon the finished work and gracious countenance of her Lord, 2 Co. 4. 6; He. 9. 23; 1 Pe. 2. 5. C."
+        ]
+      }
+    ]
+  },
+  "reflections": {
+    "title": "Chapter IV. Reflections.",
+    "paragraphs": [
+      "In every distress God is a safe refuge to flee to: and the more of his kindness we have experienced, the more bold ought to be our prayers and the stronger our faith. But base is the work, contemptible the character, and vile the desires of the wicked, when compared with those of the godly. What fear of God and his judgments, what serious self-examination, what cordial dedication to God through Christ, are necessary in them that are saved! The wishes of the unregenerate are senseless and sensual: but exalted are the desires, readily granted the felicity, and unmoved the rest of them who firmly believe."
+    ],
+    "continues": false
+  },
+  "prev": 3,
+  "next": 5,
+  "source": {
+    "pages": "990"
+  }
+}

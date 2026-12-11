@@ -1,0 +1,1036 @@
+{
+  "book": "Psalms",
+  "bookCode": "PSA",
+  "chapter": 95,
+  "chapterLabel": "XCV",
+  "title": "Psalms 95",
+  "summary": "<b>1</b> An exhortation to praise God for his greatness, <b>6</b> and for his goodness, <b>8</b> and not to tempt him as did Israel in the wilderness.",
+  "verses": [
+    {
+      "n": 1,
+      "html": "O come, [[psa95-n01]]let us sing unto the LORD: let us make a joyful noise to the [[psa95-n02]]rock of our salvation."
+    },
+    {
+      "n": 2,
+      "html": "Let us come before his presence[[psa95-n03]] with thanksgiving, and make a joyful noise unto him with psalms."
+    },
+    {
+      "n": 3,
+      "html": "For[[psa95-n04]] the LORD <em class=\"supplied\">is</em> a great God, and a great King above all gods."
+    },
+    {
+      "n": 4,
+      "html": "In[[psa95-n05]] his[[psa95-n06]] hand <em class=\"supplied\">are</em> the deep places[[psa95-n07]] of the earth: [[psa95-n08]]the strength of the hills[[psa95-n09]] <em class=\"supplied\">is</em> his also."
+    },
+    {
+      "n": 5,
+      "html": "The sea <em class=\"supplied\">is</em> his,[[psa95-n10]] and he made it: and his hands formed the dry <em class=\"supplied\">land</em>."
+    },
+    {
+      "n": 6,
+      "html": "O come, [[psa95-n11]]let us worship and bow down: let us kneel before the LORD [[psa95-n12]]our maker."
+    },
+    {
+      "n": 7,
+      "html": "For[[psa95-n13]] he <em class=\"supplied\">is</em> our God; and we <em class=\"supplied\">are</em> the people of his pasture, and the sheep of his hand. [[psa95-n14]]To day if ye will hear his voice,"
+    },
+    {
+      "n": 8,
+      "html": "Harden[[psa95-n15]] not your heart, [[psa95-n16]]as in the [[psa95-n17]]provocation,[[psa95-n18]] <em class=\"supplied\">and</em> as <em class=\"supplied\">in</em> the day of temptation in the wilderness:"
+    },
+    {
+      "n": 9,
+      "html": "When[[psa95-n19]] your fathers tempted me,[[psa95-n20]] proved me, and saw my work."
+    },
+    {
+      "n": 10,
+      "html": "Forty[[psa95-n21]] years long was I grieved with <em class=\"supplied\">this</em> generation, and said, It <em class=\"supplied\">is</em> a people that do err in their heart, and they have not known my ways:"
+    },
+    {
+      "n": 11,
+      "html": "Unto[[psa95-n22]] whom I sware in my wrath that they should not enter[[psa95-n23]] into my rest."
+    }
+  ],
+  "notes": {
+    "psa95-n01": {
+      "marker": "a",
+      "kind": "ref",
+      "anchor": "let",
+      "html": "<p class=\"note-refs\">Ps. 100. 1; 101. 1; 34. 2; 148. 1–14; 150. 1–6. Ep. 5. 19. Zec. 8. 21. Col. 3. 16.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 100,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Psalms 100:1"
+        },
+        {
+          "book": "PSA",
+          "chapter": 101,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Psalms 101:1"
+        },
+        {
+          "book": "PSA",
+          "chapter": 34,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Psalms 34:2"
+        },
+        {
+          "book": "PSA",
+          "chapter": 148,
+          "verses": [
+            [
+              1,
+              14
+            ]
+          ],
+          "label": "Psalms 148:1–14"
+        },
+        {
+          "book": "PSA",
+          "chapter": 150,
+          "verses": [
+            [
+              1,
+              6
+            ]
+          ],
+          "label": "Psalms 150:1–6"
+        },
+        {
+          "book": "EPH",
+          "chapter": 5,
+          "verses": [
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Ephesians 5:19"
+        },
+        {
+          "book": "ZEC",
+          "chapter": 8,
+          "verses": [
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "Zechariah 8:21"
+        },
+        {
+          "book": "COL",
+          "chapter": 3,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Colossians 3:16"
+        }
+      ]
+    },
+    "psa95-n02": {
+      "marker": "b",
+      "kind": "ref",
+      "anchor": "rock",
+      "html": "<p class=\"note-refs\">2 Sa. 22. 47. 1 Co. 10. 4. Ps. 89. 26.</p>",
+      "citations": [
+        {
+          "book": "2SA",
+          "chapter": 22,
+          "verses": [
+            [
+              47,
+              47
+            ]
+          ],
+          "label": "2 Samuel 22:47"
+        },
+        {
+          "book": "1CO",
+          "chapter": 10,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "1 Corinthians 10:4"
+        },
+        {
+          "book": "PSA",
+          "chapter": 89,
+          "verses": [
+            [
+              26,
+              26
+            ]
+          ],
+          "label": "Psalms 89:26"
+        }
+      ]
+    },
+    "psa95-n03": {
+      "marker": "1",
+      "kind": "reading",
+      "anchor": "presence",
+      "html": "<p>Heb. <i>prevent his face</i>, Ps. 24. 6; 100. 2, 4.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 24,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Psalms 24:6"
+        },
+        {
+          "book": "PSA",
+          "chapter": 100,
+          "verses": [
+            [
+              2,
+              2
+            ],
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Psalms 100:2, 4"
+        }
+      ]
+    },
+    "psa95-n04": {
+      "marker": "c",
+      "kind": "ref",
+      "anchor": "For",
+      "html": "<p class=\"note-refs\">Ps. 96. 4; 97. 9; 135. 5. De. 10. 17. Tit. 2. 13. 1 Ti. 6. 15. Re. 17. 14; 19. 16. Mal. 1. 14.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 96,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Psalms 96:4"
+        },
+        {
+          "book": "PSA",
+          "chapter": 97,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Psalms 97:9"
+        },
+        {
+          "book": "PSA",
+          "chapter": 135,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Psalms 135:5"
+        },
+        {
+          "book": "DEU",
+          "chapter": 10,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Deuteronomy 10:17"
+        },
+        {
+          "book": "TIT",
+          "chapter": 2,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "Titus 2:13"
+        },
+        {
+          "book": "1TI",
+          "chapter": 6,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "1 Timothy 6:15"
+        },
+        {
+          "book": "REV",
+          "chapter": 17,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Revelation 17:14"
+        },
+        {
+          "book": "REV",
+          "chapter": 19,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Revelation 19:16"
+        },
+        {
+          "book": "MAL",
+          "chapter": 1,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Malachi 1:14"
+        }
+      ]
+    },
+    "psa95-n05": {
+      "marker": "d",
+      "kind": "ref",
+      "anchor": "In",
+      "html": "<p class=\"note-refs\">Ps. 24. 1; 135. 6. Je. 31. 37.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 24,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Psalms 24:1"
+        },
+        {
+          "book": "PSA",
+          "chapter": 135,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Psalms 135:6"
+        },
+        {
+          "book": "JER",
+          "chapter": 31,
+          "verses": [
+            [
+              37,
+              37
+            ]
+          ],
+          "label": "Jeremiah 31:37"
+        }
+      ]
+    },
+    "psa95-n06": {
+      "marker": "2",
+      "kind": "reading",
+      "anchor": "his",
+      "html": "<p>Heb. <i>in whose</i>.</p>",
+      "citations": []
+    },
+    "psa95-n07": {
+      "marker": "3",
+      "kind": "note",
+      "anchor": "places",
+      "html": "<p><i>Deep places</i>—the very central bases of the earth, which he shakes at his pleasure.—C.</p>",
+      "citations": []
+    },
+    "psa95-n08": {
+      "marker": "e",
+      "kind": "reading",
+      "anchor": "the",
+      "html": "<p>Or, <i>the heights of the hills</i>, Nu. 23. 22.</p>",
+      "citations": [
+        {
+          "book": "NUM",
+          "chapter": 23,
+          "verses": [
+            [
+              22,
+              22
+            ]
+          ],
+          "label": "Numbers 23:22"
+        }
+      ]
+    },
+    "psa95-n09": {
+      "marker": "4",
+      "kind": "note",
+      "anchor": "hills",
+      "html": "<p><i>Strength of the hills</i>. ‘The inaccessible summits of the mountains.’—<i>Horsley</i>.</p>",
+      "citations": []
+    },
+    "psa95-n10": {
+      "marker": "5",
+      "kind": "reading",
+      "anchor": "his",
+      "html": "<p>Heb. <i>whose the sea is</i>, Ge. 1. 9, 10.</p>",
+      "citations": [
+        {
+          "book": "GEN",
+          "chapter": 1,
+          "verses": [
+            [
+              9,
+              9
+            ],
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Genesis 1:9, 10"
+        }
+      ]
+    },
+    "psa95-n11": {
+      "marker": "g",
+      "kind": "ref",
+      "anchor": "let",
+      "html": "<p class=\"note-refs\">Ac. 21. 5. Phi. 2. 10. Ps. 45. 11; 89. 7. Ex. 4. 31. 1 Ki. 8. 54.</p>",
+      "citations": [
+        {
+          "book": "ACT",
+          "chapter": 21,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Acts 21:5"
+        },
+        {
+          "book": "PHP",
+          "chapter": 2,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Philippians 2:10"
+        },
+        {
+          "book": "PSA",
+          "chapter": 45,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Psalms 45:11"
+        },
+        {
+          "book": "PSA",
+          "chapter": 89,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Psalms 89:7"
+        },
+        {
+          "book": "EXO",
+          "chapter": 4,
+          "verses": [
+            [
+              31,
+              31
+            ]
+          ],
+          "label": "Exodus 4:31"
+        },
+        {
+          "book": "1KI",
+          "chapter": 8,
+          "verses": [
+            [
+              54,
+              54
+            ]
+          ],
+          "label": "1 Kings 8:54"
+        }
+      ]
+    },
+    "psa95-n12": {
+      "marker": "h",
+      "kind": "ref",
+      "anchor": "our",
+      "html": "<p class=\"note-refs\">Jn. 1. 3. Is. 54. 5.</p>",
+      "citations": [
+        {
+          "book": "JHN",
+          "chapter": 1,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "John 1:3"
+        },
+        {
+          "book": "ISA",
+          "chapter": 54,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Isaiah 54:5"
+        }
+      ]
+    },
+    "psa95-n13": {
+      "marker": "i",
+      "kind": "ref",
+      "anchor": "For",
+      "html": "<p class=\"note-refs\">Ex. 20. 2; 19. 5, 6. Ps. 79. 13; 100. 3.</p>",
+      "citations": [
+        {
+          "book": "EXO",
+          "chapter": 20,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Exodus 20:2"
+        },
+        {
+          "book": "EXO",
+          "chapter": 19,
+          "verses": [
+            [
+              5,
+              5
+            ],
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Exodus 19:5, 6"
+        },
+        {
+          "book": "PSA",
+          "chapter": 79,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "Psalms 79:13"
+        },
+        {
+          "book": "PSA",
+          "chapter": 100,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Psalms 100:3"
+        }
+      ]
+    },
+    "psa95-n14": {
+      "marker": "j",
+      "kind": "ref",
+      "anchor": "To",
+      "html": "<p class=\"note-refs\">He. 3. 7, 15; 4. 7. Pr. 27. 1. Lu. 19. 9.</p>",
+      "citations": [
+        {
+          "book": "HEB",
+          "chapter": 3,
+          "verses": [
+            [
+              7,
+              7
+            ],
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Hebrews 3:7, 15"
+        },
+        {
+          "book": "HEB",
+          "chapter": 4,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Hebrews 4:7"
+        },
+        {
+          "book": "PRO",
+          "chapter": 27,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Proverbs 27:1"
+        },
+        {
+          "book": "LUK",
+          "chapter": 19,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Luke 19:9"
+        }
+      ]
+    },
+    "psa95-n15": {
+      "marker": "k",
+      "kind": "ref",
+      "anchor": "Harden",
+      "html": "<p class=\"note-refs\">2 Ch. 30. 8. He. 3. 12, 13; 12. 25.</p>",
+      "citations": [
+        {
+          "book": "2CH",
+          "chapter": 30,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "2 Chronicles 30:8"
+        },
+        {
+          "book": "HEB",
+          "chapter": 3,
+          "verses": [
+            [
+              12,
+              12
+            ],
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "Hebrews 3:12, 13"
+        },
+        {
+          "book": "HEB",
+          "chapter": 12,
+          "verses": [
+            [
+              25,
+              25
+            ]
+          ],
+          "label": "Hebrews 12:25"
+        }
+      ]
+    },
+    "psa95-n16": {
+      "marker": "l",
+      "kind": "ref",
+      "anchor": "as",
+      "html": "<p class=\"note-refs\">Ex. 17. 2, 7. Nu. 14. 2, 22, 27; 20. 13. De. 6. 16.</p>",
+      "citations": [
+        {
+          "book": "EXO",
+          "chapter": 17,
+          "verses": [
+            [
+              2,
+              2
+            ],
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Exodus 17:2, 7"
+        },
+        {
+          "book": "NUM",
+          "chapter": 14,
+          "verses": [
+            [
+              2,
+              2
+            ],
+            [
+              22,
+              22
+            ],
+            [
+              27,
+              27
+            ]
+          ],
+          "label": "Numbers 14:2, 22, 27"
+        },
+        {
+          "book": "NUM",
+          "chapter": 20,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "Numbers 20:13"
+        },
+        {
+          "book": "DEU",
+          "chapter": 6,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Deuteronomy 6:16"
+        }
+      ]
+    },
+    "psa95-n17": {
+      "marker": "6",
+      "kind": "reading",
+      "anchor": "provocation",
+      "html": "<p>Heb. <i>contention</i>.</p>",
+      "citations": []
+    },
+    "psa95-n18": {
+      "marker": "7",
+      "kind": "note",
+      "anchor": "provocation",
+      "html": "<p><i>In the provocation</i>, as in Meribah. <i>In the temptation</i>, as in Massah. See Ex. 17. 7.—C.</p>",
+      "citations": [
+        {
+          "book": "EXO",
+          "chapter": 17,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Exodus 17:7"
+        }
+      ]
+    },
+    "psa95-n19": {
+      "marker": "n",
+      "kind": "ref",
+      "anchor": "When",
+      "html": "<p class=\"note-refs\">Ps. 78. 40, 41, 56. 1 Co. 10. 9.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 78,
+          "verses": [
+            [
+              40,
+              40
+            ],
+            [
+              41,
+              41
+            ],
+            [
+              56,
+              56
+            ]
+          ],
+          "label": "Psalms 78:40, 41, 56"
+        },
+        {
+          "book": "1CO",
+          "chapter": 10,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "1 Corinthians 10:9"
+        }
+      ]
+    },
+    "psa95-n20": {
+      "marker": "8",
+      "kind": "note",
+      "anchor": "me",
+      "html": "<p>Christ, who was with the church in the wilderness, here speaks; him the people tempted, and from his rest they were excluded, 1 Co. 10. 9.—C.</p>",
+      "citations": [
+        {
+          "book": "1CO",
+          "chapter": 10,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "1 Corinthians 10:9"
+        }
+      ]
+    },
+    "psa95-n21": {
+      "marker": "o",
+      "kind": "ref",
+      "anchor": "Forty",
+      "html": "<p class=\"note-refs\">Nu. 14. 33, 34. De. 1. 1; 9. 7; 29. 4, 5. Ne. 9. 16, 17. Ps. 78. 10–42; 105. 6–29. Eze. 20. 5–24.</p>",
+      "citations": [
+        {
+          "book": "NUM",
+          "chapter": 14,
+          "verses": [
+            [
+              33,
+              33
+            ],
+            [
+              34,
+              34
+            ]
+          ],
+          "label": "Numbers 14:33, 34"
+        },
+        {
+          "book": "DEU",
+          "chapter": 1,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Deuteronomy 1:1"
+        },
+        {
+          "book": "DEU",
+          "chapter": 9,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Deuteronomy 9:7"
+        },
+        {
+          "book": "DEU",
+          "chapter": 29,
+          "verses": [
+            [
+              4,
+              4
+            ],
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Deuteronomy 29:4, 5"
+        },
+        {
+          "book": "NEH",
+          "chapter": 9,
+          "verses": [
+            [
+              16,
+              16
+            ],
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Nehemiah 9:16, 17"
+        },
+        {
+          "book": "PSA",
+          "chapter": 78,
+          "verses": [
+            [
+              10,
+              42
+            ]
+          ],
+          "label": "Psalms 78:10–42"
+        },
+        {
+          "book": "PSA",
+          "chapter": 105,
+          "verses": [
+            [
+              6,
+              29
+            ]
+          ],
+          "label": "Psalms 105:6–29"
+        },
+        {
+          "book": "EZK",
+          "chapter": 20,
+          "verses": [
+            [
+              5,
+              24
+            ]
+          ],
+          "label": "Ezekiel 20:5–24"
+        }
+      ]
+    },
+    "psa95-n22": {
+      "marker": "p",
+      "kind": "ref",
+      "anchor": "Unto",
+      "html": "<p class=\"note-refs\">He. 3. 11, 19; 4. 3, 5, 9, 11.</p>",
+      "citations": [
+        {
+          "book": "HEB",
+          "chapter": 3,
+          "verses": [
+            [
+              11,
+              11
+            ],
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Hebrews 3:11, 19"
+        },
+        {
+          "book": "HEB",
+          "chapter": 4,
+          "verses": [
+            [
+              3,
+              3
+            ],
+            [
+              5,
+              5
+            ],
+            [
+              9,
+              9
+            ],
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Hebrews 4:3, 5, 9, 11"
+        }
+      ]
+    },
+    "psa95-n23": {
+      "marker": "9",
+      "kind": "reading",
+      "anchor": "enter",
+      "html": "<p>Heb. <i>if they enter</i>.</p>",
+      "citations": []
+    }
+  },
+  "verseCommentary": {
+    "title": "PSALM XCV.",
+    "items": [
+      {
+        "heading": "Ver. 1.",
+        "paragraphs": [
+          "Let us sing. The church here exhorts all her members to praise God by united singing—a department of worship by many churches sadly neglected, or most imperfectly attempted—and a duty and privilege to which many professing Christians consider themselves in no wise obligated. In addition, however, to this, and similar calls of the Spirit, the example of Christ on earth, and of saints in heaven, demands the universal voice of the church to engage in the praises of Jehovah. C."
+        ]
+      },
+      {
+        "heading": "Ver. 3.",
+        "paragraphs": [
+          "The heathen worshipped false gods; the Jews also were addicted to idolatry. One great object of this noble song of praise is to celebrate the praises of the one only exalted God of heaven and earth. He is called by his peculiar and incommunicable name JEHOVAH. By it he made himself known to Moses and the whole Jewish nation. By it he was distinguished from all false deities. Hence in this verse the psalmist says:—‘For JEHOVAH is a great God, and a great King over all gods.’ P."
+        ]
+      }
+    ]
+  },
+  "reflections": {
+    "title": "Chapter XCV. Reflections.",
+    "paragraphs": [
+      "God richly deserves our highest and most cordial praise. And we should invite one another to this blessed employ. How great is he, possessed of every necessary, infinite, and eternal excellency! How glorious his formation of all things, and his extensive dominion over them! How delightful and effective of blessings unnumbered is his new-covenant relation to men!—But if he be our Saviour and King, it is proper, it is necessary, that we be obedient subjects. To none but such is he the author of eternal salvation. To-day, without a moment’s delay, we ought to hear his voice in the gospel, and to receive the offers of his grace. However slightly men pass over their sins, they are highly provoking in God’s sight. And disbelief of his promises is one of the greatest insults that we can put upon him. That heart is hardened indeed whom the great and precious promises of the gospel cannot effect. Let us take warning by the ruin of others, that we fall not after the same example of unbelief. Though God bear long with us, he will not bear always. The mercies which we have received from him, as well as the wilfulness of our ignorance and our love to our errors, will fearfully aggravate our sin. And dreadful will be our case, if because of our sins he once exclude us from his new kingdom, his celestial rest, on account of our despising it when offered to us in the gospel."
+    ],
+    "continues": false
+  },
+  "prev": 94,
+  "next": 96,
+  "source": {
+    "pages": "1049-1050"
+  }
+}

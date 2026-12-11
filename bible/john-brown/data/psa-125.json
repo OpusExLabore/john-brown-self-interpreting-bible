@@ -1,0 +1,624 @@
+{
+  "book": "Psalms",
+  "bookCode": "PSA",
+  "chapter": 125,
+  "chapterLabel": "CXXV",
+  "title": "Psalms 125",
+  "summary": "<b>1</b> The safety of such as trust in God. <b>4</b> A prayer for the godly, and against the wicked.",
+  "verses": [
+    {
+      "n": 1,
+      "html": "They [[psa125-n01]]that trust in the LORD <em class=\"supplied\">shall be</em> as mount Zion, <em class=\"supplied\">which</em> cannot be removed,[[psa125-n02]] <em class=\"supplied\">but</em> abideth for ever."
+    },
+    {
+      "n": 2,
+      "html": "As[[psa125-n03]] the mountains <em class=\"supplied\">are</em> round about Jerusalem, so the LORD <em class=\"supplied\">is</em> round about his people from henceforth, even for ever."
+    },
+    {
+      "n": 3,
+      "html": "For[[psa125-n04]] the rod of the wicked[[psa125-n05]] shall not rest upon the lot of the righteous; lest the righteous put forth their hands unto iniquity."
+    },
+    {
+      "n": 4,
+      "html": "Do[[psa125-n06]] good, O LORD, unto <em class=\"supplied\">those that be</em> good, and <em class=\"supplied\">to them that are</em> upright in their hearts."
+    },
+    {
+      "n": 5,
+      "html": "As[[psa125-n07]] for such as turn aside unto their crooked ways, the LORD shall lead them forth with the workers of iniquity: [[psa125-n08]]<em class=\"supplied\">but</em> peace <em class=\"supplied\">shall be</em> upon Israel."
+    }
+  ],
+  "notes": {
+    "psa125-n01": {
+      "marker": "b",
+      "kind": "ref",
+      "anchor": "that",
+      "html": "<p class=\"note-refs\">Ps. 25. 2; 31. 1; 34. 22; 62. 2, 6. Pr. 10. 25. Mat. 16. 18. 1 Pe. 1. 5. Is. 45. 17.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 25,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Psalms 25:2"
+        },
+        {
+          "book": "PSA",
+          "chapter": 31,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Psalms 31:1"
+        },
+        {
+          "book": "PSA",
+          "chapter": 34,
+          "verses": [
+            [
+              22,
+              22
+            ]
+          ],
+          "label": "Psalms 34:22"
+        },
+        {
+          "book": "PSA",
+          "chapter": 62,
+          "verses": [
+            [
+              2,
+              2
+            ],
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Psalms 62:2, 6"
+        },
+        {
+          "book": "PRO",
+          "chapter": 10,
+          "verses": [
+            [
+              25,
+              25
+            ]
+          ],
+          "label": "Proverbs 10:25"
+        },
+        {
+          "book": "MAT",
+          "chapter": 16,
+          "verses": [
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Matthew 16:18"
+        },
+        {
+          "book": "1PE",
+          "chapter": 1,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "1 Peter 1:5"
+        },
+        {
+          "book": "ISA",
+          "chapter": 45,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Isaiah 45:17"
+        }
+      ]
+    },
+    "psa125-n02": {
+      "marker": "1",
+      "kind": "note",
+      "anchor": "removed",
+      "html": "<p>The psalmist does not mean to assert the <i>physical</i> impossibility of removing Mount Zion, for mightier works have been accomplished by human perseverance; but the <i>moral</i> impossibility, because it is still providentially guarded by the deep-rooted conviction of its sacred character.—C.</p>",
+      "citations": []
+    },
+    "psa125-n03": {
+      "marker": "c",
+      "kind": "ref",
+      "anchor": "As",
+      "html": "<p class=\"note-refs\">Zec. 2. 5. Ps. 91. 1–9. De. 33. 27. Jn. 10. 28, 29. Jude 1. Col. 3. 3.</p>",
+      "citations": [
+        {
+          "book": "ZEC",
+          "chapter": 2,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Zechariah 2:5"
+        },
+        {
+          "book": "PSA",
+          "chapter": 91,
+          "verses": [
+            [
+              1,
+              9
+            ]
+          ],
+          "label": "Psalms 91:1–9"
+        },
+        {
+          "book": "DEU",
+          "chapter": 33,
+          "verses": [
+            [
+              27,
+              27
+            ]
+          ],
+          "label": "Deuteronomy 33:27"
+        },
+        {
+          "book": "JHN",
+          "chapter": 10,
+          "verses": [
+            [
+              28,
+              28
+            ],
+            [
+              29,
+              29
+            ]
+          ],
+          "label": "John 10:28, 29"
+        },
+        {
+          "book": "JUD",
+          "chapter": 1,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Jude 1:1"
+        },
+        {
+          "book": "COL",
+          "chapter": 3,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Colossians 3:3"
+        }
+      ]
+    },
+    "psa125-n04": {
+      "marker": "d",
+      "kind": "ref",
+      "anchor": "For",
+      "html": "<p class=\"note-refs\">Pr. 22. 8. Is. 10. 5; 14. 5, 6. Ps. 103. 9, 14. De. 32. 35, 36. 1 Co. 10. 13. Re. 2. 10.</p>",
+      "citations": [
+        {
+          "book": "PRO",
+          "chapter": 22,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Proverbs 22:8"
+        },
+        {
+          "book": "ISA",
+          "chapter": 10,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Isaiah 10:5"
+        },
+        {
+          "book": "ISA",
+          "chapter": 14,
+          "verses": [
+            [
+              5,
+              5
+            ],
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Isaiah 14:5, 6"
+        },
+        {
+          "book": "PSA",
+          "chapter": 103,
+          "verses": [
+            [
+              9,
+              9
+            ],
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Psalms 103:9, 14"
+        },
+        {
+          "book": "DEU",
+          "chapter": 32,
+          "verses": [
+            [
+              35,
+              35
+            ],
+            [
+              36,
+              36
+            ]
+          ],
+          "label": "Deuteronomy 32:35, 36"
+        },
+        {
+          "book": "1CO",
+          "chapter": 10,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "1 Corinthians 10:13"
+        },
+        {
+          "book": "REV",
+          "chapter": 2,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Revelation 2:10"
+        }
+      ]
+    },
+    "psa125-n05": {
+      "marker": "2",
+      "kind": "reading",
+      "anchor": "wicked",
+      "html": "<p>Heb. <i>wickedness</i>.</p>",
+      "citations": []
+    },
+    "psa125-n06": {
+      "marker": "e",
+      "kind": "ref",
+      "anchor": "Do",
+      "html": "<p class=\"note-refs\">Ps. 84. 11; 34. 9, 10; 51. 18; 73. 1. Ro. 8. 28. 2 Co. 4. 17, 18. La. 3. 25.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 84,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Psalms 84:11"
+        },
+        {
+          "book": "PSA",
+          "chapter": 34,
+          "verses": [
+            [
+              9,
+              9
+            ],
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Psalms 34:9, 10"
+        },
+        {
+          "book": "PSA",
+          "chapter": 51,
+          "verses": [
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Psalms 51:18"
+        },
+        {
+          "book": "PSA",
+          "chapter": 73,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Psalms 73:1"
+        },
+        {
+          "book": "ROM",
+          "chapter": 8,
+          "verses": [
+            [
+              28,
+              28
+            ]
+          ],
+          "label": "Romans 8:28"
+        },
+        {
+          "book": "2CO",
+          "chapter": 4,
+          "verses": [
+            [
+              17,
+              17
+            ],
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "2 Corinthians 4:17, 18"
+        },
+        {
+          "book": "LAM",
+          "chapter": 3,
+          "verses": [
+            [
+              25,
+              25
+            ]
+          ],
+          "label": "Lamentations 3:25"
+        }
+      ]
+    },
+    "psa125-n07": {
+      "marker": "g",
+      "kind": "ref",
+      "anchor": "As",
+      "html": "<p class=\"note-refs\">Pr. 14. 14. Je. 2. 19. He. 10. 38. Mat. 24. 51; 25. 41, 46. 2 Th. 1. 8, 9.</p>",
+      "citations": [
+        {
+          "book": "PRO",
+          "chapter": 14,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Proverbs 14:14"
+        },
+        {
+          "book": "JER",
+          "chapter": 2,
+          "verses": [
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Jeremiah 2:19"
+        },
+        {
+          "book": "HEB",
+          "chapter": 10,
+          "verses": [
+            [
+              38,
+              38
+            ]
+          ],
+          "label": "Hebrews 10:38"
+        },
+        {
+          "book": "MAT",
+          "chapter": 24,
+          "verses": [
+            [
+              51,
+              51
+            ]
+          ],
+          "label": "Matthew 24:51"
+        },
+        {
+          "book": "MAT",
+          "chapter": 25,
+          "verses": [
+            [
+              41,
+              41
+            ],
+            [
+              46,
+              46
+            ]
+          ],
+          "label": "Matthew 25:41, 46"
+        },
+        {
+          "book": "2TH",
+          "chapter": 1,
+          "verses": [
+            [
+              8,
+              8
+            ],
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "2 Thessalonians 1:8, 9"
+        }
+      ]
+    },
+    "psa125-n08": {
+      "marker": "h",
+      "kind": "ref",
+      "anchor": "but",
+      "html": "<p class=\"note-refs\">Ps. 128. 6. Gal. 6. 16. Eze. 34. 25; 37. 26. Ho. 2. 18. Is. 54. 10, 13; 9. 7.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 128,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Psalms 128:6"
+        },
+        {
+          "book": "GAL",
+          "chapter": 6,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Galatians 6:16"
+        },
+        {
+          "book": "EZK",
+          "chapter": 34,
+          "verses": [
+            [
+              25,
+              25
+            ]
+          ],
+          "label": "Ezekiel 34:25"
+        },
+        {
+          "book": "EZK",
+          "chapter": 37,
+          "verses": [
+            [
+              26,
+              26
+            ]
+          ],
+          "label": "Ezekiel 37:26"
+        },
+        {
+          "book": "HOS",
+          "chapter": 2,
+          "verses": [
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Hosea 2:18"
+        },
+        {
+          "book": "ISA",
+          "chapter": 54,
+          "verses": [
+            [
+              10,
+              10
+            ],
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "Isaiah 54:10, 13"
+        },
+        {
+          "book": "ISA",
+          "chapter": 9,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Isaiah 9:7"
+        }
+      ]
+    }
+  },
+  "plates": [
+    {
+      "sourcePdf": "vol2",
+      "pdfPage": 514,
+      "orientation": "cw",
+      "caption": "MOUNT OF OLIVES—OVER WHICH CHRIST WALKED TO THE HOME OF MARY AND MARTHA. [PSALMS, cxxv:2.]—“As the mountains are round about Jerusalem, so the Lord is round about his people from henceforth even for ever.” East of the valley of Jehoshaphat rises the Mount of Olives. This is one of the mountains which the Psalmist refers to as standing round about Jerusalem. There are a number of olive trees still found upon the mountain, and upon its western base is a cluster of ancient ones known throughout the world to indicate the Garden of Gethsemane. The top of this mountain is held by many to be the place where the Savior left the earth, and his footsteps are still shown to those who are willing to believe extraordinary things. According to the Scripture, Christ ascended from Bethany. From the top of the Mount of Olives we have the most commanding view of the city of Jerusalem.",
+      "ref": "Psalms 125:2",
+      "image": "plates/vol2-p514.jpg"
+    }
+  ],
+  "verseCommentary": {
+    "title": "PSALM CXXV.",
+    "items": [
+      {
+        "heading": "Ver. 2.",
+        "paragraphs": [
+          "Jerusalem stands on the summit of a broad mountain ridge, which is broken into a wilderness of bare crowns of limestone, separated by deep ravines. Upon two of these crowns, Zion and Moriah, the ancient city was founded; and these two were bounded on the east by the valley of Kidron, and on the west and south by Hinnom. All around the site are loftier summits—nothing approaching to mountains, but rounded, irregular ridges, overtopping the buildings of the city from 50 to 200 ft. Thus it is that ‘the mountains are round about Jerusalem.’ P."
+        ]
+      },
+      {
+        "heading": "Ver. 3.",
+        "paragraphs": [
+          "Righteous. Those who, by faith of Jesus Christ, are endowed and clothed with ‘the righteousness of God,’ Phi. 3. 9. C."
+        ]
+      }
+    ]
+  },
+  "reflections": {
+    "title": "Chapter CXXV. Reflections.",
+    "paragraphs": [
+      "Happy are they who trust in the Lord! Immovable is their spiritual state. They are established, guarded, and protected by God; and, in performance of his promise, he will supply them with everything good. But dreadful and lasting is their misery who apostatize from him to the paths of wickedness!"
+    ],
+    "continues": false
+  },
+  "prev": 124,
+  "next": 126,
+  "source": {
+    "pages": "1069, 1071"
+  }
+}

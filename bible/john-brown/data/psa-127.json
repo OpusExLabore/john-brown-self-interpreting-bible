@@ -1,0 +1,518 @@
+{
+  "book": "Psalms",
+  "bookCode": "PSA",
+  "chapter": 127,
+  "chapterLabel": "CXXVII",
+  "title": "Psalms 127",
+  "summary": "<b>1</b> The vanity of human endeavours without God’s blessing. <b>3</b> Children are God’s gift.",
+  "verses": [
+    {
+      "n": 1,
+      "html": "Except [[psa127-n01]]the LORD build the house, they labour in vain that build it: except the LORD keep the city, the watchman waketh <em class=\"supplied\">but</em> in vain."
+    },
+    {
+      "n": 2,
+      "html": "<em class=\"supplied\">It is</em> vain for you to [[psa127-n02]]rise up early, to sit up late, to eat [[psa127-n03]]the bread of sorrows: <em class=\"supplied\">for</em> [[psa127-n04]]so he giveth his beloved sleep."
+    },
+    {
+      "n": 3,
+      "html": "Lo,[[psa127-n05]] children <em class=\"supplied\">are</em> an heritage of the LORD: <em class=\"supplied\">and</em> the fruit of the womb <em class=\"supplied\">is his</em> reward."
+    },
+    {
+      "n": 4,
+      "html": "As[[psa127-n06]] arrows <em class=\"supplied\">are</em> in the hand of a mighty man; so <em class=\"supplied\">are</em> children of the youth."
+    },
+    {
+      "n": 5,
+      "html": "Happy[[psa127-n07]] <em class=\"supplied\">is</em> the man that hath his quiver full of[[psa127-n08]] them: they[[psa127-n09]] shall not be ashamed, but they shall speak[[psa127-n10]] with the enemies in the gate."
+    }
+  ],
+  "notes": {
+    "psa127-n01": {
+      "marker": "b",
+      "kind": "ref",
+      "anchor": "the",
+      "html": "<p class=\"note-refs\">Ps. 33. 16, 17; 121. 3–5. Pr. 16. 9; 20. 24; 21. 31. Ec. 9. 11. 1 Co. 3. 6, 7. Je. 5. 10; 10. 23.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 33,
+          "verses": [
+            [
+              16,
+              16
+            ],
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Psalms 33:16, 17"
+        },
+        {
+          "book": "PSA",
+          "chapter": 121,
+          "verses": [
+            [
+              3,
+              5
+            ]
+          ],
+          "label": "Psalms 121:3–5"
+        },
+        {
+          "book": "PRO",
+          "chapter": 16,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Proverbs 16:9"
+        },
+        {
+          "book": "PRO",
+          "chapter": 20,
+          "verses": [
+            [
+              24,
+              24
+            ]
+          ],
+          "label": "Proverbs 20:24"
+        },
+        {
+          "book": "PRO",
+          "chapter": 21,
+          "verses": [
+            [
+              31,
+              31
+            ]
+          ],
+          "label": "Proverbs 21:31"
+        },
+        {
+          "book": "ECC",
+          "chapter": 9,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Ecclesiastes 9:11"
+        },
+        {
+          "book": "1CO",
+          "chapter": 3,
+          "verses": [
+            [
+              6,
+              6
+            ],
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "1 Corinthians 3:6, 7"
+        },
+        {
+          "book": "JER",
+          "chapter": 5,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Jeremiah 5:10"
+        },
+        {
+          "book": "JER",
+          "chapter": 10,
+          "verses": [
+            [
+              23,
+              23
+            ]
+          ],
+          "label": "Jeremiah 10:23"
+        }
+      ]
+    },
+    "psa127-n02": {
+      "marker": "c",
+      "kind": "ref",
+      "anchor": "rise",
+      "html": "<p class=\"note-refs\">Ps. 104. 23. Pr. 31. 15, 18. Ec. 9. 10, 11.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 104,
+          "verses": [
+            [
+              23,
+              23
+            ]
+          ],
+          "label": "Psalms 104:23"
+        },
+        {
+          "book": "PRO",
+          "chapter": 31,
+          "verses": [
+            [
+              15,
+              15
+            ],
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Proverbs 31:15, 18"
+        },
+        {
+          "book": "ECC",
+          "chapter": 9,
+          "verses": [
+            [
+              10,
+              10
+            ],
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Ecclesiastes 9:10, 11"
+        }
+      ]
+    },
+    "psa127-n03": {
+      "marker": "d",
+      "kind": "ref",
+      "anchor": "the",
+      "html": "<p class=\"note-refs\">Ge. 3. 17, 19. Ec. 5. 17. 1 Ki. 22. 27.</p>",
+      "citations": [
+        {
+          "book": "GEN",
+          "chapter": 3,
+          "verses": [
+            [
+              17,
+              17
+            ],
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Genesis 3:17, 19"
+        },
+        {
+          "book": "ECC",
+          "chapter": 5,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Ecclesiastes 5:17"
+        },
+        {
+          "book": "1KI",
+          "chapter": 22,
+          "verses": [
+            [
+              27,
+              27
+            ]
+          ],
+          "label": "1 Kings 22:27"
+        }
+      ]
+    },
+    "psa127-n04": {
+      "marker": "e",
+      "kind": "ref",
+      "anchor": "so",
+      "html": "<p class=\"note-refs\">Ps. 4. 8. Eze. 34. 25. De. 33. 12.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 4,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Psalms 4:8"
+        },
+        {
+          "book": "EZK",
+          "chapter": 34,
+          "verses": [
+            [
+              25,
+              25
+            ]
+          ],
+          "label": "Ezekiel 34:25"
+        },
+        {
+          "book": "DEU",
+          "chapter": 33,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Deuteronomy 33:12"
+        }
+      ]
+    },
+    "psa127-n05": {
+      "marker": "g",
+      "kind": "ref",
+      "anchor": "Lo,",
+      "html": "<p class=\"note-refs\">Ge. 33. 5. 1 Sa. 2. 5; 30. 2. Jos. 24. 3, 4. De. 28. 4. Is. 53. 10, 11.</p>",
+      "citations": [
+        {
+          "book": "GEN",
+          "chapter": 33,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Genesis 33:5"
+        },
+        {
+          "book": "1SA",
+          "chapter": 2,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "1 Samuel 2:5"
+        },
+        {
+          "book": "1SA",
+          "chapter": 30,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "1 Samuel 30:2"
+        },
+        {
+          "book": "JOS",
+          "chapter": 24,
+          "verses": [
+            [
+              3,
+              3
+            ],
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Joshua 24:3, 4"
+        },
+        {
+          "book": "DEU",
+          "chapter": 28,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Deuteronomy 28:4"
+        },
+        {
+          "book": "ISA",
+          "chapter": 53,
+          "verses": [
+            [
+              10,
+              10
+            ],
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Isaiah 53:10, 11"
+        }
+      ]
+    },
+    "psa127-n06": {
+      "marker": "h",
+      "kind": "ref",
+      "anchor": "As",
+      "html": "<p class=\"note-refs\">Je. 50. 9. 1 Ch. 12. 2.</p>",
+      "citations": [
+        {
+          "book": "JER",
+          "chapter": 50,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Jeremiah 50:9"
+        },
+        {
+          "book": "1CH",
+          "chapter": 12,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "1 Chronicles 12:2"
+        }
+      ]
+    },
+    "psa127-n07": {
+      "marker": "i",
+      "kind": "ref",
+      "anchor": "Happy",
+      "html": "<p class=\"note-refs\">Job 1. 2. Ps. 128. 3–6. Is. 49. 20, 21.</p>",
+      "citations": [
+        {
+          "book": "JOB",
+          "chapter": 1,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Job 1:2"
+        },
+        {
+          "book": "PSA",
+          "chapter": 128,
+          "verses": [
+            [
+              3,
+              6
+            ]
+          ],
+          "label": "Psalms 128:3–6"
+        },
+        {
+          "book": "ISA",
+          "chapter": 49,
+          "verses": [
+            [
+              20,
+              20
+            ],
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "Isaiah 49:20, 21"
+        }
+      ]
+    },
+    "psa127-n08": {
+      "marker": "2",
+      "kind": "reading",
+      "anchor": "of",
+      "html": "<p>Heb. <i>hath filled his quiver with</i>.</p>",
+      "citations": []
+    },
+    "psa127-n09": {
+      "marker": "j",
+      "kind": "ref",
+      "anchor": "they",
+      "html": "<p class=\"note-refs\">Pr. 27. 11. Job 5. 4.</p>",
+      "citations": [
+        {
+          "book": "PRO",
+          "chapter": 27,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Proverbs 27:11"
+        },
+        {
+          "book": "JOB",
+          "chapter": 5,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Job 5:4"
+        }
+      ]
+    },
+    "psa127-n10": {
+      "marker": "3",
+      "kind": "reading",
+      "anchor": "speak",
+      "html": "<p>Or, <i>shall subdue</i>, as Ps. 18. 47.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 18,
+          "verses": [
+            [
+              47,
+              47
+            ]
+          ],
+          "label": "Psalms 18:47"
+        }
+      ]
+    }
+  },
+  "verseCommentary": {
+    "title": "PSALM CXXVII.",
+    "items": [
+      {
+        "heading": "Ver. 2.",
+        "paragraphs": [
+          "So. ‘Surely’ (Horne). The affections of God’s children are set upon things above; and though not free from sorrow or anxiety, they are always able to cast their cares upon him that careth for them, 1 Pe. 5. 7. Therefore, while the world waketh, God’s beloved sleep; yea, in hours of deepest calamity he sends them the repose that a purified conscience can alone confer. Argyle slept in calm composure the night before his martyrdom: his chief persecutor saw it, and never forgot this miracle of grace. C."
+        ]
+      }
+    ]
+  },
+  "reflections": {
+    "title": "Chapter CXXVII. Reflections.",
+    "paragraphs": [
+      "The less we depend upon our own schemes, or lean to our own understanding, and the more we look up to God for help and direction, the better shall we prosper. The most prudent projects and plans, the most anxious cares, and the most toilsome labours, are all to no purpose without God’s blessing. But happy in their rest, and happier in their dutiful children, are they whom he blesses!"
+    ],
+    "continues": false
+  },
+  "prev": 126,
+  "next": 128,
+  "source": {
+    "pages": "1071"
+  }
+}

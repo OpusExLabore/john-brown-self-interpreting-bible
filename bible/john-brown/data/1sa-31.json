@@ -1,0 +1,956 @@
+{
+  "book": "1 Samuel",
+  "bookCode": "1SA",
+  "chapter": 31,
+  "chapterLabel": "XXXI",
+  "title": "1 Samuel 31",
+  "summary": "<b>1</b> Saul having lost his army, and his sons slain, he and his armour-bearer kill themselves. <b>7</b> The Philistines possess the forsaken towns of the Israelites. <b>8</b> They insult over the dead bodies of Saul and his sons. <b>11</b> The men of Jabesh-gilead, recovering the bodies by night, burn them, and bury their bones at Jabesh.",
+  "verses": [
+    {
+      "n": 1,
+      "html": "Now the [[1sa31-n01]]Philistines fought against Israel: and the men of Israel fled from before the Philistines, and fell down slain[[1sa31-n02]] in mount Gilboa.[[1sa31-n03]]"
+    },
+    {
+      "n": 2,
+      "html": "And the Philistines followed hard upon Saul and upon his sons; and the Philistines slew [[1sa31-n04]]Jonathan, and Abinadab, and Malchi-shua, Saul’s sons."
+    },
+    {
+      "n": 3,
+      "html": "And the [[1sa31-n05]]battle went sore against Saul, and the archers[[1sa31-n06]] hit him;[[1sa31-n07]] and he was sore wounded of the archers."
+    },
+    {
+      "n": 4,
+      "html": "Then [[1sa31-n08]]said Saul unto his armourbearer, Draw thy sword, and thrust me through therewith; lest these uncircumcised come and thrust me through, and [[1sa31-n09]]abuse me. But his armourbearer would not;[[1sa31-n10]] for he was sore afraid. Therefore Saul [[1sa31-n11]]took a sword, and fell upon it."
+    },
+    {
+      "n": 5,
+      "html": "And when his armourbearer saw that Saul was dead, he fell likewise upon his sword, and died with him."
+    },
+    {
+      "n": 6,
+      "html": "So Saul [[1sa31-n12]]died, and his three sons, and his armourbearer, and all his men, that same day together."
+    },
+    {
+      "n": 7,
+      "html": "And when the men of Israel that <em class=\"supplied\">were</em> on the other side of the valley, and <em class=\"supplied\">they</em> that <em class=\"supplied\">were</em> on the other side Jordan, saw that the men of Israel fled, and that Saul and his sons were dead, [[1sa31-n13]]they forsook the cities, and [[1sa31-n14]]fled; and the Philistines came and dwelt in them."
+    },
+    {
+      "n": 8,
+      "html": "And [[1sa31-n15]]it came to pass on the morrow, when the Philistines came to strip the slain, that they found Saul and his three sons fallen in mount Gilboa."
+    },
+    {
+      "n": 9,
+      "html": "And [[1sa31-n16]]they cut off his head, and stripped off his armour, and sent into the land of the Philistines round about, to publish <em class=\"supplied\">it in</em> the house of their idols, and among the people."
+    },
+    {
+      "n": 10,
+      "html": "And they put his armour in the house of [[1sa31-n17]]Ashtaroth:[[1sa31-n18]] and they fastened his body to the wall of Beth-shan.[[1sa31-n19]]"
+    },
+    {
+      "n": 11,
+      "html": "And when the inhabitants of [[1sa31-n20]]Jabesh-gilead[[1sa31-n21]] heard of that[[1sa31-n22]] which the Philistines had done to Saul;"
+    },
+    {
+      "n": 12,
+      "html": "All the valiant men arose, and went all night, and took the body of Saul and the bodies of his sons from the wall of Beth-shan, and came to Jabesh, and [[1sa31-n23]]burnt[[1sa31-n24]] them there."
+    },
+    {
+      "n": 13,
+      "html": "And they took [[1sa31-n25]]their bones, and buried <em class=\"supplied\">them</em> under a tree at Jabesh, and fasted seven days."
+    }
+  ],
+  "notes": {
+    "1sa31-n01": {
+      "marker": "a",
+      "kind": "ref",
+      "anchor": "Philistines",
+      "html": "<p class=\"note-refs\">ch. 29. 1; 12. 25. 1 Ch. 10. 1–12. De. 28. 15. Le. 26. 25, 36.</p>",
+      "citations": [
+        {
+          "book": "1SA",
+          "chapter": 29,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "1 Samuel 29:1"
+        },
+        {
+          "book": "1SA",
+          "chapter": 12,
+          "verses": [
+            [
+              25,
+              25
+            ]
+          ],
+          "label": "1 Samuel 12:25"
+        },
+        {
+          "book": "1CH",
+          "chapter": 10,
+          "verses": [
+            [
+              1,
+              12
+            ]
+          ],
+          "label": "1 Chronicles 10:1–12"
+        },
+        {
+          "book": "DEU",
+          "chapter": 28,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Deuteronomy 28:15"
+        },
+        {
+          "book": "LEV",
+          "chapter": 26,
+          "verses": [
+            [
+              25,
+              25
+            ],
+            [
+              36,
+              36
+            ]
+          ],
+          "label": "Leviticus 26:25, 36"
+        }
+      ]
+    },
+    "1sa31-n02": {
+      "marker": "1",
+      "kind": "reading",
+      "anchor": "slain",
+      "html": "<p>Heb. <i>thrust through</i>.</p>",
+      "citations": []
+    },
+    "1sa31-n03": {
+      "marker": "2",
+      "kind": "note",
+      "anchor": "Gilboa",
+      "html": "<p>Still called Djebel-Gilbo. It is placed by Jerome about six miles west of Beth-shan.—C.</p>",
+      "citations": []
+    },
+    "1sa31-n04": {
+      "marker": "b",
+      "kind": "ref",
+      "anchor": "Jonathan",
+      "html": "<p class=\"note-refs\">2 Ki. 23. 27. Ec. 9. 1, 2. De. 32. 49–52. ch. 14. 49. 1 Ch. 8. 33; 9. 39; 10. 2.</p>",
+      "citations": [
+        {
+          "book": "2KI",
+          "chapter": 23,
+          "verses": [
+            [
+              27,
+              27
+            ]
+          ],
+          "label": "2 Kings 23:27"
+        },
+        {
+          "book": "ECC",
+          "chapter": 9,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Ecclesiastes 9:1, 2"
+        },
+        {
+          "book": "DEU",
+          "chapter": 32,
+          "verses": [
+            [
+              49,
+              52
+            ]
+          ],
+          "label": "Deuteronomy 32:49–52"
+        },
+        {
+          "book": "1SA",
+          "chapter": 14,
+          "verses": [
+            [
+              49,
+              49
+            ]
+          ],
+          "label": "1 Samuel 14:49"
+        },
+        {
+          "book": "1CH",
+          "chapter": 8,
+          "verses": [
+            [
+              33,
+              33
+            ]
+          ],
+          "label": "1 Chronicles 8:33"
+        },
+        {
+          "book": "1CH",
+          "chapter": 9,
+          "verses": [
+            [
+              39,
+              39
+            ]
+          ],
+          "label": "1 Chronicles 9:39"
+        },
+        {
+          "book": "1CH",
+          "chapter": 10,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "1 Chronicles 10:2"
+        }
+      ]
+    },
+    "1sa31-n05": {
+      "marker": "c",
+      "kind": "ref",
+      "anchor": "battle",
+      "html": "<p class=\"note-refs\">2 Sa. 1. 4–10. Am. 2. 14. Je. 48. 44.</p>",
+      "citations": [
+        {
+          "book": "2SA",
+          "chapter": 1,
+          "verses": [
+            [
+              4,
+              10
+            ]
+          ],
+          "label": "2 Samuel 1:4–10"
+        },
+        {
+          "book": "AMO",
+          "chapter": 2,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Amos 2:14"
+        },
+        {
+          "book": "JER",
+          "chapter": 48,
+          "verses": [
+            [
+              44,
+              44
+            ]
+          ],
+          "label": "Jeremiah 48:44"
+        }
+      ]
+    },
+    "1sa31-n06": {
+      "marker": "3",
+      "kind": "reading",
+      "anchor": "archers",
+      "html": "<p>Heb. <i>shooters, men with bows</i>.</p>",
+      "citations": []
+    },
+    "1sa31-n07": {
+      "marker": "4",
+      "kind": "reading",
+      "anchor": "him",
+      "html": "<p>Heb. <i>found him</i>.</p>",
+      "citations": []
+    },
+    "1sa31-n08": {
+      "marker": "d",
+      "kind": "ref",
+      "anchor": "said",
+      "html": "<p class=\"note-refs\">Ju. 9. 54. 1 Ch. 10. 4.</p>",
+      "citations": [
+        {
+          "book": "JDG",
+          "chapter": 9,
+          "verses": [
+            [
+              54,
+              54
+            ]
+          ],
+          "label": "Judges 9:54"
+        },
+        {
+          "book": "1CH",
+          "chapter": 10,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "1 Chronicles 10:4"
+        }
+      ]
+    },
+    "1sa31-n09": {
+      "marker": "e",
+      "kind": "reading",
+      "anchor": "abuse",
+      "html": "<p>Or, <i>mock me</i>, Ju. 16. 21; 9. 54.</p>",
+      "citations": [
+        {
+          "book": "JDG",
+          "chapter": 16,
+          "verses": [
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "Judges 16:21"
+        },
+        {
+          "book": "JDG",
+          "chapter": 9,
+          "verses": [
+            [
+              54,
+              54
+            ]
+          ],
+          "label": "Judges 9:54"
+        }
+      ]
+    },
+    "1sa31-n10": {
+      "marker": "5",
+      "kind": "note",
+      "anchor": "not",
+      "html": "<p>The Jews say he was Doeg, and if so, both Saul and Doeg died by the sword with which Saul had ordered him, and Doeg wickedly obeyed, to slay the Lord’s priests. Such remarkable retributions of Providence sometimes do occur, even as Haman died on the gallows he had erected for Mordecai.—C.</p>",
+      "citations": []
+    },
+    "1sa31-n11": {
+      "marker": "f",
+      "kind": "ref",
+      "anchor": "took",
+      "html": "<p class=\"note-refs\">1 Ch. 10. 4, 13, 14. ver. 6. Mat. 27. 4. 2 Sa. 17. 23.</p>",
+      "citations": [
+        {
+          "book": "1CH",
+          "chapter": 10,
+          "verses": [
+            [
+              4,
+              4
+            ],
+            [
+              13,
+              13
+            ],
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "1 Chronicles 10:4, 13, 14"
+        },
+        {
+          "book": "1SA",
+          "chapter": 31,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "1 Samuel 31:6"
+        },
+        {
+          "book": "MAT",
+          "chapter": 27,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Matthew 27:4"
+        },
+        {
+          "book": "2SA",
+          "chapter": 17,
+          "verses": [
+            [
+              23,
+              23
+            ]
+          ],
+          "label": "2 Samuel 17:23"
+        }
+      ]
+    },
+    "1sa31-n12": {
+      "marker": "g",
+      "kind": "ref",
+      "anchor": "died",
+      "html": "<p class=\"note-refs\">Ro. 6. 23. 1 Ch. 10. 6. Ec. 9. 1, 2; 12. 7. He. 9. 27. Job 30. 23. ch. 12. 25. Ho. 13. 10, 11. Ps. 78. 62.</p>",
+      "citations": [
+        {
+          "book": "ROM",
+          "chapter": 6,
+          "verses": [
+            [
+              23,
+              23
+            ]
+          ],
+          "label": "Romans 6:23"
+        },
+        {
+          "book": "1CH",
+          "chapter": 10,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "1 Chronicles 10:6"
+        },
+        {
+          "book": "ECC",
+          "chapter": 9,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Ecclesiastes 9:1, 2"
+        },
+        {
+          "book": "ECC",
+          "chapter": 12,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Ecclesiastes 12:7"
+        },
+        {
+          "book": "HEB",
+          "chapter": 9,
+          "verses": [
+            [
+              27,
+              27
+            ]
+          ],
+          "label": "Hebrews 9:27"
+        },
+        {
+          "book": "JOB",
+          "chapter": 30,
+          "verses": [
+            [
+              23,
+              23
+            ]
+          ],
+          "label": "Job 30:23"
+        },
+        {
+          "book": "1SA",
+          "chapter": 12,
+          "verses": [
+            [
+              25,
+              25
+            ]
+          ],
+          "label": "1 Samuel 12:25"
+        },
+        {
+          "book": "HOS",
+          "chapter": 13,
+          "verses": [
+            [
+              10,
+              10
+            ],
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Hosea 13:10, 11"
+        },
+        {
+          "book": "PSA",
+          "chapter": 78,
+          "verses": [
+            [
+              62,
+              62
+            ]
+          ],
+          "label": "Psalms 78:62"
+        }
+      ]
+    },
+    "1sa31-n13": {
+      "marker": "h",
+      "kind": "ref",
+      "anchor": "they",
+      "html": "<p class=\"note-refs\">Ju. 6. 2. ch. 13. 6. Le. 26. 32, 36. De. 28. 33. 1 Ch. 10. 7.</p>",
+      "citations": [
+        {
+          "book": "JDG",
+          "chapter": 6,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Judges 6:2"
+        },
+        {
+          "book": "1SA",
+          "chapter": 13,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "1 Samuel 13:6"
+        },
+        {
+          "book": "LEV",
+          "chapter": 26,
+          "verses": [
+            [
+              32,
+              32
+            ],
+            [
+              36,
+              36
+            ]
+          ],
+          "label": "Leviticus 26:32, 36"
+        },
+        {
+          "book": "DEU",
+          "chapter": 28,
+          "verses": [
+            [
+              33,
+              33
+            ]
+          ],
+          "label": "Deuteronomy 28:33"
+        },
+        {
+          "book": "1CH",
+          "chapter": 10,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "1 Chronicles 10:7"
+        }
+      ]
+    },
+    "1sa31-n14": {
+      "marker": "6",
+      "kind": "note",
+      "anchor": "fled",
+      "html": "<p>They were now scattered as sheep without a shepherd, and not only forsook the open country, but even the strong cities, which were speedily occupied by the Philistines. But God, who punishes Israel for idolatry, and seeking a king without consulting him, is hereby preparing an occasion for developing the great qualities of David, whose prosperous reign so gloriously contrasts with the disastrous termination of that of Saul.—C.</p>",
+      "citations": []
+    },
+    "1sa31-n15": {
+      "marker": "i",
+      "kind": "ref",
+      "anchor": "it",
+      "html": "<p class=\"note-refs\">1 Ch. 10. 8. 2 Ch. 20. 25.</p>",
+      "citations": [
+        {
+          "book": "1CH",
+          "chapter": 10,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "1 Chronicles 10:8"
+        },
+        {
+          "book": "2CH",
+          "chapter": 20,
+          "verses": [
+            [
+              25,
+              25
+            ]
+          ],
+          "label": "2 Chronicles 20:25"
+        }
+      ]
+    },
+    "1sa31-n16": {
+      "marker": "k",
+      "kind": "ref",
+      "anchor": "they",
+      "html": "<p class=\"note-refs\">ver. 4; ch. 17. 51, 54. 1 Ch. 10. 9. Ju. 16. 23, 24. 2 Sa. 1. 20.</p>",
+      "citations": [
+        {
+          "book": "1SA",
+          "chapter": 31,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "1 Samuel 31:4"
+        },
+        {
+          "book": "1SA",
+          "chapter": 17,
+          "verses": [
+            [
+              51,
+              51
+            ],
+            [
+              54,
+              54
+            ]
+          ],
+          "label": "1 Samuel 17:51, 54"
+        },
+        {
+          "book": "1CH",
+          "chapter": 10,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "1 Chronicles 10:9"
+        },
+        {
+          "book": "JDG",
+          "chapter": 16,
+          "verses": [
+            [
+              23,
+              23
+            ],
+            [
+              24,
+              24
+            ]
+          ],
+          "label": "Judges 16:23, 24"
+        },
+        {
+          "book": "2SA",
+          "chapter": 1,
+          "verses": [
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "2 Samuel 1:20"
+        }
+      ]
+    },
+    "1sa31-n17": {
+      "marker": "l",
+      "kind": "ref",
+      "anchor": "Ashtaroth",
+      "html": "<p class=\"note-refs\">1 Ch. 10. 10. Ju. 2. 13; 1. 27. 2 Sa. 21. 12.</p>",
+      "citations": [
+        {
+          "book": "1CH",
+          "chapter": 10,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "1 Chronicles 10:10"
+        },
+        {
+          "book": "JDG",
+          "chapter": 2,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "Judges 2:13"
+        },
+        {
+          "book": "JDG",
+          "chapter": 1,
+          "verses": [
+            [
+              27,
+              27
+            ]
+          ],
+          "label": "Judges 1:27"
+        },
+        {
+          "book": "2SA",
+          "chapter": 21,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "2 Samuel 21:12"
+        }
+      ]
+    },
+    "1sa31-n18": {
+      "marker": "7",
+      "kind": "note",
+      "anchor": "Ashtaroth",
+      "html": "<p>The placing of such trophies in temples has been customary in all countries and ages. David himself had placed the sword of Goliath in the tabernacle, where he got it at the time of his flight from Saul.—C.</p>",
+      "citations": []
+    },
+    "1sa31-n19": {
+      "marker": "8",
+      "kind": "note",
+      "anchor": "Beth-shan",
+      "html": "<p>Bethshean lay down the valley of Jezreel, in sight of, and about 5 miles distant from, the field of battle. Jabesh-gilead was situated on the other side of Jordan, nearly opposite Bethshean, and about 15 miles distant.—P.</p>",
+      "citations": []
+    },
+    "1sa31-n20": {
+      "marker": "m",
+      "kind": "ref",
+      "anchor": "Jabesh-gilead",
+      "html": "<p class=\"note-refs\">ch. 11. 1–11. 2 Sa. 2. 4–7. Ju. 21. 8–14.</p>",
+      "citations": [
+        {
+          "book": "1SA",
+          "chapter": 11,
+          "verses": [
+            [
+              1,
+              11
+            ]
+          ],
+          "label": "1 Samuel 11:1–11"
+        },
+        {
+          "book": "2SA",
+          "chapter": 2,
+          "verses": [
+            [
+              4,
+              7
+            ]
+          ],
+          "label": "2 Samuel 2:4–7"
+        },
+        {
+          "book": "JDG",
+          "chapter": 21,
+          "verses": [
+            [
+              8,
+              14
+            ]
+          ],
+          "label": "Judges 21:8–14"
+        }
+      ]
+    },
+    "1sa31-n21": {
+      "marker": "9",
+      "kind": "note",
+      "anchor": "Jabesh-gilead",
+      "html": "<p>Saul had done the Jabesh-gileadites signal service in delivering them from Nahash the Ammonite, ch. xi., and here they display a grateful, a courageous, and a pious generosity.—C.</p>",
+      "citations": [
+        {
+          "book": "1SA",
+          "chapter": 11,
+          "verses": [
+            [
+              1,
+              15
+            ]
+          ],
+          "whole": true,
+          "label": "1 Samuel 11"
+        }
+      ]
+    },
+    "1sa31-n22": {
+      "marker": "1",
+      "kind": "reading",
+      "anchor": "that",
+      "html": "<p>Or, <i>concerning him</i>.</p>",
+      "citations": []
+    },
+    "1sa31-n23": {
+      "marker": "n",
+      "kind": "ref",
+      "anchor": "burnt",
+      "html": "<p class=\"note-refs\">Je. 34. 5. 2 Ch. 16. 14. Am. 6. 10.</p>",
+      "citations": [
+        {
+          "book": "JER",
+          "chapter": 34,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Jeremiah 34:5"
+        },
+        {
+          "book": "2CH",
+          "chapter": 16,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "2 Chronicles 16:14"
+        },
+        {
+          "book": "AMO",
+          "chapter": 6,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Amos 6:10"
+        }
+      ]
+    },
+    "1sa31-n24": {
+      "marker": "2",
+      "kind": "note",
+      "anchor": "burnt",
+      "html": "<p><i>Burning</i> the dead has been customary in many nations, of which fact there are many relics and evidences in many parts of western Europe.—C.</p>",
+      "citations": []
+    },
+    "1sa31-n25": {
+      "marker": "o",
+      "kind": "ref",
+      "anchor": "their",
+      "html": "<p class=\"note-refs\">2 Sa. 2. 4, 5; 21. 12. Ge. 35. 8.</p>",
+      "citations": [
+        {
+          "book": "2SA",
+          "chapter": 2,
+          "verses": [
+            [
+              4,
+              4
+            ],
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "2 Samuel 2:4, 5"
+        },
+        {
+          "book": "2SA",
+          "chapter": 21,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "2 Samuel 21:12"
+        },
+        {
+          "book": "GEN",
+          "chapter": 35,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Genesis 35:8"
+        }
+      ]
+    }
+  },
+  "verseCommentary": {
+    "title": "CHAPTER XXXI.",
+    "items": [
+      {
+        "heading": "[Ver. 3.",
+        "paragraphs": [
+          "Saul’s position at this fatal battle was badly chosen. He appears to have been enfeebled in mind as well as in body by the journey to Endor and the interview with the witch. On his return, instead of keeping his commanding position on the mountain side, he descended into the valley to the fountain, ch. 29. 1. The Philistines also changed their position, and took up a better one at Jezreel, from which they were able to fall upon the left flank of the Israelites. On the first assault the Israelites were driven back, and in attempting to climb the steep sides of Gilboa the thick flight of the enemies’ arrows killed numbers. Saul himself was wounded. There, still in the agonies of death, the wandering Amalekite found him, and afterwards carried the lying message to David for which he paid with his life. P.]"
+        ]
+      }
+    ]
+  },
+  "reflections": {
+    "title": "Chapter XXXI. Reflections.",
+    "paragraphs": [
+      "In what fearful destruction Israel’s desire of a king, and Saul’s disobedience to God, issue at last! Dreadful is the case of professors when once the Lord has abandoned them. He turns our comforts into crosses; and the death of our children in our punishment may render our own doubly miserable. In what awful power God rules the righteous with the wicked! All things here come alike to all; but eternity will make the difference. God in righteous justice suffers them to be their own murderers who had murdered his priests, or attempted to murder the faithful. But horrid, indeed, is that pride which makes men rush into eternal misery, in order to escape a little infamy. In what shame, and disgrace, and misery do unsanctified honours terminate! And fearful is the fate of those who court the devil’s friendship and direction. But gratitude, even to the wicked, must never be neglected."
+    ],
+    "continues": false
+  },
+  "prev": 30,
+  "next": null,
+  "source": {
+    "pages": "674"
+  }
+}

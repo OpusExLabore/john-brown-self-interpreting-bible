@@ -1,0 +1,1171 @@
+{
+  "book": "Jonah",
+  "bookCode": "JON",
+  "chapter": 4,
+  "chapterLabel": "IV",
+  "title": "Jonah 4",
+  "summary": "<b>1</b> Jonah, repining at God’s mercy, <b>4</b> is reproved by the type of a gourd.",
+  "verses": [
+    {
+      "n": 1,
+      "html": "But it[[jon4-n01]] displeased Jonah exceedingly, and he was very angry."
+    },
+    {
+      "n": 2,
+      "html": "And [[jon4-n02]]he prayed unto the LORD, and said, I pray thee, O LORD, <em class=\"supplied\">was</em> not this my saying, when I was yet in my country? Therefore I fled[[jon4-n03]] before unto Tarshish: for I knew that thou <em class=\"supplied\">art</em> a [[jon4-n04]]gracious God, and merciful, slow to anger, and of great kindness, and repentest thee of the evil;"
+    },
+    {
+      "n": 3,
+      "html": "Therefore, now, O LORD, [[jon4-n05]]take, I beseech thee, my life from me; for [[jon4-n06]]<em class=\"supplied\">it is</em> better for me to die than to live.[[jon4-n07]]"
+    },
+    {
+      "n": 4,
+      "html": "Then said the LORD, Doest thou well to be angry?[[jon4-n08]]"
+    },
+    {
+      "n": 5,
+      "html": "So Jonah [[jon4-n09]]went out[[jon4-n10]] of the city, and sat on the east side of the city, and there made him a booth,[[jon4-n11]] and sat under it in the shadow, till he might see what would become of the city."
+    },
+    {
+      "n": 6,
+      "html": "And the LORD God [[jon4-n12]]prepared[[jon4-n13]] a gourd,[[jon4-n14]] and made <em class=\"supplied\">it</em> to come up over Jonah, that it might be a shadow over his head, to deliver him from his grief.[[jon4-n15]] So Jonah was exceeding [[jon4-n16]]glad of the gourd."
+    },
+    {
+      "n": 7,
+      "html": "But[[jon4-n17]] God prepared a worm when the morning rose the next day, and it smote the gourd that it withered."
+    },
+    {
+      "n": 8,
+      "html": "And it came to pass, when the sun did arise, that God prepared a vehement[[jon4-n18]] east wind; and [[jon4-n19]]the sun beat upon the head of Jonah, that he fainted, and [[jon4-n20]]wished in himself to die, and said, <em class=\"supplied\">It is</em> better for me to die than to live."
+    },
+    {
+      "n": 9,
+      "html": "And God said to Jonah, Doest thou well to be angry[[jon4-n21]] for the gourd? And he said, [[jon4-n22]]I do well to be angry,[[jon4-n23]] <em class=\"supplied\">even</em> unto death."
+    },
+    {
+      "n": 10,
+      "html": "Then said the LORD, Thou hast had pity on[[jon4-n24]] the gourd, for the which thou hast not laboured, neither madest it grow; which came up in a night[[jon4-n25]] and perished in a night:[[jon4-n26]]"
+    },
+    {
+      "n": 11,
+      "html": "And [[jon4-n27]]should not I spare [[jon4-n28]]Nineveh, that great city, wherein are more than sixscore thousand persons that [[jon4-n29]]cannot discern between their right hand and their left hand; and <em class=\"supplied\">also</em> [[jon4-n30]]much cattle?"
+    }
+  ],
+  "notes": {
+    "jon4-n01": {
+      "marker": "1",
+      "kind": "ref",
+      "anchor": "it",
+      "html": "<p class=\"note-refs\">God’s kindness, ch. 3. 10, with Mat. 20. 15. Lu. 15. 28. Ja. 5. 9. ver. 4, 9.</p>",
+      "citations": [
+        {
+          "book": "JON",
+          "chapter": 3,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Jonah 3:10"
+        },
+        {
+          "book": "MAT",
+          "chapter": 20,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Matthew 20:15"
+        },
+        {
+          "book": "LUK",
+          "chapter": 15,
+          "verses": [
+            [
+              28,
+              28
+            ]
+          ],
+          "label": "Luke 15:28"
+        },
+        {
+          "book": "JAS",
+          "chapter": 5,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "James 5:9"
+        },
+        {
+          "book": "JON",
+          "chapter": 4,
+          "verses": [
+            [
+              4,
+              4
+            ],
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Jonah 4:4, 9"
+        }
+      ]
+    },
+    "jon4-n02": {
+      "marker": "a",
+      "kind": "ref",
+      "anchor": "he",
+      "html": "<p class=\"note-refs\">Je. 20. 7, 8. Ja. 4. 3. Mat. 20. 15.</p>",
+      "citations": [
+        {
+          "book": "JER",
+          "chapter": 20,
+          "verses": [
+            [
+              7,
+              7
+            ],
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Jeremiah 20:7, 8"
+        },
+        {
+          "book": "JAS",
+          "chapter": 4,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "James 4:3"
+        },
+        {
+          "book": "MAT",
+          "chapter": 20,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Matthew 20:15"
+        }
+      ]
+    },
+    "jon4-n03": {
+      "marker": "b",
+      "kind": "ref",
+      "anchor": "fled",
+      "html": "<p class=\"note-refs\">ch. 1. 3.</p>",
+      "citations": [
+        {
+          "book": "JON",
+          "chapter": 1,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Jonah 1:3"
+        }
+      ]
+    },
+    "jon4-n04": {
+      "marker": "c",
+      "kind": "ref",
+      "anchor": "gracious",
+      "html": "<p class=\"note-refs\">Ex. 34. 6, 7. Ps. 86. 5, 15; 78. 38. Joel 2. 13. Ho. 11. 8, 9. Je. 18. 8; 26. 3, 13, 19. Ps. 106. 45.</p>",
+      "citations": [
+        {
+          "book": "EXO",
+          "chapter": 34,
+          "verses": [
+            [
+              6,
+              6
+            ],
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Exodus 34:6, 7"
+        },
+        {
+          "book": "PSA",
+          "chapter": 86,
+          "verses": [
+            [
+              5,
+              5
+            ],
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Psalms 86:5, 15"
+        },
+        {
+          "book": "PSA",
+          "chapter": 78,
+          "verses": [
+            [
+              38,
+              38
+            ]
+          ],
+          "label": "Psalms 78:38"
+        },
+        {
+          "book": "JOL",
+          "chapter": 2,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "Joel 2:13"
+        },
+        {
+          "book": "HOS",
+          "chapter": 11,
+          "verses": [
+            [
+              8,
+              8
+            ],
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Hosea 11:8, 9"
+        },
+        {
+          "book": "JER",
+          "chapter": 18,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Jeremiah 18:8"
+        },
+        {
+          "book": "JER",
+          "chapter": 26,
+          "verses": [
+            [
+              3,
+              3
+            ],
+            [
+              13,
+              13
+            ],
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Jeremiah 26:3, 13, 19"
+        },
+        {
+          "book": "PSA",
+          "chapter": 106,
+          "verses": [
+            [
+              45,
+              45
+            ]
+          ],
+          "label": "Psalms 106:45"
+        }
+      ]
+    },
+    "jon4-n05": {
+      "marker": "d",
+      "kind": "ref",
+      "anchor": "take",
+      "html": "<p class=\"note-refs\">1 Ki. 19. 4. Job 3. 20; 6. 9. Nu. 11. 15.</p>",
+      "citations": [
+        {
+          "book": "1KI",
+          "chapter": 19,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "1 Kings 19:4"
+        },
+        {
+          "book": "JOB",
+          "chapter": 3,
+          "verses": [
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Job 3:20"
+        },
+        {
+          "book": "JOB",
+          "chapter": 6,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Job 6:9"
+        },
+        {
+          "book": "NUM",
+          "chapter": 11,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Numbers 11:15"
+        }
+      ]
+    },
+    "jon4-n06": {
+      "marker": "e",
+      "kind": "ref",
+      "anchor": "it",
+      "html": "<p class=\"note-refs\">ver. 8. Je. 20. 14–18. 1 Co. 9. 15. Job 7. 15. Ec. 7. 1, 2.</p>",
+      "citations": [
+        {
+          "book": "JON",
+          "chapter": 4,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Jonah 4:8"
+        },
+        {
+          "book": "JER",
+          "chapter": 20,
+          "verses": [
+            [
+              14,
+              18
+            ]
+          ],
+          "label": "Jeremiah 20:14–18"
+        },
+        {
+          "book": "1CO",
+          "chapter": 9,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "1 Corinthians 9:15"
+        },
+        {
+          "book": "JOB",
+          "chapter": 7,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Job 7:15"
+        },
+        {
+          "book": "ECC",
+          "chapter": 7,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Ecclesiastes 7:1, 2"
+        }
+      ]
+    },
+    "jon4-n07": {
+      "marker": "2",
+      "kind": "note",
+      "anchor": "live",
+      "html": "<p><i>Than to live</i> under the imputation of being a false prophet.—C.</p>",
+      "citations": []
+    },
+    "jon4-n08": {
+      "marker": "3",
+      "kind": "reading",
+      "anchor": "angry",
+      "html": "<p>Or, <i>Art thou greatly angry?</i> Mat. 20. 15. Ja. 1. 19; 5. 9. ver. 9.</p>",
+      "citations": [
+        {
+          "book": "MAT",
+          "chapter": 20,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Matthew 20:15"
+        },
+        {
+          "book": "JAS",
+          "chapter": 1,
+          "verses": [
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "James 1:19"
+        },
+        {
+          "book": "JAS",
+          "chapter": 5,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "James 5:9"
+        },
+        {
+          "book": "JON",
+          "chapter": 4,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Jonah 4:9"
+        }
+      ]
+    },
+    "jon4-n09": {
+      "marker": "g",
+      "kind": "ref",
+      "anchor": "went",
+      "html": "<p class=\"note-refs\">Is. 57. 17; 1. 5. ver. 5. Je. 5. 9.</p>",
+      "citations": [
+        {
+          "book": "ISA",
+          "chapter": 57,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Isaiah 57:17"
+        },
+        {
+          "book": "ISA",
+          "chapter": 1,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Isaiah 1:5"
+        },
+        {
+          "book": "JON",
+          "chapter": 4,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Jonah 4:5"
+        },
+        {
+          "book": "JER",
+          "chapter": 5,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Jeremiah 5:9"
+        }
+      ]
+    },
+    "jon4-n10": {
+      "marker": "4",
+      "kind": "note",
+      "anchor": "out",
+      "html": "<p>‘And Jonah had gone out.’—Boothroyd.</p>",
+      "citations": []
+    },
+    "jon4-n11": {
+      "marker": "5",
+      "kind": "note",
+      "anchor": "booth",
+      "html": "<p><i>A booth.</i> Not an artificial cover, but a place into which he withdrew, under the shadow of the gourd.—C.</p>",
+      "citations": []
+    },
+    "jon4-n12": {
+      "marker": "h",
+      "kind": "ref",
+      "anchor": "prepared",
+      "html": "<p class=\"note-refs\">ch. 1. 17. Ps. 103. 10–14.</p>",
+      "citations": [
+        {
+          "book": "JON",
+          "chapter": 1,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Jonah 1:17"
+        },
+        {
+          "book": "PSA",
+          "chapter": 103,
+          "verses": [
+            [
+              10,
+              14
+            ]
+          ],
+          "label": "Psalms 103:10–14"
+        }
+      ]
+    },
+    "jon4-n13": {
+      "marker": "6",
+      "kind": "note",
+      "anchor": "prepared",
+      "html": "<p><i>And the Lord prepared.</i> ‘Had prepared.’—C.</p>",
+      "citations": []
+    },
+    "jon4-n14": {
+      "marker": "7",
+      "kind": "reading",
+      "anchor": "gourd",
+      "html": "<p>Or, <i>palmerist</i>. Heb. <i>Kikajon</i>.</p>",
+      "citations": []
+    },
+    "jon4-n15": {
+      "marker": "8",
+      "kind": "note",
+      "anchor": "grief",
+      "html": "<p><i>His grief.</i> The mental grief of an endangered reputation, and the bodily torture of a burning sun, ver. 8.—C.</p>",
+      "citations": [
+        {
+          "book": "JON",
+          "chapter": 4,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Jonah 4:8"
+        }
+      ]
+    },
+    "jon4-n16": {
+      "marker": "9",
+      "kind": "reading",
+      "anchor": "glad",
+      "html": "<p>Heb. <i>rejoiced with great joy</i>, Pr. 23. 5. Am. 6. 13.</p>",
+      "citations": [
+        {
+          "book": "PRO",
+          "chapter": 23,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Proverbs 23:5"
+        },
+        {
+          "book": "AMO",
+          "chapter": 6,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "Amos 6:13"
+        }
+      ]
+    },
+    "jon4-n17": {
+      "marker": "i",
+      "kind": "ref",
+      "anchor": "But",
+      "html": "<p class=\"note-refs\">Ps. 102. 10. Job 7. 13, 16; 16. 14.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 102,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Psalms 102:10"
+        },
+        {
+          "book": "JOB",
+          "chapter": 7,
+          "verses": [
+            [
+              13,
+              13
+            ],
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Job 7:13, 16"
+        },
+        {
+          "book": "JOB",
+          "chapter": 16,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Job 16:14"
+        }
+      ]
+    },
+    "jon4-n18": {
+      "marker": "1",
+      "kind": "reading",
+      "anchor": "vehement",
+      "html": "<p>Or, <i>silent</i>.</p>",
+      "citations": []
+    },
+    "jon4-n19": {
+      "marker": "j",
+      "kind": "ref",
+      "anchor": "the",
+      "html": "<p class=\"note-refs\">Ca. 1. 6, with Ps. 121. 6. Is. 49. 10. Re. 7. 16.</p>",
+      "citations": [
+        {
+          "book": "SNG",
+          "chapter": 1,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Song of Solomon 1:6"
+        },
+        {
+          "book": "PSA",
+          "chapter": 121,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Psalms 121:6"
+        },
+        {
+          "book": "ISA",
+          "chapter": 49,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Isaiah 49:10"
+        },
+        {
+          "book": "REV",
+          "chapter": 7,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Revelation 7:16"
+        }
+      ]
+    },
+    "jon4-n20": {
+      "marker": "k",
+      "kind": "ref",
+      "anchor": "wished",
+      "html": "<p class=\"note-refs\">See ver. 3. Nu. 11. 15, with 2 Sa. 15. 25. 1 Sa. 3. 18.</p>",
+      "citations": [
+        {
+          "book": "JON",
+          "chapter": 4,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Jonah 4:3"
+        },
+        {
+          "book": "NUM",
+          "chapter": 11,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Numbers 11:15"
+        },
+        {
+          "book": "2SA",
+          "chapter": 15,
+          "verses": [
+            [
+              25,
+              25
+            ]
+          ],
+          "label": "2 Samuel 15:25"
+        },
+        {
+          "book": "1SA",
+          "chapter": 3,
+          "verses": [
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "1 Samuel 3:18"
+        }
+      ]
+    },
+    "jon4-n21": {
+      "marker": "2",
+      "kind": "reading",
+      "anchor": "angry",
+      "html": "<p>Or, <i>Art thou greatly angry?</i> See ver. 4. Mat. 5. 22.</p>",
+      "citations": [
+        {
+          "book": "JON",
+          "chapter": 4,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Jonah 4:4"
+        },
+        {
+          "book": "MAT",
+          "chapter": 5,
+          "verses": [
+            [
+              22,
+              22
+            ]
+          ],
+          "label": "Matthew 5:22"
+        }
+      ]
+    },
+    "jon4-n22": {
+      "marker": "3",
+      "kind": "reading",
+      "anchor": "I",
+      "html": "<p>Or, <i>I am greatly angry</i>, 2 Ki. 6. 33. Job 3. 20. Re. 9. 6. Ja. 1. 19; 5. 9.</p>",
+      "citations": [
+        {
+          "book": "2KI",
+          "chapter": 6,
+          "verses": [
+            [
+              33,
+              33
+            ]
+          ],
+          "label": "2 Kings 6:33"
+        },
+        {
+          "book": "JOB",
+          "chapter": 3,
+          "verses": [
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Job 3:20"
+        },
+        {
+          "book": "REV",
+          "chapter": 9,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Revelation 9:6"
+        },
+        {
+          "book": "JAS",
+          "chapter": 1,
+          "verses": [
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "James 1:19"
+        },
+        {
+          "book": "JAS",
+          "chapter": 5,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "James 5:9"
+        }
+      ]
+    },
+    "jon4-n23": {
+      "marker": "4",
+      "kind": "note",
+      "anchor": "angry",
+      "html": "<p>See note * in first column.</p><p>* <i>I do well to be angry.</i> The prophet does not mean that he approved being angry with God, but with the worm that devoured his shade, and the wind and sun that distressed him. An ignorant, but common feeling of displeasure with second causes, with a total forgetfulness of God as the first cause of our trials, either for purposes of correction or improvement.—C.</p>",
+      "citations": []
+    },
+    "jon4-n24": {
+      "marker": "5",
+      "kind": "reading",
+      "anchor": "on",
+      "html": "<p>Or, <i>spared</i>.</p>",
+      "citations": []
+    },
+    "jon4-n25": {
+      "marker": "6",
+      "kind": "reading",
+      "anchor": "night",
+      "html": "<p>Heb. <i>was the son of the night</i>.</p>",
+      "citations": []
+    },
+    "jon4-n26": {
+      "marker": "7",
+      "kind": "note",
+      "anchor": "night",
+      "html": "<p><i>Came up in a night</i>—rather, ‘<i>came out in a night;</i>’ literally ‘<i>son of a night,</i>’ in reference to the foliage, and not to the stem.—C.</p>",
+      "citations": []
+    },
+    "jon4-n27": {
+      "marker": "l",
+      "kind": "ref",
+      "anchor": "should",
+      "html": "<p class=\"note-refs\">Ne. 9. 31. Eze. 33. 11. 2 Co. 1. 4.</p>",
+      "citations": [
+        {
+          "book": "NEH",
+          "chapter": 9,
+          "verses": [
+            [
+              31,
+              31
+            ]
+          ],
+          "label": "Nehemiah 9:31"
+        },
+        {
+          "book": "EZK",
+          "chapter": 33,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Ezekiel 33:11"
+        },
+        {
+          "book": "2CO",
+          "chapter": 1,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "2 Corinthians 1:4"
+        }
+      ]
+    },
+    "jon4-n28": {
+      "marker": "n",
+      "kind": "ref",
+      "anchor": "Nineveh",
+      "html": "<p class=\"note-refs\">ch. 1. 2; 3. 2–4. Zep. 2. 13, 15. Na. 2. 1, 8. Ge. 10. 11, 12.</p>",
+      "citations": [
+        {
+          "book": "JON",
+          "chapter": 1,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Jonah 1:2"
+        },
+        {
+          "book": "JON",
+          "chapter": 3,
+          "verses": [
+            [
+              2,
+              4
+            ]
+          ],
+          "label": "Jonah 3:2–4"
+        },
+        {
+          "book": "ZEP",
+          "chapter": 2,
+          "verses": [
+            [
+              13,
+              13
+            ],
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Zephaniah 2:13, 15"
+        },
+        {
+          "book": "NAM",
+          "chapter": 2,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Nahum 2:1, 8"
+        },
+        {
+          "book": "GEN",
+          "chapter": 10,
+          "verses": [
+            [
+              11,
+              11
+            ],
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Genesis 10:11, 12"
+        }
+      ]
+    },
+    "jon4-n29": {
+      "marker": "o",
+      "kind": "ref",
+      "anchor": "cannot",
+      "html": "<p class=\"note-refs\">De. 1. 39. Is. 7. 15, 16.</p>",
+      "citations": [
+        {
+          "book": "DEU",
+          "chapter": 1,
+          "verses": [
+            [
+              39,
+              39
+            ]
+          ],
+          "label": "Deuteronomy 1:39"
+        },
+        {
+          "book": "ISA",
+          "chapter": 7,
+          "verses": [
+            [
+              15,
+              15
+            ],
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Isaiah 7:15, 16"
+        }
+      ]
+    },
+    "jon4-n30": {
+      "marker": "p",
+      "kind": "ref",
+      "anchor": "much",
+      "html": "<p class=\"note-refs\">Ps. 36. 6; 104. 14, 27, 28; 145. 9, 15, 16.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 36,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Psalms 36:6"
+        },
+        {
+          "book": "PSA",
+          "chapter": 104,
+          "verses": [
+            [
+              14,
+              14
+            ],
+            [
+              27,
+              27
+            ],
+            [
+              28,
+              28
+            ]
+          ],
+          "label": "Psalms 104:14, 27, 28"
+        },
+        {
+          "book": "PSA",
+          "chapter": 145,
+          "verses": [
+            [
+              9,
+              9
+            ],
+            [
+              15,
+              15
+            ],
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Psalms 145:9, 15, 16"
+        }
+      ]
+    }
+  },
+  "verseCommentary": {
+    "title": "CHAPTER IV.",
+    "items": [
+      {
+        "heading": "Ver. 1.",
+        "paragraphs": [
+          "It displeased Jonah. How strange that mercy should displease any one, especially a prophet of the Lord! But Jonah, compelled to his duty, takes up the letter, without duly regarding the spirit, of his message; and, being more deeply concerned for his own character as a true prophet, than for the character of Him that sent him as a merciful God, he is sore displeased when his character seems sacrificed, though, in proportion as he apparently suffers, God is really glorified. C."
+        ]
+      },
+      {
+        "heading": "Ver. 7.",
+        "paragraphs": [
+          "A worm . . . it smote the gourd. Not a single worm smiting the root, as is generally supposed; but ‘a worm’ taken collectively for some species of caterpillar, a creature more voracious than the locust, which would strip the tree of all its leaves in the course of a single night. C."
+        ]
+      }
+    ]
+  },
+  "plates": [
+    {
+      "sourcePdf": "vol3",
+      "pdfPage": 326,
+      "orientation": "cw",
+      "caption": "CANDY SELLER, BEYROUT—THE SEAPORT TOWN OF DAMASCUS, AS TYRE WAS IN THE DAYS OF SOLOMON. [JONAH, iv:11.]—“And should not I spare Nineveh, that great city, wherein are more than six score thousand persons that can not discern between their right hand and their left hand; and also much cattle.” Here we have the truth plainly taught that God was interested in, and planned for the welfare of cities outside of the domain of the promised land. From the fact that He specially raised up the Jewish race to teach the great truths of His nature and kingdom, many have thought he left cities among the heathen nations to themselves. But we learn from the Scriptures that God’s oversight encompassed all peoples and cities. The above picture, “A Candy Seller” in Beyrout, was taken in a city built up outside the limits of Palestine. This city, however, is destined to be a Christian city, for already, through the influence of missionary work, many of its inhabitants are Christians.",
+      "ref": "Jonah 4:11",
+      "image": "plates/vol3-p326.jpg"
+    }
+  ],
+  "reflections": {
+    "title": "Chapter IV. Reflections.",
+    "paragraphs": [
+      "It is very dangerous to be under the power of a proud peevish spirit. Men often pretend regard for God’s honour when they mind only their own; and fear disparagement without any ground. Alas! awful is the consideration that pride and passion should so affect even saints, that they should wish for death, either to themselves or others, when they are very unripe for it; and rage at that very mercy of God which prevents their damnation. Yea, even create inconveniences to themselves, that they may get somewhat to complain of! How apt are men to be lifted up or cast down by a mere trifle. But if they will vex themselves with imaginary miseries, it is but just that they be made to feel real ones. Ungoverned passions too often bear down reason and conscience, and make men vindicate the most glaring absurdity and guilt, and outrageously fly out against both their God and their life. But infinite is the tenderness of God in taking such pains to convince and reclaim the froward children and servants. If we have pity on an earthly comfort, how absurd to quarrel with his pity to babes, to creaturers endowed with immortal souls, and to all the works of his hands. But let me not bid adieu to this prophet without beholding in him my once suffering and now glorified Redeemer. He, for our rebellion imputed to him, was pursued by the storm, was cast into the raging ocean of his Father’s wrath, to procure for us an eternal calm of forgiveness and favour. After lying a part of three days in the grave, he was miraculously raised from the dead, and ascended to glory. And marvellously effectual was the publication of the gospel to multitudes of sinners, chiefly of the Gentiles, for their conviction, conversion, and eternal salvation."
+    ],
+    "continues": false
+  },
+  "bookConclusion": {
+    "title": "CONCLUDING REMARKS ON THE BOOK OF JONAH.",
+    "paragraphs": [
+      "In whatever point of view he is contemplated, Jonah stands alone among the prophets of God. His first characteristic is resistance to the divine commission. In this, no doubt, he appears assimilated both to Moses and Jeremiah, Ex. 3. 11; Jer. 1. 6; 20. 9; but still there is this remarkable difference,—they only remonstrated against their commission on the ground of their unfitness. Jonah never pleads unfitness, yet timidly, sensitively, alas! it may be, selfishly, shrinks from the unwelcome duty. His second characteristic is irritability; and that, not a momentary ebullition succeeded by as speedy repentance, but a spirit that sits and broods over its malady, and vindicates, even before God, the indulgence of its bitter reflections. The third characteristic stands in the historic events by which his life has been distinguished from other men. His miraculous preservation; his prayer composed at the bottom of the sea; his return from the regions of death; and, probably, his wonderful reappearance to the very mariners that threw him overboard; the faithful boldness of his preaching; its unparalleled success with a rich, luxurious, and abandoned people;—these form peculiarities in the personal history of the prophet perfectly unparalleled among any of his brethren. But with these historical peculiarities we have little concern, farther than to admire them as examples of the wonderful power of God. Our business is rather with the two moral traits by which the prophet is distinguished, which, however strange, nay almost incredible, as they may at first sight appear, will on examination be found much more common than Christians generally imagine.",
+      "(1) As to the first—disobedience to the divine commission—is it not every day realized when conscience tells us not to suffer sin upon our neighbour; and yet fear of giving offence, the desire of pleasing, the love of ease, or some selfish interest, prevents us from delivering the unwelcome message. No doubt we may satisfy ourselves with pleading that we have no direct commission as Jonah had; but he that knows his Master’s will, and sees a sinner perishing without an attempt for his salvation, is just as culpable as Jonah was, commits exactly the same fault, and with this remarkable aggravation, that he has more light than Jonah had, and is proportionably liable to greater condemnation.",
+      "(2) As to the second characteristic—irritability—it may be partly dependent upon bodily structure; partly upon education, example, and previous habits; and partly upon the state of the health; and it may not be denied, that where these concur, though they cannot justify, they may yet go far to palliate many personal faults of temper. But for Jonah what can be pleaded either in excuse or extenuation? Nothing; at least nothing that is recorded. Nor is it needful that he should be defended; nay, it is just that he be condemned. But while we cast the stone at the prophet, let us carefully examine whether we may not stand under like condemnation. Have we never murmured at our lot? Have we never wished to have it changed? Have we never been unreasonably angry with an adversary? Have we never justified that anger to our own conscience or to others? If we have ever been guilty of these, or any of these things, have we not acted in the very spirit of Jonah; and when we condemn him, are we not literally condemning ourselves? C."
+    ]
+  },
+  "prev": 3,
+  "next": null,
+  "source": {
+    "pages": "1451"
+  }
+}

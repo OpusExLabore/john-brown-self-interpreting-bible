@@ -1,0 +1,566 @@
+{
+  "book": "Isaiah",
+  "bookCode": "ISA",
+  "chapter": 20,
+  "chapterLabel": "XX",
+  "title": "Isaiah 20",
+  "summary": "A type prefiguring the shameful captivity of Egypt and Ethiopia.",
+  "verses": [
+    {
+      "n": 1,
+      "html": "In the year that [[isa20-n01]]Tartan came unto [[isa20-n02]]Ashdod, (when Sargon[[isa20-n03]] the king of Assyria sent him,) and fought against [[isa20-n04]]Ashdod, and took it;"
+    },
+    {
+      "n": 2,
+      "html": "At the same time spake the LORD by Isaiah[[isa20-n05]] the son of Amoz, saying, [[isa20-n06]]Go and loose the [[isa20-n07]]sackcloth from off thy loins, and put off thy shoe from thy foot. And he did so, walking naked[[isa20-n08]] and barefoot."
+    },
+    {
+      "n": 3,
+      "html": "And the LORD said, Like as my servant Isaiah hath walked naked and barefoot three years <em class=\"supplied\">for</em> a sign and wonder upon Egypt and upon Ethiopia;"
+    },
+    {
+      "n": 4,
+      "html": "So[[isa20-n09]] shall the king of Assyria lead away the Egyptians prisoners,[[isa20-n10]] and the Ethiopians captives, young and old, naked and barefoot, even [[isa20-n11]]with <em class=\"supplied\">their</em> buttocks uncovered, to the shame[[isa20-n12]] of Egypt."
+    },
+    {
+      "n": 5,
+      "html": "And [[isa20-n13]]they shall be afraid and ashamed of Ethiopia their expectation, and of Egypt their glory."
+    },
+    {
+      "n": 6,
+      "html": "And the inhabitant of this isle[[isa20-n14]] shall say in that day, [[isa20-n15]]Behold, such <em class=\"supplied\">is</em> our expectation, whither we flee for help to be delivered from the king of Assyria: and how shall we escape?"
+    }
+  ],
+  "notes": {
+    "isa20-n01": {
+      "marker": "a",
+      "kind": "ref",
+      "anchor": "Tartan",
+      "html": "<p class=\"note-refs\">2 Ki. 18. 17.</p>",
+      "citations": [
+        {
+          "book": "2KI",
+          "chapter": 18,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "2 Kings 18:17"
+        }
+      ]
+    },
+    "isa20-n02": {
+      "marker": "1",
+      "kind": "note",
+      "anchor": "Ashdod",
+      "html": "<p><i>Ashdod</i> or Azotus, situated on a hill near the Mediterranean, about 34 miles west of Jerusalem. Here was the temple of Dagon, whose image was broken before the ark. It must have been a place of great strength, as it stood the longest siege on record, having been besieged by Psammitichus king of Egypt for twenty-nine years. At present it is a miserable village of some fifty huts rather than houses. C.—Its site is now covered with gardens and orchards, among which a few columns and large building stones are here and there seen. These are the only remains of the royal city of Ashdod. The situation is beautiful, and the surrounding plain is not surpassed for fertility in Palestine.—P.</p>",
+      "citations": []
+    },
+    "isa20-n03": {
+      "marker": "2",
+      "kind": "reading",
+      "anchor": "Sargon",
+      "html": "<p><i>i.e.</i> Sennacherib, or perhaps rather his father or elder brother.</p>",
+      "citations": []
+    },
+    "isa20-n04": {
+      "marker": "b",
+      "kind": "ref",
+      "anchor": "Ashdod",
+      "html": "<p class=\"note-refs\">ch. 14. 29, 30, with 2 Ki. 18. 13.</p>",
+      "citations": [
+        {
+          "book": "ISA",
+          "chapter": 14,
+          "verses": [
+            [
+              29,
+              29
+            ],
+            [
+              30,
+              30
+            ]
+          ],
+          "label": "Isaiah 14:29, 30"
+        },
+        {
+          "book": "2KI",
+          "chapter": 18,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "2 Kings 18:13"
+        }
+      ]
+    },
+    "isa20-n05": {
+      "marker": "3",
+      "kind": "reading",
+      "anchor": "Isaiah",
+      "html": "<p>Heb. <i>by the hand of Isaiah</i>.</p>",
+      "citations": []
+    },
+    "isa20-n06": {
+      "marker": "c",
+      "kind": "ref",
+      "anchor": "Go",
+      "html": "<p class=\"note-refs\">ch. 8. 18. Eze. iv. v. xii. Je. 13. 1–11; 19. 1–13. ver. 3. Mat. 16. 24.</p>",
+      "citations": [
+        {
+          "book": "ISA",
+          "chapter": 8,
+          "verses": [
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Isaiah 8:18"
+        },
+        {
+          "book": "EZK",
+          "chapter": 4,
+          "verses": [
+            [
+              1,
+              17
+            ]
+          ],
+          "whole": true,
+          "label": "Ezekiel 4"
+        },
+        {
+          "book": "JER",
+          "chapter": 13,
+          "verses": [
+            [
+              1,
+              11
+            ]
+          ],
+          "label": "Jeremiah 13:1–11"
+        },
+        {
+          "book": "JER",
+          "chapter": 19,
+          "verses": [
+            [
+              1,
+              13
+            ]
+          ],
+          "label": "Jeremiah 19:1–13"
+        },
+        {
+          "book": "ISA",
+          "chapter": 20,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Isaiah 20:3"
+        },
+        {
+          "book": "MAT",
+          "chapter": 16,
+          "verses": [
+            [
+              24,
+              24
+            ]
+          ],
+          "label": "Matthew 16:24"
+        }
+      ]
+    },
+    "isa20-n07": {
+      "marker": "d",
+      "kind": "ref",
+      "anchor": "sackcloth",
+      "html": "<p class=\"note-refs\">Re. 11. 3. 2 Ki. 1. 8. Mat. 3. 4. Zec. 13. 4. Je. 9. 1.</p>",
+      "citations": [
+        {
+          "book": "REV",
+          "chapter": 11,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Revelation 11:3"
+        },
+        {
+          "book": "2KI",
+          "chapter": 1,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "2 Kings 1:8"
+        },
+        {
+          "book": "MAT",
+          "chapter": 3,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Matthew 3:4"
+        },
+        {
+          "book": "ZEC",
+          "chapter": 13,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Zechariah 13:4"
+        },
+        {
+          "book": "JER",
+          "chapter": 9,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Jeremiah 9:1"
+        }
+      ]
+    },
+    "isa20-n08": {
+      "marker": "4",
+      "kind": "note",
+      "anchor": "naked",
+      "html": "<p>Without an upper garment, Job 1. 20, 21. Ac. 19. 16. 1 Sa. 19. 24. 2 Sa. 6. 20.</p>",
+      "citations": [
+        {
+          "book": "JOB",
+          "chapter": 1,
+          "verses": [
+            [
+              20,
+              20
+            ],
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "Job 1:20, 21"
+        },
+        {
+          "book": "ACT",
+          "chapter": 19,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Acts 19:16"
+        },
+        {
+          "book": "1SA",
+          "chapter": 19,
+          "verses": [
+            [
+              24,
+              24
+            ]
+          ],
+          "label": "1 Samuel 19:24"
+        },
+        {
+          "book": "2SA",
+          "chapter": 6,
+          "verses": [
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "2 Samuel 6:20"
+        }
+      ]
+    },
+    "isa20-n09": {
+      "marker": "e",
+      "kind": "ref",
+      "anchor": "So",
+      "html": "<p class=\"note-refs\">ch. xviii. xix.</p>",
+      "citations": [
+        {
+          "book": "ISA",
+          "chapter": 18,
+          "verses": [
+            [
+              1,
+              7
+            ]
+          ],
+          "whole": true,
+          "label": "Isaiah 18"
+        }
+      ]
+    },
+    "isa20-n10": {
+      "marker": "5",
+      "kind": "reading",
+      "anchor": "prisoners",
+      "html": "<p>Heb. <i>the captivity of Egypt</i>.</p>",
+      "citations": []
+    },
+    "isa20-n11": {
+      "marker": "g",
+      "kind": "ref",
+      "anchor": "with",
+      "html": "<p class=\"note-refs\">2 Sa. 10. 4. Je. 13. 22, 26. ch. 47. 2. Mi. 1. 8.</p>",
+      "citations": [
+        {
+          "book": "2SA",
+          "chapter": 10,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "2 Samuel 10:4"
+        },
+        {
+          "book": "JER",
+          "chapter": 13,
+          "verses": [
+            [
+              22,
+              22
+            ],
+            [
+              26,
+              26
+            ]
+          ],
+          "label": "Jeremiah 13:22, 26"
+        },
+        {
+          "book": "ISA",
+          "chapter": 47,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Isaiah 47:2"
+        },
+        {
+          "book": "MIC",
+          "chapter": 1,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Micah 1:8"
+        }
+      ]
+    },
+    "isa20-n12": {
+      "marker": "6",
+      "kind": "reading",
+      "anchor": "shame",
+      "html": "<p>Heb. <i>nakedness</i>.</p>",
+      "citations": []
+    },
+    "isa20-n13": {
+      "marker": "h",
+      "kind": "ref",
+      "anchor": "they",
+      "html": "<p class=\"note-refs\">ch. 30. 1–7; 31. 1, 2; 36. 6. Eze. 29. 6, 7. Ho. 14. 3. Je. 3. 23–25; 16. 19.</p>",
+      "citations": [
+        {
+          "book": "ISA",
+          "chapter": 30,
+          "verses": [
+            [
+              1,
+              7
+            ]
+          ],
+          "label": "Isaiah 30:1–7"
+        },
+        {
+          "book": "ISA",
+          "chapter": 31,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Isaiah 31:1, 2"
+        },
+        {
+          "book": "ISA",
+          "chapter": 36,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Isaiah 36:6"
+        },
+        {
+          "book": "EZK",
+          "chapter": 29,
+          "verses": [
+            [
+              6,
+              6
+            ],
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Ezekiel 29:6, 7"
+        },
+        {
+          "book": "HOS",
+          "chapter": 14,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Hosea 14:3"
+        },
+        {
+          "book": "JER",
+          "chapter": 3,
+          "verses": [
+            [
+              23,
+              25
+            ]
+          ],
+          "label": "Jeremiah 3:23–25"
+        },
+        {
+          "book": "JER",
+          "chapter": 16,
+          "verses": [
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Jeremiah 16:19"
+        }
+      ]
+    },
+    "isa20-n14": {
+      "marker": "7",
+      "kind": "reading",
+      "anchor": "isle",
+      "html": "<p>Or, <i>country</i>, Je. 47. 4.</p>",
+      "citations": [
+        {
+          "book": "JER",
+          "chapter": 47,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Jeremiah 47:4"
+        }
+      ]
+    },
+    "isa20-n15": {
+      "marker": "i",
+      "kind": "ref",
+      "anchor": "Behold",
+      "html": "<p class=\"note-refs\">Job 6. 20.</p>",
+      "citations": [
+        {
+          "book": "JOB",
+          "chapter": 6,
+          "verses": [
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Job 6:20"
+        }
+      ]
+    }
+  },
+  "verseCommentary": {
+    "title": "CHAPTER XX.",
+    "items": [
+      {
+        "heading": "Ver. 1.",
+        "paragraphs": [
+          "The word Tartan signifies ‘general’ or ‘commander-in-chief;’ and it is probable it is the official title of the first military officer of Assyria rather than a proper name.—Sargon was one of the greatest of Assyrian kings. He reigned between Shalmaneser and Sennacherib, and was the father of the latter. He ascended the throne in B.C. 721, and appears to have reigned about fifteen years. His various expeditions are recorded on the Assyrian monuments. He is only mentioned by name in this passage of Scripture; but he may be ‘the king of Assyria’ intended in 2 Ki. 17. 6. P."
+        ]
+      },
+      {
+        "heading": "Ver. 3.",
+        "paragraphs": [
+          "Three years. Probably he so walked only three days, a day for a year, according to prophetic rule, Nu. 14. 34; Eze. 4. 6. C."
+        ]
+      },
+      {
+        "heading": "Ver. 5.",
+        "paragraphs": [
+          "And they. That is, the Jews who trusted to Egypt and Ethiopia for help against Assyria, and who disregarded seeking help of God, shall now be afraid of similar calamities, and be ashamed of their unbelief and ingratitude. C."
+        ]
+      },
+      {
+        "heading": "Ver. 6.",
+        "paragraphs": [
+          "Isle. The Hebrew word here translated ‘isle’ has various shades of meaning. Generally it means ‘land’ as opposed to water. Then it signifies ‘coast,’ and then ‘isle.’ In this passage it should be rendered ‘coast.’ The reference manifestly is to Philistia, which lay on the coast of the Mediterranean. P."
+        ]
+      }
+    ]
+  },
+  "reflections": {
+    "title": "Chapter XX. Reflections.",
+    "paragraphs": [
+      "O what need of a self-denying humility in the ministers of Christ! They know not to what apparently hard service he may put them. Into what pitiful conditions men’s wickedness plunges them! Alas! the dreadful nature of slavery and captivity to inward lusts! How created confidences shame, pain, and ruin us at last! But thrice happy are those who in time flee from them all to the never-disappointing Jesus Christ!"
+    ],
+    "continues": false
+  },
+  "prev": 19,
+  "next": 21,
+  "source": {
+    "pages": "1169, 1171"
+  }
+}

@@ -1,0 +1,1393 @@
+{
+  "book": "Hosea",
+  "bookCode": "HOS",
+  "chapter": 6,
+  "chapterLabel": "VI",
+  "title": "Hosea 6",
+  "summary": "<b>1</b> An exhortation to repentance. <b>4</b> A complaint against Israel and Judah for persisting still in their wickedness.",
+  "verses": [
+    {
+      "n": 1,
+      "html": "Come, and [[hos6-n01]]let us return unto the LORD: for he [[hos6-n02]]hath torn, and he will heal us; he hath smitten, and he will bind us up."
+    },
+    {
+      "n": 2,
+      "html": "After[[hos6-n03]] two days will he revive us: in the third day he will raise us up, and we shall live in his sight."
+    },
+    {
+      "n": 3,
+      "html": "Then [[hos6-n04]]shall we know, <em class=\"supplied\">if</em> we follow on to know the LORD: [[hos6-n05]]his going forth is prepared as the morning; and he shall come unto us [[hos6-n06]]as the rain, as the latter <em class=\"supplied\">and</em> former rain unto the earth."
+    },
+    {
+      "n": 4,
+      "html": "O Ephraim, [[hos6-n07]]what shall I do unto thee? O Judah, what shall I do unto thee? for your goodness[[hos6-n08]] <em class=\"supplied\">is</em> [[hos6-n09]]as a morning cloud, and as the early dew it goeth away."
+    },
+    {
+      "n": 5,
+      "html": "Therefore [[hos6-n10]]have I hewed <em class=\"supplied\">them</em> by the prophets; I have slain them by the words of my mouth: [[hos6-n11]]and thy judgments <em class=\"supplied\">are</em> [[hos6-n12]]<em class=\"supplied\">as</em> the light <em class=\"supplied\">that</em> goeth forth."
+    },
+    {
+      "n": 6,
+      "html": "For [[hos6-n13]]I desired mercy, and not sacrifice; and the knowledge of God more than burnt offerings."
+    },
+    {
+      "n": 7,
+      "html": "But they like men[[hos6-n14]] have[[hos6-n15]] transgressed the covenant:[[hos6-n16]] there[[hos6-n17]] have they dealt treacherously against me."
+    },
+    {
+      "n": 8,
+      "html": "Gilead[[hos6-n18]] <em class=\"supplied\">is</em> a city of them that work iniquity, <em class=\"supplied\">and is</em> polluted with[[hos6-n19]] blood."
+    },
+    {
+      "n": 9,
+      "html": "And[[hos6-n20]] as troops of robbers wait for a man, <em class=\"supplied\">so</em> the company of priests murder in the way by consent:[[hos6-n21]] for they commit lewdness.[[hos6-n22]]"
+    },
+    {
+      "n": 10,
+      "html": "I have seen [[hos6-n23]]an horrible thing in the house of Israel: there <em class=\"supplied\">is</em> [[hos6-n24]]the whoredom of Ephraim, Israel is defiled."
+    },
+    {
+      "n": 11,
+      "html": "Also,[[hos6-n25]] O Judah, he hath set [[hos6-n26]]an harvest[[hos6-n27]] for thee, when I returned the captivity of my people.[[hos6-n28]]"
+    }
+  ],
+  "notes": {
+    "hos6-n01": {
+      "marker": "a",
+      "kind": "ref",
+      "anchor": "let",
+      "html": "<p class=\"note-refs\">ch. 5. 15; 14. 1–3, 8. Je. 3. 22. La. 3. 40.</p>",
+      "citations": [
+        {
+          "book": "HOS",
+          "chapter": 5,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Hosea 5:15"
+        },
+        {
+          "book": "HOS",
+          "chapter": 14,
+          "verses": [
+            [
+              1,
+              3
+            ],
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Hosea 14:1–3, 8"
+        },
+        {
+          "book": "JER",
+          "chapter": 3,
+          "verses": [
+            [
+              22,
+              22
+            ]
+          ],
+          "label": "Jeremiah 3:22"
+        },
+        {
+          "book": "LAM",
+          "chapter": 3,
+          "verses": [
+            [
+              40,
+              40
+            ]
+          ],
+          "label": "Lamentations 3:40"
+        }
+      ]
+    },
+    "hos6-n02": {
+      "marker": "b",
+      "kind": "ref",
+      "anchor": "hath",
+      "html": "<p class=\"note-refs\">ch. 5. 12–14. De. 32. 39. 1 Sa. 2. 6. Ps. 102. 10. Job 5. 18. La. 3. 32, 33.</p>",
+      "citations": [
+        {
+          "book": "HOS",
+          "chapter": 5,
+          "verses": [
+            [
+              12,
+              14
+            ]
+          ],
+          "label": "Hosea 5:12–14"
+        },
+        {
+          "book": "DEU",
+          "chapter": 32,
+          "verses": [
+            [
+              39,
+              39
+            ]
+          ],
+          "label": "Deuteronomy 32:39"
+        },
+        {
+          "book": "1SA",
+          "chapter": 2,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "1 Samuel 2:6"
+        },
+        {
+          "book": "PSA",
+          "chapter": 102,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Psalms 102:10"
+        },
+        {
+          "book": "JOB",
+          "chapter": 5,
+          "verses": [
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Job 5:18"
+        },
+        {
+          "book": "LAM",
+          "chapter": 3,
+          "verses": [
+            [
+              32,
+              32
+            ],
+            [
+              33,
+              33
+            ]
+          ],
+          "label": "Lamentations 3:32, 33"
+        }
+      ]
+    },
+    "hos6-n03": {
+      "marker": "c",
+      "kind": "ref",
+      "anchor": "After",
+      "html": "<p class=\"note-refs\">Ps. 30. 3, 5; 71. 20; 86. 13. Eze. 37. 11. Ezr. 9. 8, 9. Is. 26. 19, 20. 2 Ki. 20. 5. 1 Co. 15. 4.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 30,
+          "verses": [
+            [
+              3,
+              3
+            ],
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Psalms 30:3, 5"
+        },
+        {
+          "book": "PSA",
+          "chapter": 71,
+          "verses": [
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Psalms 71:20"
+        },
+        {
+          "book": "PSA",
+          "chapter": 86,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "Psalms 86:13"
+        },
+        {
+          "book": "EZK",
+          "chapter": 37,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Ezekiel 37:11"
+        },
+        {
+          "book": "EZR",
+          "chapter": 9,
+          "verses": [
+            [
+              8,
+              8
+            ],
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Ezra 9:8, 9"
+        },
+        {
+          "book": "ISA",
+          "chapter": 26,
+          "verses": [
+            [
+              19,
+              19
+            ],
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Isaiah 26:19, 20"
+        },
+        {
+          "book": "2KI",
+          "chapter": 20,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "2 Kings 20:5"
+        },
+        {
+          "book": "1CO",
+          "chapter": 15,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "1 Corinthians 15:4"
+        }
+      ]
+    },
+    "hos6-n04": {
+      "marker": "d",
+      "kind": "ref",
+      "anchor": "shall",
+      "html": "<p class=\"note-refs\">Mi. 4. 2. ch. 2. 20. Is. 54. 13. Je. 24. 7; 31. 34. He. 3. 14. Pr. 2. 1–5, 9. Mat. 13. 12.</p>",
+      "citations": [
+        {
+          "book": "MIC",
+          "chapter": 4,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Micah 4:2"
+        },
+        {
+          "book": "HOS",
+          "chapter": 2,
+          "verses": [
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Hosea 2:20"
+        },
+        {
+          "book": "ISA",
+          "chapter": 54,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "Isaiah 54:13"
+        },
+        {
+          "book": "JER",
+          "chapter": 24,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Jeremiah 24:7"
+        },
+        {
+          "book": "JER",
+          "chapter": 31,
+          "verses": [
+            [
+              34,
+              34
+            ]
+          ],
+          "label": "Jeremiah 31:34"
+        },
+        {
+          "book": "HEB",
+          "chapter": 3,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Hebrews 3:14"
+        },
+        {
+          "book": "PRO",
+          "chapter": 2,
+          "verses": [
+            [
+              1,
+              5
+            ],
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Proverbs 2:1–5, 9"
+        },
+        {
+          "book": "MAT",
+          "chapter": 13,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Matthew 13:12"
+        }
+      ]
+    },
+    "hos6-n05": {
+      "marker": "e",
+      "kind": "ref",
+      "anchor": "his",
+      "html": "<p class=\"note-refs\">2 Sa. 23. 4. Mal. 4. 2. Ps. 115. 13, 14. Pr. 4. 18.</p>",
+      "citations": [
+        {
+          "book": "2SA",
+          "chapter": 23,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "2 Samuel 23:4"
+        },
+        {
+          "book": "MAL",
+          "chapter": 4,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Malachi 4:2"
+        },
+        {
+          "book": "PSA",
+          "chapter": 115,
+          "verses": [
+            [
+              13,
+              13
+            ],
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Psalms 115:13, 14"
+        },
+        {
+          "book": "PRO",
+          "chapter": 4,
+          "verses": [
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Proverbs 4:18"
+        }
+      ]
+    },
+    "hos6-n06": {
+      "marker": "g",
+      "kind": "ref",
+      "anchor": "as",
+      "html": "<p class=\"note-refs\">De. 32. 2. ch. 14. 5. Job 29. 23. Ps. 72. 6; 65. 9.</p>",
+      "citations": [
+        {
+          "book": "DEU",
+          "chapter": 32,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Deuteronomy 32:2"
+        },
+        {
+          "book": "HOS",
+          "chapter": 14,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Hosea 14:5"
+        },
+        {
+          "book": "JOB",
+          "chapter": 29,
+          "verses": [
+            [
+              23,
+              23
+            ]
+          ],
+          "label": "Job 29:23"
+        },
+        {
+          "book": "PSA",
+          "chapter": 72,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Psalms 72:6"
+        },
+        {
+          "book": "PSA",
+          "chapter": 65,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Psalms 65:9"
+        }
+      ]
+    },
+    "hos6-n07": {
+      "marker": "h",
+      "kind": "ref",
+      "anchor": "what",
+      "html": "<p class=\"note-refs\">ch. 10. 3. Je. 5. 7, 29. ch. 11. 8. Is. 5. 3, 4. Lu. 19. 42.</p>",
+      "citations": [
+        {
+          "book": "HOS",
+          "chapter": 10,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Hosea 10:3"
+        },
+        {
+          "book": "JER",
+          "chapter": 5,
+          "verses": [
+            [
+              7,
+              7
+            ],
+            [
+              29,
+              29
+            ]
+          ],
+          "label": "Jeremiah 5:7, 29"
+        },
+        {
+          "book": "HOS",
+          "chapter": 11,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Hosea 11:8"
+        },
+        {
+          "book": "ISA",
+          "chapter": 5,
+          "verses": [
+            [
+              3,
+              3
+            ],
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Isaiah 5:3, 4"
+        },
+        {
+          "book": "LUK",
+          "chapter": 19,
+          "verses": [
+            [
+              42,
+              42
+            ]
+          ],
+          "label": "Luke 19:42"
+        }
+      ]
+    },
+    "hos6-n08": {
+      "marker": "1",
+      "kind": "reading",
+      "anchor": "goodness",
+      "html": "<p>Or, <i>mercy or kindness</i>.</p>",
+      "citations": []
+    },
+    "hos6-n09": {
+      "marker": "i",
+      "kind": "ref",
+      "anchor": "as",
+      "html": "<p class=\"note-refs\">Ps. 78. 34–37. ch. 13. 3. Mat. 13. 21.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 78,
+          "verses": [
+            [
+              34,
+              37
+            ]
+          ],
+          "label": "Psalms 78:34–37"
+        },
+        {
+          "book": "HOS",
+          "chapter": 13,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Hosea 13:3"
+        },
+        {
+          "book": "MAT",
+          "chapter": 13,
+          "verses": [
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "Matthew 13:21"
+        }
+      ]
+    },
+    "hos6-n10": {
+      "marker": "j",
+      "kind": "ref",
+      "anchor": "have",
+      "html": "<p class=\"note-refs\">Je. 1. 10; 5. 14; 23. 29. 1 Ki. 19. 17. Eze. 43. 3. He. 4. 12. Re. 1. 16.</p>",
+      "citations": [
+        {
+          "book": "JER",
+          "chapter": 1,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Jeremiah 1:10"
+        },
+        {
+          "book": "JER",
+          "chapter": 5,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Jeremiah 5:14"
+        },
+        {
+          "book": "JER",
+          "chapter": 23,
+          "verses": [
+            [
+              29,
+              29
+            ]
+          ],
+          "label": "Jeremiah 23:29"
+        },
+        {
+          "book": "1KI",
+          "chapter": 19,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "1 Kings 19:17"
+        },
+        {
+          "book": "EZK",
+          "chapter": 43,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Ezekiel 43:3"
+        },
+        {
+          "book": "HEB",
+          "chapter": 4,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Hebrews 4:12"
+        },
+        {
+          "book": "REV",
+          "chapter": 1,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Revelation 1:16"
+        }
+      ]
+    },
+    "hos6-n11": {
+      "marker": "2",
+      "kind": "reading",
+      "anchor": "and",
+      "html": "<p>Or, <i>that thy judgments might be</i>, &amp;c.</p>",
+      "citations": []
+    },
+    "hos6-n12": {
+      "marker": "k",
+      "kind": "ref",
+      "anchor": "as",
+      "html": "<p class=\"note-refs\">Ps. 119. 130. Ge. 18. 25. Zec. 1. 6.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 119,
+          "verses": [
+            [
+              130,
+              130
+            ]
+          ],
+          "label": "Psalms 119:130"
+        },
+        {
+          "book": "GEN",
+          "chapter": 18,
+          "verses": [
+            [
+              25,
+              25
+            ]
+          ],
+          "label": "Genesis 18:25"
+        },
+        {
+          "book": "ZEC",
+          "chapter": 1,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Zechariah 1:6"
+        }
+      ]
+    },
+    "hos6-n13": {
+      "marker": "l",
+      "kind": "ref",
+      "anchor": "I",
+      "html": "<p class=\"note-refs\">Ps. 50. 8–15. Is. 1. 11. 1 Sa. 15. 22. Ec. 5. 1. Mat. 9. 13; 12. 7. Je. 6. 20. Am. 5. 21–24.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 50,
+          "verses": [
+            [
+              8,
+              15
+            ]
+          ],
+          "label": "Psalms 50:8–15"
+        },
+        {
+          "book": "ISA",
+          "chapter": 1,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Isaiah 1:11"
+        },
+        {
+          "book": "1SA",
+          "chapter": 15,
+          "verses": [
+            [
+              22,
+              22
+            ]
+          ],
+          "label": "1 Samuel 15:22"
+        },
+        {
+          "book": "ECC",
+          "chapter": 5,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Ecclesiastes 5:1"
+        },
+        {
+          "book": "MAT",
+          "chapter": 9,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "Matthew 9:13"
+        },
+        {
+          "book": "MAT",
+          "chapter": 12,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Matthew 12:7"
+        },
+        {
+          "book": "JER",
+          "chapter": 6,
+          "verses": [
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Jeremiah 6:20"
+        },
+        {
+          "book": "AMO",
+          "chapter": 5,
+          "verses": [
+            [
+              21,
+              24
+            ]
+          ],
+          "label": "Amos 5:21–24"
+        }
+      ]
+    },
+    "hos6-n14": {
+      "marker": "3",
+      "kind": "reading",
+      "anchor": "men",
+      "html": "<p>Or, <i>like Adam</i>, Job 31. 33. Ge. iii.</p>",
+      "citations": [
+        {
+          "book": "JOB",
+          "chapter": 31,
+          "verses": [
+            [
+              33,
+              33
+            ]
+          ],
+          "label": "Job 31:33"
+        },
+        {
+          "book": "GEN",
+          "chapter": 3,
+          "verses": [
+            [
+              1,
+              24
+            ]
+          ],
+          "whole": true,
+          "label": "Genesis 3"
+        }
+      ]
+    },
+    "hos6-n15": {
+      "marker": "n",
+      "kind": "ref",
+      "anchor": "have",
+      "html": "<p class=\"note-refs\">Is. 24. 5. 2 Ki. 17. 7–17. ch. 5. 7; 8. 1.</p>",
+      "citations": [
+        {
+          "book": "ISA",
+          "chapter": 24,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Isaiah 24:5"
+        },
+        {
+          "book": "2KI",
+          "chapter": 17,
+          "verses": [
+            [
+              7,
+              17
+            ]
+          ],
+          "label": "2 Kings 17:7–17"
+        },
+        {
+          "book": "HOS",
+          "chapter": 5,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Hosea 5:7"
+        },
+        {
+          "book": "HOS",
+          "chapter": 8,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Hosea 8:1"
+        }
+      ]
+    },
+    "hos6-n16": {
+      "marker": "4",
+      "kind": "note",
+      "anchor": "covenant",
+      "html": "<p>‘But they have transgressed the covenant like Adam.’ As he wantonly disobeyed God, as through pride and self-will he broke the covenant which God made with him, so the Israelites wilfully and wantonly forsook God and turned to idols.—P.</p>",
+      "citations": []
+    },
+    "hos6-n17": {
+      "marker": "5",
+      "kind": "reading",
+      "anchor": "there",
+      "html": "<p>That is, in the covenant.—C.</p>",
+      "citations": []
+    },
+    "hos6-n18": {
+      "marker": "o",
+      "kind": "ref",
+      "anchor": "Gilead",
+      "html": "<p class=\"note-refs\">ch. 12. 11. Jos. 21. 38.</p>",
+      "citations": [
+        {
+          "book": "HOS",
+          "chapter": 12,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Hosea 12:11"
+        },
+        {
+          "book": "JOS",
+          "chapter": 21,
+          "verses": [
+            [
+              38,
+              38
+            ]
+          ],
+          "label": "Joshua 21:38"
+        }
+      ]
+    },
+    "hos6-n19": {
+      "marker": "6",
+      "kind": "reading",
+      "anchor": "with",
+      "html": "<p>Or, <i>cunning for</i>.</p>",
+      "citations": []
+    },
+    "hos6-n20": {
+      "marker": "p",
+      "kind": "ref",
+      "anchor": "And",
+      "html": "<p class=\"note-refs\">ch. 5. 1, 2. Eze. 22. 27. Zep. 3. 3, 4. Je. 11. 9.</p>",
+      "citations": [
+        {
+          "book": "HOS",
+          "chapter": 5,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Hosea 5:1, 2"
+        },
+        {
+          "book": "EZK",
+          "chapter": 22,
+          "verses": [
+            [
+              27,
+              27
+            ]
+          ],
+          "label": "Ezekiel 22:27"
+        },
+        {
+          "book": "ZEP",
+          "chapter": 3,
+          "verses": [
+            [
+              3,
+              3
+            ],
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Zephaniah 3:3, 4"
+        },
+        {
+          "book": "JER",
+          "chapter": 11,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Jeremiah 11:9"
+        }
+      ]
+    },
+    "hos6-n21": {
+      "marker": "7",
+      "kind": "reading",
+      "anchor": "consent",
+      "html": "<p>Heb. <i>with one shoulder, or to Shechem</i>.</p>",
+      "citations": []
+    },
+    "hos6-n22": {
+      "marker": "8",
+      "kind": "reading",
+      "anchor": "lewdness",
+      "html": "<p>Or, <i>enormity</i>.</p>",
+      "citations": []
+    },
+    "hos6-n23": {
+      "marker": "q",
+      "kind": "ref",
+      "anchor": "an",
+      "html": "<p class=\"note-refs\">Je. 2. 11, 12; 5. 30; 18. 13; 23. 14.</p>",
+      "citations": [
+        {
+          "book": "JER",
+          "chapter": 2,
+          "verses": [
+            [
+              11,
+              11
+            ],
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Jeremiah 2:11, 12"
+        },
+        {
+          "book": "JER",
+          "chapter": 5,
+          "verses": [
+            [
+              30,
+              30
+            ]
+          ],
+          "label": "Jeremiah 5:30"
+        },
+        {
+          "book": "JER",
+          "chapter": 18,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "Jeremiah 18:13"
+        },
+        {
+          "book": "JER",
+          "chapter": 23,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Jeremiah 23:14"
+        }
+      ]
+    },
+    "hos6-n24": {
+      "marker": "r",
+      "kind": "ref",
+      "anchor": "the",
+      "html": "<p class=\"note-refs\">Eze. 24. 13. ch. 4. 1, 2, 10–12, 14; 5. 3, 4. 2 Ki. 17. 7–17. Is. ii. iii. v. ix. Am. ii.–viii. Mi. i.–iii. vi. vii.</p>",
+      "citations": [
+        {
+          "book": "EZK",
+          "chapter": 24,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "Ezekiel 24:13"
+        },
+        {
+          "book": "HOS",
+          "chapter": 4,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              10,
+              12
+            ],
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Hosea 4:1, 2, 10–12, 14"
+        },
+        {
+          "book": "HOS",
+          "chapter": 5,
+          "verses": [
+            [
+              3,
+              3
+            ],
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Hosea 5:3, 4"
+        },
+        {
+          "book": "2KI",
+          "chapter": 17,
+          "verses": [
+            [
+              7,
+              17
+            ]
+          ],
+          "label": "2 Kings 17:7–17"
+        },
+        {
+          "book": "ISA",
+          "chapter": 2,
+          "verses": [
+            [
+              1,
+              22
+            ]
+          ],
+          "whole": true,
+          "label": "Isaiah 2"
+        },
+        {
+          "book": "AMO",
+          "chapter": 2,
+          "verses": [
+            [
+              1,
+              16
+            ]
+          ],
+          "whole": true,
+          "label": "Amos 2"
+        },
+        {
+          "book": "MIC",
+          "chapter": 1,
+          "verses": [
+            [
+              1,
+              16
+            ]
+          ],
+          "whole": true,
+          "label": "Micah 1"
+        }
+      ]
+    },
+    "hos6-n25": {
+      "marker": "9",
+      "kind": "reading",
+      "anchor": "Also",
+      "html": "<p>Or, <i>But</i>.</p>",
+      "citations": []
+    },
+    "hos6-n26": {
+      "marker": "s",
+      "kind": "ref",
+      "anchor": "an",
+      "html": "<p class=\"note-refs\">Je. 51. 33. Joel 3. 13. Mi. 4. 12. Re. 14. 15, or Je. 31. 5.</p>",
+      "citations": [
+        {
+          "book": "JER",
+          "chapter": 51,
+          "verses": [
+            [
+              33,
+              33
+            ]
+          ],
+          "label": "Jeremiah 51:33"
+        },
+        {
+          "book": "JOL",
+          "chapter": 3,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "Joel 3:13"
+        },
+        {
+          "book": "MIC",
+          "chapter": 4,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Micah 4:12"
+        },
+        {
+          "book": "REV",
+          "chapter": 14,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Revelation 14:15"
+        },
+        {
+          "book": "JER",
+          "chapter": 31,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Jeremiah 31:5"
+        }
+      ]
+    },
+    "hos6-n27": {
+      "marker": "1",
+      "kind": "note",
+      "anchor": "harvest",
+      "html": "<p>Israel was ‘hewed’ down as a forest, ver. 5; Judah will be cut down as grain ripened for the sickle (see Re. 14. 15)—as a people self-fitted for destruction.—C.</p>",
+      "citations": [
+        {
+          "book": "HOS",
+          "chapter": 6,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Hosea 6:5"
+        },
+        {
+          "book": "REV",
+          "chapter": 14,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Revelation 14:15"
+        }
+      ]
+    },
+    "hos6-n28": {
+      "marker": "2",
+      "kind": "note",
+      "anchor": "people",
+      "html": "<p>It would seem that in ver. 8–11 the whole land of Israel is denounced under three general heads. <i>Gilead</i> represents the country east of the Jordan; <i>Ephraim</i> the northern section of western Palestine, and <i>Judah</i> the southern.—P.</p>",
+      "citations": [
+        {
+          "book": "HOS",
+          "chapter": 6,
+          "verses": [
+            [
+              8,
+              11
+            ]
+          ],
+          "label": "Hosea 6:8–11"
+        }
+      ]
+    }
+  },
+  "verseCommentary": {
+    "title": "CHAPTER VI.",
+    "items": [
+      {
+        "heading": "Ver. 1–11.",
+        "paragraphs": [
+          "Ver. 1–3. Come, let us, by faith and repentance, return to the Lord who hath afflicted us, in the firm assurance of his graciously, seasonably, and speedily delivering us, and restoring us to happiness and comfort through the resurrection of Christ. And in the persevering exercise of these graces we shall experience his instruction, the clear and gradual manifestation of his favour, and his refreshing and fructifying comforts. 4–6. But ye hypocritical Israelites and Jews, what favour can be granted you? for those pretences of reformation under Hoshea, Jehu, and Hezekiah were but hypocritical: all is quickly blown over; therefore have I sharply rebuked them by the prophets, and by my threatenings devoted them to ruin; and in a little time my judgments, manifestly just, shall unavoidably overtake them. For it is inward and practical holiness and virtue, not ceremonial forms of service, that I chiefly regard. 7–11. But they, notwithstanding favours unnumbered, have, like Adam, broken my covenant, and lived as corruptly as the very heathens; even in the land which I gave them to encourage them to obedience; yea, in their very acts of devotion they have treacherously played the hypocrite. Ramoth-gilead, though inhabited by Levites, is notorious for idolatry, murder, and every other crime. The Israelitish priests who dwell there support one another in robbery, murder, and other enormities. Nay, idolatry, whoredom, and other heaven-daring wickedness, so fearfully prevail among the ten tribes of Israel, as cannot be thought of or mentioned without horror.—And even the Jews have, by their impiety, ripened themselves for destruction.—But their harassment by the Assyrians, and captivity by the Chaldeans, shall nevertheless quickly issue in joyful deliverances."
+        ]
+      },
+      {
+        "heading": "Ver. 1.",
+        "paragraphs": [
+          "Come, let us return. In this and the two following verses the prophet, in his own person, exhorts the people to return with him to the service of JEHOVAH. C."
+        ]
+      },
+      {
+        "heading": "Ver. 2.",
+        "paragraphs": [
+          "There are here three distinct periods. The first is the day of the captivity of the ten tribes, which closed with the captivity of Judah. The second was the day of the complete dispersion and utter desolation by the Romans. The third is the period yet to come, commencing with the restoration so often promised, so long delayed, but still a sure word of prophecy which JEHOVAH, who cannot lie, will assuredly accomplish in his own time. There seems also an implied allusion to the resurrection of our Lord, first carried captive by the soldiers; secondly, by death; on the third ‘his going forth prepared as the morning,’ when he literally arose ‘early on the first day of the week, as it began to dawn.’ C."
+        ]
+      },
+      {
+        "heading": "Ver. 3.",
+        "paragraphs": [
+          "Latter rain. The translation does not convey the meaning. It signifies, literally, ‘the crop rain;’ which, as rains in warm countries do, fell periodically early in March, a little before the Judean harvest, and served to fill the grain.—Former rain. Literally, ‘the rain that makes to spring’—the spring rain, which falls on the newly sown seed in October. C."
+        ]
+      }
+    ]
+  },
+  "reflections": {
+    "title": "Chapter VI. Reflections.",
+    "paragraphs": [
+      "All troubles ought to be viewed as coming from God, and should awaken us to faith and repentance. There is no plague in this world which the infinite mercy of God in Christ cannot cure. His providence, which distresses, can relieve; and his Spirit, who convinces, can comfort us. Let us therefore always maintain faith in a risen Redeemer, and in the infinite power and kindness of God. Our deliverance and comforts are most likely to surprise us when our case is at the darkest. But God little regards that religion which comes by fits and starts. And often much hardened are the hearts of gospel hearers when they do not practice what they hear. God indeed repeatedly warns before he destroys: but his words will certainly issue either in the death of men’s sins, or in their own. Want of true morality can never be balanced by forms of religion: it but provokes JEHOVAH to attempt it. To what treachery, perjury, idolatry, murder, and everything horrid, professors, and especially careless clergymen, will abandon themselves! And how unanimous are mankind in their rebellion against God! No wonder then that he makes their plagues dreadful! and sovereign is the mercy when he connects deserved judgments with gracious deliverances."
+    ],
+    "continues": false
+  },
+  "prev": 5,
+  "next": 7,
+  "source": {
+    "pages": "1415-1416"
+  }
+}

@@ -1,0 +1,775 @@
+{
+  "book": "Psalms",
+  "bookCode": "PSA",
+  "chapter": 23,
+  "chapterLabel": "XXIII",
+  "title": "Psalms 23",
+  "summary": "David’s confidence in God’s care and goodness.",
+  "verses": [
+    {
+      "n": 1,
+      "html": "The LORD <em class=\"supplied\">is</em> my [[psa23-n01]]shepherd;[[psa23-n02]] I [[psa23-n03]]shall not want."
+    },
+    {
+      "n": 2,
+      "html": "He[[psa23-n04]] maketh me to lie down in green pastures:[[psa23-n05]] he leadeth me beside the still waters.[[psa23-n06]]"
+    },
+    {
+      "n": 3,
+      "html": "He[[psa23-n07]] restoreth my soul: he leadeth me in the paths of righteousness for his name’s sake."
+    },
+    {
+      "n": 4,
+      "html": "Yea, though I walk through the [[psa23-n08]]valley of the shadow of death, [[psa23-n09]]I will fear no evil: for thou <em class=\"supplied\">art</em> with me; thy rod[[psa23-n10]] and thy staff they comfort me."
+    },
+    {
+      "n": 5,
+      "html": "Thou [[psa23-n11]]preparest a table before me in the presence of mine enemies: thou anointest[[psa23-n12]] my head with oil;[[psa23-n13]] my cup [[psa23-n14]]runneth over."
+    },
+    {
+      "n": 6,
+      "html": "Surely [[psa23-n15]]goodness and mercy shall follow me all the days of my life: [[psa23-n16]]and I will dwell in the house of the LORD for ever.[[psa23-n17]]"
+    }
+  ],
+  "notes": {
+    "psa23-n01": {
+      "marker": "a",
+      "kind": "ref",
+      "anchor": "shepherd",
+      "html": "<p class=\"note-refs\">Ps. 80. 1. Is. 40. 11. Je. 23. 4, 5. Eze. 34. 23, 24. Jn. 10. 11, 14. 1 Pe. 2. 25.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 80,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Psalms 80:1"
+        },
+        {
+          "book": "ISA",
+          "chapter": 40,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Isaiah 40:11"
+        },
+        {
+          "book": "JER",
+          "chapter": 23,
+          "verses": [
+            [
+              4,
+              4
+            ],
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Jeremiah 23:4, 5"
+        },
+        {
+          "book": "EZK",
+          "chapter": 34,
+          "verses": [
+            [
+              23,
+              23
+            ],
+            [
+              24,
+              24
+            ]
+          ],
+          "label": "Ezekiel 34:23, 24"
+        },
+        {
+          "book": "JHN",
+          "chapter": 10,
+          "verses": [
+            [
+              11,
+              11
+            ],
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "John 10:11, 14"
+        },
+        {
+          "book": "1PE",
+          "chapter": 2,
+          "verses": [
+            [
+              25,
+              25
+            ]
+          ],
+          "label": "1 Peter 2:25"
+        }
+      ]
+    },
+    "psa23-n02": {
+      "marker": "1",
+      "kind": "reading",
+      "anchor": "shepherd",
+      "html": "<p><i>My shepherd</i>, rather ‘<i>my feeder</i>,’ though it does not exclude the idea of leading and protection.—C.</p>",
+      "citations": []
+    },
+    "psa23-n03": {
+      "marker": "b",
+      "kind": "ref",
+      "anchor": "shall",
+      "html": "<p class=\"note-refs\">Ps. 34. 10; 84. 11. Mat. 6. 33. Phi. 4. 19.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 34,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Psalms 34:10"
+        },
+        {
+          "book": "PSA",
+          "chapter": 84,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Psalms 84:11"
+        },
+        {
+          "book": "MAT",
+          "chapter": 6,
+          "verses": [
+            [
+              33,
+              33
+            ]
+          ],
+          "label": "Matthew 6:33"
+        },
+        {
+          "book": "PHP",
+          "chapter": 4,
+          "verses": [
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Philippians 4:19"
+        }
+      ]
+    },
+    "psa23-n04": {
+      "marker": "c",
+      "kind": "ref",
+      "anchor": "He",
+      "html": "<p class=\"note-refs\">Eze. 34. 14. Job 34. 29. Re. 7. 15–17. Is. 40. 11.</p>",
+      "citations": [
+        {
+          "book": "EZK",
+          "chapter": 34,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Ezekiel 34:14"
+        },
+        {
+          "book": "JOB",
+          "chapter": 34,
+          "verses": [
+            [
+              29,
+              29
+            ]
+          ],
+          "label": "Job 34:29"
+        },
+        {
+          "book": "REV",
+          "chapter": 7,
+          "verses": [
+            [
+              15,
+              17
+            ]
+          ],
+          "label": "Revelation 7:15–17"
+        },
+        {
+          "book": "ISA",
+          "chapter": 40,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Isaiah 40:11"
+        }
+      ]
+    },
+    "psa23-n05": {
+      "marker": "2",
+      "kind": "reading",
+      "anchor": "pastures",
+      "html": "<p>Heb. <i>pastures of tender grass</i>.</p>",
+      "citations": []
+    },
+    "psa23-n06": {
+      "marker": "3",
+      "kind": "reading",
+      "anchor": "waters",
+      "html": "<p>Heb. <i>waters of quietness</i>.</p>",
+      "citations": []
+    },
+    "psa23-n07": {
+      "marker": "d",
+      "kind": "ref",
+      "anchor": "He",
+      "html": "<p class=\"note-refs\">Ps. 119. 176; 5. 8; 31. 3. Pr. 8. 20. Ho. 14. 9.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 119,
+          "verses": [
+            [
+              176,
+              176
+            ]
+          ],
+          "label": "Psalms 119:176"
+        },
+        {
+          "book": "PSA",
+          "chapter": 5,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Psalms 5:8"
+        },
+        {
+          "book": "PSA",
+          "chapter": 31,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Psalms 31:3"
+        },
+        {
+          "book": "PRO",
+          "chapter": 8,
+          "verses": [
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Proverbs 8:20"
+        },
+        {
+          "book": "HOS",
+          "chapter": 14,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Hosea 14:9"
+        }
+      ]
+    },
+    "psa23-n08": {
+      "marker": "e",
+      "kind": "ref",
+      "anchor": "valley",
+      "html": "<p class=\"note-refs\">Job 3. 5; 10. 21, 22; 24. 17. Ps. 44. 19.</p>",
+      "citations": [
+        {
+          "book": "JOB",
+          "chapter": 3,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Job 3:5"
+        },
+        {
+          "book": "JOB",
+          "chapter": 10,
+          "verses": [
+            [
+              21,
+              21
+            ],
+            [
+              22,
+              22
+            ]
+          ],
+          "label": "Job 10:21, 22"
+        },
+        {
+          "book": "JOB",
+          "chapter": 24,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Job 24:17"
+        },
+        {
+          "book": "PSA",
+          "chapter": 44,
+          "verses": [
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Psalms 44:19"
+        }
+      ]
+    },
+    "psa23-n09": {
+      "marker": "g",
+      "kind": "ref",
+      "anchor": "I",
+      "html": "<p class=\"note-refs\">Ps. 3. 6; 118. 6. Is. 41. 10; 43. 1, 2.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 3,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Psalms 3:6"
+        },
+        {
+          "book": "PSA",
+          "chapter": 118,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Psalms 118:6"
+        },
+        {
+          "book": "ISA",
+          "chapter": 41,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Isaiah 41:10"
+        },
+        {
+          "book": "ISA",
+          "chapter": 43,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Isaiah 43:1, 2"
+        }
+      ]
+    },
+    "psa23-n10": {
+      "marker": "4",
+      "kind": "note",
+      "anchor": "rod",
+      "html": "<p><i>Rod</i>, afflictions, Mi. 6. 9. <i>Staff</i>, support, Eze. 29. 6. These equally comforted Christ, and so do they equally comfort his disciples, Job 1. 21. He. 12. 2, 6, 11.—C.</p>",
+      "citations": [
+        {
+          "book": "MIC",
+          "chapter": 6,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Micah 6:9"
+        },
+        {
+          "book": "EZK",
+          "chapter": 29,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Ezekiel 29:6"
+        },
+        {
+          "book": "JOB",
+          "chapter": 1,
+          "verses": [
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "Job 1:21"
+        },
+        {
+          "book": "HEB",
+          "chapter": 12,
+          "verses": [
+            [
+              2,
+              2
+            ],
+            [
+              6,
+              6
+            ],
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Hebrews 12:2, 6, 11"
+        }
+      ]
+    },
+    "psa23-n11": {
+      "marker": "h",
+      "kind": "ref",
+      "anchor": "preparest",
+      "html": "<p class=\"note-refs\">Is. 25. 6. Job 36. 16. Ep. 3. 19. Jn. 10. 9, 10.</p>",
+      "citations": [
+        {
+          "book": "ISA",
+          "chapter": 25,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Isaiah 25:6"
+        },
+        {
+          "book": "JOB",
+          "chapter": 36,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Job 36:16"
+        },
+        {
+          "book": "EPH",
+          "chapter": 3,
+          "verses": [
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Ephesians 3:19"
+        },
+        {
+          "book": "JHN",
+          "chapter": 10,
+          "verses": [
+            [
+              9,
+              9
+            ],
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "John 10:9, 10"
+        }
+      ]
+    },
+    "psa23-n12": {
+      "marker": "5",
+      "kind": "reading",
+      "anchor": "anointest",
+      "html": "<p>Heb. <i>makest fat</i>, Am. 6. 6. Mat. 6. 17.</p>",
+      "citations": [
+        {
+          "book": "AMO",
+          "chapter": 6,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Amos 6:6"
+        },
+        {
+          "book": "MAT",
+          "chapter": 6,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Matthew 6:17"
+        }
+      ]
+    },
+    "psa23-n13": {
+      "marker": "6",
+      "kind": "note",
+      "anchor": "oil",
+      "html": "<p>Acknowledging and constituting him prophet, priest, and king, by the anointing of the Holy Spirit.—C.</p>",
+      "citations": []
+    },
+    "psa23-n14": {
+      "marker": "i",
+      "kind": "ref",
+      "anchor": "runneth",
+      "html": "<p class=\"note-refs\">Ps. 16. 5; 43. 4. Ep. 3. 19, 20. 2 Co. 4. 17; 5. 1.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 16,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Psalms 16:5"
+        },
+        {
+          "book": "PSA",
+          "chapter": 43,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Psalms 43:4"
+        },
+        {
+          "book": "EPH",
+          "chapter": 3,
+          "verses": [
+            [
+              19,
+              19
+            ],
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Ephesians 3:19, 20"
+        },
+        {
+          "book": "2CO",
+          "chapter": 4,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "2 Corinthians 4:17"
+        },
+        {
+          "book": "2CO",
+          "chapter": 5,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "2 Corinthians 5:1"
+        }
+      ]
+    },
+    "psa23-n15": {
+      "marker": "j",
+      "kind": "ref",
+      "anchor": "goodness",
+      "html": "<p class=\"note-refs\">Ps. 103. 17; 89. 28; 130. 7. Ro. 5. 20, 21.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 103,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Psalms 103:17"
+        },
+        {
+          "book": "PSA",
+          "chapter": 89,
+          "verses": [
+            [
+              28,
+              28
+            ]
+          ],
+          "label": "Psalms 89:28"
+        },
+        {
+          "book": "PSA",
+          "chapter": 130,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Psalms 130:7"
+        },
+        {
+          "book": "ROM",
+          "chapter": 5,
+          "verses": [
+            [
+              20,
+              20
+            ],
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "Romans 5:20, 21"
+        }
+      ]
+    },
+    "psa23-n16": {
+      "marker": "k",
+      "kind": "ref",
+      "anchor": "and",
+      "html": "<p class=\"note-refs\">2 Co. 5. 1–7. Phi. 1. 23. 1 Th. 4. 17.</p>",
+      "citations": [
+        {
+          "book": "2CO",
+          "chapter": 5,
+          "verses": [
+            [
+              1,
+              7
+            ]
+          ],
+          "label": "2 Corinthians 5:1–7"
+        },
+        {
+          "book": "PHP",
+          "chapter": 1,
+          "verses": [
+            [
+              23,
+              23
+            ]
+          ],
+          "label": "Philippians 1:23"
+        },
+        {
+          "book": "1TH",
+          "chapter": 4,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "1 Thessalonians 4:17"
+        }
+      ]
+    },
+    "psa23-n17": {
+      "marker": "7",
+      "kind": "reading",
+      "anchor": "ever",
+      "html": "<p>Heb. <i>to length of days</i>.</p>",
+      "citations": []
+    }
+  },
+  "verseCommentary": {
+    "title": "PSALM XXIII.",
+    "items": [
+      {
+        "heading": "Ver. 1.",
+        "paragraphs": [
+          "This is an exquisite spiritual pastoral, and is a characteristic ode of the shepherd-king. The imagery, taken from shepherd life, is graphic and appropriate. The Good Shepherd leading his flock to the best pastures, to the brink of the quiet waters, along safe paths. His watchful care dispels all idea of fear; and permanent peace is finally secured. P."
+        ]
+      },
+      {
+        "heading": "Ver. 3.",
+        "paragraphs": [
+          "There are no paths of righteousness but those trodden by Christ, Ro. 3. 10; 5. 17, 19; therefore the speaker is Christ, for he walked in righteousness. C."
+        ]
+      }
+    ]
+  },
+  "reflections": {
+    "title": "Chapter XXIII. Reflections.",
+    "paragraphs": [
+      "O the advantages, the pleasures, of experimental godliness! God, whose knowledge and care are infinite—God, who is ALL and giveth all—is his people’s Shepherd! What can they then want when all the fulness of God is opened for their supply! He makes them to rest and feed in the pastures of his ordinances and promises; and leads them, for their refreshment, to the still waters of his gospel truth, gracious influence, redeeming blood, and everlasting love. He restores their souls when under disease or decay, and, moved by his own blessed grace, leads them in Jesus and his word as their way, and enables them to perfect holiness in his fear. Amidst all the pains and the fears of death, his gracious presence, his drawing and sealing influence, and his supporting promises, are their sufficient encouragement. Amidst their unnumbered enemies of lusts, of devils, and of men, not only necessaries, but even abundant comforts, are allowed them. The mercy and goodness of God, in streams of spiritual and temporal blessings, attend the faithful, till at last they are for ever filled with all the fulness of God in his heavenly temple."
+    ],
+    "continues": false
+  },
+  "prev": 22,
+  "next": 24,
+  "source": {
+    "pages": "1000, 1001"
+  }
+}

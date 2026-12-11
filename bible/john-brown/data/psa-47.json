@@ -1,0 +1,879 @@
+{
+  "book": "Psalms",
+  "bookCode": "PSA",
+  "chapter": 47,
+  "chapterLabel": "XLVII",
+  "title": "Psalms 47",
+  "summary": "The nations are exhorted cheerfully to entertain the kingdom of Christ.",
+  "verses": [
+    {
+      "n": 1,
+      "html": "O clap[[psa47-n01]] your hands, all ye people; shout unto God with the voice of triumph."
+    },
+    {
+      "n": 2,
+      "html": "For the LORD most High <em class=\"supplied\">is</em> [[psa47-n02]]terrible;[[psa47-n03]] <em class=\"supplied\">he is</em> a great King over all the earth."
+    },
+    {
+      "n": 3,
+      "html": "He[[psa47-n04]] shall subdue the people under us, and the nations under our feet."
+    },
+    {
+      "n": 4,
+      "html": "He[[psa47-n05]] shall choose our inheritance for us, the excellency of Jacob whom he loved. Selah.[[psa47-n06]]"
+    },
+    {
+      "n": 5,
+      "html": "God[[psa47-n07]] is gone up with a shout, the LORD with the sound of a trumpet."
+    },
+    {
+      "n": 6,
+      "html": "Sing praises to God, sing praises: sing praises unto our King, sing praises."
+    },
+    {
+      "n": 7,
+      "html": "For[[psa47-n08]] God <em class=\"supplied\">is</em> the King of all the earth: sing ye praises with [[psa47-n09]]understanding.[[psa47-n10]]"
+    },
+    {
+      "n": 8,
+      "html": "God[[psa47-n11]] reigneth over the heathen: God sitteth upon the throne of his holiness."
+    },
+    {
+      "n": 9,
+      "html": "The[[psa47-n12]] princes of the people are gathered together, <em class=\"supplied\">even</em> the people of the God of Abraham:[[psa47-n13]] for [[psa47-n14]]the shields[[psa47-n15]] of the earth <em class=\"supplied\">belong</em> unto God; he is greatly exalted."
+    }
+  ],
+  "notes": {
+    "psa47-n01": {
+      "marker": "a",
+      "kind": "ref",
+      "anchor": "clap",
+      "html": "<p class=\"note-refs\">Ps. 96. 11–13; 98. 4–9. Is. 55. 12. Re. 18. 20; 19. 1–3.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 96,
+          "verses": [
+            [
+              11,
+              13
+            ]
+          ],
+          "label": "Psalms 96:11–13"
+        },
+        {
+          "book": "PSA",
+          "chapter": 98,
+          "verses": [
+            [
+              4,
+              9
+            ]
+          ],
+          "label": "Psalms 98:4–9"
+        },
+        {
+          "book": "ISA",
+          "chapter": 55,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Isaiah 55:12"
+        },
+        {
+          "book": "REV",
+          "chapter": 18,
+          "verses": [
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Revelation 18:20"
+        },
+        {
+          "book": "REV",
+          "chapter": 19,
+          "verses": [
+            [
+              1,
+              3
+            ]
+          ],
+          "label": "Revelation 19:1–3"
+        }
+      ]
+    },
+    "psa47-n02": {
+      "marker": "b",
+      "kind": "ref",
+      "anchor": "terrible",
+      "html": "<p class=\"note-refs\">De. 28. 58. Ps. 65. 5; 66. 3, 5; 68. 35; 145. 6; 76. 12; ver. 7. Mal. 1. 14. Mat. 28. 18. Phi. 2. 9–11.</p>",
+      "citations": [
+        {
+          "book": "DEU",
+          "chapter": 28,
+          "verses": [
+            [
+              58,
+              58
+            ]
+          ],
+          "label": "Deuteronomy 28:58"
+        },
+        {
+          "book": "PSA",
+          "chapter": 65,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Psalms 65:5"
+        },
+        {
+          "book": "PSA",
+          "chapter": 66,
+          "verses": [
+            [
+              3,
+              3
+            ],
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Psalms 66:3, 5"
+        },
+        {
+          "book": "PSA",
+          "chapter": 68,
+          "verses": [
+            [
+              35,
+              35
+            ]
+          ],
+          "label": "Psalms 68:35"
+        },
+        {
+          "book": "PSA",
+          "chapter": 145,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Psalms 145:6"
+        },
+        {
+          "book": "PSA",
+          "chapter": 76,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Psalms 76:12"
+        },
+        {
+          "book": "PSA",
+          "chapter": 47,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Psalms 47:7"
+        },
+        {
+          "book": "MAL",
+          "chapter": 1,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Malachi 1:14"
+        },
+        {
+          "book": "MAT",
+          "chapter": 28,
+          "verses": [
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Matthew 28:18"
+        },
+        {
+          "book": "PHP",
+          "chapter": 2,
+          "verses": [
+            [
+              9,
+              11
+            ]
+          ],
+          "label": "Philippians 2:9–11"
+        }
+      ]
+    },
+    "psa47-n03": {
+      "marker": "2",
+      "kind": "reading",
+      "anchor": "terrible",
+      "html": "<p><i>Terrible</i>. To be feared.—Boothroyd.</p>",
+      "citations": []
+    },
+    "psa47-n04": {
+      "marker": "c",
+      "kind": "ref",
+      "anchor": "He",
+      "html": "<p class=\"note-refs\">2 Sa. v. viii. x. 1 Ki. 4. 21. Ps. 18. 47; 22. 27–29. Is. 49. 23. Da. 7. 27.</p>",
+      "citations": [
+        {
+          "book": "2SA",
+          "chapter": 5,
+          "verses": [
+            [
+              1,
+              25
+            ]
+          ],
+          "whole": true,
+          "label": "2 Samuel 5"
+        },
+        {
+          "book": "1KI",
+          "chapter": 4,
+          "verses": [
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "1 Kings 4:21"
+        },
+        {
+          "book": "PSA",
+          "chapter": 18,
+          "verses": [
+            [
+              47,
+              47
+            ]
+          ],
+          "label": "Psalms 18:47"
+        },
+        {
+          "book": "PSA",
+          "chapter": 22,
+          "verses": [
+            [
+              27,
+              29
+            ]
+          ],
+          "label": "Psalms 22:27–29"
+        },
+        {
+          "book": "ISA",
+          "chapter": 49,
+          "verses": [
+            [
+              23,
+              23
+            ]
+          ],
+          "label": "Isaiah 49:23"
+        },
+        {
+          "book": "DAN",
+          "chapter": 7,
+          "verses": [
+            [
+              27,
+              27
+            ]
+          ],
+          "label": "Daniel 7:27"
+        }
+      ]
+    },
+    "psa47-n05": {
+      "marker": "d",
+      "kind": "ref",
+      "anchor": "He",
+      "html": "<p class=\"note-refs\">Ps. 60. 6–8; 108. 7–9. Je. 3. 19. 1 Pe. 1. 4. 1 Co. 3. 22, 23. Phi. 4. 19. Ep. 3. 18, 19.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 60,
+          "verses": [
+            [
+              6,
+              8
+            ]
+          ],
+          "label": "Psalms 60:6–8"
+        },
+        {
+          "book": "PSA",
+          "chapter": 108,
+          "verses": [
+            [
+              7,
+              9
+            ]
+          ],
+          "label": "Psalms 108:7–9"
+        },
+        {
+          "book": "JER",
+          "chapter": 3,
+          "verses": [
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Jeremiah 3:19"
+        },
+        {
+          "book": "1PE",
+          "chapter": 1,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "1 Peter 1:4"
+        },
+        {
+          "book": "1CO",
+          "chapter": 3,
+          "verses": [
+            [
+              22,
+              22
+            ],
+            [
+              23,
+              23
+            ]
+          ],
+          "label": "1 Corinthians 3:22, 23"
+        },
+        {
+          "book": "PHP",
+          "chapter": 4,
+          "verses": [
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Philippians 4:19"
+        },
+        {
+          "book": "EPH",
+          "chapter": 3,
+          "verses": [
+            [
+              18,
+              18
+            ],
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Ephesians 3:18, 19"
+        }
+      ]
+    },
+    "psa47-n06": {
+      "marker": "3",
+      "kind": "note",
+      "anchor": "Selah",
+      "html": "<p>See note on Ps. 3. 2.—C.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 3,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Psalms 3:2"
+        }
+      ]
+    },
+    "psa47-n07": {
+      "marker": "e",
+      "kind": "ref",
+      "anchor": "God",
+      "html": "<p class=\"note-refs\">2 Sa. 6. 15. 1 Ch. 15. 16–28; 16. 4–42. Ps. 68. 18–20, 24, 25, 33. Ac. 1. 5–11. Da. 7. 10–14. Lu. 24. 51–53. Col. 1. 3, 16. 1 Co. 14. 15.</p>",
+      "citations": [
+        {
+          "book": "2SA",
+          "chapter": 6,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "2 Samuel 6:15"
+        },
+        {
+          "book": "1CH",
+          "chapter": 15,
+          "verses": [
+            [
+              16,
+              28
+            ]
+          ],
+          "label": "1 Chronicles 15:16–28"
+        },
+        {
+          "book": "1CH",
+          "chapter": 16,
+          "verses": [
+            [
+              4,
+              42
+            ]
+          ],
+          "label": "1 Chronicles 16:4–42"
+        },
+        {
+          "book": "PSA",
+          "chapter": 68,
+          "verses": [
+            [
+              18,
+              20
+            ],
+            [
+              24,
+              24
+            ],
+            [
+              25,
+              25
+            ],
+            [
+              33,
+              33
+            ]
+          ],
+          "label": "Psalms 68:18–20, 24, 25, 33"
+        },
+        {
+          "book": "ACT",
+          "chapter": 1,
+          "verses": [
+            [
+              5,
+              11
+            ]
+          ],
+          "label": "Acts 1:5–11"
+        },
+        {
+          "book": "DAN",
+          "chapter": 7,
+          "verses": [
+            [
+              10,
+              14
+            ]
+          ],
+          "label": "Daniel 7:10–14"
+        },
+        {
+          "book": "LUK",
+          "chapter": 24,
+          "verses": [
+            [
+              51,
+              53
+            ]
+          ],
+          "label": "Luke 24:51–53"
+        },
+        {
+          "book": "COL",
+          "chapter": 1,
+          "verses": [
+            [
+              3,
+              3
+            ],
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Colossians 1:3, 16"
+        },
+        {
+          "book": "1CO",
+          "chapter": 14,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "1 Corinthians 14:15"
+        }
+      ]
+    },
+    "psa47-n08": {
+      "marker": "g",
+      "kind": "ref",
+      "anchor": "For",
+      "html": "<p class=\"note-refs\">Zec. 14. 9. Col. 3. 16.</p>",
+      "citations": [
+        {
+          "book": "ZEC",
+          "chapter": 14,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Zechariah 14:9"
+        },
+        {
+          "book": "COL",
+          "chapter": 3,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Colossians 3:16"
+        }
+      ]
+    },
+    "psa47-n09": {
+      "marker": "4",
+      "kind": "reading",
+      "anchor": "understanding",
+      "html": "<p>Or, <i>every one that hath understanding</i>.</p>",
+      "citations": []
+    },
+    "psa47-n10": {
+      "marker": "5",
+      "kind": "note",
+      "anchor": "understanding",
+      "html": "<p>Knowing God as Father, Son, and Holy Spirit—speaking in a known tongue, and keeping the affections subordinate to the intellect.—C.</p>",
+      "citations": []
+    },
+    "psa47-n11": {
+      "marker": "h",
+      "kind": "ref",
+      "anchor": "God",
+      "html": "<p class=\"note-refs\">Ps. 93. 1; 99. 1; 22. 27–29; 110. 1–7. He. 1. 3; 8. 1; 4. 14.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 93,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Psalms 93:1"
+        },
+        {
+          "book": "PSA",
+          "chapter": 99,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Psalms 99:1"
+        },
+        {
+          "book": "PSA",
+          "chapter": 22,
+          "verses": [
+            [
+              27,
+              29
+            ]
+          ],
+          "label": "Psalms 22:27–29"
+        },
+        {
+          "book": "PSA",
+          "chapter": 110,
+          "verses": [
+            [
+              1,
+              7
+            ]
+          ],
+          "label": "Psalms 110:1–7"
+        },
+        {
+          "book": "HEB",
+          "chapter": 1,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Hebrews 1:3"
+        },
+        {
+          "book": "HEB",
+          "chapter": 8,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Hebrews 8:1"
+        },
+        {
+          "book": "HEB",
+          "chapter": 4,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Hebrews 4:14"
+        }
+      ]
+    },
+    "psa47-n12": {
+      "marker": "i",
+      "kind": "ref",
+      "anchor": "The",
+      "html": "<p class=\"note-refs\">Ps. 110. 2, 3; 22. 27–31; 72. 8–11. Is. 60. 4. Ga. 3. 28, 29.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 110,
+          "verses": [
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Psalms 110:2, 3"
+        },
+        {
+          "book": "PSA",
+          "chapter": 22,
+          "verses": [
+            [
+              27,
+              31
+            ]
+          ],
+          "label": "Psalms 22:27–31"
+        },
+        {
+          "book": "PSA",
+          "chapter": 72,
+          "verses": [
+            [
+              8,
+              11
+            ]
+          ],
+          "label": "Psalms 72:8–11"
+        },
+        {
+          "book": "ISA",
+          "chapter": 60,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Isaiah 60:4"
+        },
+        {
+          "book": "GAL",
+          "chapter": 3,
+          "verses": [
+            [
+              28,
+              28
+            ],
+            [
+              29,
+              29
+            ]
+          ],
+          "label": "Galatians 3:28, 29"
+        }
+      ]
+    },
+    "psa47-n13": {
+      "marker": "6",
+      "kind": "reading",
+      "anchor": "Abraham",
+      "html": "<p>Or, <i>The voluntary of the people are gathered unto the people of the God of Abraham</i>. 2 Co. 8. 5.</p>",
+      "citations": [
+        {
+          "book": "2CO",
+          "chapter": 8,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "2 Corinthians 8:5"
+        }
+      ]
+    },
+    "psa47-n14": {
+      "marker": "j",
+      "kind": "ref",
+      "anchor": "the",
+      "html": "<p class=\"note-refs\">Pr. 30. 5. Ho. 2. 18. 1 Co. 12. 28. Ep. 4. 11–13.</p>",
+      "citations": [
+        {
+          "book": "PRO",
+          "chapter": 30,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Proverbs 30:5"
+        },
+        {
+          "book": "HOS",
+          "chapter": 2,
+          "verses": [
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Hosea 2:18"
+        },
+        {
+          "book": "1CO",
+          "chapter": 12,
+          "verses": [
+            [
+              28,
+              28
+            ]
+          ],
+          "label": "1 Corinthians 12:28"
+        },
+        {
+          "book": "EPH",
+          "chapter": 4,
+          "verses": [
+            [
+              11,
+              13
+            ]
+          ],
+          "label": "Ephesians 4:11–13"
+        }
+      ]
+    },
+    "psa47-n15": {
+      "marker": "7",
+      "kind": "note",
+      "anchor": "shields",
+      "html": "<p>The defence of</p>",
+      "citations": []
+    }
+  },
+  "plates": [
+    {
+      "sourcePdf": "vol2",
+      "pdfPage": 460,
+      "orientation": "cw",
+      "caption": "ARENA OF AMPHITHEATRE, PUTEOLI—NEAR WHERE ST. PAUL LANDED IN ITALY. [PSALMS, xlvii:8.]—“God reigneth over the heathen: God sitteth upon the throne of his holiness.” We learn from history that wicked men are no less under law than righteous men. The laws of God which wicked men violate destroy them, while the righteous are preserved by observing them. This arena of the amphitheater at Puteoli is a very good illustration of the wreck and ruin which have come to the fame and the fortunes of the men who built it, and found, as Nero did, upon its arena, a scene for wild and unbridled actions. Puteoli is rich in historic associations. Scipio sailed from this place to Spain. Cicero had a villa here, and here Nero planned the murder of his mother. This was the famous watering place of the rich and luxurious Romans.",
+      "ref": "Psalms 47:8",
+      "image": "plates/vol2-p460.jpg"
+    }
+  ],
+  "verseCommentary": {
+    "title": "PSALM XLVII.",
+    "items": [
+      {
+        "heading": "Ver. 1.",
+        "paragraphs": [
+          "This noble song of praise and joy was probably composed at the dedication of the temple and was intended to be sung during the solemn service. It is in every way adapted for such an event. P.—O clap your hands. There are feelings and sentiments which words cannot express, and then the aid of action is commanded, and specially the hands as the organs and emblems of all activity. See 2 Ki. 11. 12. C."
+        ]
+      },
+      {
+        "heading": "Ver. 3.",
+        "paragraphs": [
+          "He shall subdue, &c. Not by any earthly, but by a spiritual conquest; for the ‘weapons of our warfare are not carnal, but mighty (nevertheless) to the pulling down of strongholds,’ 2 Co. 10. 4. C."
+        ]
+      },
+      {
+        "heading": "Ver. 5.",
+        "paragraphs": [
+          "This psalm when written was a prophecy, but is now a record of the ascension of Christ, Ep. 4. 8, and of that joy with which the heavenly powers hailed his triumph over sin and death. C."
+        ]
+      },
+      {
+        "heading": "Ver. 9.",
+        "paragraphs": [
+          "The princes of the people are gathered together, even the people of the God of Abraham. This verse carries us beyond the ascension, to a period when Jew and Gentile shall be ‘both one in Christ’—not merely in principle, as they are now, but in fact, according to the sure word of prophecy. C."
+        ]
+      }
+    ]
+  },
+  "reflections": {
+    "title": "Chapter XLVII. Reflections.",
+    "paragraphs": [
+      "Behold, my soul, our exalted Lord Jesus, terrible to his enemies because of their rejection of him; but kind to believers in blessing them throughout all the world in himself—in choosing for them, when having faith, their portion in the new-covenant and in the heavenly state! Behold how, amidst surrounding troops of hymning angels, he ascended on high; had all power in heaven and earth given him: and by his gospel, word, and gracious influence, he gathers the nations to himself, that they may be blessed together with faithful Abraham; and even makes the rulers of nations submit to his yoke or helpful to his cause!"
+    ],
+    "continues": false
+  },
+  "prev": 46,
+  "next": 48,
+  "source": {
+    "pages": "1015, 1017"
+  }
+}

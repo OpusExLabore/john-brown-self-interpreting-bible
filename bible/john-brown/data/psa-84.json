@@ -1,0 +1,1264 @@
+{
+  "book": "Psalms",
+  "bookCode": "PSA",
+  "chapter": 84,
+  "chapterLabel": "LXXXIV",
+  "title": "Psalms 84",
+  "summary": "<b>1</b> The psalmist, longing for the communion of the sanctuary, <b>4</b> showeth how blessed they are that dwell therein. <b>8</b> He prayeth to be restored unto it.",
+  "verses": [
+    {
+      "n": 1,
+      "html": "How amiable[[psa84-n01]] <em class=\"supplied\">are</em> thy tabernacles, O LORD of hosts!"
+    },
+    {
+      "n": 2,
+      "html": "My[[psa84-n02]] soul longeth, yea, even fainteth for the courts of the LORD: [[psa84-n03]]my heart and my flesh crieth out for the living God."
+    },
+    {
+      "n": 3,
+      "html": "Yea, the sparrow[[psa84-n04]] hath found an house, and the swallow[[psa84-n05]] a nest for herself, where she may lay her young, <em class=\"supplied\">even</em> thine altars,[[psa84-n06]] O LORD of hosts, my King, and my God."
+    },
+    {
+      "n": 4,
+      "html": "Blessed[[psa84-n07]] <em class=\"supplied\">are</em> they that dwell in thy house: they will be still praising thee. Selah.[[psa84-n08]]"
+    },
+    {
+      "n": 5,
+      "html": "Blessed <em class=\"supplied\">is</em> the man [[psa84-n09]]whose strength <em class=\"supplied\">is</em> in thee; [[psa84-n10]]in whose heart <em class=\"supplied\">are</em> the ways <em class=\"supplied\">of them</em>.[[psa84-n11]]"
+    },
+    {
+      "n": 6,
+      "html": "<em class=\"supplied\">Who</em>[[psa84-n12]] passing through the valley of Baca make it a well;[[psa84-n13]] the rain also filleth[[psa84-n14]] the pools."
+    },
+    {
+      "n": 7,
+      "html": "They[[psa84-n15]] go from strength to [[psa84-n16]]strength, [[psa84-n17]]<em class=\"supplied\">every one of them</em> in Zion appeareth before God."
+    },
+    {
+      "n": 8,
+      "html": "O[[psa84-n18]] LORD God of hosts, [[psa84-n19]]hear my prayer: give ear, O God of Jacob. Selah."
+    },
+    {
+      "n": 9,
+      "html": "Behold, O God our [[psa84-n20]]shield, and look upon the face of [[psa84-n21]]thine anointed.[[psa84-n22]]"
+    },
+    {
+      "n": 10,
+      "html": "For[[psa84-n23]] a day in thy courts <em class=\"supplied\">is</em> better than a thousand. I had rather be a doorkeeper[[psa84-n24]] in the house of my God, than to dwell in the tents of wickedness."
+    },
+    {
+      "n": 11,
+      "html": "For the LORD God <em class=\"supplied\">is</em> [[psa84-n25]]a sun and [[psa84-n26]]shield: the[[psa84-n27]] LORD will give grace and glory: no good <em class=\"supplied\">thing</em> will he withhold from them that walk uprightly."
+    },
+    {
+      "n": 12,
+      "html": "O LORD of hosts, [[psa84-n28]]blessed <em class=\"supplied\">is</em> the man that trusteth in thee."
+    }
+  ],
+  "notes": {
+    "psa84-n01": {
+      "marker": "b",
+      "kind": "ref",
+      "anchor": "amiable",
+      "html": "<p class=\"note-refs\">Ps. 26. 8; 122. 1, 4; 27. 4. Re. 4. 1, 3; 22. 1, 2.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 26,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Psalms 26:8"
+        },
+        {
+          "book": "PSA",
+          "chapter": 122,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Psalms 122:1, 4"
+        },
+        {
+          "book": "PSA",
+          "chapter": 27,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Psalms 27:4"
+        },
+        {
+          "book": "REV",
+          "chapter": 4,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Revelation 4:1, 3"
+        },
+        {
+          "book": "REV",
+          "chapter": 22,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Revelation 22:1, 2"
+        }
+      ]
+    },
+    "psa84-n02": {
+      "marker": "c",
+      "kind": "ref",
+      "anchor": "My",
+      "html": "<p class=\"note-refs\">Ps. 27. 4; 42. 1, 2; 63. 1, 2; 68. 24; 73. 17; ver. 10.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 27,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Psalms 27:4"
+        },
+        {
+          "book": "PSA",
+          "chapter": 42,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Psalms 42:1, 2"
+        },
+        {
+          "book": "PSA",
+          "chapter": 63,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Psalms 63:1, 2"
+        },
+        {
+          "book": "PSA",
+          "chapter": 68,
+          "verses": [
+            [
+              24,
+              24
+            ]
+          ],
+          "label": "Psalms 68:24"
+        },
+        {
+          "book": "PSA",
+          "chapter": 73,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Psalms 73:17"
+        },
+        {
+          "book": "PSA",
+          "chapter": 84,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Psalms 84:10"
+        }
+      ]
+    },
+    "psa84-n03": {
+      "marker": "d",
+      "kind": "ref",
+      "anchor": "my",
+      "html": "<p class=\"note-refs\">Job 23. 3. Ps. 40. 17; 101. 2. Is. 26. 8, 9; 64. 1.</p>",
+      "citations": [
+        {
+          "book": "JOB",
+          "chapter": 23,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Job 23:3"
+        },
+        {
+          "book": "PSA",
+          "chapter": 40,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Psalms 40:17"
+        },
+        {
+          "book": "PSA",
+          "chapter": 101,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Psalms 101:2"
+        },
+        {
+          "book": "ISA",
+          "chapter": 26,
+          "verses": [
+            [
+              8,
+              8
+            ],
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Isaiah 26:8, 9"
+        },
+        {
+          "book": "ISA",
+          "chapter": 64,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Isaiah 64:1"
+        }
+      ]
+    },
+    "psa84-n04": {
+      "marker": "2",
+      "kind": "note",
+      "anchor": "sparrow",
+      "html": "<p><i>The sparrow.</i>—This is not in the original a specific name, but a general term for any bird.—C.</p>",
+      "citations": []
+    },
+    "psa84-n05": {
+      "marker": "3",
+      "kind": "note",
+      "anchor": "swallow",
+      "html": "<p><i>Swallow.</i> Rather the turtle or ring-dove.—C.</p>",
+      "citations": []
+    },
+    "psa84-n06": {
+      "marker": "4",
+      "kind": "reading",
+      "anchor": "altars",
+      "html": "<p>Or, ‘as the sparrow findeth an house, and the swallow a nest for herself, so findeth my soul thine altars.’ See ver. 1, 2, 10.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 84,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Psalms 84:1, 2, 10"
+        }
+      ]
+    },
+    "psa84-n07": {
+      "marker": "e",
+      "kind": "ref",
+      "anchor": "Blessed",
+      "html": "<p class=\"note-refs\">Ps. 65. 4; 134. 1–3; 71. 8, 15; 145. 1, 2, 21.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 65,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Psalms 65:4"
+        },
+        {
+          "book": "PSA",
+          "chapter": 134,
+          "verses": [
+            [
+              1,
+              3
+            ]
+          ],
+          "label": "Psalms 134:1–3"
+        },
+        {
+          "book": "PSA",
+          "chapter": 71,
+          "verses": [
+            [
+              8,
+              8
+            ],
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Psalms 71:8, 15"
+        },
+        {
+          "book": "PSA",
+          "chapter": 145,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "Psalms 145:1, 2, 21"
+        }
+      ]
+    },
+    "psa84-n08": {
+      "marker": "5",
+      "kind": "note",
+      "anchor": "Selah",
+      "html": "<p>See note on Ps. 3. 2.—C.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 3,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Psalms 3:2"
+        }
+      ]
+    },
+    "psa84-n09": {
+      "marker": "g",
+      "kind": "ref",
+      "anchor": "whose",
+      "html": "<p class=\"note-refs\">Ps. 28. 8. Zec. 10. 12. Phi. 4. 13.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 28,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Psalms 28:8"
+        },
+        {
+          "book": "ZEC",
+          "chapter": 10,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Zechariah 10:12"
+        },
+        {
+          "book": "PHP",
+          "chapter": 4,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "Philippians 4:13"
+        }
+      ]
+    },
+    "psa84-n10": {
+      "marker": "h",
+      "kind": "ref",
+      "anchor": "in",
+      "html": "<p class=\"note-refs\">Ps. 122. 1; 42. 4; 55. 14.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 122,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Psalms 122:1"
+        },
+        {
+          "book": "PSA",
+          "chapter": 42,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Psalms 42:4"
+        },
+        {
+          "book": "PSA",
+          "chapter": 55,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Psalms 55:14"
+        }
+      ]
+    },
+    "psa84-n11": {
+      "marker": "6",
+      "kind": "reading",
+      "anchor": "them",
+      "html": "<p>‘Happy the man whose strength thou art, confidence reigns in his heart’ (<i>Boothroyd</i>). Literally, ‘steep ascents are in their hearts.’—C.</p>",
+      "citations": []
+    },
+    "psa84-n12": {
+      "marker": "i",
+      "kind": "ref",
+      "anchor": "Who",
+      "html": "<p class=\"note-refs\">Ac. 14. 22. Jn. 16. 33.</p>",
+      "citations": [
+        {
+          "book": "ACT",
+          "chapter": 14,
+          "verses": [
+            [
+              22,
+              22
+            ]
+          ],
+          "label": "Acts 14:22"
+        },
+        {
+          "book": "JHN",
+          "chapter": 16,
+          "verses": [
+            [
+              33,
+              33
+            ]
+          ],
+          "label": "John 16:33"
+        }
+      ]
+    },
+    "psa84-n13": {
+      "marker": "7",
+      "kind": "reading",
+      "anchor": "well",
+      "html": "<p>Or, <i>of mulberry-trees make him a well</i>, &amp;c., 2 Sa. 5. 23.</p>",
+      "citations": [
+        {
+          "book": "2SA",
+          "chapter": 5,
+          "verses": [
+            [
+              23,
+              23
+            ]
+          ],
+          "label": "2 Samuel 5:23"
+        }
+      ]
+    },
+    "psa84-n14": {
+      "marker": "8",
+      "kind": "reading",
+      "anchor": "filleth",
+      "html": "<p>Heb. <i>covereth</i>.</p>",
+      "citations": []
+    },
+    "psa84-n15": {
+      "marker": "j",
+      "kind": "ref",
+      "anchor": "They",
+      "html": "<p class=\"note-refs\">Job 17. 9. Pr. 4. 18. 1 Pe. 1. 5. 2 Pe. 3. 18.</p>",
+      "citations": [
+        {
+          "book": "JOB",
+          "chapter": 17,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Job 17:9"
+        },
+        {
+          "book": "PRO",
+          "chapter": 4,
+          "verses": [
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Proverbs 4:18"
+        },
+        {
+          "book": "1PE",
+          "chapter": 1,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "1 Peter 1:5"
+        },
+        {
+          "book": "2PE",
+          "chapter": 3,
+          "verses": [
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "2 Peter 3:18"
+        }
+      ]
+    },
+    "psa84-n16": {
+      "marker": "9",
+      "kind": "reading",
+      "anchor": "strength",
+      "html": "<p>Or, <i>from company to company</i>.</p>",
+      "citations": []
+    },
+    "psa84-n17": {
+      "marker": "k",
+      "kind": "ref",
+      "anchor": "every",
+      "html": "<p class=\"note-refs\">Ps. 122. 1–4; 43. 4. Je. 31. 6. Is. 35. 10. Jn. 10. 28; 14. 3. 1 Th. 4. 17.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 122,
+          "verses": [
+            [
+              1,
+              4
+            ]
+          ],
+          "label": "Psalms 122:1–4"
+        },
+        {
+          "book": "PSA",
+          "chapter": 43,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Psalms 43:4"
+        },
+        {
+          "book": "JER",
+          "chapter": 31,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Jeremiah 31:6"
+        },
+        {
+          "book": "ISA",
+          "chapter": 35,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Isaiah 35:10"
+        },
+        {
+          "book": "JHN",
+          "chapter": 10,
+          "verses": [
+            [
+              28,
+              28
+            ]
+          ],
+          "label": "John 10:28"
+        },
+        {
+          "book": "JHN",
+          "chapter": 14,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "John 14:3"
+        },
+        {
+          "book": "1TH",
+          "chapter": 4,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "1 Thessalonians 4:17"
+        }
+      ]
+    },
+    "psa84-n18": {
+      "marker": "l",
+      "kind": "ref",
+      "anchor": "O",
+      "html": "<p class=\"note-refs\">Da. 4. 35. Ps. 103. 20, 21; cxlviii.</p>",
+      "citations": [
+        {
+          "book": "DAN",
+          "chapter": 4,
+          "verses": [
+            [
+              35,
+              35
+            ]
+          ],
+          "label": "Daniel 4:35"
+        },
+        {
+          "book": "PSA",
+          "chapter": 103,
+          "verses": [
+            [
+              20,
+              20
+            ],
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "Psalms 103:20, 21"
+        }
+      ]
+    },
+    "psa84-n19": {
+      "marker": "n",
+      "kind": "ref",
+      "anchor": "hear",
+      "html": "<p class=\"note-refs\">Ps. 130. 2. Da. 9. 18, 19. Is. 65. 24.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 130,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Psalms 130:2"
+        },
+        {
+          "book": "DAN",
+          "chapter": 9,
+          "verses": [
+            [
+              18,
+              18
+            ],
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Daniel 9:18, 19"
+        },
+        {
+          "book": "ISA",
+          "chapter": 65,
+          "verses": [
+            [
+              24,
+              24
+            ]
+          ],
+          "label": "Isaiah 65:24"
+        }
+      ]
+    },
+    "psa84-n20": {
+      "marker": "o",
+      "kind": "ref",
+      "anchor": "shield",
+      "html": "<p class=\"note-refs\">Ge. 15. 1, 2. De. 33. 29.</p>",
+      "citations": [
+        {
+          "book": "GEN",
+          "chapter": 15,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Genesis 15:1, 2"
+        },
+        {
+          "book": "DEU",
+          "chapter": 33,
+          "verses": [
+            [
+              29,
+              29
+            ]
+          ],
+          "label": "Deuteronomy 33:29"
+        }
+      ]
+    },
+    "psa84-n21": {
+      "marker": "p",
+      "kind": "ref",
+      "anchor": "thine",
+      "html": "<p class=\"note-refs\">Ps. 2. 6; 89. 20.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 2,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Psalms 2:6"
+        },
+        {
+          "book": "PSA",
+          "chapter": 89,
+          "verses": [
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Psalms 89:20"
+        }
+      ]
+    },
+    "psa84-n22": {
+      "marker": "1",
+      "kind": "note",
+      "anchor": "anointed",
+      "html": "<p>The church here pleads by the righteousness of Messiah the anointed, Lu. 4. 18. Ac. 10. 38.—C.</p>",
+      "citations": [
+        {
+          "book": "LUK",
+          "chapter": 4,
+          "verses": [
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Luke 4:18"
+        },
+        {
+          "book": "ACT",
+          "chapter": 10,
+          "verses": [
+            [
+              38,
+              38
+            ]
+          ],
+          "label": "Acts 10:38"
+        }
+      ]
+    },
+    "psa84-n23": {
+      "marker": "q",
+      "kind": "ref",
+      "anchor": "For",
+      "html": "<p class=\"note-refs\">ver. 1, 2. Ps. 27. 4; 63. 2; 42. 2; 68. 24; 43. 4.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 84,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Psalms 84:1, 2"
+        },
+        {
+          "book": "PSA",
+          "chapter": 27,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Psalms 27:4"
+        },
+        {
+          "book": "PSA",
+          "chapter": 63,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Psalms 63:2"
+        },
+        {
+          "book": "PSA",
+          "chapter": 42,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Psalms 42:2"
+        },
+        {
+          "book": "PSA",
+          "chapter": 68,
+          "verses": [
+            [
+              24,
+              24
+            ]
+          ],
+          "label": "Psalms 68:24"
+        },
+        {
+          "book": "PSA",
+          "chapter": 43,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Psalms 43:4"
+        }
+      ]
+    },
+    "psa84-n24": {
+      "marker": "2",
+      "kind": "reading",
+      "anchor": "doorkeeper",
+      "html": "<p>Heb. <i>I would choose rather to sit at the threshold</i>.</p>",
+      "citations": []
+    },
+    "psa84-n25": {
+      "marker": "r",
+      "kind": "ref",
+      "anchor": "a",
+      "html": "<p class=\"note-refs\">Is. 60. 19. Ps. 27. 1; 43. 3. Mal. 4. 2.</p>",
+      "citations": [
+        {
+          "book": "ISA",
+          "chapter": 60,
+          "verses": [
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Isaiah 60:19"
+        },
+        {
+          "book": "PSA",
+          "chapter": 27,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Psalms 27:1"
+        },
+        {
+          "book": "PSA",
+          "chapter": 43,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Psalms 43:3"
+        },
+        {
+          "book": "MAL",
+          "chapter": 4,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Malachi 4:2"
+        }
+      ]
+    },
+    "psa84-n26": {
+      "marker": "s",
+      "kind": "ref",
+      "anchor": "shield",
+      "html": "<p class=\"note-refs\">Ps. 119. 114; 3. 3; 18. 35; 5. 12.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 119,
+          "verses": [
+            [
+              114,
+              114
+            ]
+          ],
+          "label": "Psalms 119:114"
+        },
+        {
+          "book": "PSA",
+          "chapter": 3,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Psalms 3:3"
+        },
+        {
+          "book": "PSA",
+          "chapter": 18,
+          "verses": [
+            [
+              35,
+              35
+            ]
+          ],
+          "label": "Psalms 18:35"
+        },
+        {
+          "book": "PSA",
+          "chapter": 5,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Psalms 5:12"
+        }
+      ]
+    },
+    "psa84-n27": {
+      "marker": "t",
+      "kind": "ref",
+      "anchor": "the",
+      "html": "<p class=\"note-refs\">Ps. 85. 12; 34. 9, 10. Jn. 1. 14, 16. Phi. 4. 19. Col. 2. 10.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 85,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Psalms 85:12"
+        },
+        {
+          "book": "PSA",
+          "chapter": 34,
+          "verses": [
+            [
+              9,
+              9
+            ],
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Psalms 34:9, 10"
+        },
+        {
+          "book": "JHN",
+          "chapter": 1,
+          "verses": [
+            [
+              14,
+              14
+            ],
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "John 1:14, 16"
+        },
+        {
+          "book": "PHP",
+          "chapter": 4,
+          "verses": [
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Philippians 4:19"
+        },
+        {
+          "book": "COL",
+          "chapter": 2,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Colossians 2:10"
+        }
+      ]
+    },
+    "psa84-n28": {
+      "marker": "u",
+      "kind": "ref",
+      "anchor": "blessed",
+      "html": "<p class=\"note-refs\">Ps. 2. 12; 34. 8; 33. 12, 21. Is. 30. 18; 28. 16; 50. 10. Je. 17. 7, 8.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 2,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Psalms 2:12"
+        },
+        {
+          "book": "PSA",
+          "chapter": 34,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Psalms 34:8"
+        },
+        {
+          "book": "PSA",
+          "chapter": 33,
+          "verses": [
+            [
+              12,
+              12
+            ],
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "Psalms 33:12, 21"
+        },
+        {
+          "book": "ISA",
+          "chapter": 30,
+          "verses": [
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Isaiah 30:18"
+        },
+        {
+          "book": "ISA",
+          "chapter": 28,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Isaiah 28:16"
+        },
+        {
+          "book": "ISA",
+          "chapter": 50,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Isaiah 50:10"
+        },
+        {
+          "book": "JER",
+          "chapter": 17,
+          "verses": [
+            [
+              7,
+              7
+            ],
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Jeremiah 17:7, 8"
+        }
+      ]
+    }
+  },
+  "verseCommentary": {
+    "title": "PSALM LXXXIV.",
+    "items": [
+      {
+        "heading": "Ver. 3.",
+        "paragraphs": [
+          "Even is not in the Hebrew. The words between yea and young should rather be taken as a parenthesis, and the meaning stands thus—‘My heart cries out for the living God, for thine altars, O Lord of hosts,’ &c. That birds could not build in the altars, is evident both from their construction and constant use: nor can altars be put for courts, for they are already mentioned. The longing of the psalmist is for the altar of sacrifice, the one great sacrifice that perfects for ever them that are sanctified. He. 10. 12, 14. C.—‘The idea here is, that the sparrows and the swallows seemed to have a happy lot; to be in a condition to be envied. Even they might come freely to the place where God was worshipped—to the very altars—and make their home there undisturbed. How strangely in contrast with this was the condition of the wandering—the exiled—author of the psalm!’ (Barnes). P."
+        ]
+      },
+      {
+        "heading": "Ver. 6.",
+        "paragraphs": [
+          "Baca. Not any particular place; for the people, in ascending to the festivals, could not all pass through any one valley. It signifies, ‘valley of weeping,’ the emblem of the life of ‘the Man of Sorrows,’ ‘in the fellowship of whose sufferings’ every pilgrim of Zion must partake, Phi. 3. 10. C."
+        ]
+      },
+      {
+        "heading": "Ver. 5–7.",
+        "paragraphs": [
+          "The meaning of this difficult passage is probably this:—‘Blessed is the man whose strength (or trust) is in thee, whose heart rejoiceth at the prospect of following the way to thy house. Even when passing through the vale of misery—through sorrow and suffering and persecution—make it as a well (or fountain of delight), and the early rain falleth upon it, and covereth it with verdure. They go from strength, and at length appear before God perfect in Zion. P.—Every one of them in Zion appeareth before God. ‘The God of gods will appear to them.’ (Williams). C."
+        ]
+      },
+      {
+        "heading": "Ver. 8.",
+        "paragraphs": [
+          "Give ear, O God of Jacob. See note on Ps. 81. 1. Christ here personally intercedes for the church, and him ‘the Father heareth always,’ Jn. 11. 42. C."
+        ]
+      }
+    ]
+  },
+  "reflections": {
+    "title": "Chapter LXXXIV. Reflections.",
+    "paragraphs": [
+      "What inexpressible beauty gracious souls see in holiness and in holy work! Fellowship with God in Christ, in his ordinances, is the delight, the desire of their soul. The meanest abode, with his presence and ordinances, is preferred to a palace without them. Not only faithful ministers who attend to their work, but all who study a life of close fellowship with God, and faithful service of him, increase their joy in the Lord and their strength for his work. If our heart be once engaged we can walk with pleasure in God’s ways, and in attending his solemn ordinances. However troublesome the way to heaven be, not one of those who truly set out need faint or miscarry. And O the inexpressible glories they there enjoy in the immediate vision and presence of God! If he be our own and our father’s God we shall never seek him in vain. If he be our shield we shall be safe from fear of evil. If our confidence towards him be founded solely on the merit and intercession of Jesus his Anointed, he cannot but behold us in mercy and love. Infinitely preferable is fellowship with God in his ordinances, to all the pleasures of sin or sense that can be enjoyed on earth: and happy are those who have God ALL IN ALL to them, bestowing ALL on them; and who, in all cases, depend for ALL they need only upon him."
+    ],
+    "continues": false
+  },
+  "prev": 83,
+  "next": 85,
+  "source": {
+    "pages": "1041-1042"
+  }
+}

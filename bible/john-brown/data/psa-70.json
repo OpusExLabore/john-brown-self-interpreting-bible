@@ -1,0 +1,435 @@
+{
+  "book": "Psalms",
+  "bookCode": "PSA",
+  "chapter": 70,
+  "chapterLabel": "LXX",
+  "title": "Psalms 70",
+  "summary": "David prayeth for God’s speedy help and deliverance, to the confusion of his enemies, and triumph of the godly.",
+  "verses": [
+    {
+      "n": 1,
+      "html": "<em class=\"supplied\">Make haste</em>,[[psa70-n01]] O God, to deliver me; make haste to help me,[[psa70-n02]] O LORD.[[psa70-n03]]"
+    },
+    {
+      "n": 2,
+      "html": "Let[[psa70-n04]] them be ashamed and confounded that seek after my soul; let them be turned backward, and put to confusion, that desire my hurt."
+    },
+    {
+      "n": 3,
+      "html": "Let them be turned back for a reward of their shame that say, Aha, aha!"
+    },
+    {
+      "n": 4,
+      "html": "Let[[psa70-n05]] all those that seek thee rejoice and be glad in thee: and let such as love thy salvation say continually, Let God be magnified."
+    },
+    {
+      "n": 5,
+      "html": "But[[psa70-n06]] I <em class=\"supplied\">am</em> poor and needy: make haste unto me, O God: thou <em class=\"supplied\">art</em> my help and my deliverer; O LORD, make no tarrying."
+    }
+  ],
+  "notes": {
+    "psa70-n01": {
+      "marker": "b",
+      "kind": "ref",
+      "anchor": "haste",
+      "html": "<p class=\"note-refs\">Ps. 40. 13–17; 18. 6; 143. 7; 69. 18.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 40,
+          "verses": [
+            [
+              13,
+              17
+            ]
+          ],
+          "label": "Psalms 40:13–17"
+        },
+        {
+          "book": "PSA",
+          "chapter": 18,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Psalms 18:6"
+        },
+        {
+          "book": "PSA",
+          "chapter": 143,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Psalms 143:7"
+        },
+        {
+          "book": "PSA",
+          "chapter": 69,
+          "verses": [
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Psalms 69:18"
+        }
+      ]
+    },
+    "psa70-n02": {
+      "marker": "1",
+      "kind": "reading",
+      "anchor": "me",
+      "html": "<p>Heb. <i>to my help</i>.</p>",
+      "citations": []
+    },
+    "psa70-n03": {
+      "marker": "2",
+      "kind": "note",
+      "anchor": "LORD",
+      "html": "<p>This psalm is substantially identical with Ps. 40. 13–17. There are verbal differences, however, which show that it was adapted for separate use, and for some new circumstance. A similar instance of parallelism may be seen in Ps. xiv. and lii.—P.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 40,
+          "verses": [
+            [
+              13,
+              17
+            ]
+          ],
+          "label": "Psalms 40:13–17"
+        },
+        {
+          "book": "PSA",
+          "chapter": 14,
+          "verses": [
+            [
+              1,
+              7
+            ]
+          ],
+          "whole": true,
+          "label": "Psalms 14"
+        }
+      ]
+    },
+    "psa70-n04": {
+      "marker": "c",
+      "kind": "ref",
+      "anchor": "Let",
+      "html": "<p class=\"note-refs\">Ps. 35. 4, 26; 71. 13; 6. 10; 109. 29. Is. 41. 11.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 35,
+          "verses": [
+            [
+              4,
+              4
+            ],
+            [
+              26,
+              26
+            ]
+          ],
+          "label": "Psalms 35:4, 26"
+        },
+        {
+          "book": "PSA",
+          "chapter": 71,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "Psalms 71:13"
+        },
+        {
+          "book": "PSA",
+          "chapter": 6,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Psalms 6:10"
+        },
+        {
+          "book": "PSA",
+          "chapter": 109,
+          "verses": [
+            [
+              29,
+              29
+            ]
+          ],
+          "label": "Psalms 109:29"
+        },
+        {
+          "book": "ISA",
+          "chapter": 41,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Isaiah 41:11"
+        }
+      ]
+    },
+    "psa70-n05": {
+      "marker": "d",
+      "kind": "ref",
+      "anchor": "Let",
+      "html": "<p class=\"note-refs\">La. 3. 25. Ps. 35. 27; 40. 16; 97. 12. Is. 65. 13, 14, 18, 19; 49. 13; 24. 14–16; 12. 1–6; xxv. xxvi.; 61. 10.</p>",
+      "citations": [
+        {
+          "book": "LAM",
+          "chapter": 3,
+          "verses": [
+            [
+              25,
+              25
+            ]
+          ],
+          "label": "Lamentations 3:25"
+        },
+        {
+          "book": "PSA",
+          "chapter": 35,
+          "verses": [
+            [
+              27,
+              27
+            ]
+          ],
+          "label": "Psalms 35:27"
+        },
+        {
+          "book": "PSA",
+          "chapter": 40,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Psalms 40:16"
+        },
+        {
+          "book": "PSA",
+          "chapter": 97,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Psalms 97:12"
+        },
+        {
+          "book": "ISA",
+          "chapter": 65,
+          "verses": [
+            [
+              13,
+              13
+            ],
+            [
+              14,
+              14
+            ],
+            [
+              18,
+              18
+            ],
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Isaiah 65:13, 14, 18, 19"
+        },
+        {
+          "book": "ISA",
+          "chapter": 49,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "Isaiah 49:13"
+        },
+        {
+          "book": "ISA",
+          "chapter": 24,
+          "verses": [
+            [
+              14,
+              16
+            ]
+          ],
+          "label": "Isaiah 24:14–16"
+        },
+        {
+          "book": "ISA",
+          "chapter": 12,
+          "verses": [
+            [
+              1,
+              6
+            ]
+          ],
+          "label": "Isaiah 12:1–6"
+        },
+        {
+          "book": "ISA",
+          "chapter": 61,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Isaiah 61:10"
+        }
+      ]
+    },
+    "psa70-n06": {
+      "marker": "e",
+      "kind": "ref",
+      "anchor": "But",
+      "html": "<p class=\"note-refs\">Ps. 40. 17; 69. 29; 109. 22, 31; 72. 12–14; 102. 17; 42. 5, 11; 143. 7; 13. 1–3.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 40,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Psalms 40:17"
+        },
+        {
+          "book": "PSA",
+          "chapter": 69,
+          "verses": [
+            [
+              29,
+              29
+            ]
+          ],
+          "label": "Psalms 69:29"
+        },
+        {
+          "book": "PSA",
+          "chapter": 109,
+          "verses": [
+            [
+              22,
+              22
+            ],
+            [
+              31,
+              31
+            ]
+          ],
+          "label": "Psalms 109:22, 31"
+        },
+        {
+          "book": "PSA",
+          "chapter": 72,
+          "verses": [
+            [
+              12,
+              14
+            ]
+          ],
+          "label": "Psalms 72:12–14"
+        },
+        {
+          "book": "PSA",
+          "chapter": 102,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Psalms 102:17"
+        },
+        {
+          "book": "PSA",
+          "chapter": 42,
+          "verses": [
+            [
+              5,
+              5
+            ],
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Psalms 42:5, 11"
+        },
+        {
+          "book": "PSA",
+          "chapter": 143,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Psalms 143:7"
+        },
+        {
+          "book": "PSA",
+          "chapter": 13,
+          "verses": [
+            [
+              1,
+              3
+            ]
+          ],
+          "label": "Psalms 13:1–3"
+        }
+      ]
+    }
+  },
+  "verseCommentary": {
+    "title": "PSALM LXX.",
+    "items": [
+      {
+        "heading": "Ver. 1.",
+        "paragraphs": [
+          "This psalm exemplifies the two chief principles for interpretation of the Psalms, viz. 1. Quotation and exposition in the New Testament. 2. Parallelism of sentiment between those which New Testament quotation applies to Christ and those not so quoted. The parallelism between Ps. lxix. and lxx. proves Ps. lxx. to belong to Christ; but this fact is put beyond question by its identity with Ps. 40. 13–17, which psalm is distinctly applied to Christ, He. 10. 5. C."
+        ]
+      }
+    ]
+  },
+  "reflections": {
+    "title": "Chapter LXX. Reflections.",
+    "paragraphs": [
+      "While here also I behold Jesus Christ in great abasement, poverty, and distress, denouncing just and fearful punishment on his Jewish, heathen, antichristian, and other enemies; and interceding for the joy and happiness of all people; to his Father’s honour let me apply these things to my own troubled circumstances, and so, in a believing manner, bring them and the sinful causes thereof to my remembrance. Urgent trials should always awaken fervent prayers."
+    ],
+    "continues": false
+  },
+  "prev": 69,
+  "next": 71,
+  "source": {
+    "pages": "1031"
+  }
+}

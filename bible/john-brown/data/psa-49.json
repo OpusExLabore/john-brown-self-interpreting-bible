@@ -1,0 +1,1608 @@
+{
+  "book": "Psalms",
+  "bookCode": "PSA",
+  "chapter": 49,
+  "chapterLabel": "XLIX",
+  "title": "Psalms 49",
+  "summary": "<b>1</b> The psalmist calleth upon all the earth to join him in his meditations. <b>5</b> He showeth the vanity of trusting in worldly wealth.",
+  "verses": [
+    {
+      "n": 1,
+      "html": "Hear this,[[psa49-n01]] all <em class=\"supplied\">ye</em> people; give ear, all <em class=\"supplied\">ye</em> inhabitants of the world:"
+    },
+    {
+      "n": 2,
+      "html": "Both low and high, rich and poor, together."
+    },
+    {
+      "n": 3,
+      "html": "My[[psa49-n02]] mouth shall speak of wisdom; and the meditation of my heart <em class=\"supplied\">shall be</em> of understanding."
+    },
+    {
+      "n": 4,
+      "html": "I[[psa49-n03]] will incline mine ear to a parable: I will open my dark saying upon the harp."
+    },
+    {
+      "n": 5,
+      "html": "Wherefore[[psa49-n04]] should I fear in the days of evil, <em class=\"supplied\">when</em> the [[psa49-n05]]iniquity of my heels shall compass me about?"
+    },
+    {
+      "n": 6,
+      "html": "They that [[psa49-n06]]trust in their wealth, and boast themselves in the multitude of their riches;"
+    },
+    {
+      "n": 7,
+      "html": "None[[psa49-n07]] <em class=\"supplied\">of them</em> can by any means redeem his brother, nor give to God a ransom for him:"
+    },
+    {
+      "n": 8,
+      "html": "(For[[psa49-n08]] the redemption of their soul <em class=\"supplied\">is</em> precious, and it ceaseth for ever:)[[psa49-n09]]"
+    },
+    {
+      "n": 9,
+      "html": "That[[psa49-n10]] he should still live for ever, <em class=\"supplied\">and</em> not see corruption."
+    },
+    {
+      "n": 10,
+      "html": "For he seeth [[psa49-n11]]<em class=\"supplied\">that</em> wise men die, likewise the fool and the brutish person perish, and leave their wealth to others."
+    },
+    {
+      "n": 11,
+      "html": "Their[[psa49-n12]] inward thought <em class=\"supplied\">is, that</em> their houses <em class=\"supplied\">shall continue</em> for ever, <em class=\"supplied\">and</em> their dwelling places to all generations;[[psa49-n13]] they call <em class=\"supplied\">their</em> lands after their own names."
+    },
+    {
+      "n": 12,
+      "html": "Nevertheless [[psa49-n14]]man <em class=\"supplied\">being</em> in honour abideth not: he is like the beasts <em class=\"supplied\">that</em> perish."
+    },
+    {
+      "n": 13,
+      "html": "This their way <em class=\"supplied\">is</em> their folly: yet their posterity approve their sayings.[[psa49-n15]] Selah."
+    },
+    {
+      "n": 14,
+      "html": "Like[[psa49-n16]] sheep they are laid in the grave; death shall feed on them; and [[psa49-n17]]the upright shall have dominion over them in the morning; and their [[psa49-n18]]beauty shall consume in the grave from their dwelling.[[psa49-n19]]"
+    },
+    {
+      "n": 15,
+      "html": "But God [[psa49-n20]]will redeem my soul from the power[[psa49-n21]] of the grave:[[psa49-n22]] for he shall receive me. Selah."
+    },
+    {
+      "n": 16,
+      "html": "Be[[psa49-n23]] not thou afraid when one is made rich, when the [[psa49-n24]]glory of his house is increased;"
+    },
+    {
+      "n": 17,
+      "html": "For[[psa49-n25]] when he dieth he shall carry nothing away: his glory shall not descend after him."
+    },
+    {
+      "n": 18,
+      "html": "Though while he lived[[psa49-n26]] he [[psa49-n27]]blessed his soul: and <em class=\"supplied\">men</em> [[psa49-n28]]will praise thee, when thou doest well to thyself."
+    },
+    {
+      "n": 19,
+      "html": "He[[psa49-n29]] shall go [[psa49-n30]]to the generation of his fathers; they shall never see light.[[psa49-n31]]"
+    },
+    {
+      "n": 20,
+      "html": "Man[[psa49-n32]] <em class=\"supplied\">that is</em> in honour, and understandeth not, is like the beasts <em class=\"supplied\">that</em> perish.[[psa49-n33]]"
+    }
+  ],
+  "notes": {
+    "psa49-n01": {
+      "marker": "a",
+      "kind": "ref",
+      "anchor": "this",
+      "html": "<p class=\"note-refs\">Ps. 34. 11; 78. 1, 2. Ja. 1. 19. Is. 55. 3. Mat. 11. 15. Re. 2. 7, &amp;c.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 34,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Psalms 34:11"
+        },
+        {
+          "book": "PSA",
+          "chapter": 78,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Psalms 78:1, 2"
+        },
+        {
+          "book": "JAS",
+          "chapter": 1,
+          "verses": [
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "James 1:19"
+        },
+        {
+          "book": "ISA",
+          "chapter": 55,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Isaiah 55:3"
+        },
+        {
+          "book": "MAT",
+          "chapter": 11,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Matthew 11:15"
+        },
+        {
+          "book": "REV",
+          "chapter": 2,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Revelation 2:7"
+        }
+      ]
+    },
+    "psa49-n02": {
+      "marker": "b",
+      "kind": "ref",
+      "anchor": "My",
+      "html": "<p class=\"note-refs\">De. 32. 9. Pr. 22. 17–21; 4. 1, 2; 8. 6–11. Job 33. 3, 23. 2 Ti. 3. 15.</p>",
+      "citations": [
+        {
+          "book": "DEU",
+          "chapter": 32,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Deuteronomy 32:9"
+        },
+        {
+          "book": "PRO",
+          "chapter": 22,
+          "verses": [
+            [
+              17,
+              21
+            ]
+          ],
+          "label": "Proverbs 22:17–21"
+        },
+        {
+          "book": "PRO",
+          "chapter": 4,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Proverbs 4:1, 2"
+        },
+        {
+          "book": "PRO",
+          "chapter": 8,
+          "verses": [
+            [
+              6,
+              11
+            ]
+          ],
+          "label": "Proverbs 8:6–11"
+        },
+        {
+          "book": "JOB",
+          "chapter": 33,
+          "verses": [
+            [
+              3,
+              3
+            ],
+            [
+              23,
+              23
+            ]
+          ],
+          "label": "Job 33:3, 23"
+        },
+        {
+          "book": "2TI",
+          "chapter": 3,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "2 Timothy 3:15"
+        }
+      ]
+    },
+    "psa49-n03": {
+      "marker": "c",
+      "kind": "ref",
+      "anchor": "I",
+      "html": "<p class=\"note-refs\">Ps. 78. 2. Mat. 13. 35. Nu. 23. 7.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 78,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Psalms 78:2"
+        },
+        {
+          "book": "MAT",
+          "chapter": 13,
+          "verses": [
+            [
+              35,
+              35
+            ]
+          ],
+          "label": "Matthew 13:35"
+        },
+        {
+          "book": "NUM",
+          "chapter": 23,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Numbers 23:7"
+        }
+      ]
+    },
+    "psa49-n04": {
+      "marker": "d",
+      "kind": "ref",
+      "anchor": "Wherefore",
+      "html": "<p class=\"note-refs\">Ro. 8. 33, 34. Is. 41. 10, 14; 43. 1, 2, 5. Pr. 24. 10. Phi. 1. 28. Ep. 5. 16.</p>",
+      "citations": [
+        {
+          "book": "ROM",
+          "chapter": 8,
+          "verses": [
+            [
+              33,
+              33
+            ],
+            [
+              34,
+              34
+            ]
+          ],
+          "label": "Romans 8:33, 34"
+        },
+        {
+          "book": "ISA",
+          "chapter": 41,
+          "verses": [
+            [
+              10,
+              10
+            ],
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Isaiah 41:10, 14"
+        },
+        {
+          "book": "ISA",
+          "chapter": 43,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Isaiah 43:1, 2, 5"
+        },
+        {
+          "book": "PRO",
+          "chapter": 24,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Proverbs 24:10"
+        },
+        {
+          "book": "PHP",
+          "chapter": 1,
+          "verses": [
+            [
+              28,
+              28
+            ]
+          ],
+          "label": "Philippians 1:28"
+        },
+        {
+          "book": "EPH",
+          "chapter": 5,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Ephesians 5:16"
+        }
+      ]
+    },
+    "psa49-n05": {
+      "marker": "e",
+      "kind": "ref",
+      "anchor": "iniquity",
+      "html": "<p class=\"note-refs\">Am. 3. 2. Ho. 7. 2.</p>",
+      "citations": [
+        {
+          "book": "AMO",
+          "chapter": 3,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Amos 3:2"
+        },
+        {
+          "book": "HOS",
+          "chapter": 7,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Hosea 7:2"
+        }
+      ]
+    },
+    "psa49-n06": {
+      "marker": "g",
+      "kind": "ref",
+      "anchor": "trust",
+      "html": "<p class=\"note-refs\">Job 31. 24. Ps. 52. 7; 62. 10. Pr. 10. 15. Lu. 12. 19. Mar. 10. 24. 1 Ti. 6. 17. Re. 18. 7.</p>",
+      "citations": [
+        {
+          "book": "JOB",
+          "chapter": 31,
+          "verses": [
+            [
+              24,
+              24
+            ]
+          ],
+          "label": "Job 31:24"
+        },
+        {
+          "book": "PSA",
+          "chapter": 52,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Psalms 52:7"
+        },
+        {
+          "book": "PSA",
+          "chapter": 62,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Psalms 62:10"
+        },
+        {
+          "book": "PRO",
+          "chapter": 10,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Proverbs 10:15"
+        },
+        {
+          "book": "LUK",
+          "chapter": 12,
+          "verses": [
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Luke 12:19"
+        },
+        {
+          "book": "MRK",
+          "chapter": 10,
+          "verses": [
+            [
+              24,
+              24
+            ]
+          ],
+          "label": "Mark 10:24"
+        },
+        {
+          "book": "1TI",
+          "chapter": 6,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "1 Timothy 6:17"
+        },
+        {
+          "book": "REV",
+          "chapter": 18,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Revelation 18:7"
+        }
+      ]
+    },
+    "psa49-n07": {
+      "marker": "h",
+      "kind": "ref",
+      "anchor": "None",
+      "html": "<p class=\"note-refs\">ver. 9, 10; Ps. 89. 48. Mat. 16. 26. Pr. 11. 4; 10. 2. Ep. 5. 2. Re. 5. 9.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 49,
+          "verses": [
+            [
+              9,
+              9
+            ],
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Psalms 49:9, 10"
+        },
+        {
+          "book": "PSA",
+          "chapter": 89,
+          "verses": [
+            [
+              48,
+              48
+            ]
+          ],
+          "label": "Psalms 89:48"
+        },
+        {
+          "book": "MAT",
+          "chapter": 16,
+          "verses": [
+            [
+              26,
+              26
+            ]
+          ],
+          "label": "Matthew 16:26"
+        },
+        {
+          "book": "PRO",
+          "chapter": 11,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Proverbs 11:4"
+        },
+        {
+          "book": "PRO",
+          "chapter": 10,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Proverbs 10:2"
+        },
+        {
+          "book": "EPH",
+          "chapter": 5,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Ephesians 5:2"
+        },
+        {
+          "book": "REV",
+          "chapter": 5,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Revelation 5:9"
+        }
+      ]
+    },
+    "psa49-n08": {
+      "marker": "i",
+      "kind": "ref",
+      "anchor": "For",
+      "html": "<p class=\"note-refs\">Job 36. 18, 19. Ec. 8. 8. 1 Pe. 1. 18, 19. Mat. 20. 28.</p>",
+      "citations": [
+        {
+          "book": "JOB",
+          "chapter": 36,
+          "verses": [
+            [
+              18,
+              18
+            ],
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Job 36:18, 19"
+        },
+        {
+          "book": "ECC",
+          "chapter": 8,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Ecclesiastes 8:8"
+        },
+        {
+          "book": "1PE",
+          "chapter": 1,
+          "verses": [
+            [
+              18,
+              18
+            ],
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "1 Peter 1:18, 19"
+        },
+        {
+          "book": "MAT",
+          "chapter": 20,
+          "verses": [
+            [
+              28,
+              28
+            ]
+          ],
+          "label": "Matthew 20:28"
+        }
+      ]
+    },
+    "psa49-n09": {
+      "marker": "2",
+      "kind": "note",
+      "anchor": "ever",
+      "html": "<p>‘For so great is the redemption price for his life, that a brother should for ever desist from the attempt.’—<i>Boothroyd</i>.</p>",
+      "citations": []
+    },
+    "psa49-n10": {
+      "marker": "j",
+      "kind": "ref",
+      "anchor": "That",
+      "html": "<p class=\"note-refs\">Ac. 13. 33–37. He. 9. 27. Job 30. 23. 2 Sa. 14. 14. Ps. 89. 48.</p>",
+      "citations": [
+        {
+          "book": "ACT",
+          "chapter": 13,
+          "verses": [
+            [
+              33,
+              37
+            ]
+          ],
+          "label": "Acts 13:33–37"
+        },
+        {
+          "book": "HEB",
+          "chapter": 9,
+          "verses": [
+            [
+              27,
+              27
+            ]
+          ],
+          "label": "Hebrews 9:27"
+        },
+        {
+          "book": "JOB",
+          "chapter": 30,
+          "verses": [
+            [
+              23,
+              23
+            ]
+          ],
+          "label": "Job 30:23"
+        },
+        {
+          "book": "2SA",
+          "chapter": 14,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "2 Samuel 14:14"
+        },
+        {
+          "book": "PSA",
+          "chapter": 89,
+          "verses": [
+            [
+              48,
+              48
+            ]
+          ],
+          "label": "Psalms 89:48"
+        }
+      ]
+    },
+    "psa49-n11": {
+      "marker": "k",
+      "kind": "ref",
+      "anchor": "that",
+      "html": "<p class=\"note-refs\">Ec. 2. 16–21; 6. 6; 9. 1, 2; 12. 5, 7. Zec. 1. 5. Ro. 5. 12–14. Ps. 39. 6. Lu. 12. 19, 20.</p>",
+      "citations": [
+        {
+          "book": "ECC",
+          "chapter": 2,
+          "verses": [
+            [
+              16,
+              21
+            ]
+          ],
+          "label": "Ecclesiastes 2:16–21"
+        },
+        {
+          "book": "ECC",
+          "chapter": 6,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Ecclesiastes 6:6"
+        },
+        {
+          "book": "ECC",
+          "chapter": 9,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Ecclesiastes 9:1, 2"
+        },
+        {
+          "book": "ECC",
+          "chapter": 12,
+          "verses": [
+            [
+              5,
+              5
+            ],
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Ecclesiastes 12:5, 7"
+        },
+        {
+          "book": "ZEC",
+          "chapter": 1,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Zechariah 1:5"
+        },
+        {
+          "book": "ROM",
+          "chapter": 5,
+          "verses": [
+            [
+              12,
+              14
+            ]
+          ],
+          "label": "Romans 5:12–14"
+        },
+        {
+          "book": "PSA",
+          "chapter": 39,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Psalms 39:6"
+        },
+        {
+          "book": "LUK",
+          "chapter": 12,
+          "verses": [
+            [
+              19,
+              19
+            ],
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Luke 12:19, 20"
+        }
+      ]
+    },
+    "psa49-n12": {
+      "marker": "l",
+      "kind": "ref",
+      "anchor": "Their",
+      "html": "<p class=\"note-refs\">1 Sa. 15. 12. 2 Sa. 18. 18.</p>",
+      "citations": [
+        {
+          "book": "1SA",
+          "chapter": 15,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "1 Samuel 15:12"
+        },
+        {
+          "book": "2SA",
+          "chapter": 18,
+          "verses": [
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "2 Samuel 18:18"
+        }
+      ]
+    },
+    "psa49-n13": {
+      "marker": "3",
+      "kind": "reading",
+      "anchor": "generations",
+      "html": "<p>Heb. <i>to generation and generation</i>.</p>",
+      "citations": []
+    },
+    "psa49-n14": {
+      "marker": "n",
+      "kind": "ref",
+      "anchor": "man",
+      "html": "<p class=\"note-refs\">ver. 20; Ps. 39. 5; 82. 7. Ec. 3. 18, 19.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 49,
+          "verses": [
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Psalms 49:20"
+        },
+        {
+          "book": "PSA",
+          "chapter": 39,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Psalms 39:5"
+        },
+        {
+          "book": "PSA",
+          "chapter": 82,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Psalms 82:7"
+        },
+        {
+          "book": "ECC",
+          "chapter": 3,
+          "verses": [
+            [
+              18,
+              18
+            ],
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Ecclesiastes 3:18, 19"
+        }
+      ]
+    },
+    "psa49-n15": {
+      "marker": "4",
+      "kind": "reading",
+      "anchor": "sayings",
+      "html": "<p>Heb. <i>delight in their mouth</i>.</p>",
+      "citations": []
+    },
+    "psa49-n16": {
+      "marker": "o",
+      "kind": "ref",
+      "anchor": "Like",
+      "html": "<p class=\"note-refs\">Je. 12. 3. Job 17. 13, 14; 21. 13, 26; 24. 20.</p>",
+      "citations": [
+        {
+          "book": "JER",
+          "chapter": 12,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Jeremiah 12:3"
+        },
+        {
+          "book": "JOB",
+          "chapter": 17,
+          "verses": [
+            [
+              13,
+              13
+            ],
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Job 17:13, 14"
+        },
+        {
+          "book": "JOB",
+          "chapter": 21,
+          "verses": [
+            [
+              13,
+              13
+            ],
+            [
+              26,
+              26
+            ]
+          ],
+          "label": "Job 21:13, 26"
+        },
+        {
+          "book": "JOB",
+          "chapter": 24,
+          "verses": [
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Job 24:20"
+        }
+      ]
+    },
+    "psa49-n17": {
+      "marker": "p",
+      "kind": "ref",
+      "anchor": "the",
+      "html": "<p class=\"note-refs\">Da. 7. 22. Lu. 22. 30. Re. 2. 26, 27. 1 Co. 6. 2.</p>",
+      "citations": [
+        {
+          "book": "DAN",
+          "chapter": 7,
+          "verses": [
+            [
+              22,
+              22
+            ]
+          ],
+          "label": "Daniel 7:22"
+        },
+        {
+          "book": "LUK",
+          "chapter": 22,
+          "verses": [
+            [
+              30,
+              30
+            ]
+          ],
+          "label": "Luke 22:30"
+        },
+        {
+          "book": "REV",
+          "chapter": 2,
+          "verses": [
+            [
+              26,
+              26
+            ],
+            [
+              27,
+              27
+            ]
+          ],
+          "label": "Revelation 2:26, 27"
+        },
+        {
+          "book": "1CO",
+          "chapter": 6,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "1 Corinthians 6:2"
+        }
+      ]
+    },
+    "psa49-n18": {
+      "marker": "q",
+      "kind": "reading",
+      "anchor": "beauty",
+      "html": "<p>Or, <i>strength</i>, Job 4. 21. Ps. 39. 11.</p>",
+      "citations": [
+        {
+          "book": "JOB",
+          "chapter": 4,
+          "verses": [
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "Job 4:21"
+        },
+        {
+          "book": "PSA",
+          "chapter": 39,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Psalms 39:11"
+        }
+      ]
+    },
+    "psa49-n19": {
+      "marker": "5",
+      "kind": "reading",
+      "anchor": "dwelling",
+      "html": "<p>Or, <i>the grave being an habitation to every one of them</i>.</p>",
+      "citations": []
+    },
+    "psa49-n20": {
+      "marker": "r",
+      "kind": "ref",
+      "anchor": "will",
+      "html": "<p class=\"note-refs\">Ho. 13. 14. Re. 14. 13. Is. 57. 2. Ps. 73. 24. Ac. 7. 59.</p>",
+      "citations": [
+        {
+          "book": "HOS",
+          "chapter": 13,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Hosea 13:14"
+        },
+        {
+          "book": "REV",
+          "chapter": 14,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "Revelation 14:13"
+        },
+        {
+          "book": "ISA",
+          "chapter": 57,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Isaiah 57:2"
+        },
+        {
+          "book": "PSA",
+          "chapter": 73,
+          "verses": [
+            [
+              24,
+              24
+            ]
+          ],
+          "label": "Psalms 73:24"
+        },
+        {
+          "book": "ACT",
+          "chapter": 7,
+          "verses": [
+            [
+              59,
+              59
+            ]
+          ],
+          "label": "Acts 7:59"
+        }
+      ]
+    },
+    "psa49-n21": {
+      "marker": "6",
+      "kind": "reading",
+      "anchor": "power",
+      "html": "<p>Heb. <i>hand</i>.</p>",
+      "citations": []
+    },
+    "psa49-n22": {
+      "marker": "7",
+      "kind": "reading",
+      "anchor": "grave",
+      "html": "<p>Or, <i>hell</i>.</p>",
+      "citations": []
+    },
+    "psa49-n23": {
+      "marker": "s",
+      "kind": "ref",
+      "anchor": "Be",
+      "html": "<p class=\"note-refs\">ver. 5; Ps. 37. 1, 7; 73. 3.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 49,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Psalms 49:5"
+        },
+        {
+          "book": "PSA",
+          "chapter": 37,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Psalms 37:1, 7"
+        },
+        {
+          "book": "PSA",
+          "chapter": 73,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Psalms 73:3"
+        }
+      ]
+    },
+    "psa49-n24": {
+      "marker": "t",
+      "kind": "ref",
+      "anchor": "glory",
+      "html": "<p class=\"note-refs\">Ge. 31. 1. Re. 21. 24, 26.</p>",
+      "citations": [
+        {
+          "book": "GEN",
+          "chapter": 31,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Genesis 31:1"
+        },
+        {
+          "book": "REV",
+          "chapter": 21,
+          "verses": [
+            [
+              24,
+              24
+            ],
+            [
+              26,
+              26
+            ]
+          ],
+          "label": "Revelation 21:24, 26"
+        }
+      ]
+    },
+    "psa49-n25": {
+      "marker": "u",
+      "kind": "ref",
+      "anchor": "For",
+      "html": "<p class=\"note-refs\">Lu. 12. 20. 1 Ti. 6. 7. Job 1. 21; 3. 14–19. Ec. 5. 15.</p>",
+      "citations": [
+        {
+          "book": "LUK",
+          "chapter": 12,
+          "verses": [
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Luke 12:20"
+        },
+        {
+          "book": "1TI",
+          "chapter": 6,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "1 Timothy 6:7"
+        },
+        {
+          "book": "JOB",
+          "chapter": 1,
+          "verses": [
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "Job 1:21"
+        },
+        {
+          "book": "JOB",
+          "chapter": 3,
+          "verses": [
+            [
+              14,
+              19
+            ]
+          ],
+          "label": "Job 3:14–19"
+        },
+        {
+          "book": "ECC",
+          "chapter": 5,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Ecclesiastes 5:15"
+        }
+      ]
+    },
+    "psa49-n26": {
+      "marker": "8",
+      "kind": "reading",
+      "anchor": "lived",
+      "html": "<p>Heb. <i>in his life</i>.</p>",
+      "citations": []
+    },
+    "psa49-n27": {
+      "marker": "v",
+      "kind": "ref",
+      "anchor": "blessed",
+      "html": "<p class=\"note-refs\">Lu. 12. 19. De. 29. 19.</p>",
+      "citations": [
+        {
+          "book": "LUK",
+          "chapter": 12,
+          "verses": [
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Luke 12:19"
+        },
+        {
+          "book": "DEU",
+          "chapter": 29,
+          "verses": [
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Deuteronomy 29:19"
+        }
+      ]
+    },
+    "psa49-n28": {
+      "marker": "x",
+      "kind": "ref",
+      "anchor": "will",
+      "html": "<p class=\"note-refs\">Ec. 5. 18–20; 2. 24; 9. 7–9; 6. 1, 2.</p>",
+      "citations": [
+        {
+          "book": "ECC",
+          "chapter": 5,
+          "verses": [
+            [
+              18,
+              20
+            ]
+          ],
+          "label": "Ecclesiastes 5:18–20"
+        },
+        {
+          "book": "ECC",
+          "chapter": 2,
+          "verses": [
+            [
+              24,
+              24
+            ]
+          ],
+          "label": "Ecclesiastes 2:24"
+        },
+        {
+          "book": "ECC",
+          "chapter": 9,
+          "verses": [
+            [
+              7,
+              9
+            ]
+          ],
+          "label": "Ecclesiastes 9:7–9"
+        },
+        {
+          "book": "ECC",
+          "chapter": 6,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Ecclesiastes 6:1, 2"
+        }
+      ]
+    },
+    "psa49-n29": {
+      "marker": "9",
+      "kind": "reading",
+      "anchor": "He",
+      "html": "<p>The soul.</p>",
+      "citations": []
+    },
+    "psa49-n30": {
+      "marker": "y",
+      "kind": "ref",
+      "anchor": "to",
+      "html": "<p class=\"note-refs\">1 Ki. 14. 31; 16. 6. 2 Ki. 14. 16, 29. Job 21. 32, 33; 7. 7–10; 14. 12; 20. 9.</p>",
+      "citations": [
+        {
+          "book": "1KI",
+          "chapter": 14,
+          "verses": [
+            [
+              31,
+              31
+            ]
+          ],
+          "label": "1 Kings 14:31"
+        },
+        {
+          "book": "1KI",
+          "chapter": 16,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "1 Kings 16:6"
+        },
+        {
+          "book": "2KI",
+          "chapter": 14,
+          "verses": [
+            [
+              16,
+              16
+            ],
+            [
+              29,
+              29
+            ]
+          ],
+          "label": "2 Kings 14:16, 29"
+        },
+        {
+          "book": "JOB",
+          "chapter": 21,
+          "verses": [
+            [
+              32,
+              32
+            ],
+            [
+              33,
+              33
+            ]
+          ],
+          "label": "Job 21:32, 33"
+        },
+        {
+          "book": "JOB",
+          "chapter": 7,
+          "verses": [
+            [
+              7,
+              10
+            ]
+          ],
+          "label": "Job 7:7–10"
+        },
+        {
+          "book": "JOB",
+          "chapter": 14,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Job 14:12"
+        },
+        {
+          "book": "JOB",
+          "chapter": 20,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Job 20:9"
+        }
+      ]
+    },
+    "psa49-n31": {
+      "marker": "1",
+      "kind": "note",
+      "anchor": "light",
+      "html": "<p>That is, they shall never see ‘the light of the knowledge of the glory of God in the face of Jesus Christ,’ 2 Co. 4. 6.—C.</p>",
+      "citations": [
+        {
+          "book": "2CO",
+          "chapter": 4,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "2 Corinthians 4:6"
+        }
+      ]
+    },
+    "psa49-n32": {
+      "marker": "z",
+      "kind": "ref",
+      "anchor": "Man",
+      "html": "<p class=\"note-refs\">ver. 12. Ec. 3. 18, 19.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 49,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Psalms 49:12"
+        },
+        {
+          "book": "ECC",
+          "chapter": 3,
+          "verses": [
+            [
+              18,
+              18
+            ],
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Ecclesiastes 3:18, 19"
+        }
+      ]
+    },
+    "psa49-n33": {
+      "marker": "2",
+      "kind": "note",
+      "anchor": "perish",
+      "html": "<p>What a comment is this on human life and glory! The genius of the philosopher, the laurel crown of the conqueror, the wealth of the miser, cannot purchase immortality. All alike are laid in the dust; and except their understandings have been enlightened and their hearts sanctified by the Spirit of God, they have no hope of heaven. They have lived for earth, and they are like the beasts of the earth.—P.</p>",
+      "citations": []
+    }
+  },
+  "verseCommentary": {
+    "title": "PSALM XLIX.",
+    "items": [
+      {
+        "heading": "Ver. 1.",
+        "paragraphs": [
+          "Four things prove the prophetic speaker to be Christ. (1) The confident spirit, and universality of the call, as of one entitled to audience, ver. 1. (2) The theme of wisdom so confidently announced, ver. 2. (3) The direct quotation of ver. 4 by Mat. 13. 35, as fulfilled in the parables of our Lord. (4) The confident trust of the speaker in a glorious resurrection and acceptance with God, ver. 15. C."
+        ]
+      },
+      {
+        "heading": "Ver. 5.",
+        "paragraphs": [
+          "The leading idea of the psalm is embodied in this verse. Confident in the power and mercy of God the writer lays aside all fear. Evil days may come; life may not all be sunshine; but in the darkest days of sorrow and suffering God will save him. The word translated ‘heels,’ means also the impression of the heel, the footprint. Then it came to mean ‘a lier in wait,’ or one who watches for an advantage. This is its meaning here; and the sense of the clause therefore is: ‘When I am exposed to the craft and cunning of those who lie in wait for me, what have I in reality to fear? God is on my side.’ P.—Heels. This word is translated by high authorities supplanters, that is, false Christs, seeking to supplant me in name—of the world supplanting me in the hearts, and of worldly rulers supplanting me in my authority over the kingdoms of this world. But does it not rather signify the iniquity of his followers—of Judas who betrayed him, of the disciples who forsook him, and of the whole host of believers whose accumulated iniquities he bore in his body on the tree? C."
+        ]
+      },
+      {
+        "heading": "Ver. 10.",
+        "paragraphs": [
+          "Wise men die. And if even the wise man cannot rescue himself from temporal death, how can any save himself or his brother from death spiritual and eternal? C."
+        ]
+      },
+      {
+        "heading": "Ver. 12.",
+        "paragraphs": [
+          "That is, when he so far forgets himself as altogether to neglect salvation, or trusts to his own power to avoid death, or his own merit to meet the judgment. C."
+        ]
+      },
+      {
+        "heading": "Ver. 13.",
+        "paragraphs": [
+          "The traditionary or written sayings of men are often called immortal, though their authors be dead; and works the least godly are, alas! often the most popular. C."
+        ]
+      }
+    ]
+  },
+  "reflections": {
+    "title": "Chapter XLIX. Reflections.",
+    "paragraphs": [
+      "Alas! how the hearts of men cleave to earthly enjoyments! The poor need as much to be warned against envy and discontentment as the rich against pride and carnal confidence. And the truths of God ought to be inculcated with the greatest seriousness, both by word and by example. Never ought saints (no, not when they suffer the charges and chastisements of their sins of conversation) to abandon themselves to unbelieving fears and doubts of God’s all-sufficiency and love.—The day of death is a trying time with respect to true happiness. And then a sense of God’s love, and a prospect of eternal glory, are infinitely more precious than thousands of gold and silver. O the dreadful folly of most men, who seek for, hold delight in, and depend on things of this world as if they were their God, their ALL IN ALL! and yet how unavailable to ransom the soul, perpetuate the life, or preserve from hell! To judge of things aright we must weigh time with eternity. It is neither wealth nor poverty, but Jesus Christ’s righteousness and grace, that can render us respected of God, or really happy, in time or eternity. It is redemption through his blood that gives hope in death. It is not their own vaunts, or the world’s admiration, but the word of God, that adjusts men’s real character. It is not what we have here, but what we can carry into the other world, that constitutes the true riches. They are only wise who consider their latter end. Nay, in death, the state of the most loathsome animal is infinitely preferable to that of the unregenerate sinner."
+    ],
+    "continues": false
+  },
+  "prev": 48,
+  "next": 50,
+  "source": {
+    "pages": "1017, 1019"
+  }
+}

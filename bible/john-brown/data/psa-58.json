@@ -1,0 +1,1023 @@
+{
+  "book": "Psalms",
+  "bookCode": "PSA",
+  "chapter": 58,
+  "chapterLabel": "LVIII",
+  "title": "Psalms 58",
+  "summary": "<b>1</b> David reproving wicked judges, <b>3</b> describeth the nature of the wicked, <b>6</b> and devoteth them to God’s judgments, <b>10</b> whereat the righteous shall rejoice.",
+  "verses": [
+    {
+      "n": 1,
+      "html": "Do ye[[psa58-n01]] indeed speak righteousness, O congregation? do ye judge uprightly, O ye sons[[psa58-n02]] of men?"
+    },
+    {
+      "n": 2,
+      "html": "Yea, in heart ye [[psa58-n03]]work wickedness; ye weigh the violence of your hands in the [[psa58-n04]]earth."
+    },
+    {
+      "n": 3,
+      "html": "The[[psa58-n05]] wicked are estranged from the womb: they go astray as soon as they be born,[[psa58-n06]] speaking lies."
+    },
+    {
+      "n": 4,
+      "html": "Their [[psa58-n07]]poison <em class=\"supplied\">is</em> like[[psa58-n08]] the poison of a serpent: <em class=\"supplied\">they are</em> like the deaf adder[[psa58-n09]] <em class=\"supplied\">that</em> stoppeth her ear;"
+    },
+    {
+      "n": 5,
+      "html": "Which [[psa58-n10]]will not hearken to the voice of charmers, charming never so [[psa58-n11]]wisely.[[psa58-n12]]"
+    },
+    {
+      "n": 6,
+      "html": "Break[[psa58-n13]] their teeth, O God, in their mouth: break out the great teeth of the young lions, O LORD."
+    },
+    {
+      "n": 7,
+      "html": "Let them [[psa58-n14]]melt away as waters <em class=\"supplied\">which</em> run continually: <em class=\"supplied\">when</em> he bendeth <em class=\"supplied\">his bow to shoot</em> his arrows, let them be as cut in pieces."
+    },
+    {
+      "n": 8,
+      "html": "As[[psa58-n15]] a snail <em class=\"supplied\">which</em> melteth, let <em class=\"supplied\">every one of them</em> pass away: [[psa58-n16]]<em class=\"supplied\">like</em> the untimely birth of a woman, <em class=\"supplied\">that</em> they may not see the sun."
+    },
+    {
+      "n": 9,
+      "html": "Before[[psa58-n17]] your pots can feel the thorns, he shall take them away as with a whirlwind, both living, and in <em class=\"supplied\">his</em> wrath.[[psa58-n18]]"
+    },
+    {
+      "n": 10,
+      "html": "The[[psa58-n19]] righteous shall rejoice when he seeth the vengeance: he shall [[psa58-n20]]wash his feet in the blood of the wicked."
+    },
+    {
+      "n": 11,
+      "html": "So that a man shall say, [[psa58-n21]]Verily <em class=\"supplied\">there is</em> a reward for[[psa58-n22]] the righteous; [[psa58-n23]]verily he is a God that judgeth in the earth.[[psa58-n24]]"
+    }
+  ],
+  "notes": {
+    "psa58-n01": {
+      "marker": "a",
+      "kind": "ref",
+      "anchor": "ye",
+      "html": "<p class=\"note-refs\">Is. 59. 8, 9, 13–15; 45. 19. Ps. 82. 2.</p>",
+      "citations": [
+        {
+          "book": "ISA",
+          "chapter": 59,
+          "verses": [
+            [
+              8,
+              8
+            ],
+            [
+              9,
+              9
+            ],
+            [
+              13,
+              15
+            ]
+          ],
+          "label": "Isaiah 59:8, 9, 13–15"
+        },
+        {
+          "book": "ISA",
+          "chapter": 45,
+          "verses": [
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Isaiah 45:19"
+        },
+        {
+          "book": "PSA",
+          "chapter": 82,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Psalms 82:2"
+        }
+      ]
+    },
+    "psa58-n02": {
+      "marker": "b",
+      "kind": "ref",
+      "anchor": "sons",
+      "html": "<p class=\"note-refs\">Ps. 82. 1, 6.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 82,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Psalms 82:1, 6"
+        }
+      ]
+    },
+    "psa58-n03": {
+      "marker": "c",
+      "kind": "ref",
+      "anchor": "work",
+      "html": "<p class=\"note-refs\">Ps. 21. 11; 94. 20. Ec. 3. 16. Is. 5. 20; 10. 1.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 21,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Psalms 21:11"
+        },
+        {
+          "book": "PSA",
+          "chapter": 94,
+          "verses": [
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Psalms 94:20"
+        },
+        {
+          "book": "ECC",
+          "chapter": 3,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Ecclesiastes 3:16"
+        },
+        {
+          "book": "ISA",
+          "chapter": 5,
+          "verses": [
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Isaiah 5:20"
+        },
+        {
+          "book": "ISA",
+          "chapter": 10,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Isaiah 10:1"
+        }
+      ]
+    },
+    "psa58-n04": {
+      "marker": "2",
+      "kind": "note",
+      "anchor": "earth",
+      "html": "<p>Ye appear to <i>weigh</i> out justice with the exactness of a balance, but are in reality dealing out nothing but <i>violence</i>.—C.</p>",
+      "citations": []
+    },
+    "psa58-n05": {
+      "marker": "d",
+      "kind": "ref",
+      "anchor": "The",
+      "html": "<p class=\"note-refs\">Ge. 6. 5. Ep. 4. 18; 2. 1–3, 12. Is. 48. 8. Ps. 51. 5. Mat. 15. 19.</p>",
+      "citations": [
+        {
+          "book": "GEN",
+          "chapter": 6,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Genesis 6:5"
+        },
+        {
+          "book": "EPH",
+          "chapter": 4,
+          "verses": [
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Ephesians 4:18"
+        },
+        {
+          "book": "EPH",
+          "chapter": 2,
+          "verses": [
+            [
+              1,
+              3
+            ],
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Ephesians 2:1–3, 12"
+        },
+        {
+          "book": "ISA",
+          "chapter": 48,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Isaiah 48:8"
+        },
+        {
+          "book": "PSA",
+          "chapter": 51,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Psalms 51:5"
+        },
+        {
+          "book": "MAT",
+          "chapter": 15,
+          "verses": [
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Matthew 15:19"
+        }
+      ]
+    },
+    "psa58-n06": {
+      "marker": "3",
+      "kind": "reading",
+      "anchor": "born",
+      "html": "<p>Heb. <i>from the belly</i>.</p>",
+      "citations": []
+    },
+    "psa58-n07": {
+      "marker": "e",
+      "kind": "ref",
+      "anchor": "poison",
+      "html": "<p class=\"note-refs\">Ps. 140. 3. Ro. 3. 13. Ac. 7. 51, 57.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 140,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Psalms 140:3"
+        },
+        {
+          "book": "ROM",
+          "chapter": 3,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "Romans 3:13"
+        },
+        {
+          "book": "ACT",
+          "chapter": 7,
+          "verses": [
+            [
+              51,
+              51
+            ],
+            [
+              57,
+              57
+            ]
+          ],
+          "label": "Acts 7:51, 57"
+        }
+      ]
+    },
+    "psa58-n08": {
+      "marker": "4",
+      "kind": "reading",
+      "anchor": "like",
+      "html": "<p>Heb. <i>according to the likeness</i>.</p>",
+      "citations": []
+    },
+    "psa58-n09": {
+      "marker": "5",
+      "kind": "reading",
+      "anchor": "adder",
+      "html": "<p>Or, <i>asp</i>.</p>",
+      "citations": []
+    },
+    "psa58-n10": {
+      "marker": "g",
+      "kind": "ref",
+      "anchor": "will",
+      "html": "<p class=\"note-refs\">Ec. 10. 11. Je. 8. 17.</p>",
+      "citations": [
+        {
+          "book": "ECC",
+          "chapter": 10,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Ecclesiastes 10:11"
+        },
+        {
+          "book": "JER",
+          "chapter": 8,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Jeremiah 8:17"
+        }
+      ]
+    },
+    "psa58-n11": {
+      "marker": "6",
+      "kind": "reading",
+      "anchor": "wisely",
+      "html": "<p>Or, <i>be the charmer ever so cunning</i>.</p>",
+      "citations": []
+    },
+    "psa58-n12": {
+      "marker": "7",
+      "kind": "note",
+      "anchor": "wisely",
+      "html": "<p>The general idea of ver. 4–5 is, that some men are so confirmed in their wickedness that they will listen to no remonstrance. They shut their ears deliberately against all warning and reproof.—P.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 58,
+          "verses": [
+            [
+              4,
+              5
+            ]
+          ],
+          "label": "Psalms 58:4–5"
+        }
+      ]
+    },
+    "psa58-n13": {
+      "marker": "h",
+      "kind": "ref",
+      "anchor": "Break",
+      "html": "<p class=\"note-refs\">Job 4. 10; 29. 17. Ps. 3. 7; 10. 15. Eze. 30. 21–25.</p>",
+      "citations": [
+        {
+          "book": "JOB",
+          "chapter": 4,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Job 4:10"
+        },
+        {
+          "book": "JOB",
+          "chapter": 29,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Job 29:17"
+        },
+        {
+          "book": "PSA",
+          "chapter": 3,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Psalms 3:7"
+        },
+        {
+          "book": "PSA",
+          "chapter": 10,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Psalms 10:15"
+        },
+        {
+          "book": "EZK",
+          "chapter": 30,
+          "verses": [
+            [
+              21,
+              25
+            ]
+          ],
+          "label": "Ezekiel 30:21–25"
+        }
+      ]
+    },
+    "psa58-n14": {
+      "marker": "i",
+      "kind": "ref",
+      "anchor": "melt",
+      "html": "<p class=\"note-refs\">Ex. 15. 15. Jos. 7. 5; 5. 1. Ps. 73. 18–20; 64. 7, 8; 7. 15, 16; 9. 15, 16.</p>",
+      "citations": [
+        {
+          "book": "EXO",
+          "chapter": 15,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Exodus 15:15"
+        },
+        {
+          "book": "JOS",
+          "chapter": 7,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Joshua 7:5"
+        },
+        {
+          "book": "JOS",
+          "chapter": 5,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Joshua 5:1"
+        },
+        {
+          "book": "PSA",
+          "chapter": 73,
+          "verses": [
+            [
+              18,
+              20
+            ]
+          ],
+          "label": "Psalms 73:18–20"
+        },
+        {
+          "book": "PSA",
+          "chapter": 64,
+          "verses": [
+            [
+              7,
+              7
+            ],
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Psalms 64:7, 8"
+        },
+        {
+          "book": "PSA",
+          "chapter": 7,
+          "verses": [
+            [
+              15,
+              15
+            ],
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Psalms 7:15, 16"
+        },
+        {
+          "book": "PSA",
+          "chapter": 9,
+          "verses": [
+            [
+              15,
+              15
+            ],
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Psalms 9:15, 16"
+        }
+      ]
+    },
+    "psa58-n15": {
+      "marker": "j",
+      "kind": "ref",
+      "anchor": "As",
+      "html": "<p class=\"note-refs\">Ps. 37. 35, 36; 68. 2.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 37,
+          "verses": [
+            [
+              35,
+              35
+            ],
+            [
+              36,
+              36
+            ]
+          ],
+          "label": "Psalms 37:35, 36"
+        },
+        {
+          "book": "PSA",
+          "chapter": 68,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Psalms 68:2"
+        }
+      ]
+    },
+    "psa58-n16": {
+      "marker": "k",
+      "kind": "ref",
+      "anchor": "like",
+      "html": "<p class=\"note-refs\">Job 3. 16. Ec. 6. 3.</p>",
+      "citations": [
+        {
+          "book": "JOB",
+          "chapter": 3,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Job 3:16"
+        },
+        {
+          "book": "ECC",
+          "chapter": 6,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Ecclesiastes 6:3"
+        }
+      ]
+    },
+    "psa58-n17": {
+      "marker": "l",
+      "kind": "ref",
+      "anchor": "Before",
+      "html": "<p class=\"note-refs\">Ps. 73. 18–20; 55. 15, 23; 11. 6. Job 20. 5–29; 18. 5–14; 27. 20, 21. Pr. 10. 25; 14. 32.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 73,
+          "verses": [
+            [
+              18,
+              20
+            ]
+          ],
+          "label": "Psalms 73:18–20"
+        },
+        {
+          "book": "PSA",
+          "chapter": 55,
+          "verses": [
+            [
+              15,
+              15
+            ],
+            [
+              23,
+              23
+            ]
+          ],
+          "label": "Psalms 55:15, 23"
+        },
+        {
+          "book": "PSA",
+          "chapter": 11,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Psalms 11:6"
+        },
+        {
+          "book": "JOB",
+          "chapter": 20,
+          "verses": [
+            [
+              5,
+              29
+            ]
+          ],
+          "label": "Job 20:5–29"
+        },
+        {
+          "book": "JOB",
+          "chapter": 18,
+          "verses": [
+            [
+              5,
+              14
+            ]
+          ],
+          "label": "Job 18:5–14"
+        },
+        {
+          "book": "JOB",
+          "chapter": 27,
+          "verses": [
+            [
+              20,
+              20
+            ],
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "Job 27:20, 21"
+        },
+        {
+          "book": "PRO",
+          "chapter": 10,
+          "verses": [
+            [
+              25,
+              25
+            ]
+          ],
+          "label": "Proverbs 10:25"
+        },
+        {
+          "book": "PRO",
+          "chapter": 14,
+          "verses": [
+            [
+              32,
+              32
+            ]
+          ],
+          "label": "Proverbs 14:32"
+        }
+      ]
+    },
+    "psa58-n18": {
+      "marker": "8",
+      "kind": "reading",
+      "anchor": "wrath",
+      "html": "<p>Heb. <i>as living as wrath</i>.</p>",
+      "citations": []
+    },
+    "psa58-n19": {
+      "marker": "n",
+      "kind": "ref",
+      "anchor": "The",
+      "html": "<p class=\"note-refs\">Ps. 52. 6; 64. 10. Pr. 11. 10. Re. 18. 20; 19. 1, 2; 11. 17, 18.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 52,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Psalms 52:6"
+        },
+        {
+          "book": "PSA",
+          "chapter": 64,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Psalms 64:10"
+        },
+        {
+          "book": "PRO",
+          "chapter": 11,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Proverbs 11:10"
+        },
+        {
+          "book": "REV",
+          "chapter": 18,
+          "verses": [
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Revelation 18:20"
+        },
+        {
+          "book": "REV",
+          "chapter": 19,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Revelation 19:1, 2"
+        },
+        {
+          "book": "REV",
+          "chapter": 11,
+          "verses": [
+            [
+              17,
+              17
+            ],
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Revelation 11:17, 18"
+        }
+      ]
+    },
+    "psa58-n20": {
+      "marker": "o",
+      "kind": "ref",
+      "anchor": "wash",
+      "html": "<p class=\"note-refs\">Ps. 68. 23. Re. 14. 20.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 68,
+          "verses": [
+            [
+              23,
+              23
+            ]
+          ],
+          "label": "Psalms 68:23"
+        },
+        {
+          "book": "REV",
+          "chapter": 14,
+          "verses": [
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Revelation 14:20"
+        }
+      ]
+    },
+    "psa58-n21": {
+      "marker": "p",
+      "kind": "ref",
+      "anchor": "Verily",
+      "html": "<p class=\"note-refs\">Ps. 92. 15. Is. 3. 10. Ro. 2. 6, 7, 10. 2 Th. 1. 6–9.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 92,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Psalms 92:15"
+        },
+        {
+          "book": "ISA",
+          "chapter": 3,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Isaiah 3:10"
+        },
+        {
+          "book": "ROM",
+          "chapter": 2,
+          "verses": [
+            [
+              6,
+              6
+            ],
+            [
+              7,
+              7
+            ],
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Romans 2:6, 7, 10"
+        },
+        {
+          "book": "2TH",
+          "chapter": 1,
+          "verses": [
+            [
+              6,
+              9
+            ]
+          ],
+          "label": "2 Thessalonians 1:6–9"
+        }
+      ]
+    },
+    "psa58-n22": {
+      "marker": "9",
+      "kind": "reading",
+      "anchor": "for",
+      "html": "<p>Heb. <i>fruit of</i>, &c.</p>",
+      "citations": []
+    },
+    "psa58-n23": {
+      "marker": "q",
+      "kind": "ref",
+      "anchor": "verily",
+      "html": "<p class=\"note-refs\">De. 29. 24–28. Ps. 9. 16–20; 64. 9; 83. 18; 59. 13.</p>",
+      "citations": [
+        {
+          "book": "DEU",
+          "chapter": 29,
+          "verses": [
+            [
+              24,
+              28
+            ]
+          ],
+          "label": "Deuteronomy 29:24–28"
+        },
+        {
+          "book": "PSA",
+          "chapter": 9,
+          "verses": [
+            [
+              16,
+              20
+            ]
+          ],
+          "label": "Psalms 9:16–20"
+        },
+        {
+          "book": "PSA",
+          "chapter": 64,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Psalms 64:9"
+        },
+        {
+          "book": "PSA",
+          "chapter": 83,
+          "verses": [
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Psalms 83:18"
+        },
+        {
+          "book": "PSA",
+          "chapter": 59,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "Psalms 59:13"
+        }
+      ]
+    },
+    "psa58-n24": {
+      "marker": "1",
+      "kind": "note",
+      "anchor": "earth",
+      "html": "<p>This verse affords a key to the whole psalm. In strong and indignant language the writer denounces the wicked and relentless persecutors of God’s people; he shows that nothing short of the extermination of the godly will satisfy them. He therefore prays in earnestness for God to interfere in defence of his own. He prays for—he demands justice; and he shows that the exercise of that justice will re-establish the drooping faith of God’s people, and prove to them that ‘he is a God who judgeth in the earth.’—P.</p>",
+      "citations": []
+    }
+  },
+  "verseCommentary": {
+    "title": "PSALM LVIII.",
+    "items": [
+      {
+        "heading": "Ver. 1.",
+        "paragraphs": [
+          "That Ps. xxxv. is a psalm of Christ, is obvious from comparing ver. 19 with Jn. 15. 25; and its parallelism with Ps. lviii, conducts to the conclusion that the congregation (ver. 1) is an appeal against the Sanhedrim who pronounced sentence against our Lord. C."
+        ]
+      },
+      {
+        "heading": "Ver. 4.",
+        "paragraphs": [
+          "Deaf adder. The deafness here attributed to the adder, is not deafness to sound, but to charming; so the ear of our Lord’s judges was not deaf to evidence, but to just conclusions.—Note, The many statements made by travellers concerning serpent-charming in the East, seem to be nothing more than the evidences of inattention and credulity of false pretensions, and successful juggling: nor do they receive any countenance; but, on the contrary, a flat contradiction, from the statement of the psalmist. C."
+        ]
+      },
+      {
+        "heading": "Ver. 6.",
+        "paragraphs": [
+          "Break their teeth, O God. For explanation and vindication of this and similar prayers in relation to the enemies of our Lord, see note on Ps. 5. 10; 35. 8. C."
+        ]
+      },
+      {
+        "heading": "Ver. 9.",
+        "paragraphs": [
+          "Before your pots can feel the thorns. Before the blaze from the dried thorn can ascend to the pot placed over it, the wicked shall be swept away; an expression of suddenness expressively equivalent to that of the apostle, ‘in a moment, in the twinkling of an eye,’ 1 Co. 15. 52. C."
+        ]
+      }
+    ]
+  },
+  "reflections": {
+    "title": "Chapter LVIII. Reflections.",
+    "paragraphs": [
+      "What a plague to a church or nation are unjust rulers! Oppression by law is the most grievous tyranny; and good men often suffer by the partiality of unjust judges. Greatly humbling to such as see it is the wickedness of the human heart. And it makes those in whom it reigns earnest and obstinate in sinful courses. Neither the terrors of God’s wrath nor the hopes of the gospel can effectually change it, only the Spirit of God can help to instruction. But it is a mercy for the saints that God cares for and protects them amidst such barbarous, brutish, and deceitful men, who have power on their sides; that he restrains these enemies by his power so that they waste themselves. In a sudden and tremendous manner they are sometimes destroyed. And however the godly now pity the folly and bewail the conduct of sinners, they will hereafter see God’s justice in their punishment and bewail in their ruin. At last God will make the most haughty and brutish to know that he governs the world; and that it is only in the way of holiness and virtue that real happiness is to be found."
+    ],
+    "continues": false
+  },
+  "prev": 57,
+  "next": 59,
+  "source": {
+    "pages": "1022-1023"
+  }
+}

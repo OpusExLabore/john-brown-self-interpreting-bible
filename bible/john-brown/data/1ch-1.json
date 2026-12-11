@@ -1,0 +1,1694 @@
+{
+  "book": "1 Chronicles",
+  "bookCode": "1CH",
+  "chapter": 1,
+  "chapterLabel": "I",
+  "title": "1 Chronicles 1",
+  "bookIntroduction": {
+    "title": "THE FIRST BOOK OF CHRONICLES.",
+    "paragraphs": [
+      "This and the following book were probably written by Ezra the noted reformer after the captivity. They comprehend a history of about 3500 years from the creation till after the Jews returned from Babylon. Their manifest scope is to fix the genealogies of the Jewish nation, and to narrate the noted transactions of David and his royal descendants. As the ancient names of persons or places are sometimes altered in whole or in part, and a number of circumstances, not formerly mentioned, inserted, there is sometimes a seeming, but not a real, contradiction between them and the preceding books; particularly 2 Samuel and the two books of Kings. If we are at any loss to reconcile some of these passages let us blame our own weakness, but never the oracles of God. Things relative to these mere circumstances might be obvious to the ancient Jews, which are now to us obscure or unknown. The first book contains, (1) A collection of sacred genealogy for about 3600 years, from Adam till long after the captivity, mingled with some shreds of history not formerly inserted, i.–ix. This genealogy was of great use to the Jews who returned from Babylon, to fix them in their respective tribes and families; and is of use to us, to manifest our Redeemer to be the promised seed of David, Judah, Abraham, and Eve, according to the flesh. And now that he is come, for whose sake the registers were chiefly preserved, no genealogy of the Jews, for more than 1700 years backwards, is in the least to be depended on. (2) A repeated view of the translation of the kingdom of Israel from Saul to David, and of the triumphs of the latter, with several additions, x.–xii. xviii.–xxi. (3) An account of David’s settling the ark at Jerusalem; fixing the orders of the priests, Levites, singers, porters, and other ecclesiastical officers; appointing the officers of his property and trained bands; of the vast preparations he made for building the temple; and the directions he gave to Solomon and others concerning it; most of which is not before narrated; xiv.–xvii. xxii.–xxix.",
+      "[The First and Second Books of Chronicles were originally one. Jerome informs us that in his time they formed but one book in all Hebrew MSS.; but that the early Christian churches had divided them on account of their length. The name Chronica, or Chronicorum Liber, given to them in the Vulgate, and from which comes their modern appellation, appears to be derived from Jerome. Jewish tradition assigns the compilation of the books to Ezra, and with this their internal character entirely agrees. It is worthy of note that the book of Ezra is a continuation of Chronicles. The two may be said in fact to form one complete history. The more immediate causes of the compilation of Chronicles appear to have been, (1) A desire to rectify and preserve the genealogical registers of the nation, which had doubtless become seriously deranged by the captivity. Without these registers the redistribution of Palestine among the returned captives would have been impossible. (2) A desire to reconstruct the whole temple service and national worship in accordance with the Mosaic law. This could only be effected by the residence of the priests and Levites in Jerusalem in the order of their courses, as arranged by David. The whole registers of the tribe of Levi had therefore to be revised; and the laws for the tithes and offerings had to be fully considered. These facts will explain the leading characteristics of the books of Chronicles. The scholar observes a striking resemblance in style to the book of Ezra; he also notices many Chaldee words and forms of expression, showing that the author, while he wrote in Hebrew, was familiar with the Chaldee tongue. P.]"
+    ]
+  },
+  "summary": "<b>1</b> Adam’s line to Noah and his sons. <b>5</b> The sons of Japheth. <b>8</b> The sons of Ham. <b>17</b> The sons of Shem. <b>24</b> Shem’s line to Abraham and his sons. <b>29</b> Ishmael’s sons. <b>32</b> The sons of Keturah. <b>34</b> The posterity of Abraham by Esau. <b>43</b> The kings of Edom. <b>51</b> The dukes of Edom.",
+  "verses": [
+    {
+      "n": 1,
+      "html": "Adam,[[1ch1-n01]] Sheth,[[1ch1-n02]] Enosh,"
+    },
+    {
+      "n": 2,
+      "html": "Kenan,[[1ch1-n03]] Mahalaleel, Jered,"
+    },
+    {
+      "n": 3,
+      "html": "Henoch,[[1ch1-n04]] Methuselah, Lamech,"
+    },
+    {
+      "n": 4,
+      "html": "Noah,[[1ch1-n05]] Shem, Ham, and Japheth."
+    },
+    {
+      "n": 5,
+      "html": "The [[1ch1-n06]]sons of Japheth; Gomer, and Magog, and Madai, and Javan, and Tubal, and Meshech, and Tiras.[[1ch1-n07]]"
+    },
+    {
+      "n": 6,
+      "html": "And the [[1ch1-n08]]sons of Gomer; Ashchenaz, and Riphath,[[1ch1-n09]] and Togarmah.[[1ch1-n10]]"
+    },
+    {
+      "n": 7,
+      "html": "And the [[1ch1-n11]]sons of Javan; Elishah, and Tarshish, Kittim, and Dodanim.[[1ch1-n12]]"
+    },
+    {
+      "n": 8,
+      "html": "The [[1ch1-n13]]sons of Ham; Cush, and Mizraim, Put, and Canaan.[[1ch1-n14]]"
+    },
+    {
+      "n": 9,
+      "html": "And [[1ch1-n15]]the sons of Cush; Seba, and Havilah, and Sabta, and Raamah, and Sabtecha. And the sons of Raamah; Sheba, and Dedan."
+    },
+    {
+      "n": 10,
+      "html": "And Cush [[1ch1-n16]]begat Nimrod: he began to be mighty upon the earth.[[1ch1-n17]]"
+    },
+    {
+      "n": 11,
+      "html": "And [[1ch1-n18]]Mizraim begat Ludim, and Anamim, and Lehabim, and Naphtuhim,[[1ch1-n19]]"
+    },
+    {
+      "n": 12,
+      "html": "And Pathrusim, and Casluhim, (of whom came the Philistines,) and [[1ch1-n20]]Caphthorim."
+    },
+    {
+      "n": 13,
+      "html": "And [[1ch1-n21]]Canaan begat Zidon his firstborn, and Heth,[[1ch1-n22]]"
+    },
+    {
+      "n": 14,
+      "html": "The Jebusite also, and the Amorite, and the Girgashite,"
+    },
+    {
+      "n": 15,
+      "html": "And the Hivite, and the Arkite, and the Sinite,"
+    },
+    {
+      "n": 16,
+      "html": "And the Arvadite, and the Zemarite, and the Hamathite."
+    },
+    {
+      "n": 17,
+      "html": "The [[1ch1-n23]]sons of Shem; Elam, and Asshur, and Arphaxad, and Lud, and Aram, and Uz, and Hul, and Gether, and [[1ch1-n24]]Meshech."
+    },
+    {
+      "n": 18,
+      "html": "And [[1ch1-n25]]Arphaxad begat Shelah, and Shelah begat Eber."
+    },
+    {
+      "n": 19,
+      "html": "And unto [[1ch1-n26]]Eber were born two sons: the name of the one <em class=\"supplied\">was</em> Peleg;[[1ch1-n27]] because in his days[[1ch1-n28]] the earth was divided: and his brother’s name <em class=\"supplied\">was</em> Joktan.[[1ch1-n29]]"
+    },
+    {
+      "n": 20,
+      "html": "And [[1ch1-n30]]Joktan begat Almodad, and Sheleph, and Hazarmaveth, and Jerah,"
+    },
+    {
+      "n": 21,
+      "html": "Hadoram also, and Uzal, and Diklah,"
+    },
+    {
+      "n": 22,
+      "html": "And Ebal, and Abimael, and Sheba,"
+    },
+    {
+      "n": 23,
+      "html": "And Ophir, and Havilah, and Jobab. All these <em class=\"supplied\">were</em> the sons of Joktan.[[1ch1-n31]]"
+    },
+    {
+      "n": 24,
+      "html": "[[1ch1-n32]]Shem,[[1ch1-n33]] Arphaxad, Shelah,"
+    },
+    {
+      "n": 25,
+      "html": "Eber,[[1ch1-n34]] Peleg, Reu,"
+    },
+    {
+      "n": 26,
+      "html": "Serug,[[1ch1-n35]] Nahor, Terah,"
+    },
+    {
+      "n": 27,
+      "html": "Abram;[[1ch1-n36]] the same <em class=\"supplied\">is</em> Abraham.[[1ch1-n37]]"
+    },
+    {
+      "n": 28,
+      "html": "The [[1ch1-n38]]sons of Abraham; Isaac, and Ishmael."
+    },
+    {
+      "n": 29,
+      "html": "These <em class=\"supplied\">are</em> their generations: [[1ch1-n39]]The firstborn of Ishmael,[[1ch1-n40]] Nebaioth; then Kedar, and Adbeel, and Mibsam,[[1ch1-n41]]"
+    },
+    {
+      "n": 30,
+      "html": "Mishma, and Dumah, Massa, [[1ch1-n42]]Hadad, and Tema,"
+    },
+    {
+      "n": 31,
+      "html": "Jetur, Naphish, and Kedemah. These are the sons of Ishmael."
+    },
+    {
+      "n": 32,
+      "html": "Now the [[1ch1-n43]]sons of Keturah, Abraham’s concubine: she bare Zimran, and Jokshan, and Medan, and Midian, and Ishbak, and Shuah.[[1ch1-n44]] And the sons of Jokshan; Sheba, and Dedan."
+    },
+    {
+      "n": 33,
+      "html": "And the sons of Midian; Ephah, and Epher, and Henoch, and Abida, and Eldaah. All these <em class=\"supplied\">are</em> the sons of Keturah.[[1ch1-n45]]"
+    },
+    {
+      "n": 34,
+      "html": "And Abraham begat Isaac.[[1ch1-n46]] The [[1ch1-n47]]sons of Isaac; Esau and Israel."
+    },
+    {
+      "n": 35,
+      "html": "The sons of [[1ch1-n48]]Esau; Eliphaz, Reuel, and Jeush, and Jaalam, and Korah."
+    },
+    {
+      "n": 36,
+      "html": "The sons of Eliphaz; Teman, and Omar, Zephi,[[1ch1-n49]] and Gatam, Kenaz, and Timna,[[1ch1-n50]] and Amalek.[[1ch1-n51]]"
+    },
+    {
+      "n": 37,
+      "html": "The sons of Reuel; Nahath, Zerah, Shammah, and Mizzah."
+    },
+    {
+      "n": 38,
+      "html": "And the sons of [[1ch1-n52]]Seir; Lotan, and Shobal, and Zibeon, and Anah, and Dishon, and Ezer, and Dishan."
+    },
+    {
+      "n": 39,
+      "html": "And the sons of Lotan; Hori, and [[1ch1-n53]]Homam:[[1ch1-n54]] and Timna[[1ch1-n55]] <em class=\"supplied\">was</em> Lotan’s sister."
+    },
+    {
+      "n": 40,
+      "html": "The sons of Shobal; [[1ch1-n56]]Alian, and Manahath, and Ebal, [[1ch1-n57]]Shephi, and Onam. And the sons of Zibeon; Aiah, and Anah."
+    },
+    {
+      "n": 41,
+      "html": "The sons of Anah; Dishon. And the sons of Dishon; [[1ch1-n58]]Amram, and Eshban, and Ithran, and Cheran."
+    },
+    {
+      "n": 42,
+      "html": "The sons of Ezer; Bilhan, and Zavan, <em class=\"supplied\">and</em> Jakan.[[1ch1-n59]] The sons of Dishan; Uz, and Aran."
+    },
+    {
+      "n": 43,
+      "html": "Now these <em class=\"supplied\">are</em> the kings [[1ch1-n60]]that reigned in the land of Edom before <em class=\"supplied\">any</em> king reigned over the children of Israel;[[1ch1-n61]] Bela[[1ch1-n62]] the son of Beor:[[1ch1-n63]] and the name of his city <em class=\"supplied\">was</em> Dinhabah."
+    },
+    {
+      "n": 44,
+      "html": "And when Bela was dead, Jobab the son of Zerah of Bozrah reigned in his stead."
+    },
+    {
+      "n": 45,
+      "html": "And when Jobab was dead, Husham of the land of the Temanites reigned in his stead."
+    },
+    {
+      "n": 46,
+      "html": "And when Husham was dead, Hadad the son of Bedad, which smote Midian in the field of Moab, reigned in his stead: and the name of his city <em class=\"supplied\">was</em> Avith."
+    },
+    {
+      "n": 47,
+      "html": "And when Hadad was dead, Samlah of Masrekah reigned in his stead."
+    },
+    {
+      "n": 48,
+      "html": "And when Samlah was dead, [[1ch1-n64]]Shaul of Rehoboth by the river reigned in his stead."
+    },
+    {
+      "n": 49,
+      "html": "And when Shaul was dead, Baal-hanan the son of Achbor reigned in his stead."
+    },
+    {
+      "n": 50,
+      "html": "And when Baal-hanan was dead, [[1ch1-n65]]Hadad reigned in his stead: and the name of his city <em class=\"supplied\">was</em> [[1ch1-n66]]Pai; and his wife’s name <em class=\"supplied\">was</em> Mehetabel, the daughter of Matred, the daughter of Mezahab."
+    },
+    {
+      "n": 51,
+      "html": "Hadad died also.[[1ch1-n67]] And the [[1ch1-n68]]dukes[[1ch1-n69]] of Edom were; duke Timnah, duke Aliah, duke Jetheth,"
+    },
+    {
+      "n": 52,
+      "html": "Duke Aholibamah, duke Elah, duke Pinon,"
+    },
+    {
+      "n": 53,
+      "html": "Duke Kenaz, duke Teman, duke Mibzar,"
+    },
+    {
+      "n": 54,
+      "html": "Duke Magdiel, duke Iram.[[1ch1-n70]] These <em class=\"supplied\">are</em> the dukes of Edom.[[1ch1-n71]]"
+    }
+  ],
+  "notes": {
+    "1ch1-n01": {
+      "marker": "a",
+      "kind": "ref",
+      "anchor": "Adam",
+      "html": "<p class=\"note-refs\">Ge. 5. 1–9. Lu. 3. 38.</p>",
+      "citations": [
+        {
+          "book": "GEN",
+          "chapter": 5,
+          "verses": [
+            [
+              1,
+              9
+            ]
+          ],
+          "label": "Genesis 5:1–9"
+        },
+        {
+          "book": "LUK",
+          "chapter": 3,
+          "verses": [
+            [
+              38,
+              38
+            ]
+          ],
+          "label": "Luke 3:38"
+        }
+      ]
+    },
+    "1ch1-n02": {
+      "marker": "1",
+      "kind": "note",
+      "anchor": "Sheth",
+      "html": "<p>Cain is omitted as not in the direct line of the patriarchs, and Abel because he had no descendants.—C.</p>",
+      "citations": []
+    },
+    "1ch1-n03": {
+      "marker": "b",
+      "kind": "ref",
+      "anchor": "Kenan",
+      "html": "<p class=\"note-refs\">Ge. 5. 10–18. Lu. 3. 37.</p>",
+      "citations": [
+        {
+          "book": "GEN",
+          "chapter": 5,
+          "verses": [
+            [
+              10,
+              18
+            ]
+          ],
+          "label": "Genesis 5:10–18"
+        },
+        {
+          "book": "LUK",
+          "chapter": 3,
+          "verses": [
+            [
+              37,
+              37
+            ]
+          ],
+          "label": "Luke 3:37"
+        }
+      ]
+    },
+    "1ch1-n04": {
+      "marker": "c",
+      "kind": "ref",
+      "anchor": "Henoch",
+      "html": "<p class=\"note-refs\">Ge. 5. 18–25. Lu. 3. 36, 37.</p>",
+      "citations": [
+        {
+          "book": "GEN",
+          "chapter": 5,
+          "verses": [
+            [
+              18,
+              25
+            ]
+          ],
+          "label": "Genesis 5:18–25"
+        },
+        {
+          "book": "LUK",
+          "chapter": 3,
+          "verses": [
+            [
+              36,
+              36
+            ],
+            [
+              37,
+              37
+            ]
+          ],
+          "label": "Luke 3:36, 37"
+        }
+      ]
+    },
+    "1ch1-n05": {
+      "marker": "d",
+      "kind": "ref",
+      "anchor": "Noah",
+      "html": "<p class=\"note-refs\">Ge. 5. 32; 10. 1.</p>",
+      "citations": [
+        {
+          "book": "GEN",
+          "chapter": 5,
+          "verses": [
+            [
+              32,
+              32
+            ]
+          ],
+          "label": "Genesis 5:32"
+        },
+        {
+          "book": "GEN",
+          "chapter": 10,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Genesis 10:1"
+        }
+      ]
+    },
+    "1ch1-n06": {
+      "marker": "e",
+      "kind": "ref",
+      "anchor": "sons",
+      "html": "<p class=\"note-refs\">Ge. 10. 2. Eze. 38. 2; 27. 13; 32. 26. Is. 66. 19.</p>",
+      "citations": [
+        {
+          "book": "GEN",
+          "chapter": 10,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Genesis 10:2"
+        },
+        {
+          "book": "EZK",
+          "chapter": 38,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Ezekiel 38:2"
+        },
+        {
+          "book": "EZK",
+          "chapter": 27,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "Ezekiel 27:13"
+        },
+        {
+          "book": "EZK",
+          "chapter": 32,
+          "verses": [
+            [
+              26,
+              26
+            ]
+          ],
+          "label": "Ezekiel 32:26"
+        },
+        {
+          "book": "ISA",
+          "chapter": 66,
+          "verses": [
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Isaiah 66:19"
+        }
+      ]
+    },
+    "1ch1-n07": {
+      "marker": "2",
+      "kind": "note",
+      "anchor": "Tiras",
+      "html": "<p>B.C. 2446.</p>",
+      "citations": []
+    },
+    "1ch1-n08": {
+      "marker": "f",
+      "kind": "ref",
+      "anchor": "sons",
+      "html": "<p class=\"note-refs\">Ge. 10. 3. Je. 51. 27. Eze. 38. 6; 27. 14.</p>",
+      "citations": [
+        {
+          "book": "GEN",
+          "chapter": 10,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Genesis 10:3"
+        },
+        {
+          "book": "JER",
+          "chapter": 51,
+          "verses": [
+            [
+              27,
+              27
+            ]
+          ],
+          "label": "Jeremiah 51:27"
+        },
+        {
+          "book": "EZK",
+          "chapter": 38,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Ezekiel 38:6"
+        },
+        {
+          "book": "EZK",
+          "chapter": 27,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Ezekiel 27:14"
+        }
+      ]
+    },
+    "1ch1-n09": {
+      "marker": "3",
+      "kind": "reading",
+      "anchor": "Riphath",
+      "html": "<p>Or <i>Diphath</i>, as in some copies. But Riphat is the correct reading, as in Ge. 10. 3.—I.</p>",
+      "citations": [
+        {
+          "book": "GEN",
+          "chapter": 10,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Genesis 10:3"
+        }
+      ]
+    },
+    "1ch1-n10": {
+      "marker": "4",
+      "kind": "note",
+      "anchor": "Togarmah",
+      "html": "<p>Togarmah is Armenia; Riphath the Riphæan Mountains. By Ashchenaz the modern Jews understand Germany, but without authority.—I.</p>",
+      "citations": []
+    },
+    "1ch1-n11": {
+      "marker": "g",
+      "kind": "note",
+      "anchor": "sons",
+      "html": "<p class=\"note-refs\">Ge. 10. 4. Eze. 27. 7, 12, 25. Is. 66. 19.</p><p>From Japheth sprang the Gomerians, Tartars, Turks, Medes, Greeks, Italians, &amp;c.</p>",
+      "citations": [
+        {
+          "book": "GEN",
+          "chapter": 10,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Genesis 10:4"
+        },
+        {
+          "book": "EZK",
+          "chapter": 27,
+          "verses": [
+            [
+              7,
+              7
+            ],
+            [
+              12,
+              12
+            ],
+            [
+              25,
+              25
+            ]
+          ],
+          "label": "Ezekiel 27:7, 12, 25"
+        },
+        {
+          "book": "ISA",
+          "chapter": 66,
+          "verses": [
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Isaiah 66:19"
+        }
+      ]
+    },
+    "1ch1-n12": {
+      "marker": "5",
+      "kind": "reading",
+      "anchor": "Dodanim",
+      "html": "<p>Or, <i>Rodanim</i>. [The words terminating in <i>im</i> denote tribes.—Davidson.]</p>",
+      "citations": []
+    },
+    "1ch1-n13": {
+      "marker": "h",
+      "kind": "ref",
+      "anchor": "sons",
+      "html": "<p class=\"note-refs\">Ge. 10. 6.</p>",
+      "citations": [
+        {
+          "book": "GEN",
+          "chapter": 10,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Genesis 10:6"
+        }
+      ]
+    },
+    "1ch1-n14": {
+      "marker": "6",
+      "kind": "note",
+      "anchor": "Canaan",
+      "html": "<p>B.C. 2346.</p>",
+      "citations": []
+    },
+    "1ch1-n15": {
+      "marker": "i",
+      "kind": "ref",
+      "anchor": "the",
+      "html": "<p class=\"note-refs\">Ge. 10. 7.</p>",
+      "citations": [
+        {
+          "book": "GEN",
+          "chapter": 10,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Genesis 10:7"
+        }
+      ]
+    },
+    "1ch1-n16": {
+      "marker": "k",
+      "kind": "ref",
+      "anchor": "begat",
+      "html": "<p class=\"note-refs\">Ge. 10. 8–10.</p>",
+      "citations": [
+        {
+          "book": "GEN",
+          "chapter": 10,
+          "verses": [
+            [
+              8,
+              10
+            ]
+          ],
+          "label": "Genesis 10:8–10"
+        }
+      ]
+    },
+    "1ch1-n17": {
+      "marker": "7",
+      "kind": "note",
+      "anchor": "earth",
+      "html": "<p>B.C. 2311. [See Genesis x. xxv. xxxvi., which contain a similar genealogy. The difference of the names may have arisen merely from the mutation of certain Hebrew letters, from the want of uniformity in the rendering of the original by our translators, and from the same person being known by two or more names.—Davidson.]</p>",
+      "citations": []
+    },
+    "1ch1-n18": {
+      "marker": "l",
+      "kind": "ref",
+      "anchor": "Mizraim",
+      "html": "<p class=\"note-refs\">Ge. 10. 13, 14.</p>",
+      "citations": [
+        {
+          "book": "GEN",
+          "chapter": 10,
+          "verses": [
+            [
+              13,
+              13
+            ],
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Genesis 10:13, 14"
+        }
+      ]
+    },
+    "1ch1-n19": {
+      "marker": "8",
+      "kind": "note",
+      "anchor": "Naphtuhim",
+      "html": "<p>B.C. 2290.</p>",
+      "citations": []
+    },
+    "1ch1-n20": {
+      "marker": "m",
+      "kind": "ref",
+      "anchor": "Caphthorim",
+      "html": "<p class=\"note-refs\">De. 2. 23.</p>",
+      "citations": [
+        {
+          "book": "DEU",
+          "chapter": 2,
+          "verses": [
+            [
+              23,
+              23
+            ]
+          ],
+          "label": "Deuteronomy 2:23"
+        }
+      ]
+    },
+    "1ch1-n21": {
+      "marker": "n",
+      "kind": "note",
+      "anchor": "Canaan",
+      "html": "<p class=\"note-refs\">Ge. 10. 15–19; 15. 18–21.</p><p>From Ham sprang the Cushites, Egyptians, and other Africans, and the Canaanites.</p>",
+      "citations": [
+        {
+          "book": "GEN",
+          "chapter": 10,
+          "verses": [
+            [
+              15,
+              19
+            ]
+          ],
+          "label": "Genesis 10:15–19"
+        },
+        {
+          "book": "GEN",
+          "chapter": 15,
+          "verses": [
+            [
+              18,
+              21
+            ]
+          ],
+          "label": "Genesis 15:18–21"
+        }
+      ]
+    },
+    "1ch1-n22": {
+      "marker": "9",
+      "kind": "note",
+      "anchor": "Heth",
+      "html": "<p>B.C. 2346.</p>",
+      "citations": []
+    },
+    "1ch1-n23": {
+      "marker": "o",
+      "kind": "ref",
+      "anchor": "sons",
+      "html": "<p class=\"note-refs\">Ge. 10. 22; 11. 10.</p>",
+      "citations": [
+        {
+          "book": "GEN",
+          "chapter": 10,
+          "verses": [
+            [
+              22,
+              22
+            ]
+          ],
+          "label": "Genesis 10:22"
+        },
+        {
+          "book": "GEN",
+          "chapter": 11,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Genesis 11:10"
+        }
+      ]
+    },
+    "1ch1-n24": {
+      "marker": "p",
+      "kind": "note",
+      "anchor": "Meshech",
+      "html": "<p>Or, <i>Mash</i>, Ge. 10. 23. From Shem sprang the Persians, Assyrians, Chaldeans, Syrians, Arabians, &amp;c.</p>",
+      "citations": [
+        {
+          "book": "GEN",
+          "chapter": 10,
+          "verses": [
+            [
+              23,
+              23
+            ]
+          ],
+          "label": "Genesis 10:23"
+        }
+      ]
+    },
+    "1ch1-n25": {
+      "marker": "q",
+      "kind": "ref",
+      "anchor": "Arphaxad",
+      "html": "<p class=\"note-refs\">Ge. 10. 24; 11. 12–14.</p>",
+      "citations": [
+        {
+          "book": "GEN",
+          "chapter": 10,
+          "verses": [
+            [
+              24,
+              24
+            ]
+          ],
+          "label": "Genesis 10:24"
+        },
+        {
+          "book": "GEN",
+          "chapter": 11,
+          "verses": [
+            [
+              12,
+              14
+            ]
+          ],
+          "label": "Genesis 11:12–14"
+        }
+      ]
+    },
+    "1ch1-n26": {
+      "marker": "r",
+      "kind": "ref",
+      "anchor": "Eber",
+      "html": "<p class=\"note-refs\">Ge. 10. 25.</p>",
+      "citations": [
+        {
+          "book": "GEN",
+          "chapter": 10,
+          "verses": [
+            [
+              25,
+              25
+            ]
+          ],
+          "label": "Genesis 10:25"
+        }
+      ]
+    },
+    "1ch1-n27": {
+      "marker": "1",
+      "kind": "reading",
+      "anchor": "Peleg",
+      "html": "<p>That is, <i>division</i>.</p>",
+      "citations": []
+    },
+    "1ch1-n28": {
+      "marker": "2",
+      "kind": "note",
+      "anchor": "days",
+      "html": "<p>B.C. 2247.</p>",
+      "citations": []
+    },
+    "1ch1-n29": {
+      "marker": "3",
+      "kind": "note",
+      "anchor": "Joktan",
+      "html": "<p>The Arabs call Joktan <i>Kachtan</i>, and in their traditions also he is the son of Eber. After the confusion of tongues, and the dispersion of Noah’s posterity, he is said to have settled in Yemen (Arabia <i>Felix</i>), and to have been the first that wore a diadem.—I.</p>",
+      "citations": []
+    },
+    "1ch1-n30": {
+      "marker": "s",
+      "kind": "ref",
+      "anchor": "Joktan",
+      "html": "<p class=\"note-refs\">Ge. 10. 26–30.</p>",
+      "citations": [
+        {
+          "book": "GEN",
+          "chapter": 10,
+          "verses": [
+            [
+              26,
+              30
+            ]
+          ],
+          "label": "Genesis 10:26–30"
+        }
+      ]
+    },
+    "1ch1-n31": {
+      "marker": "4",
+      "kind": "note",
+      "anchor": "Joktan",
+      "html": "<p>These settled in the south and east of Arabia.</p>",
+      "citations": []
+    },
+    "1ch1-n32": {
+      "marker": "t",
+      "kind": "ref",
+      "anchor": "Shem",
+      "html": "<p class=\"note-refs\">Lu. 3. 30, 35. Ge. 11. 10–12.</p>",
+      "citations": [
+        {
+          "book": "LUK",
+          "chapter": 3,
+          "verses": [
+            [
+              30,
+              30
+            ],
+            [
+              35,
+              35
+            ]
+          ],
+          "label": "Luke 3:30, 35"
+        },
+        {
+          "book": "GEN",
+          "chapter": 11,
+          "verses": [
+            [
+              10,
+              12
+            ]
+          ],
+          "label": "Genesis 11:10–12"
+        }
+      ]
+    },
+    "1ch1-n33": {
+      "marker": "5",
+      "kind": "note",
+      "anchor": "Shem",
+      "html": "<p>The genealogy returns to Shem, because from him the Jews were descended, and from them our Lord.—C.</p>",
+      "citations": []
+    },
+    "1ch1-n34": {
+      "marker": "u",
+      "kind": "ref",
+      "anchor": "Eber",
+      "html": "<p class=\"note-refs\">Ge. 11. 14–18. Lu. 3. 35.</p>",
+      "citations": [
+        {
+          "book": "GEN",
+          "chapter": 11,
+          "verses": [
+            [
+              14,
+              18
+            ]
+          ],
+          "label": "Genesis 11:14–18"
+        },
+        {
+          "book": "LUK",
+          "chapter": 3,
+          "verses": [
+            [
+              35,
+              35
+            ]
+          ],
+          "label": "Luke 3:35"
+        }
+      ]
+    },
+    "1ch1-n35": {
+      "marker": "x",
+      "kind": "ref",
+      "anchor": "Serug",
+      "html": "<p class=\"note-refs\">Ge. 11. 20–24. Lu. 3. 34.</p>",
+      "citations": [
+        {
+          "book": "GEN",
+          "chapter": 11,
+          "verses": [
+            [
+              20,
+              24
+            ]
+          ],
+          "label": "Genesis 11:20–24"
+        },
+        {
+          "book": "LUK",
+          "chapter": 3,
+          "verses": [
+            [
+              34,
+              34
+            ]
+          ],
+          "label": "Luke 3:34"
+        }
+      ]
+    },
+    "1ch1-n36": {
+      "marker": "y",
+      "kind": "ref",
+      "anchor": "Abram",
+      "html": "<p class=\"note-refs\">Ge. 17. 5.</p>",
+      "citations": [
+        {
+          "book": "GEN",
+          "chapter": 17,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Genesis 17:5"
+        }
+      ]
+    },
+    "1ch1-n37": {
+      "marker": "6",
+      "kind": "note",
+      "anchor": "Abraham",
+      "html": "<p>B.C. 1896.</p>",
+      "citations": []
+    },
+    "1ch1-n38": {
+      "marker": "z",
+      "kind": "ref",
+      "anchor": "sons",
+      "html": "<p class=\"note-refs\">Ge. 21. 2, 3; 16. 12, 15; 25. 12.</p>",
+      "citations": [
+        {
+          "book": "GEN",
+          "chapter": 21,
+          "verses": [
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Genesis 21:2, 3"
+        },
+        {
+          "book": "GEN",
+          "chapter": 16,
+          "verses": [
+            [
+              12,
+              12
+            ],
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Genesis 16:12, 15"
+        },
+        {
+          "book": "GEN",
+          "chapter": 25,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Genesis 25:12"
+        }
+      ]
+    },
+    "1ch1-n39": {
+      "marker": "a",
+      "kind": "ref",
+      "anchor": "The firstborn",
+      "html": "<p class=\"note-refs\">Ge. 25. 13–17. ch. 5. 19.</p>",
+      "citations": [
+        {
+          "book": "GEN",
+          "chapter": 25,
+          "verses": [
+            [
+              13,
+              17
+            ]
+          ],
+          "label": "Genesis 25:13–17"
+        },
+        {
+          "book": "1CH",
+          "chapter": 5,
+          "verses": [
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "1 Chronicles 5:19"
+        }
+      ]
+    },
+    "1ch1-n40": {
+      "marker": "7",
+      "kind": "note",
+      "anchor": "Ishmael",
+      "html": "<p>These are particularized to mark the fulfilment of the divine promise, Ge. 17. 20. The descendants of Ishmael still constitute ‘a great nation,’ occupying a principal place in the still unconquered Arabia.—C.</p>",
+      "citations": [
+        {
+          "book": "GEN",
+          "chapter": 17,
+          "verses": [
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Genesis 17:20"
+        }
+      ]
+    },
+    "1ch1-n41": {
+      "marker": "8",
+      "kind": "note",
+      "anchor": "Mibsam",
+      "html": "<p>B.C. 1870.</p>",
+      "citations": []
+    },
+    "1ch1-n42": {
+      "marker": "b",
+      "kind": "reading",
+      "anchor": "Hadad",
+      "html": "<p>Or, <i>Hadar</i>, Ge. 25. 15.</p>",
+      "citations": [
+        {
+          "book": "GEN",
+          "chapter": 25,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Genesis 25:15"
+        }
+      ]
+    },
+    "1ch1-n43": {
+      "marker": "c",
+      "kind": "ref",
+      "anchor": "sons",
+      "html": "<p class=\"note-refs\">Ge. 25. 1–6; 37. 28. Nu. 22. 3, 7; 25. 17, 18; 31. 2, 8, 16, 17. Ju. vi.–viii. Is. 60. 6.</p>",
+      "citations": [
+        {
+          "book": "GEN",
+          "chapter": 25,
+          "verses": [
+            [
+              1,
+              6
+            ]
+          ],
+          "label": "Genesis 25:1–6"
+        },
+        {
+          "book": "GEN",
+          "chapter": 37,
+          "verses": [
+            [
+              28,
+              28
+            ]
+          ],
+          "label": "Genesis 37:28"
+        },
+        {
+          "book": "NUM",
+          "chapter": 22,
+          "verses": [
+            [
+              3,
+              3
+            ],
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Numbers 22:3, 7"
+        },
+        {
+          "book": "NUM",
+          "chapter": 25,
+          "verses": [
+            [
+              17,
+              17
+            ],
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Numbers 25:17, 18"
+        },
+        {
+          "book": "NUM",
+          "chapter": 31,
+          "verses": [
+            [
+              2,
+              2
+            ],
+            [
+              8,
+              8
+            ],
+            [
+              16,
+              16
+            ],
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Numbers 31:2, 8, 16, 17"
+        },
+        {
+          "book": "JDG",
+          "chapter": 6,
+          "verses": [
+            [
+              1,
+              40
+            ]
+          ],
+          "whole": true,
+          "label": "Judges 6"
+        },
+        {
+          "book": "ISA",
+          "chapter": 60,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Isaiah 60:6"
+        }
+      ]
+    },
+    "1ch1-n44": {
+      "marker": "9",
+      "kind": "note",
+      "anchor": "Shuah",
+      "html": "<p>B.C. 1854.</p>",
+      "citations": []
+    },
+    "1ch1-n45": {
+      "marker": "1",
+      "kind": "note",
+      "anchor": "Keturah",
+      "html": "<p>These, and the Ishmaelites, settled in the north and east parts of Arabia, and became great nations.</p>",
+      "citations": []
+    },
+    "1ch1-n46": {
+      "marker": "2",
+      "kind": "note",
+      "anchor": "Isaac",
+      "html": "<p>B.C. 1836.</p>",
+      "citations": []
+    },
+    "1ch1-n47": {
+      "marker": "d",
+      "kind": "ref",
+      "anchor": "sons",
+      "html": "<p class=\"note-refs\">Ge. 25. 26; 35. 29.</p>",
+      "citations": [
+        {
+          "book": "GEN",
+          "chapter": 25,
+          "verses": [
+            [
+              26,
+              26
+            ]
+          ],
+          "label": "Genesis 25:26"
+        },
+        {
+          "book": "GEN",
+          "chapter": 35,
+          "verses": [
+            [
+              29,
+              29
+            ]
+          ],
+          "label": "Genesis 35:29"
+        }
+      ]
+    },
+    "1ch1-n48": {
+      "marker": "e",
+      "kind": "note",
+      "anchor": "Esau",
+      "html": "<p class=\"note-refs\">Ge. 36. 9, 20.</p><p>They settled on the south-east border of Canaan.</p>",
+      "citations": [
+        {
+          "book": "GEN",
+          "chapter": 36,
+          "verses": [
+            [
+              9,
+              9
+            ],
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Genesis 36:9, 20"
+        }
+      ]
+    },
+    "1ch1-n49": {
+      "marker": "f",
+      "kind": "reading",
+      "anchor": "Zephi",
+      "html": "<p>Or, <i>Zepho</i>, Ge. 36. 11.</p>",
+      "citations": [
+        {
+          "book": "GEN",
+          "chapter": 36,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Genesis 36:11"
+        }
+      ]
+    },
+    "1ch1-n50": {
+      "marker": "3",
+      "kind": "note",
+      "anchor": "Timna",
+      "html": "<p>We learn from Ge. 36. 12 that Timna was the name of the mother of Amalek. But this will not authorize us to follow the Arabic or Alexandrine copy of the Septuagint, and suppose this Timna to be the concubine and not the son of Eliphaz. The mother and the son might both be called by the same name. C.—Timna was not a <i>son</i> of Eliphaz, but his concubine, and mother of Amalek, Ge. 36. 12, with which the Arabic and Wechelius’ edition of the Septuagint agree here. The Codex 495 of Kennicott omits Timnah.—I.</p>",
+      "citations": [
+        {
+          "book": "GEN",
+          "chapter": 36,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Genesis 36:12"
+        }
+      ]
+    },
+    "1ch1-n51": {
+      "marker": "4",
+      "kind": "note",
+      "anchor": "Amalek",
+      "html": "<p>B.C. 1700.</p>",
+      "citations": []
+    },
+    "1ch1-n52": {
+      "marker": "g",
+      "kind": "note",
+      "anchor": "Seir",
+      "html": "<p class=\"note-refs\">Ge. 36. 20–30.</p><p>They dwelt in Mount Seir, and intermingled with the offspring of Esau.</p>",
+      "citations": [
+        {
+          "book": "GEN",
+          "chapter": 36,
+          "verses": [
+            [
+              20,
+              30
+            ]
+          ],
+          "label": "Genesis 36:20–30"
+        }
+      ]
+    },
+    "1ch1-n53": {
+      "marker": "h",
+      "kind": "reading",
+      "anchor": "Homam",
+      "html": "<p>Or, <i>Heman</i>, Ge. 36. 22.</p>",
+      "citations": [
+        {
+          "book": "GEN",
+          "chapter": 36,
+          "verses": [
+            [
+              22,
+              22
+            ]
+          ],
+          "label": "Genesis 36:22"
+        }
+      ]
+    },
+    "1ch1-n54": {
+      "marker": "5",
+      "kind": "note",
+      "anchor": "Homam",
+      "html": "<p>cir. 1900.</p>",
+      "citations": []
+    },
+    "1ch1-n55": {
+      "marker": "6",
+      "kind": "note",
+      "anchor": "Timna",
+      "html": "<p>This is most probably that Timna who was the concubine of Eliphaz, and mother of Amalek.—C.</p>",
+      "citations": []
+    },
+    "1ch1-n56": {
+      "marker": "i",
+      "kind": "reading",
+      "anchor": "Alian",
+      "html": "<p>Or, <i>Alvan</i>, Ge. 36. 23.</p>",
+      "citations": [
+        {
+          "book": "GEN",
+          "chapter": 36,
+          "verses": [
+            [
+              23,
+              23
+            ]
+          ],
+          "label": "Genesis 36:23"
+        }
+      ]
+    },
+    "1ch1-n57": {
+      "marker": "k",
+      "kind": "reading",
+      "anchor": "Shephi",
+      "html": "<p>Or, <i>Shepho</i>, Ge. 36. 23.</p>",
+      "citations": [
+        {
+          "book": "GEN",
+          "chapter": 36,
+          "verses": [
+            [
+              23,
+              23
+            ]
+          ],
+          "label": "Genesis 36:23"
+        }
+      ]
+    },
+    "1ch1-n58": {
+      "marker": "l",
+      "kind": "reading",
+      "anchor": "Amram",
+      "html": "<p>Or, <i>Hemdan</i>, Ge. 36. 25, 26.</p>",
+      "citations": [
+        {
+          "book": "GEN",
+          "chapter": 36,
+          "verses": [
+            [
+              25,
+              25
+            ],
+            [
+              26,
+              26
+            ]
+          ],
+          "label": "Genesis 36:25, 26"
+        }
+      ]
+    },
+    "1ch1-n59": {
+      "marker": "m",
+      "kind": "reading",
+      "anchor": "Jakan",
+      "html": "<p>Or, <i>Achan</i>, Ge. 36. 27, 28.</p>",
+      "citations": [
+        {
+          "book": "GEN",
+          "chapter": 36,
+          "verses": [
+            [
+              27,
+              27
+            ],
+            [
+              28,
+              28
+            ]
+          ],
+          "label": "Genesis 36:27, 28"
+        }
+      ]
+    },
+    "1ch1-n60": {
+      "marker": "n",
+      "kind": "ref",
+      "anchor": "that",
+      "html": "<p class=\"note-refs\">Ge. 36. 31–39.</p>",
+      "citations": [
+        {
+          "book": "GEN",
+          "chapter": 36,
+          "verses": [
+            [
+              31,
+              39
+            ]
+          ],
+          "label": "Genesis 36:31–39"
+        }
+      ]
+    },
+    "1ch1-n61": {
+      "marker": "7",
+      "kind": "note",
+      "anchor": "Israel",
+      "html": "<p>That is, any king of their own nation, of whom Saul was the first. Previously they had been ruled by patriarchs, as Abraham, &amp;c.; by a foreign king, as Pharaoh;—by Moses and Aaron by direct commission from God; by Joshua as a military leader, but with Mosaic authority; and then by an intermixture of foreign conquerors and native judges.—C.</p>",
+      "citations": []
+    },
+    "1ch1-n62": {
+      "marker": "8",
+      "kind": "note",
+      "anchor": "Bela",
+      "html": "<p>These kings probably all reigned before the Hebrews came out of Egypt, and perhaps were Horites, who reigned before the posterity of Esau took possession of the country from them.</p>",
+      "citations": []
+    },
+    "1ch1-n63": {
+      "marker": "9",
+      "kind": "note",
+      "anchor": "Beor",
+      "html": "<p>About 1900 or 1670.</p>",
+      "citations": []
+    },
+    "1ch1-n64": {
+      "marker": "n",
+      "kind": "ref",
+      "anchor": "Shaul",
+      "html": "<p class=\"note-refs\">Ge. 36. 37.</p>",
+      "citations": [
+        {
+          "book": "GEN",
+          "chapter": 36,
+          "verses": [
+            [
+              37,
+              37
+            ]
+          ],
+          "label": "Genesis 36:37"
+        }
+      ]
+    },
+    "1ch1-n65": {
+      "marker": "o",
+      "kind": "reading",
+      "anchor": "Hadad",
+      "html": "<p>Or, <i>Hadar</i>, Ge. 36. 39.</p>",
+      "citations": [
+        {
+          "book": "GEN",
+          "chapter": 36,
+          "verses": [
+            [
+              39,
+              39
+            ]
+          ],
+          "label": "Genesis 36:39"
+        }
+      ]
+    },
+    "1ch1-n66": {
+      "marker": "p",
+      "kind": "reading",
+      "anchor": "Pai",
+      "html": "<p>Or, <i>Pau</i>, Ge. 36. 39.</p>",
+      "citations": [
+        {
+          "book": "GEN",
+          "chapter": 36,
+          "verses": [
+            [
+              39,
+              39
+            ]
+          ],
+          "label": "Genesis 36:39"
+        }
+      ]
+    },
+    "1ch1-n67": {
+      "marker": "1",
+      "kind": "note",
+      "anchor": "also",
+      "html": "<p>About 1500.</p>",
+      "citations": []
+    },
+    "1ch1-n68": {
+      "marker": "q",
+      "kind": "ref",
+      "anchor": "dukes",
+      "html": "<p class=\"note-refs\">Ge. 36. 40–43. Ex. 15. 15.</p>",
+      "citations": [
+        {
+          "book": "GEN",
+          "chapter": 36,
+          "verses": [
+            [
+              40,
+              43
+            ]
+          ],
+          "label": "Genesis 36:40–43"
+        },
+        {
+          "book": "EXO",
+          "chapter": 15,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Exodus 15:15"
+        }
+      ]
+    },
+    "1ch1-n69": {
+      "marker": "2",
+      "kind": "note",
+      "anchor": "dukes",
+      "html": "<p>These rulers are not well represented by the modern idea attached to the word ‘duke.’ Perhaps the nearest approach is ‘chieftain,’ head or leader of a family or clan, and nearly allied to the patriarchal rulers of the Scottish Highlanders.—C.</p>",
+      "citations": []
+    },
+    "1ch1-n70": {
+      "marker": "r",
+      "kind": "ref",
+      "anchor": "Iram",
+      "html": "<p class=\"note-refs\">Ge. 36. 41, 43.</p>",
+      "citations": [
+        {
+          "book": "GEN",
+          "chapter": 36,
+          "verses": [
+            [
+              41,
+              41
+            ],
+            [
+              43,
+              43
+            ]
+          ],
+          "label": "Genesis 36:41, 43"
+        }
+      ]
+    },
+    "1ch1-n71": {
+      "marker": "3",
+      "kind": "note",
+      "anchor": "Edom",
+      "html": "<p>Several difficulties in these genealogies have arisen from errors or omissions in transcribing. It is in this way that various readings and apparent contradictions have originated, particularly in this and the following chapter. They are, however, of no moment except as matters of criticism. In some cases (as Chileab, 2 Sa. 3. 3, called Daniel, 1 Ch. 3. 1) the person probably had two names, and in others the pronunciation might be altered. We know that changes occur in every language during the lapse of several hundred years. Grandsons and remote descendants are often mentioned as sons. The marginal readings remove many of the seeming discrepancies.—I.</p>",
+      "citations": [
+        {
+          "book": "2SA",
+          "chapter": 3,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "2 Samuel 3:3"
+        },
+        {
+          "book": "1CH",
+          "chapter": 3,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "1 Chronicles 3:1"
+        }
+      ]
+    }
+  },
+  "verseCommentary": {
+    "title": "CHAPTER I.",
+    "items": []
+  },
+  "reflections": {
+    "title": "Chapter I. Reflections.",
+    "paragraphs": [
+      "What ground have all men to be humble, when they are sprung of Adam, who disobeyed God! and it is necessary to love all as our neighbours and brethren, since God has made of one blood all nations of the earth. How contemptible and short the years of all generations appear before the everlasting God! Quickly men post into death and eternity: and scarcely are they born, in God’s reckoning, when they die. How marvellous is the providence of God in keeping up the degenerate race of mankind in the world, and in such equality between the sexes, amidst such a multitude of changes! Remarkably trodden are the paths of death, though still unknown. What multitudes have gone before us, as there are innumerable that follow: and how great and awful will be that assembly in which all the dead, small and great, shall stand before God! Not one existing, from the foundation of the world till Christ’s second coming, shall then be missing! But of little account with God are all nations in respect of his loving people and church. Their genealogy comes in merely as incidental to that of his blessed family."
+    ],
+    "continues": false
+  },
+  "prev": null,
+  "next": 2,
+  "source": {
+    "pages": "807-808"
+  }
+}

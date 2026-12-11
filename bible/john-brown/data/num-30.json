@@ -1,0 +1,682 @@
+{
+  "book": "Numbers",
+  "bookCode": "NUM",
+  "chapter": 30,
+  "chapterLabel": "XXX",
+  "title": "Numbers 30",
+  "summary": "<b>1</b> Vows are not to be broken. <b>3</b> The exceptions of a maid’s vow, <b>6</b> of a wife’s, <b>9</b> of a widow’s, or of her that is divorced.",
+  "verses": [
+    {
+      "n": 1,
+      "html": "And Moses spake unto the [[num30-n01]]heads of the tribes concerning the children of Israel, saying, [[num30-n02]]This <em class=\"supplied\">is</em> the thing which the LORD hath commanded."
+    },
+    {
+      "n": 2,
+      "html": "If a man [[num30-n03]]vow a vow unto the LORD,[[num30-n04]] or swear an oath to bind his soul with a bond; he shall not break[[num30-n05]] his word, he shall do according to all that proceedeth out of his mouth."
+    },
+    {
+      "n": 3,
+      "html": "If a woman also vow a vow unto the LORD, and bind herself by a bond, <em class=\"supplied\">being</em> in her father’s house in her youth;[[num30-n06]]"
+    },
+    {
+      "n": 4,
+      "html": "And her father hear her vow, and her bond wherewith she hath bound her soul, and her father shall hold his peace at her: then all her vows shall stand, and every bond wherewith she hath bound her soul shall stand."
+    },
+    {
+      "n": 5,
+      "html": "But if [[num30-n07]]her father disallow her in the day that he heareth; not any of her vows, or of her bonds wherewith she hath bound her soul,[[num30-n08]] shall stand: and the LORD shall forgive her, because her father disallowed her."
+    },
+    {
+      "n": 6,
+      "html": "And if she had at all an husband, when she vowed,[[num30-n09]] or uttered ought out of her lips, wherewith she bound her soul;"
+    },
+    {
+      "n": 7,
+      "html": "And her husband heard <em class=\"supplied\">it</em>, and held his peace at her in the day that he heard <em class=\"supplied\">it:</em> then her vows shall stand, and her bonds wherewith she bound her soul shall stand."
+    },
+    {
+      "n": 8,
+      "html": "But if her husband disallowed her on the day that he heard <em class=\"supplied\">it;</em> then he shall make her vow which she vowed, and that which she uttered with her lips, wherewith she bound her soul, of none effect: and the LORD shall forgive her."
+    },
+    {
+      "n": 9,
+      "html": "But[[num30-n10]] every vow of a widow, and of her that is divorced, wherewith they have bound their souls, shall stand against her."
+    },
+    {
+      "n": 10,
+      "html": "And if she vowed in her husband’s house, or bound her soul by a bond with an oath;"
+    },
+    {
+      "n": 11,
+      "html": "And her husband heard <em class=\"supplied\">it</em>, and held his peace at her, <em class=\"supplied\">and</em> disallowed her not: then all her vows shall stand, and every bond wherewith she bound her soul shall stand."
+    },
+    {
+      "n": 12,
+      "html": "But if her husband hath utterly made them void on the day he heard <em class=\"supplied\">them; then</em> whatsoever proceeded out of her lips concerning her vows, or concerning the bond of her soul, shall not stand: her husband hath made them void; and the LORD shall forgive her."
+    },
+    {
+      "n": 13,
+      "html": "Every vow, and every binding oath to afflict the soul, [[num30-n11]]her husband may establish it, or her husband may make it void."
+    },
+    {
+      "n": 14,
+      "html": "But if her husband altogether hold his peace at her from day to day; then he establisheth all her vows, or all her bonds, which <em class=\"supplied\">are</em> upon her: he confirmeth them, because he held his peace at her in the day that he heard <em class=\"supplied\">them</em>."
+    },
+    {
+      "n": 15,
+      "html": "But if he shall any ways make them void after that he hath heard <em class=\"supplied\">them;</em> then he shall [[num30-n12]]bear her iniquity.[[num30-n13]]"
+    },
+    {
+      "n": 16,
+      "html": "These <em class=\"supplied\">are</em> the statutes, which the LORD commanded Moses, between a man and his wife, between the father and his daughter, <em class=\"supplied\">being yet</em> in her youth in her father’s house."
+    }
+  ],
+  "notes": {
+    "num30-n01": {
+      "marker": "a",
+      "kind": "ref",
+      "anchor": "heads",
+      "html": "<p class=\"note-refs\">ch. 1. 4, 16; 34. 17–28. De. 1. 13, 14. Ex. 18. 25.</p>",
+      "citations": [
+        {
+          "book": "NUM",
+          "chapter": 1,
+          "verses": [
+            [
+              4,
+              4
+            ],
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Numbers 1:4, 16"
+        },
+        {
+          "book": "NUM",
+          "chapter": 34,
+          "verses": [
+            [
+              17,
+              28
+            ]
+          ],
+          "label": "Numbers 34:17–28"
+        },
+        {
+          "book": "DEU",
+          "chapter": 1,
+          "verses": [
+            [
+              13,
+              13
+            ],
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Deuteronomy 1:13, 14"
+        },
+        {
+          "book": "EXO",
+          "chapter": 18,
+          "verses": [
+            [
+              25,
+              25
+            ]
+          ],
+          "label": "Exodus 18:25"
+        }
+      ]
+    },
+    "num30-n02": {
+      "marker": "b",
+      "kind": "ref",
+      "anchor": "This",
+      "html": "<p class=\"note-refs\">Is. 8. 20. De. 5. 32; 11. 32; 12. 32. Mat. 28. 20.</p>",
+      "citations": [
+        {
+          "book": "ISA",
+          "chapter": 8,
+          "verses": [
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Isaiah 8:20"
+        },
+        {
+          "book": "DEU",
+          "chapter": 5,
+          "verses": [
+            [
+              32,
+              32
+            ]
+          ],
+          "label": "Deuteronomy 5:32"
+        },
+        {
+          "book": "DEU",
+          "chapter": 11,
+          "verses": [
+            [
+              32,
+              32
+            ]
+          ],
+          "label": "Deuteronomy 11:32"
+        },
+        {
+          "book": "DEU",
+          "chapter": 12,
+          "verses": [
+            [
+              32,
+              32
+            ]
+          ],
+          "label": "Deuteronomy 12:32"
+        },
+        {
+          "book": "MAT",
+          "chapter": 28,
+          "verses": [
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Matthew 28:20"
+        }
+      ]
+    },
+    "num30-n03": {
+      "marker": "c",
+      "kind": "ref",
+      "anchor": "vow",
+      "html": "<p class=\"note-refs\">Ge. 28. 20. ch. 21. 2. Le. 27. 1–29. Je. 4. 2. Ec. 5. 4, 5. De. 23. 21, 22. Pr. 20. 25. Ps. 76. 11; 119. 106; 116. 14, 18; 66. 13; 50. 14; 56. 12; 61. 5, 8. A vow is a solemn promise to God, by which we bind ourselves to do or forbear such and such things.</p>",
+      "citations": [
+        {
+          "book": "GEN",
+          "chapter": 28,
+          "verses": [
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Genesis 28:20"
+        },
+        {
+          "book": "NUM",
+          "chapter": 21,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Numbers 21:2"
+        },
+        {
+          "book": "LEV",
+          "chapter": 27,
+          "verses": [
+            [
+              1,
+              29
+            ]
+          ],
+          "label": "Leviticus 27:1–29"
+        },
+        {
+          "book": "JER",
+          "chapter": 4,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Jeremiah 4:2"
+        },
+        {
+          "book": "ECC",
+          "chapter": 5,
+          "verses": [
+            [
+              4,
+              4
+            ],
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Ecclesiastes 5:4, 5"
+        },
+        {
+          "book": "DEU",
+          "chapter": 23,
+          "verses": [
+            [
+              21,
+              21
+            ],
+            [
+              22,
+              22
+            ]
+          ],
+          "label": "Deuteronomy 23:21, 22"
+        },
+        {
+          "book": "PRO",
+          "chapter": 20,
+          "verses": [
+            [
+              25,
+              25
+            ]
+          ],
+          "label": "Proverbs 20:25"
+        },
+        {
+          "book": "PSA",
+          "chapter": 76,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Psalms 76:11"
+        },
+        {
+          "book": "PSA",
+          "chapter": 119,
+          "verses": [
+            [
+              106,
+              106
+            ]
+          ],
+          "label": "Psalms 119:106"
+        },
+        {
+          "book": "PSA",
+          "chapter": 116,
+          "verses": [
+            [
+              14,
+              14
+            ],
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Psalms 116:14, 18"
+        },
+        {
+          "book": "PSA",
+          "chapter": 66,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "Psalms 66:13"
+        },
+        {
+          "book": "PSA",
+          "chapter": 50,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Psalms 50:14"
+        },
+        {
+          "book": "PSA",
+          "chapter": 56,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Psalms 56:12"
+        },
+        {
+          "book": "PSA",
+          "chapter": 61,
+          "verses": [
+            [
+              5,
+              5
+            ],
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Psalms 61:5, 8"
+        }
+      ]
+    },
+    "num30-n04": {
+      "marker": "1",
+      "kind": "note",
+      "anchor": "LORD",
+      "html": "<p>From a reference to the foregoing chap. ver. 30, it will appear that the <i>vows</i> here intended are chiefly vows of things to be dedicated to God, <i>as</i> they are placed in contact with <i>free-will offerings</i> and sacrifices positively enjoined. In this case, the vow being found lawful, a <i>man</i> is bound, even were he a son in his father’s house, provided the vow were of his own property.—C.</p>",
+      "citations": []
+    },
+    "num30-n05": {
+      "marker": "2",
+      "kind": "reading",
+      "anchor": "break",
+      "html": "<p>Heb. <i>profane</i>.</p>",
+      "citations": []
+    },
+    "num30-n06": {
+      "marker": "3",
+      "kind": "note",
+      "anchor": "youth",
+      "html": "<p>A <i>daughter</i> unmarried, and resident with her father, and a <i>wife</i> bound by the law of her husband, may have any vow set aside by the authority of the father or husband; provided it be disallowed so soon as discovered. But this is no <i>dispensing power</i> exercised by either. It is accompanied by no <i>mental reservation</i>; it is subject to no <i>positive rule</i>, or <i>private or unknown interpretation</i>, whereby it can be disannulled. It is a line marked out by God, previous to the vow, and beyond which the vow cannot pass. If it therefore fail in the <i>word</i> it is not <i>violated</i> in fact, for it was made <i>under a condition</i> that cannot be fulfilled, and therefore falls to the ground, as if it had never been <i>made</i>.—C.</p>",
+      "citations": []
+    },
+    "num30-n07": {
+      "marker": "d",
+      "kind": "ref",
+      "anchor": "her",
+      "html": "<p class=\"note-refs\">Is. 61. 8. Ho. 6. 6. Ep. 6. 1; 5. 22, 23. If he did not disallow the vow on the day he first heard it, he was reckoned a consenter to it.</p>",
+      "citations": [
+        {
+          "book": "ISA",
+          "chapter": 61,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Isaiah 61:8"
+        },
+        {
+          "book": "HOS",
+          "chapter": 6,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Hosea 6:6"
+        },
+        {
+          "book": "EPH",
+          "chapter": 6,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Ephesians 6:1"
+        },
+        {
+          "book": "EPH",
+          "chapter": 5,
+          "verses": [
+            [
+              22,
+              22
+            ],
+            [
+              23,
+              23
+            ]
+          ],
+          "label": "Ephesians 5:22, 23"
+        }
+      ]
+    },
+    "num30-n08": {
+      "marker": "e",
+      "kind": "note",
+      "anchor": "soul",
+      "html": "<p>In vows or promissory oaths, a person, as it were, pledges his soul for the performance of the things vowed or sworn.</p>",
+      "citations": []
+    },
+    "num30-n09": {
+      "marker": "4",
+      "kind": "reading",
+      "anchor": "vowed",
+      "html": "<p>Heb. <i>her vows were upon her</i>.</p>",
+      "citations": []
+    },
+    "num30-n10": {
+      "marker": "f",
+      "kind": "ref",
+      "anchor": "But",
+      "html": "<p class=\"note-refs\">Lu. 2. 37. Ro. 7. 2. Le. 21. 7. Ps. 50. 14; 66. 13, 14; 116. 16–18.</p>",
+      "citations": [
+        {
+          "book": "LUK",
+          "chapter": 2,
+          "verses": [
+            [
+              37,
+              37
+            ]
+          ],
+          "label": "Luke 2:37"
+        },
+        {
+          "book": "ROM",
+          "chapter": 7,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Romans 7:2"
+        },
+        {
+          "book": "LEV",
+          "chapter": 21,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Leviticus 21:7"
+        },
+        {
+          "book": "PSA",
+          "chapter": 50,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Psalms 50:14"
+        },
+        {
+          "book": "PSA",
+          "chapter": 66,
+          "verses": [
+            [
+              13,
+              13
+            ],
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Psalms 66:13, 14"
+        },
+        {
+          "book": "PSA",
+          "chapter": 116,
+          "verses": [
+            [
+              16,
+              18
+            ]
+          ],
+          "label": "Psalms 116:16–18"
+        }
+      ]
+    },
+    "num30-n11": {
+      "marker": "g",
+      "kind": "ref",
+      "anchor": "her",
+      "html": "<p class=\"note-refs\">Ep. 5. 23. 1 Co. 11. 3, 8, 9. 1 Pe. 3. 5, 6.</p>",
+      "citations": [
+        {
+          "book": "EPH",
+          "chapter": 5,
+          "verses": [
+            [
+              23,
+              23
+            ]
+          ],
+          "label": "Ephesians 5:23"
+        },
+        {
+          "book": "1CO",
+          "chapter": 11,
+          "verses": [
+            [
+              3,
+              3
+            ],
+            [
+              8,
+              8
+            ],
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "1 Corinthians 11:3, 8, 9"
+        },
+        {
+          "book": "1PE",
+          "chapter": 3,
+          "verses": [
+            [
+              5,
+              5
+            ],
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "1 Peter 3:5, 6"
+        }
+      ]
+    },
+    "num30-n12": {
+      "marker": "h",
+      "kind": "ref",
+      "anchor": "bear",
+      "html": "<p class=\"note-refs\">ver. 5, 8, 12. Le. 5. 1; 20. 17–20. Ge. 4. 13.</p>",
+      "citations": [
+        {
+          "book": "NUM",
+          "chapter": 30,
+          "verses": [
+            [
+              5,
+              5
+            ],
+            [
+              8,
+              8
+            ],
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Numbers 30:5, 8, 12"
+        },
+        {
+          "book": "LEV",
+          "chapter": 5,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Leviticus 5:1"
+        },
+        {
+          "book": "LEV",
+          "chapter": 20,
+          "verses": [
+            [
+              17,
+              20
+            ]
+          ],
+          "label": "Leviticus 20:17–20"
+        },
+        {
+          "book": "GEN",
+          "chapter": 4,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "Genesis 4:13"
+        }
+      ]
+    },
+    "num30-n13": {
+      "marker": "5",
+      "kind": "note",
+      "anchor": "iniquity",
+      "html": "<p>Boothroyd translates it ‘his iniquity,’ which seems the true sense, for if the wife <i>intended</i> to fulfil the vow, and was <i>prevented</i>, she cannot be charged with <i>iniquity</i>; whereas the husband is guilty by going beyond the authority conferred by the law of God. C.—‘<i>Her</i> iniquity.’ The pronoun shows in the Hebrew that the woman is meant. In the case cited, should the husband by any act of arbitrary power prevent his wife from fulfilling a just vow, then he would bear the sin which she would have had to bear had she broken the vow of her own accord.—P.</p>",
+      "citations": []
+    }
+  },
+  "reflections": {
+    "title": "Chapter XXX. Reflections.",
+    "paragraphs": [
+      "—In order to our more perfectly obeying what the Lord requires of us by his gracious authority, it is often useful and necessary that we bind ourselves by new bonds of self-engagement: and the obligation of such engagements is solemn and awful, and therefore should be made with great deliberation, and care be taken that the fulfilment thereof no way interfere with any relative duty God hates robbery for burnt-offering, and pays the strictest attention to the peace and order of families. Let therefore all my vows be well considered and important. Let them proceed from a serious consulting with Jesus Christ, as my father and husband, in solemn prayer and careful searching of his word. In all my religious concerns let me pay the strictest regard to relative duties; and having opened my mouth unto the Lord, never dare to go back again from my vows."
+    ],
+    "continues": false
+  },
+  "prev": 29,
+  "next": 31,
+  "source": {
+    "pages": "464-465"
+  },
+  "verseCommentary": {
+    "title": "CHAPTER XXX.",
+    "items": []
+  }
+}

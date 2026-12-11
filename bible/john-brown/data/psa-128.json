@@ -1,0 +1,523 @@
+{
+  "book": "Psalms",
+  "bookCode": "PSA",
+  "chapter": 128,
+  "chapterLabel": "CXXVIII",
+  "title": "Psalms 128",
+  "summary": "The sundry blessings which follow them that fear God.",
+  "verses": [
+    {
+      "n": 1,
+      "html": "Blessed[[psa128-n01]] <em class=\"supplied\">is</em> every one that feareth the LORD; that walketh in his ways."
+    },
+    {
+      "n": 2,
+      "html": "For[[psa128-n02]] thou shalt eat the labour of thine hands: [[psa128-n03]]happy <em class=\"supplied\">shalt</em> thou <em class=\"supplied\">be</em>, and <em class=\"supplied\">it shall be</em> well with thee."
+    },
+    {
+      "n": 3,
+      "html": "Thy[[psa128-n04]] wife <em class=\"supplied\">shall be</em> as a fruitful vine by the sides of thine house; [[psa128-n05]]thy children like olive plants round about thy table."
+    },
+    {
+      "n": 4,
+      "html": "Behold, that thus shall the man be blessed that feareth the LORD."
+    },
+    {
+      "n": 5,
+      "html": "The[[psa128-n06]] LORD shall bless thee out of Zion: and thou shalt see [[psa128-n07]]the good of Jerusalem all the days of thy life."
+    },
+    {
+      "n": 6,
+      "html": "Yea, [[psa128-n08]]thou shalt see thy children’s children, <em class=\"supplied\">and</em> peace upon Israel."
+    }
+  ],
+  "notes": {
+    "psa128-n01": {
+      "marker": "b",
+      "kind": "ref",
+      "anchor": "Blessed",
+      "html": "<p class=\"note-refs\">Ps. 112. 1; 115. 13; 119. 1; 1. 1–3. Ac. 10. 35. Job 1. 1, 8.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 112,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Psalms 112:1"
+        },
+        {
+          "book": "PSA",
+          "chapter": 115,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "Psalms 115:13"
+        },
+        {
+          "book": "PSA",
+          "chapter": 119,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Psalms 119:1"
+        },
+        {
+          "book": "PSA",
+          "chapter": 1,
+          "verses": [
+            [
+              1,
+              3
+            ]
+          ],
+          "label": "Psalms 1:1–3"
+        },
+        {
+          "book": "ACT",
+          "chapter": 10,
+          "verses": [
+            [
+              35,
+              35
+            ]
+          ],
+          "label": "Acts 10:35"
+        },
+        {
+          "book": "JOB",
+          "chapter": 1,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Job 1:1, 8"
+        }
+      ]
+    },
+    "psa128-n02": {
+      "marker": "c",
+      "kind": "ref",
+      "anchor": "For",
+      "html": "<p class=\"note-refs\">Ge. 3. 19. Is. 65. 21–23; 62. 8.</p>",
+      "citations": [
+        {
+          "book": "GEN",
+          "chapter": 3,
+          "verses": [
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Genesis 3:19"
+        },
+        {
+          "book": "ISA",
+          "chapter": 65,
+          "verses": [
+            [
+              21,
+              23
+            ]
+          ],
+          "label": "Isaiah 65:21–23"
+        },
+        {
+          "book": "ISA",
+          "chapter": 62,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Isaiah 62:8"
+        }
+      ]
+    },
+    "psa128-n03": {
+      "marker": "d",
+      "kind": "ref",
+      "anchor": "happy",
+      "html": "<p class=\"note-refs\">Is. 3. 10. Ps. 19. 11. Ro. 2. 7, 10. 1 Co. 15. 58.</p>",
+      "citations": [
+        {
+          "book": "ISA",
+          "chapter": 3,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Isaiah 3:10"
+        },
+        {
+          "book": "PSA",
+          "chapter": 19,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Psalms 19:11"
+        },
+        {
+          "book": "ROM",
+          "chapter": 2,
+          "verses": [
+            [
+              7,
+              7
+            ],
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Romans 2:7, 10"
+        },
+        {
+          "book": "1CO",
+          "chapter": 15,
+          "verses": [
+            [
+              58,
+              58
+            ]
+          ],
+          "label": "1 Corinthians 15:58"
+        }
+      ]
+    },
+    "psa128-n04": {
+      "marker": "e",
+      "kind": "ref",
+      "anchor": "Thy",
+      "html": "<p class=\"note-refs\">Eze. 19. 10. Pr. 5. 15, 16. Ps. 52. 8. Je. 11. 16. Ho. 14. 6, 7.</p>",
+      "citations": [
+        {
+          "book": "EZK",
+          "chapter": 19,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Ezekiel 19:10"
+        },
+        {
+          "book": "PRO",
+          "chapter": 5,
+          "verses": [
+            [
+              15,
+              15
+            ],
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Proverbs 5:15, 16"
+        },
+        {
+          "book": "PSA",
+          "chapter": 52,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Psalms 52:8"
+        },
+        {
+          "book": "JER",
+          "chapter": 11,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Jeremiah 11:16"
+        },
+        {
+          "book": "HOS",
+          "chapter": 14,
+          "verses": [
+            [
+              6,
+              6
+            ],
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Hosea 14:6, 7"
+        }
+      ]
+    },
+    "psa128-n05": {
+      "marker": "g",
+      "kind": "ref",
+      "anchor": "thy",
+      "html": "<p class=\"note-refs\">Ps. 144. 12.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 144,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Psalms 144:12"
+        }
+      ]
+    },
+    "psa128-n06": {
+      "marker": "h",
+      "kind": "ref",
+      "anchor": "The",
+      "html": "<p class=\"note-refs\">Ps. 133. 3; 134. 3; 20. 2; 118. 26. Is. 2. 3.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 133,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Psalms 133:3"
+        },
+        {
+          "book": "PSA",
+          "chapter": 134,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Psalms 134:3"
+        },
+        {
+          "book": "PSA",
+          "chapter": 20,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Psalms 20:2"
+        },
+        {
+          "book": "PSA",
+          "chapter": 118,
+          "verses": [
+            [
+              26,
+              26
+            ]
+          ],
+          "label": "Psalms 118:26"
+        },
+        {
+          "book": "ISA",
+          "chapter": 2,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Isaiah 2:3"
+        }
+      ]
+    },
+    "psa128-n07": {
+      "marker": "i",
+      "kind": "ref",
+      "anchor": "the",
+      "html": "<p class=\"note-refs\">Ps. 122. 6, 7. Is. 33. 20; 54. 13.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 122,
+          "verses": [
+            [
+              6,
+              6
+            ],
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Psalms 122:6, 7"
+        },
+        {
+          "book": "ISA",
+          "chapter": 33,
+          "verses": [
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Isaiah 33:20"
+        },
+        {
+          "book": "ISA",
+          "chapter": 54,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "Isaiah 54:13"
+        }
+      ]
+    },
+    "psa128-n08": {
+      "marker": "j",
+      "kind": "ref",
+      "anchor": "thou",
+      "html": "<p class=\"note-refs\">Ge. 50. 23. Job 42. 16. Pr. 17. 6. Ps. 125. 5. Ga. 6. 16. Is. 66. 12; 59. 21.</p>",
+      "citations": [
+        {
+          "book": "GEN",
+          "chapter": 50,
+          "verses": [
+            [
+              23,
+              23
+            ]
+          ],
+          "label": "Genesis 50:23"
+        },
+        {
+          "book": "JOB",
+          "chapter": 42,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Job 42:16"
+        },
+        {
+          "book": "PRO",
+          "chapter": 17,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Proverbs 17:6"
+        },
+        {
+          "book": "PSA",
+          "chapter": 125,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Psalms 125:5"
+        },
+        {
+          "book": "GAL",
+          "chapter": 6,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Galatians 6:16"
+        },
+        {
+          "book": "ISA",
+          "chapter": 66,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Isaiah 66:12"
+        },
+        {
+          "book": "ISA",
+          "chapter": 59,
+          "verses": [
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "Isaiah 59:21"
+        }
+      ]
+    }
+  },
+  "verseCommentary": {
+    "title": "PSALM CXXVIII.",
+    "items": [
+      {
+        "heading": "Ver. 2.",
+        "paragraphs": [
+          "To many nothing appears more irksome or more degrading than labour. In the view of God it is blessed; and gratefully to enjoy the produce of a man’s toil, is declared to be a special mark of the divine goodness. C."
+        ]
+      },
+      {
+        "heading": "Ver. 5.",
+        "paragraphs": [
+          "Thou shalt see the good of Jerusalem. The believer always sees the good, even of the natural Jerusalem; he sees it in her present converts to Jesus, and her future restoration. Of the spiritual Jerusalem, the good is visible to sense, as well as to faith. C."
+        ]
+      }
+    ]
+  },
+  "reflections": {
+    "title": "Chapter CXXVIII. Reflections.",
+    "paragraphs": [
+      "How excellent and profitable is real and experimental godliness, issuing in a holy practice! It draws the blessing of God upon our labours, our families, on the church of God, and on our posterity."
+    ],
+    "continues": false
+  },
+  "prev": 127,
+  "next": 129,
+  "source": {
+    "pages": "1071"
+  }
+}

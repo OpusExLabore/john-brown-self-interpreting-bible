@@ -1,0 +1,923 @@
+{
+  "book": "Psalms",
+  "bookCode": "PSA",
+  "chapter": 75,
+  "chapterLabel": "LXXV",
+  "title": "Psalms 75",
+  "summary": "<b>1</b> The psalmist praiseth God. <b>2</b> He promiseth to judge uprightly. <b>4</b> He rebuketh the proud by consideration of God’s providence. <b>9</b> He promiseth to praise God and execute justice.",
+  "verses": [
+    {
+      "n": 1,
+      "html": "Unto thee,[[psa75-n01]] O God, do we give thanks, <em class=\"supplied\">unto thee</em> do we give thanks: for [[psa75-n02]]<em class=\"supplied\">that</em> thy name[[psa75-n03]] is near thy wondrous works declare."
+    },
+    {
+      "n": 2,
+      "html": "When [[psa75-n04]]I shall receive the congregation[[psa75-n05]] I will judge uprightly."
+    },
+    {
+      "n": 3,
+      "html": "The[[psa75-n06]] earth and all the inhabitants thereof are dissolved: [[psa75-n07]]I bear up the pillars of it. Selah.[[psa75-n08]]"
+    },
+    {
+      "n": 4,
+      "html": "I[[psa75-n09]] said unto the fools,[[psa75-n10]] Deal not foolishly: and to the wicked, [[psa75-n11]]Lift not up the horn:[[psa75-n12]]"
+    },
+    {
+      "n": 5,
+      "html": "Lift not up your horn on high:[[psa75-n13]] speak <em class=\"supplied\">not with</em> a stiff neck."
+    },
+    {
+      "n": 6,
+      "html": "For promotion <em class=\"supplied\">cometh</em> neither from the east, nor from the west, nor from the south.[[psa75-n14]]"
+    },
+    {
+      "n": 7,
+      "html": "But[[psa75-n15]] God <em class=\"supplied\">is</em> the judge: [[psa75-n16]]he putteth down one, and setteth up another."
+    },
+    {
+      "n": 8,
+      "html": "For[[psa75-n17]] in the hand of the LORD <em class=\"supplied\">there is</em> a cup, and the wine is red; it is full of mixture; and he poureth out of the same: but the dregs thereof, all the wicked of the earth shall wring <em class=\"supplied\">them</em> out, <em class=\"supplied\">and</em> drink <em class=\"supplied\">them</em>."
+    },
+    {
+      "n": 9,
+      "html": "But[[psa75-n18]] I will declare for ever; I will sing praises to the God of Jacob.[[psa75-n19]]"
+    },
+    {
+      "n": 10,
+      "html": "All[[psa75-n20]] the horns of the wicked also will I cut off; <em class=\"supplied\">but</em> [[psa75-n21]]the horns of the righteous shall be exalted."
+    }
+  ],
+  "notes": {
+    "psa75-n01": {
+      "marker": "a",
+      "kind": "ref",
+      "anchor": "thee",
+      "html": "<p class=\"note-refs\">Ps. 92. 1; ciii.–cv. cvii. cxxxv. cxxxvi.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 92,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Psalms 92:1"
+        }
+      ]
+    },
+    "psa75-n02": {
+      "marker": "b",
+      "kind": "ref",
+      "anchor": "that",
+      "html": "<p class=\"note-refs\">Ps. 76. 1; ix. xviii. Ex. vii.–xx.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 76,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Psalms 76:1"
+        },
+        {
+          "book": "EXO",
+          "chapter": 7,
+          "verses": [
+            [
+              1,
+              25
+            ]
+          ],
+          "whole": true,
+          "label": "Exodus 7"
+        }
+      ]
+    },
+    "psa75-n03": {
+      "marker": "3",
+      "kind": "note",
+      "anchor": "name",
+      "html": "<p>In this opening verse the church renders united thanks, seeing by faith the speedy coming of Messiah in the <i>name</i>, that is, in all the attributes of Jehovah.—C.</p>",
+      "citations": []
+    },
+    "psa75-n04": {
+      "marker": "c",
+      "kind": "ref",
+      "anchor": "I",
+      "html": "<p class=\"note-refs\">2 Sa. 2. 4; 5. 3–8, 15; 23. 3, 4. Ps. 78. 70–72; 101. 2–8. Ac. 17. 31.</p>",
+      "citations": [
+        {
+          "book": "2SA",
+          "chapter": 2,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "2 Samuel 2:4"
+        },
+        {
+          "book": "2SA",
+          "chapter": 5,
+          "verses": [
+            [
+              3,
+              8
+            ],
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "2 Samuel 5:3–8, 15"
+        },
+        {
+          "book": "2SA",
+          "chapter": 23,
+          "verses": [
+            [
+              3,
+              3
+            ],
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "2 Samuel 23:3, 4"
+        },
+        {
+          "book": "PSA",
+          "chapter": 78,
+          "verses": [
+            [
+              70,
+              72
+            ]
+          ],
+          "label": "Psalms 78:70–72"
+        },
+        {
+          "book": "PSA",
+          "chapter": 101,
+          "verses": [
+            [
+              2,
+              8
+            ]
+          ],
+          "label": "Psalms 101:2–8"
+        },
+        {
+          "book": "ACT",
+          "chapter": 17,
+          "verses": [
+            [
+              31,
+              31
+            ]
+          ],
+          "label": "Acts 17:31"
+        }
+      ]
+    },
+    "psa75-n05": {
+      "marker": "4",
+      "kind": "reading",
+      "anchor": "congregation",
+      "html": "<p>Or, <i>When I shall take a set time.</i></p>",
+      "citations": []
+    },
+    "psa75-n06": {
+      "marker": "d",
+      "kind": "ref",
+      "anchor": "The",
+      "html": "<p class=\"note-refs\">Ps. 60. 1–3. 1 Sa. 31. 1–7. 2 Sa. 4. 1–7.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 60,
+          "verses": [
+            [
+              1,
+              3
+            ]
+          ],
+          "label": "Psalms 60:1–3"
+        },
+        {
+          "book": "1SA",
+          "chapter": 31,
+          "verses": [
+            [
+              1,
+              7
+            ]
+          ],
+          "label": "1 Samuel 31:1–7"
+        },
+        {
+          "book": "2SA",
+          "chapter": 4,
+          "verses": [
+            [
+              1,
+              7
+            ]
+          ],
+          "label": "2 Samuel 4:1–7"
+        }
+      ]
+    },
+    "psa75-n07": {
+      "marker": "e",
+      "kind": "ref",
+      "anchor": "I",
+      "html": "<p class=\"note-refs\">Ps. 60. 4. 2 Sa. v. viii. He. 1. 3. Is. 49. 8. 1 Ti. 3. 15, 16. Ga. 2. 9.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 60,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Psalms 60:4"
+        },
+        {
+          "book": "2SA",
+          "chapter": 5,
+          "verses": [
+            [
+              1,
+              25
+            ]
+          ],
+          "whole": true,
+          "label": "2 Samuel 5"
+        },
+        {
+          "book": "HEB",
+          "chapter": 1,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Hebrews 1:3"
+        },
+        {
+          "book": "ISA",
+          "chapter": 49,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Isaiah 49:8"
+        },
+        {
+          "book": "1TI",
+          "chapter": 3,
+          "verses": [
+            [
+              15,
+              15
+            ],
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "1 Timothy 3:15, 16"
+        },
+        {
+          "book": "GAL",
+          "chapter": 2,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Galatians 2:9"
+        }
+      ]
+    },
+    "psa75-n08": {
+      "marker": "5",
+      "kind": "note",
+      "anchor": "Selah",
+      "html": "<p>See note on Ps. 3. 2.—C.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 3,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Psalms 3:2"
+        }
+      ]
+    },
+    "psa75-n09": {
+      "marker": "g",
+      "kind": "ref",
+      "anchor": "I",
+      "html": "<p class=\"note-refs\">2 Sa. ii. v. viii. x. Ps. 82. 1–7; 101. 2–8.</p>",
+      "citations": [
+        {
+          "book": "2SA",
+          "chapter": 2,
+          "verses": [
+            [
+              1,
+              32
+            ]
+          ],
+          "whole": true,
+          "label": "2 Samuel 2"
+        },
+        {
+          "book": "PSA",
+          "chapter": 82,
+          "verses": [
+            [
+              1,
+              7
+            ]
+          ],
+          "label": "Psalms 82:1–7"
+        },
+        {
+          "book": "PSA",
+          "chapter": 101,
+          "verses": [
+            [
+              2,
+              8
+            ]
+          ],
+          "label": "Psalms 101:2–8"
+        }
+      ]
+    },
+    "psa75-n10": {
+      "marker": "6",
+      "kind": "note",
+      "anchor": "fools",
+      "html": "<p><i>Fools.</i> To men forgetting or practically denying God. See Ps. 14. 1.—C.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 14,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Psalms 14:1"
+        }
+      ]
+    },
+    "psa75-n11": {
+      "marker": "h",
+      "kind": "ref",
+      "anchor": "Lift",
+      "html": "<p class=\"note-refs\">Zec. 1. 21. Ps. 52. 1. Is. 17. 12–14. Da. 7. 8, 20.</p>",
+      "citations": [
+        {
+          "book": "ZEC",
+          "chapter": 1,
+          "verses": [
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "Zechariah 1:21"
+        },
+        {
+          "book": "PSA",
+          "chapter": 52,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Psalms 52:1"
+        },
+        {
+          "book": "ISA",
+          "chapter": 17,
+          "verses": [
+            [
+              12,
+              14
+            ]
+          ],
+          "label": "Isaiah 17:12–14"
+        },
+        {
+          "book": "DAN",
+          "chapter": 7,
+          "verses": [
+            [
+              8,
+              8
+            ],
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Daniel 7:8, 20"
+        }
+      ]
+    },
+    "psa75-n12": {
+      "marker": "7",
+      "kind": "note",
+      "anchor": "horn",
+      "html": "<p><i>Horn.</i> The horn is used throughout the Psalms as an emblem of <i>power</i>.—C.</p>",
+      "citations": []
+    },
+    "psa75-n13": {
+      "marker": "8",
+      "kind": "note",
+      "anchor": "high",
+      "html": "<p>Use your power humbly; be ready to stoop to men of low degree.—C.</p>",
+      "citations": []
+    },
+    "psa75-n14": {
+      "marker": "9",
+      "kind": "reading",
+      "anchor": "south",
+      "html": "<p>Heb. <i>desert</i>.</p>",
+      "citations": []
+    },
+    "psa75-n15": {
+      "marker": "i",
+      "kind": "ref",
+      "anchor": "But",
+      "html": "<p class=\"note-refs\">Ps. 50. 6; 58. 11. Da. 4. 35.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 50,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Psalms 50:6"
+        },
+        {
+          "book": "PSA",
+          "chapter": 58,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Psalms 58:11"
+        },
+        {
+          "book": "DAN",
+          "chapter": 4,
+          "verses": [
+            [
+              35,
+              35
+            ]
+          ],
+          "label": "Daniel 4:35"
+        }
+      ]
+    },
+    "psa75-n16": {
+      "marker": "j",
+      "kind": "ref",
+      "anchor": "he",
+      "html": "<p class=\"note-refs\">1 Sa. 2. 7, 8. Ps. 113. 7, 8. Da. 2. 21. Eze. 17. 24.</p>",
+      "citations": [
+        {
+          "book": "1SA",
+          "chapter": 2,
+          "verses": [
+            [
+              7,
+              7
+            ],
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "1 Samuel 2:7, 8"
+        },
+        {
+          "book": "PSA",
+          "chapter": 113,
+          "verses": [
+            [
+              7,
+              7
+            ],
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Psalms 113:7, 8"
+        },
+        {
+          "book": "DAN",
+          "chapter": 2,
+          "verses": [
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "Daniel 2:21"
+        },
+        {
+          "book": "EZK",
+          "chapter": 17,
+          "verses": [
+            [
+              24,
+              24
+            ]
+          ],
+          "label": "Ezekiel 17:24"
+        }
+      ]
+    },
+    "psa75-n17": {
+      "marker": "k",
+      "kind": "ref",
+      "anchor": "For",
+      "html": "<p class=\"note-refs\">Ps. 11. 6; 60. 3; 73. 10. Is. 51. 17. Je. 25. 15. Re. 14. 9, 10; 16. 19. Job 20. 21. 1 Th. 2. 16.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 11,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Psalms 11:6"
+        },
+        {
+          "book": "PSA",
+          "chapter": 60,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Psalms 60:3"
+        },
+        {
+          "book": "PSA",
+          "chapter": 73,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Psalms 73:10"
+        },
+        {
+          "book": "ISA",
+          "chapter": 51,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Isaiah 51:17"
+        },
+        {
+          "book": "JER",
+          "chapter": 25,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Jeremiah 25:15"
+        },
+        {
+          "book": "REV",
+          "chapter": 14,
+          "verses": [
+            [
+              9,
+              9
+            ],
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Revelation 14:9, 10"
+        },
+        {
+          "book": "REV",
+          "chapter": 16,
+          "verses": [
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Revelation 16:19"
+        },
+        {
+          "book": "JOB",
+          "chapter": 20,
+          "verses": [
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "Job 20:21"
+        },
+        {
+          "book": "1TH",
+          "chapter": 2,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "1 Thessalonians 2:16"
+        }
+      ]
+    },
+    "psa75-n18": {
+      "marker": "l",
+      "kind": "ref",
+      "anchor": "But",
+      "html": "<p class=\"note-refs\">Ps. 22. 22; 145. 1, 2; 146. 2; 103. 1–5; 104. 33, 34; 115. 1, 3.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 22,
+          "verses": [
+            [
+              22,
+              22
+            ]
+          ],
+          "label": "Psalms 22:22"
+        },
+        {
+          "book": "PSA",
+          "chapter": 145,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Psalms 145:1, 2"
+        },
+        {
+          "book": "PSA",
+          "chapter": 146,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Psalms 146:2"
+        },
+        {
+          "book": "PSA",
+          "chapter": 103,
+          "verses": [
+            [
+              1,
+              5
+            ]
+          ],
+          "label": "Psalms 103:1–5"
+        },
+        {
+          "book": "PSA",
+          "chapter": 104,
+          "verses": [
+            [
+              33,
+              33
+            ],
+            [
+              34,
+              34
+            ]
+          ],
+          "label": "Psalms 104:33, 34"
+        },
+        {
+          "book": "PSA",
+          "chapter": 115,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Psalms 115:1, 3"
+        }
+      ]
+    },
+    "psa75-n19": {
+      "marker": "1",
+      "kind": "note",
+      "anchor": "Jacob",
+      "html": "<p>Jacob prized the blessing, was exiled, and a pilgrim (He. 11. 13), prospered in toil, wrestled in faith and prayer—of all such Jehovah is the God.—C.</p>",
+      "citations": [
+        {
+          "book": "HEB",
+          "chapter": 11,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "Hebrews 11:13"
+        }
+      ]
+    },
+    "psa75-n20": {
+      "marker": "n",
+      "kind": "ref",
+      "anchor": "All",
+      "html": "<p class=\"note-refs\">Ps. 101. 8. Je. 48. 25. Zec. 1. 20.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 101,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Psalms 101:8"
+        },
+        {
+          "book": "JER",
+          "chapter": 48,
+          "verses": [
+            [
+              25,
+              25
+            ]
+          ],
+          "label": "Jeremiah 48:25"
+        },
+        {
+          "book": "ZEC",
+          "chapter": 1,
+          "verses": [
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Zechariah 1:20"
+        }
+      ]
+    },
+    "psa75-n21": {
+      "marker": "o",
+      "kind": "ref",
+      "anchor": "the",
+      "html": "<p class=\"note-refs\">Ps. 89. 17; 148. 14; 92. 10; 132. 17, 18. 1 Sa. 2. 10.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 89,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Psalms 89:17"
+        },
+        {
+          "book": "PSA",
+          "chapter": 148,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Psalms 148:14"
+        },
+        {
+          "book": "PSA",
+          "chapter": 92,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Psalms 92:10"
+        },
+        {
+          "book": "PSA",
+          "chapter": 132,
+          "verses": [
+            [
+              17,
+              17
+            ],
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Psalms 132:17, 18"
+        },
+        {
+          "book": "1SA",
+          "chapter": 2,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "1 Samuel 2:10"
+        }
+      ]
+    }
+  },
+  "verseCommentary": {
+    "title": "PSALM LXXV.",
+    "items": [
+      {
+        "heading": "Ver. 3.",
+        "paragraphs": [
+          "The single speaker can be no other than Messiah, prophetically arrived in his church. None but Christ alone could, without vain boasting and arrogance, attribute to himself such mighty power.—Note, The world, with all its institutions, is preserved from ruin merely that Christ may be glorified. C."
+        ]
+      }
+    ]
+  },
+  "reflections": {
+    "title": "Chapter LXXV. Reflections.",
+    "paragraphs": [
+      "While we think of Jesus Christ, whom God has marvellously crowned with glory and honour, and of the infinite danger of opposing his government, let us remark what wonderful works of God have been exercised to usward. Great is the praise which we owe to God on every review of his mercies. Important and useful is the charge which is committed to magistrates and ministers: and there is great need of activity and care in their administrations, as they must be accountable to God, from whom they received their power. One true patriot may sometimes save a disjointed church or state from impending ruin. But vain and dangerous is it to withstand God’s deputies. The righteous shall be advanced and flourish, while obstinate sinners shall be plunged into everlasting misery."
+    ],
+    "continues": false
+  },
+  "prev": 74,
+  "next": 76,
+  "source": {
+    "pages": "1036"
+  }
+}

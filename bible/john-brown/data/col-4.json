@@ -1,0 +1,2413 @@
+{
+  "book": "Colossians",
+  "bookCode": "COL",
+  "chapter": 4,
+  "chapterLabel": "IV",
+  "title": "Colossians 4",
+  "summary": "<b>1</b> He exhorteth them to be fervent in prayer, <b>5</b> to walk wisely toward them that are not yet come to the true knowledge of Christ. <b>10</b> He saluteth them, and wisheth them all prosperity.",
+  "verses": [
+    {
+      "n": 1,
+      "html": "Masters,[[col4-n01]] give unto <em class=\"supplied\">your</em> servants that which is just and equal; knowing that ye also have a Master [[col4-n02]]in heaven."
+    },
+    {
+      "n": 2,
+      "html": "Continue[[col4-n03]] in prayer, and watch in the same with thanksgiving;"
+    },
+    {
+      "n": 3,
+      "html": "Withal[[col4-n04]] praying also for us, that God would open unto us a door of utterance, to speak the [[col4-n05]]mystery of Christ, [[col4-n06]]for which I am also in bonds:"
+    },
+    {
+      "n": 4,
+      "html": "That I may make it manifest, [[col4-n07]]as I ought to speak."
+    },
+    {
+      "n": 5,
+      "html": "Walk[[col4-n08]] in wisdom toward them that are without, redeeming the time."
+    },
+    {
+      "n": 6,
+      "html": "Let[[col4-n09]] your speech <em class=\"supplied\">be</em> alway with grace, seasoned with salt, that ye may know how ye ought to answer every man."
+    },
+    {
+      "n": 7,
+      "html": "All[[col4-n10]] my state shall Tychicus declare unto you, <em class=\"supplied\">who is</em> [[col4-n11]]a beloved brother, and a faithful minister and fellowservant in the Lord:"
+    },
+    {
+      "n": 8,
+      "html": "Whom [[col4-n12]]I have sent unto you for the same purpose, that he might know your estate, and comfort your hearts;"
+    },
+    {
+      "n": 9,
+      "html": "With [[col4-n13]]Onesimus, a faithful and beloved brother, who is <em class=\"supplied\">one</em> of you. They shall make known unto you all things which <em class=\"supplied\">are done</em> here."
+    },
+    {
+      "n": 10,
+      "html": "Aristarchus[[col4-n14]] my fellowprisoner saluteth you, and Marcus,[[col4-n15]] sister’s son to Barnabas, (touching whom ye received commandments: if he come unto you, [[col4-n16]]receive him;)"
+    },
+    {
+      "n": 11,
+      "html": "And Jesus, which is called Justus, who are of the circumcision. These only <em class=\"supplied\">are my</em> [[col4-n17]]fellowworkers unto the kingdom of God, which have been a comfort unto me."
+    },
+    {
+      "n": 12,
+      "html": "Epaphras,[[col4-n18]] who is <em class=\"supplied\">one</em> of you, a servant of Christ, saluteth you, [[col4-n19]]always labouring[[col4-n20]] fervently for you in prayers, that ye may stand [[col4-n21]]perfect and complete[[col4-n22]] in all the will of God."
+    },
+    {
+      "n": 13,
+      "html": "For[[col4-n23]] I bear him record, that he hath a great zeal for you, and them <em class=\"supplied\">that are</em> in [[col4-n24]]Laodicea, and them in Hierapolis."
+    },
+    {
+      "n": 14,
+      "html": "Luke,[[col4-n25]] the beloved physician,[[col4-n26]] and Demas, greet you."
+    },
+    {
+      "n": 15,
+      "html": "Salute the brethren which are in Laodicea, and Nymphas, and [[col4-n27]]the church which is in his house."
+    },
+    {
+      "n": 16,
+      "html": "And when this epistle is read among you, [[col4-n28]]cause that it be read also in the church of the Laodiceans; and that ye likewise read the <em class=\"supplied\">epistle</em> from Laodicea."
+    },
+    {
+      "n": 17,
+      "html": "And say to [[col4-n29]]Archippus, [[col4-n30]]Take heed to the ministry which thou hast received in the Lord, that thou fulfil it."
+    },
+    {
+      "n": 18,
+      "html": "The salutation [[col4-n31]]by the hand of me [[col4-n32]]Paul. [[col4-n33]]Remember my bonds. [[col4-n34]]Grace <em class=\"supplied\">be</em> with you. Amen."
+    }
+  ],
+  "notes": {
+    "col4-n01": {
+      "marker": "a",
+      "kind": "ref",
+      "anchor": "Masters",
+      "html": "<p class=\"note-refs\">Ep. 6. 9. Le. 25. 43; 19. 13. De. 24. 14, 15. Job 24. 10, 11. Mal. 3. 5. Ja. 5. 4. 1 Co. 7. 22.</p>",
+      "citations": [
+        {
+          "book": "EPH",
+          "chapter": 6,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Ephesians 6:9"
+        },
+        {
+          "book": "LEV",
+          "chapter": 25,
+          "verses": [
+            [
+              43,
+              43
+            ]
+          ],
+          "label": "Leviticus 25:43"
+        },
+        {
+          "book": "LEV",
+          "chapter": 19,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "Leviticus 19:13"
+        },
+        {
+          "book": "DEU",
+          "chapter": 24,
+          "verses": [
+            [
+              14,
+              14
+            ],
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Deuteronomy 24:14, 15"
+        },
+        {
+          "book": "JOB",
+          "chapter": 24,
+          "verses": [
+            [
+              10,
+              10
+            ],
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Job 24:10, 11"
+        },
+        {
+          "book": "MAL",
+          "chapter": 3,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Malachi 3:5"
+        },
+        {
+          "book": "JAS",
+          "chapter": 5,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "James 5:4"
+        },
+        {
+          "book": "1CO",
+          "chapter": 7,
+          "verses": [
+            [
+              22,
+              22
+            ]
+          ],
+          "label": "1 Corinthians 7:22"
+        }
+      ]
+    },
+    "col4-n02": {
+      "marker": "b",
+      "kind": "ref",
+      "anchor": "in",
+      "html": "<p class=\"note-refs\">Is. 57. 15, 16; 66. 1, 2. Ps. 115. 3, 16; 123. 1.</p>",
+      "citations": [
+        {
+          "book": "ISA",
+          "chapter": 57,
+          "verses": [
+            [
+              15,
+              15
+            ],
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Isaiah 57:15, 16"
+        },
+        {
+          "book": "ISA",
+          "chapter": 66,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Isaiah 66:1, 2"
+        },
+        {
+          "book": "PSA",
+          "chapter": 115,
+          "verses": [
+            [
+              3,
+              3
+            ],
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Psalms 115:3, 16"
+        },
+        {
+          "book": "PSA",
+          "chapter": 123,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Psalms 123:1"
+        }
+      ]
+    },
+    "col4-n03": {
+      "marker": "c",
+      "kind": "ref",
+      "anchor": "Continue",
+      "html": "<p class=\"note-refs\">See Ep. 6. 18–20; 5. 4, 20. Ro. 12. 12; 8. 26, 27; 15. 30. Lu. 18. 1–7; 11. 8, 9. Mar. 13. 33; 14. 38. 1 Th. 5. 17. Phi. 4. 6. ch. 3. 15–17. Jude 20. He. 5. 7. Ja. 4. 8; 5. 14–16. 1 Jn. 5. 14, 15. Ps. 50. 15.</p>",
+      "citations": [
+        {
+          "book": "EPH",
+          "chapter": 6,
+          "verses": [
+            [
+              18,
+              20
+            ]
+          ],
+          "label": "Ephesians 6:18–20"
+        },
+        {
+          "book": "EPH",
+          "chapter": 5,
+          "verses": [
+            [
+              4,
+              4
+            ],
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Ephesians 5:4, 20"
+        },
+        {
+          "book": "ROM",
+          "chapter": 12,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Romans 12:12"
+        },
+        {
+          "book": "ROM",
+          "chapter": 8,
+          "verses": [
+            [
+              26,
+              26
+            ],
+            [
+              27,
+              27
+            ]
+          ],
+          "label": "Romans 8:26, 27"
+        },
+        {
+          "book": "ROM",
+          "chapter": 15,
+          "verses": [
+            [
+              30,
+              30
+            ]
+          ],
+          "label": "Romans 15:30"
+        },
+        {
+          "book": "LUK",
+          "chapter": 18,
+          "verses": [
+            [
+              1,
+              7
+            ]
+          ],
+          "label": "Luke 18:1–7"
+        },
+        {
+          "book": "LUK",
+          "chapter": 11,
+          "verses": [
+            [
+              8,
+              8
+            ],
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Luke 11:8, 9"
+        },
+        {
+          "book": "MRK",
+          "chapter": 13,
+          "verses": [
+            [
+              33,
+              33
+            ]
+          ],
+          "label": "Mark 13:33"
+        },
+        {
+          "book": "MRK",
+          "chapter": 14,
+          "verses": [
+            [
+              38,
+              38
+            ]
+          ],
+          "label": "Mark 14:38"
+        },
+        {
+          "book": "1TH",
+          "chapter": 5,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "1 Thessalonians 5:17"
+        },
+        {
+          "book": "PHP",
+          "chapter": 4,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Philippians 4:6"
+        },
+        {
+          "book": "COL",
+          "chapter": 3,
+          "verses": [
+            [
+              15,
+              17
+            ]
+          ],
+          "label": "Colossians 3:15–17"
+        },
+        {
+          "book": "JUD",
+          "chapter": 1,
+          "verses": [
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Jude 1:20"
+        },
+        {
+          "book": "HEB",
+          "chapter": 5,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Hebrews 5:7"
+        },
+        {
+          "book": "JAS",
+          "chapter": 4,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "James 4:8"
+        },
+        {
+          "book": "JAS",
+          "chapter": 5,
+          "verses": [
+            [
+              14,
+              16
+            ]
+          ],
+          "label": "James 5:14–16"
+        },
+        {
+          "book": "1JN",
+          "chapter": 5,
+          "verses": [
+            [
+              14,
+              14
+            ],
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "1 John 5:14, 15"
+        },
+        {
+          "book": "PSA",
+          "chapter": 50,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Psalms 50:15"
+        }
+      ]
+    },
+    "col4-n04": {
+      "marker": "d",
+      "kind": "ref",
+      "anchor": "Withal",
+      "html": "<p class=\"note-refs\">2 Co. 1. 11. Ep. 6. 19. He. 13. 18. 1 Th. 5. 26. 2 Th. 3. 1. Ro. 15. 30. 1 Co. 16. 9. 2 Co. 2. 12.</p>",
+      "citations": [
+        {
+          "book": "2CO",
+          "chapter": 1,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "2 Corinthians 1:11"
+        },
+        {
+          "book": "EPH",
+          "chapter": 6,
+          "verses": [
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Ephesians 6:19"
+        },
+        {
+          "book": "HEB",
+          "chapter": 13,
+          "verses": [
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Hebrews 13:18"
+        },
+        {
+          "book": "1TH",
+          "chapter": 5,
+          "verses": [
+            [
+              26,
+              26
+            ]
+          ],
+          "label": "1 Thessalonians 5:26"
+        },
+        {
+          "book": "2TH",
+          "chapter": 3,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "2 Thessalonians 3:1"
+        },
+        {
+          "book": "ROM",
+          "chapter": 15,
+          "verses": [
+            [
+              30,
+              30
+            ]
+          ],
+          "label": "Romans 15:30"
+        },
+        {
+          "book": "1CO",
+          "chapter": 16,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "1 Corinthians 16:9"
+        },
+        {
+          "book": "2CO",
+          "chapter": 2,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "2 Corinthians 2:12"
+        }
+      ]
+    },
+    "col4-n05": {
+      "marker": "e",
+      "kind": "ref",
+      "anchor": "mystery",
+      "html": "<p class=\"note-refs\">See ch. ii.; 1. 26, 22. Ep. 3. 8, 7. 1 Co. 4. 1. Mat. 13. 11. 1 Ti. 3. 16.</p>",
+      "citations": [
+        {
+          "book": "COL",
+          "chapter": 2,
+          "verses": [
+            [
+              1,
+              23
+            ]
+          ],
+          "whole": true,
+          "label": "Colossians 2"
+        },
+        {
+          "book": "COL",
+          "chapter": 1,
+          "verses": [
+            [
+              26,
+              26
+            ],
+            [
+              22,
+              22
+            ]
+          ],
+          "label": "Colossians 1:26, 22"
+        },
+        {
+          "book": "EPH",
+          "chapter": 3,
+          "verses": [
+            [
+              8,
+              8
+            ],
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Ephesians 3:8, 7"
+        },
+        {
+          "book": "1CO",
+          "chapter": 4,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "1 Corinthians 4:1"
+        },
+        {
+          "book": "MAT",
+          "chapter": 13,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Matthew 13:11"
+        },
+        {
+          "book": "1TI",
+          "chapter": 3,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "1 Timothy 3:16"
+        }
+      ]
+    },
+    "col4-n06": {
+      "marker": "g",
+      "kind": "ref",
+      "anchor": "for",
+      "html": "<p class=\"note-refs\">ch. 1. 24. 2 Ti. 1. 8. Phi. 1. 7, 13. Ep. 3. 1, 13; 6. 19, 20.</p>",
+      "citations": [
+        {
+          "book": "COL",
+          "chapter": 1,
+          "verses": [
+            [
+              24,
+              24
+            ]
+          ],
+          "label": "Colossians 1:24"
+        },
+        {
+          "book": "2TI",
+          "chapter": 1,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "2 Timothy 1:8"
+        },
+        {
+          "book": "PHP",
+          "chapter": 1,
+          "verses": [
+            [
+              7,
+              7
+            ],
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "Philippians 1:7, 13"
+        },
+        {
+          "book": "EPH",
+          "chapter": 3,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "Ephesians 3:1, 13"
+        },
+        {
+          "book": "EPH",
+          "chapter": 6,
+          "verses": [
+            [
+              19,
+              19
+            ],
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Ephesians 6:19, 20"
+        }
+      ]
+    },
+    "col4-n07": {
+      "marker": "h",
+      "kind": "ref",
+      "anchor": "as",
+      "html": "<p class=\"note-refs\">Mat. 10. 27, 28. 1 Co. 9. 16. Ep. 6. 19, 20. Ro. 1. 9, 16. 1 Co. 2. 4. 2 Co. 2. 14; 3. 12; 4. 2.</p>",
+      "citations": [
+        {
+          "book": "MAT",
+          "chapter": 10,
+          "verses": [
+            [
+              27,
+              27
+            ],
+            [
+              28,
+              28
+            ]
+          ],
+          "label": "Matthew 10:27, 28"
+        },
+        {
+          "book": "1CO",
+          "chapter": 9,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "1 Corinthians 9:16"
+        },
+        {
+          "book": "EPH",
+          "chapter": 6,
+          "verses": [
+            [
+              19,
+              19
+            ],
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Ephesians 6:19, 20"
+        },
+        {
+          "book": "ROM",
+          "chapter": 1,
+          "verses": [
+            [
+              9,
+              9
+            ],
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Romans 1:9, 16"
+        },
+        {
+          "book": "1CO",
+          "chapter": 2,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "1 Corinthians 2:4"
+        },
+        {
+          "book": "2CO",
+          "chapter": 2,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "2 Corinthians 2:14"
+        },
+        {
+          "book": "2CO",
+          "chapter": 3,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "2 Corinthians 3:12"
+        },
+        {
+          "book": "2CO",
+          "chapter": 4,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "2 Corinthians 4:2"
+        }
+      ]
+    },
+    "col4-n08": {
+      "marker": "i",
+      "kind": "ref",
+      "anchor": "Walk",
+      "html": "<p class=\"note-refs\">Ps. 90. 12. Mat. 10. 16. 1 Th. 5. 12. Ep. 5. 15, 16.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 90,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Psalms 90:12"
+        },
+        {
+          "book": "MAT",
+          "chapter": 10,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Matthew 10:16"
+        },
+        {
+          "book": "1TH",
+          "chapter": 5,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "1 Thessalonians 5:12"
+        },
+        {
+          "book": "EPH",
+          "chapter": 5,
+          "verses": [
+            [
+              15,
+              15
+            ],
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Ephesians 5:15, 16"
+        }
+      ]
+    },
+    "col4-n09": {
+      "marker": "j",
+      "kind": "ref",
+      "anchor": "Let",
+      "html": "<p class=\"note-refs\">ch. 3. 16. Ep. 4. 29. Ec. 10. 12. Lu. 4. 22. Ps. 45. 2. Pr. 10. 32. Mar. 9. 50. 1 Pe. 3. 13.</p>",
+      "citations": [
+        {
+          "book": "COL",
+          "chapter": 3,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Colossians 3:16"
+        },
+        {
+          "book": "EPH",
+          "chapter": 4,
+          "verses": [
+            [
+              29,
+              29
+            ]
+          ],
+          "label": "Ephesians 4:29"
+        },
+        {
+          "book": "ECC",
+          "chapter": 10,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Ecclesiastes 10:12"
+        },
+        {
+          "book": "LUK",
+          "chapter": 4,
+          "verses": [
+            [
+              22,
+              22
+            ]
+          ],
+          "label": "Luke 4:22"
+        },
+        {
+          "book": "PSA",
+          "chapter": 45,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Psalms 45:2"
+        },
+        {
+          "book": "PRO",
+          "chapter": 10,
+          "verses": [
+            [
+              32,
+              32
+            ]
+          ],
+          "label": "Proverbs 10:32"
+        },
+        {
+          "book": "MRK",
+          "chapter": 9,
+          "verses": [
+            [
+              50,
+              50
+            ]
+          ],
+          "label": "Mark 9:50"
+        },
+        {
+          "book": "1PE",
+          "chapter": 3,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "1 Peter 3:13"
+        }
+      ]
+    },
+    "col4-n10": {
+      "marker": "k",
+      "kind": "ref",
+      "anchor": "All",
+      "html": "<p class=\"note-refs\">See Ep. 6. 21, 22. Ac. 20. 4. 2 Ti. 4. 12.</p>",
+      "citations": [
+        {
+          "book": "EPH",
+          "chapter": 6,
+          "verses": [
+            [
+              21,
+              21
+            ],
+            [
+              22,
+              22
+            ]
+          ],
+          "label": "Ephesians 6:21, 22"
+        },
+        {
+          "book": "ACT",
+          "chapter": 20,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Acts 20:4"
+        },
+        {
+          "book": "2TI",
+          "chapter": 4,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "2 Timothy 4:12"
+        }
+      ]
+    },
+    "col4-n11": {
+      "marker": "l",
+      "kind": "ref",
+      "anchor": "a",
+      "html": "<p class=\"note-refs\">He. 13. 1. Ro. 12. 10. 1 Co. 3. 5, 9; 4. 1, 2. 2 Co. 3. 5, 6; 4. 5, 7; 6. 1–10, 20.</p>",
+      "citations": [
+        {
+          "book": "HEB",
+          "chapter": 13,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Hebrews 13:1"
+        },
+        {
+          "book": "ROM",
+          "chapter": 12,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Romans 12:10"
+        },
+        {
+          "book": "1CO",
+          "chapter": 3,
+          "verses": [
+            [
+              5,
+              5
+            ],
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "1 Corinthians 3:5, 9"
+        },
+        {
+          "book": "1CO",
+          "chapter": 4,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "1 Corinthians 4:1, 2"
+        },
+        {
+          "book": "2CO",
+          "chapter": 3,
+          "verses": [
+            [
+              5,
+              5
+            ],
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "2 Corinthians 3:5, 6"
+        },
+        {
+          "book": "2CO",
+          "chapter": 4,
+          "verses": [
+            [
+              5,
+              5
+            ],
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "2 Corinthians 4:5, 7"
+        },
+        {
+          "book": "2CO",
+          "chapter": 6,
+          "verses": [
+            [
+              1,
+              10
+            ]
+          ],
+          "label": "2 Corinthians 6:1–10, 20"
+        }
+      ]
+    },
+    "col4-n12": {
+      "marker": "n",
+      "kind": "ref",
+      "anchor": "I",
+      "html": "<p class=\"note-refs\">See Ep. 6. 22. 1 Th. 3. 2. Ro. 12. 15; 15. 1–3. Ga. 4. 19; 6. 2. 2 Co. 11. 2, 28, 29.</p>",
+      "citations": [
+        {
+          "book": "EPH",
+          "chapter": 6,
+          "verses": [
+            [
+              22,
+              22
+            ]
+          ],
+          "label": "Ephesians 6:22"
+        },
+        {
+          "book": "1TH",
+          "chapter": 3,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "1 Thessalonians 3:2"
+        },
+        {
+          "book": "ROM",
+          "chapter": 12,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Romans 12:15"
+        },
+        {
+          "book": "ROM",
+          "chapter": 15,
+          "verses": [
+            [
+              1,
+              3
+            ]
+          ],
+          "label": "Romans 15:1–3"
+        },
+        {
+          "book": "GAL",
+          "chapter": 4,
+          "verses": [
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Galatians 4:19"
+        },
+        {
+          "book": "GAL",
+          "chapter": 6,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Galatians 6:2"
+        },
+        {
+          "book": "2CO",
+          "chapter": 11,
+          "verses": [
+            [
+              2,
+              2
+            ],
+            [
+              28,
+              28
+            ],
+            [
+              29,
+              29
+            ]
+          ],
+          "label": "2 Corinthians 11:2, 28, 29"
+        }
+      ]
+    },
+    "col4-n13": {
+      "marker": "o",
+      "kind": "ref",
+      "anchor": "Onesimus",
+      "html": "<p class=\"note-refs\">Phile. 10–19. Ep. 6. 21. He. 3. 1.</p>",
+      "citations": [
+        {
+          "book": "PHM",
+          "chapter": 1,
+          "verses": [
+            [
+              10,
+              19
+            ]
+          ],
+          "label": "Philemon 1:10–19"
+        },
+        {
+          "book": "EPH",
+          "chapter": 6,
+          "verses": [
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "Ephesians 6:21"
+        },
+        {
+          "book": "HEB",
+          "chapter": 3,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Hebrews 3:1"
+        }
+      ]
+    },
+    "col4-n14": {
+      "marker": "p",
+      "kind": "ref",
+      "anchor": "Aristarchus",
+      "html": "<p class=\"note-refs\">Ac. 19. 29; 20. 4; 27. 2. Phile. 24. Ac. 12. 12, 25; 15. 37, 39. 2 Ti. 4. 11. 1 Pe. 5. 13.</p>",
+      "citations": [
+        {
+          "book": "ACT",
+          "chapter": 19,
+          "verses": [
+            [
+              29,
+              29
+            ]
+          ],
+          "label": "Acts 19:29"
+        },
+        {
+          "book": "ACT",
+          "chapter": 20,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Acts 20:4"
+        },
+        {
+          "book": "ACT",
+          "chapter": 27,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Acts 27:2"
+        },
+        {
+          "book": "PHM",
+          "chapter": 1,
+          "verses": [
+            [
+              24,
+              24
+            ]
+          ],
+          "label": "Philemon 1:24"
+        },
+        {
+          "book": "ACT",
+          "chapter": 12,
+          "verses": [
+            [
+              12,
+              12
+            ],
+            [
+              25,
+              25
+            ]
+          ],
+          "label": "Acts 12:12, 25"
+        },
+        {
+          "book": "ACT",
+          "chapter": 15,
+          "verses": [
+            [
+              37,
+              37
+            ],
+            [
+              39,
+              39
+            ]
+          ],
+          "label": "Acts 15:37, 39"
+        },
+        {
+          "book": "2TI",
+          "chapter": 4,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "2 Timothy 4:11"
+        },
+        {
+          "book": "1PE",
+          "chapter": 5,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "1 Peter 5:13"
+        }
+      ]
+    },
+    "col4-n15": {
+      "marker": "1",
+      "kind": "note",
+      "anchor": "Marcus",
+      "html": "<p><i>Marcus</i> of whom we read in Ac. 12. 12. He was son of Mary. He left Paul when on his first great missionary journey, and consequently Paul refused to take him on the second, which caused a separation between him and Barnabas. Although there is no direct proof of the fact, we may believe that Mark was the author of the second Gospel.—P.</p>",
+      "citations": [
+        {
+          "book": "ACT",
+          "chapter": 12,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Acts 12:12"
+        }
+      ]
+    },
+    "col4-n16": {
+      "marker": "q",
+      "kind": "ref",
+      "anchor": "receive",
+      "html": "<p class=\"note-refs\">Ro. 15. 7; 16. 2. 1 Co. 16. 10, 11.</p>",
+      "citations": [
+        {
+          "book": "ROM",
+          "chapter": 15,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Romans 15:7"
+        },
+        {
+          "book": "ROM",
+          "chapter": 16,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Romans 16:2"
+        },
+        {
+          "book": "1CO",
+          "chapter": 16,
+          "verses": [
+            [
+              10,
+              10
+            ],
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "1 Corinthians 16:10, 11"
+        }
+      ]
+    },
+    "col4-n17": {
+      "marker": "r",
+      "kind": "ref",
+      "anchor": "fellowworkers",
+      "html": "<p class=\"note-refs\">ver. 7. 1 Co. 3. 5, 9; 4. 12. 2 Co. 3. 6; 5. 20. Phi. 1. 14, 17.</p>",
+      "citations": [
+        {
+          "book": "COL",
+          "chapter": 4,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Colossians 4:7"
+        },
+        {
+          "book": "1CO",
+          "chapter": 3,
+          "verses": [
+            [
+              5,
+              5
+            ],
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "1 Corinthians 3:5, 9"
+        },
+        {
+          "book": "1CO",
+          "chapter": 4,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "1 Corinthians 4:12"
+        },
+        {
+          "book": "2CO",
+          "chapter": 3,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "2 Corinthians 3:6"
+        },
+        {
+          "book": "2CO",
+          "chapter": 5,
+          "verses": [
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "2 Corinthians 5:20"
+        },
+        {
+          "book": "PHP",
+          "chapter": 1,
+          "verses": [
+            [
+              14,
+              14
+            ],
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Philippians 1:14, 17"
+        }
+      ]
+    },
+    "col4-n18": {
+      "marker": "s",
+      "kind": "ref",
+      "anchor": "Epaphras",
+      "html": "<p class=\"note-refs\">ch. 1. 7. Phile. 23. ver. 7.</p>",
+      "citations": [
+        {
+          "book": "COL",
+          "chapter": 1,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Colossians 1:7"
+        },
+        {
+          "book": "PHM",
+          "chapter": 1,
+          "verses": [
+            [
+              23,
+              23
+            ]
+          ],
+          "label": "Philemon 1:23"
+        },
+        {
+          "book": "COL",
+          "chapter": 4,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Colossians 4:7"
+        }
+      ]
+    },
+    "col4-n19": {
+      "marker": "t",
+      "kind": "ref",
+      "anchor": "always",
+      "html": "<p class=\"note-refs\">Ro. 15. 30. Ja. 5. 16. Ga. 4. 19. Ep. 6. 18.</p>",
+      "citations": [
+        {
+          "book": "ROM",
+          "chapter": 15,
+          "verses": [
+            [
+              30,
+              30
+            ]
+          ],
+          "label": "Romans 15:30"
+        },
+        {
+          "book": "JAS",
+          "chapter": 5,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "James 5:16"
+        },
+        {
+          "book": "GAL",
+          "chapter": 4,
+          "verses": [
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Galatians 4:19"
+        },
+        {
+          "book": "EPH",
+          "chapter": 6,
+          "verses": [
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Ephesians 6:18"
+        }
+      ]
+    },
+    "col4-n20": {
+      "marker": "2",
+      "kind": "reading",
+      "anchor": "labouring",
+      "html": "<p>Or, <i>striving</i>.</p>",
+      "citations": []
+    },
+    "col4-n21": {
+      "marker": "u",
+      "kind": "ref",
+      "anchor": "perfect",
+      "html": "<p class=\"note-refs\">Mat. 5. 48. 1 Co. 2. 6, 15; 14. 20. 2 Co. 13. 11. Phi. 2. 15; 3. 15. ch. 1. 22, 28. He. 5. 14; 6. 1.</p>",
+      "citations": [
+        {
+          "book": "MAT",
+          "chapter": 5,
+          "verses": [
+            [
+              48,
+              48
+            ]
+          ],
+          "label": "Matthew 5:48"
+        },
+        {
+          "book": "1CO",
+          "chapter": 2,
+          "verses": [
+            [
+              6,
+              6
+            ],
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "1 Corinthians 2:6, 15"
+        },
+        {
+          "book": "1CO",
+          "chapter": 14,
+          "verses": [
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "1 Corinthians 14:20"
+        },
+        {
+          "book": "2CO",
+          "chapter": 13,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "2 Corinthians 13:11"
+        },
+        {
+          "book": "PHP",
+          "chapter": 2,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Philippians 2:15"
+        },
+        {
+          "book": "PHP",
+          "chapter": 3,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Philippians 3:15"
+        },
+        {
+          "book": "COL",
+          "chapter": 1,
+          "verses": [
+            [
+              22,
+              22
+            ],
+            [
+              28,
+              28
+            ]
+          ],
+          "label": "Colossians 1:22, 28"
+        },
+        {
+          "book": "HEB",
+          "chapter": 5,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Hebrews 5:14"
+        },
+        {
+          "book": "HEB",
+          "chapter": 6,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Hebrews 6:1"
+        }
+      ]
+    },
+    "col4-n22": {
+      "marker": "3",
+      "kind": "reading",
+      "anchor": "complete",
+      "html": "<p>Or, <i>filled</i>.</p>",
+      "citations": []
+    },
+    "col4-n23": {
+      "marker": "v",
+      "kind": "ref",
+      "anchor": "For",
+      "html": "<p class=\"note-refs\">Not Ro. 10. 2, but ver. 12; ch. 1. 28, 29.</p>",
+      "citations": [
+        {
+          "book": "ROM",
+          "chapter": 10,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Romans 10:2"
+        },
+        {
+          "book": "COL",
+          "chapter": 4,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Colossians 4:12"
+        },
+        {
+          "book": "COL",
+          "chapter": 1,
+          "verses": [
+            [
+              28,
+              28
+            ],
+            [
+              29,
+              29
+            ]
+          ],
+          "label": "Colossians 1:28, 29"
+        }
+      ]
+    },
+    "col4-n24": {
+      "marker": "x",
+      "kind": "ref",
+      "anchor": "Laodicea",
+      "html": "<p class=\"note-refs\">Re. 1. 11; 3. 14–17. ver. 15, 16.</p>",
+      "citations": [
+        {
+          "book": "REV",
+          "chapter": 1,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Revelation 1:11"
+        },
+        {
+          "book": "REV",
+          "chapter": 3,
+          "verses": [
+            [
+              14,
+              17
+            ]
+          ],
+          "label": "Revelation 3:14–17"
+        },
+        {
+          "book": "COL",
+          "chapter": 4,
+          "verses": [
+            [
+              15,
+              15
+            ],
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Colossians 4:15, 16"
+        }
+      ]
+    },
+    "col4-n25": {
+      "marker": "y",
+      "kind": "ref",
+      "anchor": "Luke",
+      "html": "<p class=\"note-refs\">Lu. 1. 3. Ac. 1. 1. 2 Ti. 4. 10, 11. Phile. 24.</p>",
+      "citations": [
+        {
+          "book": "LUK",
+          "chapter": 1,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Luke 1:3"
+        },
+        {
+          "book": "ACT",
+          "chapter": 1,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Acts 1:1"
+        },
+        {
+          "book": "2TI",
+          "chapter": 4,
+          "verses": [
+            [
+              10,
+              10
+            ],
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "2 Timothy 4:10, 11"
+        },
+        {
+          "book": "PHM",
+          "chapter": 1,
+          "verses": [
+            [
+              24,
+              24
+            ]
+          ],
+          "label": "Philemon 1:24"
+        }
+      ]
+    },
+    "col4-n26": {
+      "marker": "4",
+      "kind": "note",
+      "anchor": "physician",
+      "html": "<p><i>Luke</i> the evangelist is doubtless the person meant. It is strange that two of the evangelists were thus with Paul during his imprisonment at Rome.—P.</p>",
+      "citations": []
+    },
+    "col4-n27": {
+      "marker": "z",
+      "kind": "ref",
+      "anchor": "the",
+      "html": "<p class=\"note-refs\">Ro. 16. 5. 1 Co. 16. 19. Phile. 2.</p>",
+      "citations": [
+        {
+          "book": "ROM",
+          "chapter": 16,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Romans 16:5"
+        },
+        {
+          "book": "1CO",
+          "chapter": 16,
+          "verses": [
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "1 Corinthians 16:19"
+        },
+        {
+          "book": "PHM",
+          "chapter": 1,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Philemon 1:2"
+        }
+      ]
+    },
+    "col4-n28": {
+      "marker": "a",
+      "kind": "ref",
+      "anchor": "cause",
+      "html": "<p class=\"note-refs\">1 Th. 5. 27.</p>",
+      "citations": [
+        {
+          "book": "1TH",
+          "chapter": 5,
+          "verses": [
+            [
+              27,
+              27
+            ]
+          ],
+          "label": "1 Thessalonians 5:27"
+        }
+      ]
+    },
+    "col4-n29": {
+      "marker": "b",
+      "kind": "ref",
+      "anchor": "Archippus",
+      "html": "<p class=\"note-refs\">Phile. 2.</p>",
+      "citations": [
+        {
+          "book": "PHM",
+          "chapter": 1,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Philemon 1:2"
+        }
+      ]
+    },
+    "col4-n30": {
+      "marker": "c",
+      "kind": "ref",
+      "anchor": "Take",
+      "html": "<p class=\"note-refs\">1 Co. 4. 1, 2. 1 Ti. 4. 6, 12–16; 6. 20. 2 Ti. 2. 2, 3, 15, 22–26; 4. 2, 5. ch. 1. 25, 28, 29. Ro. 15. 27. Ac. 20. 18–35; 14. 26. Lu. 9. 62.</p>",
+      "citations": [
+        {
+          "book": "1CO",
+          "chapter": 4,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "1 Corinthians 4:1, 2"
+        },
+        {
+          "book": "1TI",
+          "chapter": 4,
+          "verses": [
+            [
+              6,
+              6
+            ],
+            [
+              12,
+              16
+            ]
+          ],
+          "label": "1 Timothy 4:6, 12–16"
+        },
+        {
+          "book": "1TI",
+          "chapter": 6,
+          "verses": [
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "1 Timothy 6:20"
+        },
+        {
+          "book": "2TI",
+          "chapter": 2,
+          "verses": [
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              15,
+              15
+            ],
+            [
+              22,
+              26
+            ]
+          ],
+          "label": "2 Timothy 2:2, 3, 15, 22–26"
+        },
+        {
+          "book": "2TI",
+          "chapter": 4,
+          "verses": [
+            [
+              2,
+              2
+            ],
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "2 Timothy 4:2, 5"
+        },
+        {
+          "book": "COL",
+          "chapter": 1,
+          "verses": [
+            [
+              25,
+              25
+            ],
+            [
+              28,
+              28
+            ],
+            [
+              29,
+              29
+            ]
+          ],
+          "label": "Colossians 1:25, 28, 29"
+        },
+        {
+          "book": "ROM",
+          "chapter": 15,
+          "verses": [
+            [
+              27,
+              27
+            ]
+          ],
+          "label": "Romans 15:27"
+        },
+        {
+          "book": "ACT",
+          "chapter": 20,
+          "verses": [
+            [
+              18,
+              35
+            ]
+          ],
+          "label": "Acts 20:18–35"
+        },
+        {
+          "book": "ACT",
+          "chapter": 14,
+          "verses": [
+            [
+              26,
+              26
+            ]
+          ],
+          "label": "Acts 14:26"
+        },
+        {
+          "book": "LUK",
+          "chapter": 9,
+          "verses": [
+            [
+              62,
+              62
+            ]
+          ],
+          "label": "Luke 9:62"
+        }
+      ]
+    },
+    "col4-n31": {
+      "marker": "d",
+      "kind": "ref",
+      "anchor": "by",
+      "html": "<p class=\"note-refs\">1 Co. 16. 21. 2 Th. 3. 17.</p>",
+      "citations": [
+        {
+          "book": "1CO",
+          "chapter": 16,
+          "verses": [
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "1 Corinthians 16:21"
+        },
+        {
+          "book": "2TH",
+          "chapter": 3,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "2 Thessalonians 3:17"
+        }
+      ]
+    },
+    "col4-n32": {
+      "marker": "5",
+      "kind": "note",
+      "anchor": "Paul",
+      "html": "<p>Paul employed an amanuensis, but generally added an autograph blessing and salutation. This he knew would give external authority to the epistles, and cause them to be regarded with more reverence.—P.</p>",
+      "citations": []
+    },
+    "col4-n33": {
+      "marker": "e",
+      "kind": "ref",
+      "anchor": "Remember",
+      "html": "<p class=\"note-refs\">He. 13. 3, 25. Ro. 12. 15; 15. 30. 2 Ti. 1. 8.</p>",
+      "citations": [
+        {
+          "book": "HEB",
+          "chapter": 13,
+          "verses": [
+            [
+              3,
+              3
+            ],
+            [
+              25,
+              25
+            ]
+          ],
+          "label": "Hebrews 13:3, 25"
+        },
+        {
+          "book": "ROM",
+          "chapter": 12,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Romans 12:15"
+        },
+        {
+          "book": "ROM",
+          "chapter": 15,
+          "verses": [
+            [
+              30,
+              30
+            ]
+          ],
+          "label": "Romans 15:30"
+        },
+        {
+          "book": "2TI",
+          "chapter": 1,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "2 Timothy 1:8"
+        }
+      ]
+    },
+    "col4-n34": {
+      "marker": "g",
+      "kind": "ref",
+      "anchor": "Grace",
+      "html": "<p class=\"note-refs\">Ro. 16. 20, 24. 2 Co. 13. 14. Phi. 4. 23. 1 Th. 5. 28. 2 Th. 3. 18. 1 Ti. 6. 21. 2 Ti. 4. 22. Tit. 3. 15. Phile. 25. He. 13. 25. Re. 22. 21.</p>",
+      "citations": [
+        {
+          "book": "ROM",
+          "chapter": 16,
+          "verses": [
+            [
+              20,
+              20
+            ],
+            [
+              24,
+              24
+            ]
+          ],
+          "label": "Romans 16:20, 24"
+        },
+        {
+          "book": "2CO",
+          "chapter": 13,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "2 Corinthians 13:14"
+        },
+        {
+          "book": "PHP",
+          "chapter": 4,
+          "verses": [
+            [
+              23,
+              23
+            ]
+          ],
+          "label": "Philippians 4:23"
+        },
+        {
+          "book": "1TH",
+          "chapter": 5,
+          "verses": [
+            [
+              28,
+              28
+            ]
+          ],
+          "label": "1 Thessalonians 5:28"
+        },
+        {
+          "book": "2TH",
+          "chapter": 3,
+          "verses": [
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "2 Thessalonians 3:18"
+        },
+        {
+          "book": "1TI",
+          "chapter": 6,
+          "verses": [
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "1 Timothy 6:21"
+        },
+        {
+          "book": "2TI",
+          "chapter": 4,
+          "verses": [
+            [
+              22,
+              22
+            ]
+          ],
+          "label": "2 Timothy 4:22"
+        },
+        {
+          "book": "TIT",
+          "chapter": 3,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Titus 3:15"
+        },
+        {
+          "book": "PHM",
+          "chapter": 1,
+          "verses": [
+            [
+              25,
+              25
+            ]
+          ],
+          "label": "Philemon 1:25"
+        },
+        {
+          "book": "HEB",
+          "chapter": 13,
+          "verses": [
+            [
+              25,
+              25
+            ]
+          ],
+          "label": "Hebrews 13:25"
+        },
+        {
+          "book": "REV",
+          "chapter": 22,
+          "verses": [
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "Revelation 22:21"
+        }
+      ]
+    }
+  },
+  "verseCommentary": {
+    "title": "CHAPTER IV.",
+    "items": [
+      {
+        "heading": "Ver. 1–18.",
+        "paragraphs": [
+          "Ver. 1. And as servants ought to obey their masters in all lawful things, so ye Christian masters ought to deal justly and equitably with them, allowing them proper work, provision, and wages, and giving them proper reproofs or encouragements in their work, knowing that ye yourselves serve the Lord Jesus Christ, and must give an account of your treatment of servants, as well as of every part of your conduct, to him who now inspects, and will hereafter judge and reward you. 2. But to return to general exhortations, let all of you daily, at set seasons, in secret, private, or public prayer to God, in the name of Christ, plead for his blessings—temporal, spiritual, or eternal. Watch for special calls of Providence and needful assistances of spiritual influence, to make you ever ready, fervent, and persevering in prayer; and watch against all hindrances of it, or deadness or wandering in it. And let all your supplications for mercies be joined with grateful praises and cheerful thanksgivings for what ye have received or expect. 3. And in all your addresses to God earnestly plead with him that I and my fellow-labourers in the ministry may be favoured with extensive opportunities and abilities to preach the gospel in a right manner, and with remarkable success, and to lay open the deep things, and exhibit and offer the unsearchable riches of Christ (for doing of which I am now a prisoner in bonds); 4. That, as far as Providence shall grant me opportunities, I may be eminently assisted in declaring the whole counsel of God with a proper frame of spirit, and in a duly free, extensive, and plain manner. 5. And let the whole of your conversation toward your unbelieving neighbours be managed with such Christian skill, circumspection, and prudence that ye may not be defiled by them, or encourage them in sin; but may, by your example, win them to Christ. In this manner improve and extend every opportunity of doing your proper duty, and doing good to them. 6. And let your speech be always such as proceeds from the grace of God in your heart, and as may recommend his free favour to others, and promote in them a gracious temper, that thereby ye may know how to give a reason of your hope with all modesty, meekness, and wisdom; and how to answer scrupulous doubts, serious inquiries, and captious cavillings relative to any point of Christian faith, duty, or experience which may be proposed to you.—7. As to my outward circumstances and inward comforts, Tychicus, my beloved fellow-Christian and faithful minister of Christ, who brings you this letter, will fully inform you. 8. And being desirous to know how matters in religion stand with you, I have ordered him to make a thorough inquiry, and inform me of them—while he comforts you by his good counsels, and his informations of God’s kindness to me. 9. He and Onesimus your countryman, who is now a noted convert to Christ, and comes along with him, will inform you fully of everything important about this place. 10, 11. Aristarchus, the Macedonian, who endangered his life for my sake, and is now my fellow-prisoner; and John Mark, nephew to Barnabas, my dear old colleague in apostolic labours (whom, if he come to you, I hope ye will respectfully receive, according to the recommendations he hath received); and Joshua Justus—the only three Jewish preachers who have here assisted me in propagating the gospel, and comforted me under my sufferings,—send you their heartiest wishes of temporal and spiritual blessings. 12–14. Epaphras, your fellow-citizen, who spends much of his time in earnest wrestlings with God in prayer, that ye may continue steadfast in the faith, be fully instructed in and eminently conformed to the will of God, and who manifests an uncommon concern for your present and eternal happiness, and your neighbours in Laodicea and Hierapolis; Luke, the beloved physician and evangelist; and Demas,—send you their Christian respects. 15. Present my cordial love to your brethren at Laodicea; and particularly to Nymphas, and his regular, holy, and religious family, or other Christians who meet at his house for public worship. 16. And when ye have, in a proper and public manner, read this letter among yourselves, let an exact copy of it be sent to and read in like manner by the church in Laodicea; and let the letter from the Laodiceans be also publicly read among you. 17. And as ye are surrounded with subtle enemies who seek to pervert you, entreat and respectfully admonish Archippus, under a deep sense of the excellent nature, design, and importance of his ministerial work, to lay out himself to his utmost in the authority and strength of Jesus Christ, and for his glory, to fulfil the duties of his office with all wisdom, diligence, faithfulness, and perseverance; explaining, confirming, vindicating, and enforcing the great doctrines of revelation, in exemplifying them in his own conduct, in reproving sin and confuting error, and in every other thing in his power, for the furtherance of the gospel in the conversion of sinners, and the edification and comfort of saints. 18. To conclude in my usual manner, I send you, in my own handwriting, my hearty respects, wishing that the full favour of God, with all the precious manifestations and effects thereof, may abound towards you. This I heartily desire and hope for; and that my letter may have the greater weight with you, and render you the more earnest in prayer for me, remember that I am suffering, with patience and cheerfulness, in bonds, for preaching the gospel to you Gentiles."
+        ]
+      },
+      {
+        "heading": "Ver. 1.",
+        "paragraphs": [
+          "Ver. 1. The ‘servants’ here spoken of were bond-servants or slaves, wherefore the apostle is the more careful to commend them both to justice and equity—principles that could not long be in exercise until slavery would first change its character, and then cease to exist. C."
+        ]
+      },
+      {
+        "heading": "Ver. 3.",
+        "paragraphs": [
+          "Ver. 3. A door of utterance—acceptable capacity and favourable opportunity of preaching the gospel. C."
+        ]
+      },
+      {
+        "heading": "Ver. 6.",
+        "paragraphs": [
+          "Ver. 6. With grace—courteous, respectful, free from all rudeness real or affected.—Seasoned with salt—commingled with such wisdom as would render it agreeable to the intellectual taste, worthy of being preserved in memory, thought of, and repeated—even as salt seasons food, and preserves it from putrefaction.—That ye may know, &c. That having your thoughts in a state of preservation and readiness, and your minds habituated to a respectful and agreeable, because sincere and humble, manner of address, you may be able to reply to the learned or unlearned, the rich or the poor. C."
+        ]
+      },
+      {
+        "heading": "Ver. 9.",
+        "paragraphs": [
+          "Ver. 9. Onesimus had been Philemon’s slave (see Phile.), and is most probably sent as a free man, as the best practical and living commentary on the apostle’s directions for masters. C."
+        ]
+      },
+      {
+        "heading": "Ver. 11.",
+        "paragraphs": [
+          "Ver. 11. These only. It is worthy of remark that Paul had now but five fellow-soldiers at Rome; and yet, let none ‘despise the day of small things;’ for these were the leaders of that army that finally subdued that gigantic heathen empire.—Note, Among the millions of an unconverted world, let the ministers of Christ never despond; God, who encouraged Gideon to assail and conquer Midian with a reduced army, is able to conquer the whole kingdom of darkness by whatever handful he may please to commission. C."
+        ]
+      },
+      {
+        "heading": "Ver. 16.",
+        "paragraphs": [
+          "Ver. 16. The epistle from Laodicea. Some suppose this to refer to a lost epistle; but this is gratuitous and unauthorized. Some think it to refer to 1 Ti.; others, to the epistle to the Ephesians left by Tychicus on his way to Colosse. What epistle it was is unknown, and conjecture is useless. The record, however, is most valuable, as it inculcates the duty of reading the apostolic writings. C."
+        ]
+      }
+    ]
+  },
+  "reflections": {
+    "title": "Chapter IV. Reflections.",
+    "paragraphs": [
+      "With great equity, mildness, and mercy ought masters to treat their servants, in the view of God’s authority over them, and of their accounting to him. Great is the necessity of fervent and persevering prayer for fellow-Christians, and especially for ministers—that they may preach the gospel with proper wisdom, courage, and success. And much wisdom and grace are necessary to make Christians improve their time, and order their speech to the honour of Jesus Christ and the edification of their neighbours. Much mutual esteem of one another, and fervent wrestlings for the church; great sympathy towards the distressed; courtesy to all men, especially the saints; and studious care to fulfil their ministry in the Lord—ought to prevail in every minister of Christ. And earnest care to vie with one another in every grace and duty, and to edify one another in love, and even to render their pastors duly diligent and faithful, ought to take place among all Christian professors."
+    ],
+    "continues": false
+  },
+  "bookConclusion": {
+    "title": "CONCLUDING REMARKS ON THE EPISTLE TO THE COLOSSIANS.",
+    "paragraphs": [
+      "There is a considerable similarity between the epistles to the Ephesians, the Philippians, and the Colossians; so that they may be most advantageously read as mutual commentaries. The Epistle to the Colossians has in it, however, several particulars that are not referred to in the others. Among these the most prominent are, the germinant doctrines of angel-worship, and acts of voluntary austerity and will-worship, which were subsequently matured by the popedom of Rome;—which voluntary austerities, in penances, pilgrimages, and such like, ‘have indeed a show of wisdom and humility, and neglecting of the body;’ but have in reality sprung from that ignorance which has rejected, even as the Jews rejected, ‘the righteousness of God,’ Ro. 10. 3; which will-worship has superseded the all-prevailing intercession of Christ, by conjoining with him apostles, saints, and angels, all exalted to be objects of confidence, not only without, but in defiance of, the divine commandment, Mat. 4. 10. Thus early did the enemy begin to sow the tares where even the hands of apostles had sown the wheat! And, no doubt, they will be permitted by a wise and merciful Providence to ‘grow together until the harvest,’ when the tares of false doctrine and evil practices shall be separated, and the wheat of truth and holiness shall be gathered for the garner of the Lord, Mat. 3. 12; 13. 25. C."
+    ]
+  },
+  "prev": 3,
+  "next": null,
+  "source": {
+    "pages": "426-427"
+  }
+}

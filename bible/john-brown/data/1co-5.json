@@ -1,0 +1,1313 @@
+{
+  "book": "1 Corinthians",
+  "bookCode": "1CO",
+  "chapter": 5,
+  "chapterLabel": "V",
+  "title": "1 Corinthians 5",
+  "summary": "<b>1</b> The incestuous person <b>6</b> is cause rather of shame unto them, than of rejoicing. <b>7</b> The old leaven is to be purged out. <b>10</b> Heinous offenders are to be shunned and avoided.",
+  "verses": [
+    {
+      "n": 1,
+      "html": "It is reported commonly <em class=\"supplied\">that there is</em> fornication among you, and [[1co5-n01]]such fornication as is not so much as named among the Gentiles, that one should have his father’s wife."
+    },
+    {
+      "n": 2,
+      "html": "And[[1co5-n02]] ye are puffed up,[[1co5-n03]] and have not rather mourned, that he that hath done this deed might be taken away from among you."
+    },
+    {
+      "n": 3,
+      "html": "For[[1co5-n04]] I verily, as absent in body, but present in spirit, have judged[[1co5-n05]] already, as though I were present, <em class=\"supplied\">concerning</em> him that hath so done this deed;"
+    },
+    {
+      "n": 4,
+      "html": "In[[1co5-n06]] the name of our Lord Jesus Christ, when ye are gathered together, and my spirit, with the power of our Lord Jesus Christ,[[1co5-n07]]"
+    },
+    {
+      "n": 5,
+      "html": "To[[1co5-n08]] deliver such an one unto Satan for the destruction of the flesh, that the spirit may be saved in the day of the Lord Jesus."
+    },
+    {
+      "n": 6,
+      "html": "Your[[1co5-n09]] glorying <em class=\"supplied\">is</em> not good. Know ye not that [[1co5-n10]]a little leaven leaveneth the whole lump?"
+    },
+    {
+      "n": 7,
+      "html": "Purge[[1co5-n11]] out therefore the old leaven, that ye may be a new lump, as ye are unleavened.[[1co5-n12]] For[[1co5-n13]] even Christ our passover is sacrificed[[1co5-n14]] for us:"
+    },
+    {
+      "n": 8,
+      "html": "Therefore let us keep the feast,[[1co5-n15]] not[[1co5-n16]] with old leaven, neither with the leaven of malice and wickedness; but with the unleavened <em class=\"supplied\">bread</em> of sincerity and truth."
+    },
+    {
+      "n": 9,
+      "html": "I wrote unto you in an epistle [[1co5-n17]]not to company with fornicators:"
+    },
+    {
+      "n": 10,
+      "html": "Yet[[1co5-n18]] not altogether with the fornicators of this world, or with the covetous, or extortioners, or with idolaters; for then must ye needs go out of the world."
+    },
+    {
+      "n": 11,
+      "html": "But now I have written unto you [[1co5-n19]]not to keep company, if any man that is called a brother be a fornicator, or covetous, or an idolater, or a railer, or a drunkard, or an extortioner; with such an one no not to eat.[[1co5-n20]]"
+    },
+    {
+      "n": 12,
+      "html": "For what have I to do to judge [[1co5-n21]]them also that are without? do not ye judge [[1co5-n22]]them that are within?[[1co5-n23]]"
+    },
+    {
+      "n": 13,
+      "html": "But them that are without [[1co5-n24]]God judgeth. Therefore [[1co5-n25]]put away from among yourselves that wicked person."
+    }
+  ],
+  "notes": {
+    "1co5-n01": {
+      "marker": "a",
+      "kind": "ref",
+      "anchor": "such",
+      "html": "<p class=\"note-refs\">Ep. 5. 3. Le. 18. 8. De. 22. 30; 27. 20.</p>",
+      "citations": [
+        {
+          "book": "EPH",
+          "chapter": 5,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Ephesians 5:3"
+        },
+        {
+          "book": "LEV",
+          "chapter": 18,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Leviticus 18:8"
+        },
+        {
+          "book": "DEU",
+          "chapter": 22,
+          "verses": [
+            [
+              30,
+              30
+            ]
+          ],
+          "label": "Deuteronomy 22:30"
+        },
+        {
+          "book": "DEU",
+          "chapter": 27,
+          "verses": [
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Deuteronomy 27:20"
+        }
+      ]
+    },
+    "1co5-n02": {
+      "marker": "b",
+      "kind": "ref",
+      "anchor": "And",
+      "html": "<p class=\"note-refs\">ch. 4. 8, 18. Le. 20. 11. 2 Co. 7. 7, 10; 12. 21. Ga. 5. 10, 12.</p>",
+      "citations": [
+        {
+          "book": "1CO",
+          "chapter": 4,
+          "verses": [
+            [
+              8,
+              8
+            ],
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "1 Corinthians 4:8, 18"
+        },
+        {
+          "book": "LEV",
+          "chapter": 20,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Leviticus 20:11"
+        },
+        {
+          "book": "2CO",
+          "chapter": 7,
+          "verses": [
+            [
+              7,
+              7
+            ],
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "2 Corinthians 7:7, 10"
+        },
+        {
+          "book": "2CO",
+          "chapter": 12,
+          "verses": [
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "2 Corinthians 12:21"
+        },
+        {
+          "book": "GAL",
+          "chapter": 5,
+          "verses": [
+            [
+              10,
+              10
+            ],
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Galatians 5:10, 12"
+        }
+      ]
+    },
+    "1co5-n03": {
+      "marker": "1",
+      "kind": "note",
+      "anchor": "up",
+      "html": "<p><i>Ye are puffed up</i> by a proud estimate of your gifts, privileges, and powers, ch. 3. 18; ‘and have not mourned’ over a fallen brother, nor been ashamed of your own neglect.—C.</p>",
+      "citations": [
+        {
+          "book": "1CO",
+          "chapter": 3,
+          "verses": [
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "1 Corinthians 3:18"
+        }
+      ]
+    },
+    "1co5-n04": {
+      "marker": "c",
+      "kind": "ref",
+      "anchor": "For",
+      "html": "<p class=\"note-refs\">Col. 2. 5. ver. 5. 2 Ki. 5. 26.</p>",
+      "citations": [
+        {
+          "book": "COL",
+          "chapter": 2,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Colossians 2:5"
+        },
+        {
+          "book": "1CO",
+          "chapter": 5,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "1 Corinthians 5:5"
+        },
+        {
+          "book": "2KI",
+          "chapter": 5,
+          "verses": [
+            [
+              26,
+              26
+            ]
+          ],
+          "label": "2 Kings 5:26"
+        }
+      ]
+    },
+    "1co5-n05": {
+      "marker": "2",
+      "kind": "reading",
+      "anchor": "judged",
+      "html": "<p>Or, <i>determined</i>.</p>",
+      "citations": []
+    },
+    "1co5-n06": {
+      "marker": "d",
+      "kind": "ref",
+      "anchor": "In",
+      "html": "<p class=\"note-refs\">Mat. 16. 19; 18. 18; 28. 18. Jn. 20. 23. 2 Co. 2. 9, 10.</p>",
+      "citations": [
+        {
+          "book": "MAT",
+          "chapter": 16,
+          "verses": [
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Matthew 16:19"
+        },
+        {
+          "book": "MAT",
+          "chapter": 18,
+          "verses": [
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Matthew 18:18"
+        },
+        {
+          "book": "MAT",
+          "chapter": 28,
+          "verses": [
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Matthew 28:18"
+        },
+        {
+          "book": "JHN",
+          "chapter": 20,
+          "verses": [
+            [
+              23,
+              23
+            ]
+          ],
+          "label": "John 20:23"
+        },
+        {
+          "book": "2CO",
+          "chapter": 2,
+          "verses": [
+            [
+              9,
+              9
+            ],
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "2 Corinthians 2:9, 10"
+        }
+      ]
+    },
+    "1co5-n07": {
+      "marker": "3",
+      "kind": "note",
+      "anchor": "Christ",
+      "html": "<p>The latter part of this verse is to be understood as a parenthesis:—‘In the name of our Lord Jesus Christ (when ye and my spirit are gathered together with the power of our Lord Jesus), to deliver,’ &amp;c. The apostle speaks as their spiritual father and guide, as if he were really present in their assembly, endowed with the power of Christ—the power of the keys—to give a true sentence in this case.—P.</p>",
+      "citations": []
+    },
+    "1co5-n08": {
+      "marker": "e",
+      "kind": "ref",
+      "anchor": "To",
+      "html": "<p class=\"note-refs\">1 Ti. 1. 20. 2 Co. 2. 7; 10. 6, 8; 13. 9. ver. 7, 13; ch. 11. 32.</p>",
+      "citations": [
+        {
+          "book": "1TI",
+          "chapter": 1,
+          "verses": [
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "1 Timothy 1:20"
+        },
+        {
+          "book": "2CO",
+          "chapter": 2,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "2 Corinthians 2:7"
+        },
+        {
+          "book": "2CO",
+          "chapter": 10,
+          "verses": [
+            [
+              6,
+              6
+            ],
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "2 Corinthians 10:6, 8"
+        },
+        {
+          "book": "2CO",
+          "chapter": 13,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "2 Corinthians 13:9"
+        },
+        {
+          "book": "1CO",
+          "chapter": 5,
+          "verses": [
+            [
+              7,
+              7
+            ],
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "1 Corinthians 5:7, 13"
+        },
+        {
+          "book": "1CO",
+          "chapter": 11,
+          "verses": [
+            [
+              32,
+              32
+            ]
+          ],
+          "label": "1 Corinthians 11:32"
+        }
+      ]
+    },
+    "1co5-n09": {
+      "marker": "g",
+      "kind": "ref",
+      "anchor": "Your",
+      "html": "<p class=\"note-refs\">ch. 3. 21; 4. 18, 19. Ja. 4. 16.</p>",
+      "citations": [
+        {
+          "book": "1CO",
+          "chapter": 3,
+          "verses": [
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "1 Corinthians 3:21"
+        },
+        {
+          "book": "1CO",
+          "chapter": 4,
+          "verses": [
+            [
+              18,
+              18
+            ],
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "1 Corinthians 4:18, 19"
+        },
+        {
+          "book": "JAS",
+          "chapter": 4,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "James 4:16"
+        }
+      ]
+    },
+    "1co5-n10": {
+      "marker": "h",
+      "kind": "ref",
+      "anchor": "a",
+      "html": "<p class=\"note-refs\">Lu. 13. 21. Ga. 5. 9. ch. 15. 33. 2 Ti. 2. 17.</p>",
+      "citations": [
+        {
+          "book": "LUK",
+          "chapter": 13,
+          "verses": [
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "Luke 13:21"
+        },
+        {
+          "book": "GAL",
+          "chapter": 5,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Galatians 5:9"
+        },
+        {
+          "book": "1CO",
+          "chapter": 15,
+          "verses": [
+            [
+              33,
+              33
+            ]
+          ],
+          "label": "1 Corinthians 15:33"
+        },
+        {
+          "book": "2TI",
+          "chapter": 2,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "2 Timothy 2:17"
+        }
+      ]
+    },
+    "1co5-n11": {
+      "marker": "i",
+      "kind": "ref",
+      "anchor": "Purge",
+      "html": "<p class=\"note-refs\">ver. 5, 13. Ep. 4. 22. Col. 3. 5, 9, 10. Ex. 12. 15; 13. 6, 7.</p>",
+      "citations": [
+        {
+          "book": "1CO",
+          "chapter": 5,
+          "verses": [
+            [
+              5,
+              5
+            ],
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "1 Corinthians 5:5, 13"
+        },
+        {
+          "book": "EPH",
+          "chapter": 4,
+          "verses": [
+            [
+              22,
+              22
+            ]
+          ],
+          "label": "Ephesians 4:22"
+        },
+        {
+          "book": "COL",
+          "chapter": 3,
+          "verses": [
+            [
+              5,
+              5
+            ],
+            [
+              9,
+              9
+            ],
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Colossians 3:5, 9, 10"
+        },
+        {
+          "book": "EXO",
+          "chapter": 12,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Exodus 12:15"
+        },
+        {
+          "book": "EXO",
+          "chapter": 13,
+          "verses": [
+            [
+              6,
+              6
+            ],
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Exodus 13:6, 7"
+        }
+      ]
+    },
+    "1co5-n12": {
+      "marker": "4",
+      "kind": "note",
+      "anchor": "unleavened",
+      "html": "<p><i>As ye are (yet) unleavened</i>—the leaven of sinful indulgence being as yet only beside you, not commingled with you in principle or practice.—C.</p>",
+      "citations": []
+    },
+    "1co5-n13": {
+      "marker": "j",
+      "kind": "ref",
+      "anchor": "For",
+      "html": "<p class=\"note-refs\">Ex. 12. 5, 6. De. 16. 2. Is. 53. 7, 10. Jn. 1. 29, 36. Ac. 8. 32, 35. ch. 15. 3, 4. 1 Pe. 1. 19, 20. Re. 5. 6, 9, 12.</p>",
+      "citations": [
+        {
+          "book": "EXO",
+          "chapter": 12,
+          "verses": [
+            [
+              5,
+              5
+            ],
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Exodus 12:5, 6"
+        },
+        {
+          "book": "DEU",
+          "chapter": 16,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Deuteronomy 16:2"
+        },
+        {
+          "book": "ISA",
+          "chapter": 53,
+          "verses": [
+            [
+              7,
+              7
+            ],
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Isaiah 53:7, 10"
+        },
+        {
+          "book": "JHN",
+          "chapter": 1,
+          "verses": [
+            [
+              29,
+              29
+            ],
+            [
+              36,
+              36
+            ]
+          ],
+          "label": "John 1:29, 36"
+        },
+        {
+          "book": "ACT",
+          "chapter": 8,
+          "verses": [
+            [
+              32,
+              32
+            ],
+            [
+              35,
+              35
+            ]
+          ],
+          "label": "Acts 8:32, 35"
+        },
+        {
+          "book": "1CO",
+          "chapter": 15,
+          "verses": [
+            [
+              3,
+              3
+            ],
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "1 Corinthians 15:3, 4"
+        },
+        {
+          "book": "1PE",
+          "chapter": 1,
+          "verses": [
+            [
+              19,
+              19
+            ],
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "1 Peter 1:19, 20"
+        },
+        {
+          "book": "REV",
+          "chapter": 5,
+          "verses": [
+            [
+              6,
+              6
+            ],
+            [
+              9,
+              9
+            ],
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Revelation 5:6, 9, 12"
+        }
+      ]
+    },
+    "1co5-n14": {
+      "marker": "5",
+      "kind": "reading",
+      "anchor": "sacrificed",
+      "html": "<p>Or, <i>is slain</i>.</p>",
+      "citations": []
+    },
+    "1co5-n15": {
+      "marker": "6",
+      "kind": "reading",
+      "anchor": "feast",
+      "html": "<p>Or, <i>holy day</i>.</p>",
+      "citations": []
+    },
+    "1co5-n16": {
+      "marker": "k",
+      "kind": "ref",
+      "anchor": "not",
+      "html": "<p class=\"note-refs\">Ex. xii.; 13. 6. De. xvi. Le. 23. 6. Mat. 16. 12. Ja. 1. 21. 1 Pe. 2. 1, 2.</p>",
+      "citations": [
+        {
+          "book": "EXO",
+          "chapter": 12,
+          "verses": [
+            [
+              1,
+              51
+            ]
+          ],
+          "whole": true,
+          "label": "Exodus 12"
+        },
+        {
+          "book": "EXO",
+          "chapter": 13,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Exodus 13:6"
+        },
+        {
+          "book": "DEU",
+          "chapter": 16,
+          "verses": [
+            [
+              1,
+              22
+            ]
+          ],
+          "whole": true,
+          "label": "Deuteronomy 16"
+        },
+        {
+          "book": "LEV",
+          "chapter": 23,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Leviticus 23:6"
+        },
+        {
+          "book": "MAT",
+          "chapter": 16,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Matthew 16:12"
+        },
+        {
+          "book": "JAS",
+          "chapter": 1,
+          "verses": [
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "James 1:21"
+        },
+        {
+          "book": "1PE",
+          "chapter": 2,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "1 Peter 2:1, 2"
+        }
+      ]
+    },
+    "1co5-n17": {
+      "marker": "l",
+      "kind": "ref",
+      "anchor": "not",
+      "html": "<p class=\"note-refs\">Ro. 16. 17. Ep. 5. 7, 11. 2 Th. 3. 6, 14. 2 Co. 6. 14. ver. 2, 7, 13. Ps. 1. 1.</p>",
+      "citations": [
+        {
+          "book": "ROM",
+          "chapter": 16,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Romans 16:17"
+        },
+        {
+          "book": "EPH",
+          "chapter": 5,
+          "verses": [
+            [
+              7,
+              7
+            ],
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Ephesians 5:7, 11"
+        },
+        {
+          "book": "2TH",
+          "chapter": 3,
+          "verses": [
+            [
+              6,
+              6
+            ],
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "2 Thessalonians 3:6, 14"
+        },
+        {
+          "book": "2CO",
+          "chapter": 6,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "2 Corinthians 6:14"
+        },
+        {
+          "book": "1CO",
+          "chapter": 5,
+          "verses": [
+            [
+              2,
+              2
+            ],
+            [
+              7,
+              7
+            ],
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "1 Corinthians 5:2, 7, 13"
+        },
+        {
+          "book": "PSA",
+          "chapter": 1,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Psalms 1:1"
+        }
+      ]
+    },
+    "1co5-n18": {
+      "marker": "n",
+      "kind": "ref",
+      "anchor": "Yet",
+      "html": "<p class=\"note-refs\">ch. 10. 27; 12. 2. Ep. 2. 3; 4. 17. 1 Pe. 4. 3. 1 Jn. 5. 19. Jn. 17. 15.</p>",
+      "citations": [
+        {
+          "book": "1CO",
+          "chapter": 10,
+          "verses": [
+            [
+              27,
+              27
+            ]
+          ],
+          "label": "1 Corinthians 10:27"
+        },
+        {
+          "book": "1CO",
+          "chapter": 12,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "1 Corinthians 12:2"
+        },
+        {
+          "book": "EPH",
+          "chapter": 2,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Ephesians 2:3"
+        },
+        {
+          "book": "EPH",
+          "chapter": 4,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Ephesians 4:17"
+        },
+        {
+          "book": "1PE",
+          "chapter": 4,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "1 Peter 4:3"
+        },
+        {
+          "book": "1JN",
+          "chapter": 5,
+          "verses": [
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "1 John 5:19"
+        },
+        {
+          "book": "JHN",
+          "chapter": 17,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "John 17:15"
+        }
+      ]
+    },
+    "1co5-n19": {
+      "marker": "o",
+      "kind": "ref",
+      "anchor": "not",
+      "html": "<p class=\"note-refs\">Ps. 101. 5. Mat. 18. 17. Ro. 16. 17. 2 Th. 3. 6, 14. 2 Jn. 10.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 101,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Psalms 101:5"
+        },
+        {
+          "book": "MAT",
+          "chapter": 18,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Matthew 18:17"
+        },
+        {
+          "book": "ROM",
+          "chapter": 16,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Romans 16:17"
+        },
+        {
+          "book": "2TH",
+          "chapter": 3,
+          "verses": [
+            [
+              6,
+              6
+            ],
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "2 Thessalonians 3:6, 14"
+        },
+        {
+          "book": "2JN",
+          "chapter": 1,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "2 John 1:10"
+        }
+      ]
+    },
+    "1co5-n20": {
+      "marker": "7",
+      "kind": "note",
+      "anchor": "eat",
+      "html": "<p>Neither to visit and ‘eat’ with him at his own table, nor invite him to yours, nor, out of choice, to consort with him in any public feast; much less to join in communion with him at the table of the Lord.—C.</p>",
+      "citations": []
+    },
+    "1co5-n21": {
+      "marker": "p",
+      "kind": "ref",
+      "anchor": "them",
+      "html": "<p class=\"note-refs\">Mar. 4. 11. 1 Th. 4. 12. 1 Ti. 3. 7. Col. 4. 5.</p>",
+      "citations": [
+        {
+          "book": "MRK",
+          "chapter": 4,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Mark 4:11"
+        },
+        {
+          "book": "1TH",
+          "chapter": 4,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "1 Thessalonians 4:12"
+        },
+        {
+          "book": "1TI",
+          "chapter": 3,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "1 Timothy 3:7"
+        },
+        {
+          "book": "COL",
+          "chapter": 4,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Colossians 4:5"
+        }
+      ]
+    },
+    "1co5-n22": {
+      "marker": "q",
+      "kind": "ref",
+      "anchor": "them",
+      "html": "<p class=\"note-refs\">ch. 6. 2–4. He. 3. 1.</p>",
+      "citations": [
+        {
+          "book": "1CO",
+          "chapter": 6,
+          "verses": [
+            [
+              2,
+              4
+            ]
+          ],
+          "label": "1 Corinthians 6:2–4"
+        },
+        {
+          "book": "HEB",
+          "chapter": 3,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Hebrews 3:1"
+        }
+      ]
+    },
+    "1co5-n23": {
+      "marker": "8",
+      "kind": "note",
+      "anchor": "within",
+      "html": "<p>From which it is evident that the power of discipline—either in admission, continuance, or exclusion of members—is native, inherent, and essential in the apostolic church; and absolutely inalienable, because, as a derivative and limited commission, it is placed on the same basis with the original authority of God himself. See ver. 13.—C.</p>",
+      "citations": [
+        {
+          "book": "1CO",
+          "chapter": 5,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "1 Corinthians 5:13"
+        }
+      ]
+    },
+    "1co5-n24": {
+      "marker": "r",
+      "kind": "ref",
+      "anchor": "God",
+      "html": "<p class=\"note-refs\">Ex. 20. 7. He. 13. 4.</p>",
+      "citations": [
+        {
+          "book": "EXO",
+          "chapter": 20,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Exodus 20:7"
+        },
+        {
+          "book": "HEB",
+          "chapter": 13,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Hebrews 13:4"
+        }
+      ]
+    },
+    "1co5-n25": {
+      "marker": "s",
+      "kind": "ref",
+      "anchor": "put",
+      "html": "<p class=\"note-refs\">De. 13. 7; 17. 7; 21. 21; 22. 21–24. Nu. 5. 2. Mat. 18. 17.</p>",
+      "citations": [
+        {
+          "book": "DEU",
+          "chapter": 13,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Deuteronomy 13:7"
+        },
+        {
+          "book": "DEU",
+          "chapter": 17,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Deuteronomy 17:7"
+        },
+        {
+          "book": "DEU",
+          "chapter": 21,
+          "verses": [
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "Deuteronomy 21:21"
+        },
+        {
+          "book": "DEU",
+          "chapter": 22,
+          "verses": [
+            [
+              21,
+              24
+            ]
+          ],
+          "label": "Deuteronomy 22:21–24"
+        },
+        {
+          "book": "NUM",
+          "chapter": 5,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Numbers 5:2"
+        },
+        {
+          "book": "MAT",
+          "chapter": 18,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Matthew 18:17"
+        }
+      ]
+    }
+  },
+  "reflections": {
+    "title": "Chapter V. Reflections.",
+    "paragraphs": [
+      "It is very shameful to hear of such scandalous enormities among Christians as even heathens would be ashamed of. And highly unbecoming when professors, for the sake of party attachments or great gifts, are puffed up rather than humbled and mourning under such awful events. Flagrant and obstinate sinners must be solemnly cast out from the Christian church, that their souls may be recovered, and the honour of Christ and the purity of his church preserved. For how inconsistent is it for those who were saved by and live upon a crucified Saviour to indulge themselves in unholiness of heart and life! And extremely infectious are scandals if they be not seasonably censured and restrained. Very awful is an excommunication from the church, inflicted in the name of and ratified by Jesus Christ the supreme Judge. And happy or terrible are its effects as men are duly affected with it. Heinous and highly aggravated are the iniquities of professed Christians; they render them more detestable and infectious than the very heathens. With conscientious care should all Christians forbear familiar converse with such scandalous professors, in order to render them sensible of their sins. And church-officers ought to proceed with the greatest prudence in their censures with respect to their subjects, manner, and end. But thrice happy will it be when we shall be no more plagued with wicked persons, lusts, or practices."
+    ],
+    "continues": false
+  },
+  "prev": 4,
+  "next": 6,
+  "source": {
+    "pages": "351-352"
+  },
+  "verseCommentary": {
+    "title": "CHAPTER V.",
+    "items": [
+      {
+        "heading": "Ver. 1–13.",
+        "paragraphs": [
+          "Ver. 1, 2. I must now mention some particular offences among you; and first, it is publicly reported, to the great scandal of your holy religion, that one of your members lives in the most shocking incest with his own stepmother—a form of whoredom detested by, and scarcely known among, civilized heathens; and, nevertheless, many of you, puffed up with a conceit of your gifts and attainments, have overlooked, if not boasted of him, instead of being deeply concerned for the dishonour hereby done to Christ, the disgrace brought upon his church, and the hurt done to the soul of the offender and of others, and of being careful to have such an infamous sinner removed from your holy communion. 3. Therefore, though I am not personally present to direct or influence your procedure, yet being earnestly desirous of your true honour and welfare, under the special direction of the Holy Ghost, I have considered and determined how this base scandal ought to be censured. 4, 5. That ye whom Jesus Christ hath made spiritual rulers in his church, should, as a court constituted in his name, and after solemn prayer for his direction and assistance, with my hearty approbation, in his name and authority, as the great institutor and ratifier of the sentence, fully excommunicate this notorious offender from all fellowship with the visible church, and deliver him back into the visible kingdom of the devil, as one who has no manifest claim to the promises of the new covenant—in order that, by the blessing of God on this awful sentence, his prevailing corruptions may be mortified and subdued, and he, through fear, grief, and shame, brought to such repentance and reformation as may issue in his solemn acquittal and salvation in the last judgment. 6. Your glorying in such a person, be his gifts and attainments what they will, or in your own spiritual gifts, or the prosperity of your church, is extremely sinful and dangerous. Know ye not that a single instance of scandal or manifest error connived at tends to corrupt the minds and practices of others, and to infect and defile the whole church? 7. In imitation of the Jews, who purge their houses from leaven at their passover, labour not only to purge out corrupt affections from your own hearts, but to cleanse the church from scandalous persons and sins, in honour of Jesus Christ, who offered himself as an atoning sacrifice to God, in order that his people might be cleansed from all iniquity, and rendered zealous of good works. 8. Let us therefore lead our whole life on earth, and particularly celebrate the New Testament festival of his supper, without sinful fellowship with notorious offenders, or indulgence of corrupt affections, envy, malice, or the like; but with integrity and godly simplicity, and a real love to the brethren, according to the truth of the gospel. 9. Being absent, I have in this epistolary manner warned you to abstain from all familiar intercourse with persons addicted to whoredom, as thereby ye would harden them in their sins, and they would tempt you to follow their detestable example. 10. Yet I mean not that you should have no dealings with heathens who live in whoredom, manifest covetousness, extortion, or idolatry; for then it would be necessary for you to leave this world, which is everywhere filled with such. 11. But I insist that if any of your professed Christian brethren be chargeable with uncleanness, or be inordinate lovers of money, or join in idolatrous worship, or be given to wrathful, abusive, and opprobrious language, or be lovers of much drinking, or intoxicated with liquor, or given to take advantage of others by excessive rents or prices, ye carefully avoid all voluntary familiarity with them at common meals, and especially partaking with them at the Lord’s table. 12. For I, as a minister of Christ, have no power to prohibit such converse as the civil offices, secular affairs, and relations of life call you to; nor have ye power to judge and censure any offenders but such as are of your own spiritual society. 13. Those flagitious sinners who are not in church-fellowship with us must be left to the righteous judgment and wrath of God; but be ye careful to exclude this incestuous member from your church-fellowship, and from all familiar and chosen conversation."
+        ]
+      },
+      {
+        "heading": "Ver. 5.",
+        "paragraphs": [
+          "Satan being ‘the god of this world,’ 2 Co. 4. 4, to deliver any one to Satan is simply to eject him from the church, and send him out to the world from whence he came.—For the destruction of the flesh. Not for the infliction of disease, but for the destruction of the fleshly appetites, that the ‘outcast’ may be made sensible of his sin, grieve for the loss of his old friends in the church, become ashamed of his new associates in the world, and so, through godly sorrow, be led to repentance and salvation. C."
+        ]
+      }
+    ]
+  }
+}

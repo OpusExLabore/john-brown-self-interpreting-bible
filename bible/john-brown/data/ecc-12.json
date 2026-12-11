@@ -1,0 +1,1517 @@
+{
+  "book": "Ecclesiastes",
+  "bookCode": "ECC",
+  "chapter": 12,
+  "chapterLabel": "XII",
+  "title": "Ecclesiastes 12",
+  "summary": "<b>1</b> The Creator is to be remembered in due time. <b>8</b> The Preacher’s care to edify. <b>13</b> Man’s chief concern is to fear God, and obey his laws.",
+  "verses": [
+    {
+      "n": 1,
+      "html": "Remember[[ecc12-n01]] now[[ecc12-n02]] thy [[ecc12-n03]]Creator[[ecc12-n04]] in the days of thy youth, while [[ecc12-n05]]the evil days come not, nor the years draw nigh, when thou shalt say, I have no pleasure[[ecc12-n06]] in them;"
+    },
+    {
+      "n": 2,
+      "html": "While the sun, or the light, or the moon, or the stars, be not darkened,[[ecc12-n07]] nor the clouds[[ecc12-n08]] return after the rain:[[ecc12-n09]]"
+    },
+    {
+      "n": 3,
+      "html": "In the day when the keepers of the [[ecc12-n10]]house shall tremble, and the strong men shall bow themselves, and the grinders cease because they are few,[[ecc12-n11]] and [[ecc12-n12]]those that look out of the windows be darkened,"
+    },
+    {
+      "n": 4,
+      "html": "And [[ecc12-n13]]the doors shall be shut in the streets, when the sound of the grinding is low, and he shall rise up at the voice of the bird, [[ecc12-n14]]and all the daughters of musick shall be brought low;[[ecc12-n15]]"
+    },
+    {
+      "n": 5,
+      "html": "Also <em class=\"supplied\">when</em> they shall be afraid of <em class=\"supplied\">that which is</em> high, and fears <em class=\"supplied\">shall be</em> in the way, and [[ecc12-n16]]the almond tree shall flourish, and the grasshopper shall be a burden, and desire shall fail: because man goeth to [[ecc12-n17]]his long home, and the mourners go about the streets:"
+    },
+    {
+      "n": 6,
+      "html": "Or ever the silver cord be loosed, or the golden bowl be broken, or the pitcher be broken at the fountain, or the wheel broken at the cistern.[[ecc12-n18]]"
+    },
+    {
+      "n": 7,
+      "html": "Then[[ecc12-n19]] shall the dust return to the earth as it was: and the spirit shall return unto God [[ecc12-n20]]who gave it."
+    },
+    {
+      "n": 8,
+      "html": "Vanity[[ecc12-n21]] of vanities, saith the preacher; all <em class=\"supplied\">is</em> vanity."
+    },
+    {
+      "n": 9,
+      "html": "And moreover, because the preacher was wise,[[ecc12-n22]] he still taught the people knowledge; yea, he gave good heed, and sought out, <em class=\"supplied\">and</em> [[ecc12-n23]]set in order many proverbs."
+    },
+    {
+      "n": 10,
+      "html": "The preacher sought to find [[ecc12-n24]]out [[ecc12-n25]]acceptable[[ecc12-n26]] words: and <em class=\"supplied\">that which was</em> written <em class=\"supplied\">was</em> upright, <em class=\"supplied\">even</em> words of truth."
+    },
+    {
+      "n": 11,
+      "html": "The[[ecc12-n27]] words of the wise <em class=\"supplied\">are</em> as goads, and as nails fastened[[ecc12-n28]] <em class=\"supplied\">by</em> the masters of assemblies, <em class=\"supplied\">which</em> are given from [[ecc12-n29]]one shepherd.[[ecc12-n30]]"
+    },
+    {
+      "n": 12,
+      "html": "And further, by [[ecc12-n31]]these, my son, be admonished: of making many books <em class=\"supplied\">there is</em> no end; and much study[[ecc12-n32]] <em class=\"supplied\">is</em> a weariness of the flesh."
+    },
+    {
+      "n": 13,
+      "html": "Let us hear the conclusion of the whole [[ecc12-n33]]matter: [[ecc12-n34]]Fear God, and keep his commandments: for this <em class=\"supplied\">is</em> the whole <em class=\"supplied\">duty</em> of man.[[ecc12-n35]]"
+    },
+    {
+      "n": 14,
+      "html": "For [[ecc12-n36]]God shall bring every work into judgment, with every secret thing, whether <em class=\"supplied\">it be</em> good, or whether <em class=\"supplied\">it be</em> evil."
+    }
+  ],
+  "notes": {
+    "ecc12-n01": {
+      "marker": "1",
+      "kind": "note",
+      "anchor": "Remember",
+      "html": "<p>Youth is the time when memory is most susceptible and most improvable, and the Spirit therefore specially stirs up this faculty.—C.</p>",
+      "citations": []
+    },
+    "ecc12-n02": {
+      "marker": "a",
+      "kind": "ref",
+      "anchor": "now",
+      "html": "<p class=\"note-refs\">Is. 26. 8. Pr. 22. 6. Job 22. 21. 2 Ch. 34. 2, 3. 2 Ti. 3. 15. La. 3. 26–29. Le. 2. 14.</p>",
+      "citations": [
+        {
+          "book": "ISA",
+          "chapter": 26,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Isaiah 26:8"
+        },
+        {
+          "book": "PRO",
+          "chapter": 22,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Proverbs 22:6"
+        },
+        {
+          "book": "JOB",
+          "chapter": 22,
+          "verses": [
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "Job 22:21"
+        },
+        {
+          "book": "2CH",
+          "chapter": 34,
+          "verses": [
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "2 Chronicles 34:2, 3"
+        },
+        {
+          "book": "2TI",
+          "chapter": 3,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "2 Timothy 3:15"
+        },
+        {
+          "book": "LAM",
+          "chapter": 3,
+          "verses": [
+            [
+              26,
+              29
+            ]
+          ],
+          "label": "Lamentations 3:26–29"
+        },
+        {
+          "book": "LEV",
+          "chapter": 2,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Leviticus 2:14"
+        }
+      ]
+    },
+    "ecc12-n03": {
+      "marker": "2",
+      "kind": "reading",
+      "anchor": "Creator",
+      "html": "<p>Heb. <i>Creators</i>, Job 35. 10. Ps. 149. 2. Is. 54. 5.</p>",
+      "citations": [
+        {
+          "book": "JOB",
+          "chapter": 35,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Job 35:10"
+        },
+        {
+          "book": "PSA",
+          "chapter": 149,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Psalms 149:2"
+        },
+        {
+          "book": "ISA",
+          "chapter": 54,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Isaiah 54:5"
+        }
+      ]
+    },
+    "ecc12-n04": {
+      "marker": "3",
+      "kind": "note",
+      "anchor": "Creator",
+      "html": "<p>Many MSS. give this word plural; but many of high authority give the singular.—C.</p>",
+      "citations": []
+    },
+    "ecc12-n05": {
+      "marker": "b",
+      "kind": "ref",
+      "anchor": "the",
+      "html": "<p class=\"note-refs\">Ho. 9. 7. ch. 11. 8. Ps. 90. 10. 2 Sa. 19. 35.</p>",
+      "citations": [
+        {
+          "book": "HOS",
+          "chapter": 9,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Hosea 9:7"
+        },
+        {
+          "book": "ECC",
+          "chapter": 11,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Ecclesiastes 11:8"
+        },
+        {
+          "book": "PSA",
+          "chapter": 90,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Psalms 90:10"
+        },
+        {
+          "book": "2SA",
+          "chapter": 19,
+          "verses": [
+            [
+              35,
+              35
+            ]
+          ],
+          "label": "2 Samuel 19:35"
+        }
+      ]
+    },
+    "ecc12-n06": {
+      "marker": "4",
+      "kind": "note",
+      "anchor": "pleasure",
+      "html": "<p>It is not said, ‘I have no pleasure,’ for the old often enjoy the highest pleasure; but, ‘I have no pleasure in them,’ that is in the days of old age (as such), but in the believing hopes of immortality and glory.—C.</p>",
+      "citations": []
+    },
+    "ecc12-n07": {
+      "marker": "5",
+      "kind": "note",
+      "anchor": "darkened",
+      "html": "<p>Not darkened in the sky, but darkened to the old man by the increasing infirmities of his own eyes.—C.</p>",
+      "citations": []
+    },
+    "ecc12-n08": {
+      "marker": "6",
+      "kind": "note",
+      "anchor": "clouds",
+      "html": "<p>One infirmity follows another.</p>",
+      "citations": []
+    },
+    "ecc12-n09": {
+      "marker": "7",
+      "kind": "note",
+      "anchor": "rain",
+      "html": "<p>As rain does not exhaust the clouds, neither does one disease of the old prevent the speedy approach of another.—C.</p>",
+      "citations": []
+    },
+    "ecc12-n10": {
+      "marker": "c",
+      "kind": "ref",
+      "anchor": "house",
+      "html": "<p class=\"note-refs\">Job 4. 19. 2 Co. 5. 1.</p>",
+      "citations": [
+        {
+          "book": "JOB",
+          "chapter": 4,
+          "verses": [
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Job 4:19"
+        },
+        {
+          "book": "2CO",
+          "chapter": 5,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "2 Corinthians 5:1"
+        }
+      ]
+    },
+    "ecc12-n11": {
+      "marker": "8",
+      "kind": "reading",
+      "anchor": "few",
+      "html": "<p>Or, <i>the teeth or grinders fail, because they grind little</i>.</p>",
+      "citations": []
+    },
+    "ecc12-n12": {
+      "marker": "d",
+      "kind": "ref",
+      "anchor": "those",
+      "html": "<p class=\"note-refs\">Ge. 27. 1.</p>",
+      "citations": [
+        {
+          "book": "GEN",
+          "chapter": 27,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Genesis 27:1"
+        }
+      ]
+    },
+    "ecc12-n13": {
+      "marker": "e",
+      "kind": "ref",
+      "anchor": "the",
+      "html": "<p class=\"note-refs\">Ps. 141. 3. Mi. 7. 5.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 141,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Psalms 141:3"
+        },
+        {
+          "book": "MIC",
+          "chapter": 7,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Micah 7:5"
+        }
+      ]
+    },
+    "ecc12-n14": {
+      "marker": "g",
+      "kind": "ref",
+      "anchor": "and",
+      "html": "<p class=\"note-refs\">2 Sa. 19. 36.</p>",
+      "citations": [
+        {
+          "book": "2SA",
+          "chapter": 19,
+          "verses": [
+            [
+              36,
+              36
+            ]
+          ],
+          "label": "2 Samuel 19:36"
+        }
+      ]
+    },
+    "ecc12-n15": {
+      "marker": "9",
+      "kind": "note",
+      "anchor": "low",
+      "html": "<p><i>Doors shall be shut.</i> The mouth seldom opened for speech or food. <i>Daughters of music</i>—the power of the lungs, and the modulating and articulating powers of the organs of voice.—C.</p>",
+      "citations": []
+    },
+    "ecc12-n16": {
+      "marker": "h",
+      "kind": "ref",
+      "anchor": "the",
+      "html": "<p class=\"note-refs\">Je. 1. 11, 12. Pr. 16. 31. Le. 19. 32.</p>",
+      "citations": [
+        {
+          "book": "JER",
+          "chapter": 1,
+          "verses": [
+            [
+              11,
+              11
+            ],
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Jeremiah 1:11, 12"
+        },
+        {
+          "book": "PRO",
+          "chapter": 16,
+          "verses": [
+            [
+              31,
+              31
+            ]
+          ],
+          "label": "Proverbs 16:31"
+        },
+        {
+          "book": "LEV",
+          "chapter": 19,
+          "verses": [
+            [
+              32,
+              32
+            ]
+          ],
+          "label": "Leviticus 19:32"
+        }
+      ]
+    },
+    "ecc12-n17": {
+      "marker": "i",
+      "kind": "ref",
+      "anchor": "his",
+      "html": "<p class=\"note-refs\">Job 30. 23; 17. 13. Ps. 89. 48; 49. 7–10. He. 9. 27. Ge. 50. 3, 10. Je. 9. 17–20.</p>",
+      "citations": [
+        {
+          "book": "JOB",
+          "chapter": 30,
+          "verses": [
+            [
+              23,
+              23
+            ]
+          ],
+          "label": "Job 30:23"
+        },
+        {
+          "book": "JOB",
+          "chapter": 17,
+          "verses": [
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "Job 17:13"
+        },
+        {
+          "book": "PSA",
+          "chapter": 89,
+          "verses": [
+            [
+              48,
+              48
+            ]
+          ],
+          "label": "Psalms 89:48"
+        },
+        {
+          "book": "PSA",
+          "chapter": 49,
+          "verses": [
+            [
+              7,
+              10
+            ]
+          ],
+          "label": "Psalms 49:7–10"
+        },
+        {
+          "book": "HEB",
+          "chapter": 9,
+          "verses": [
+            [
+              27,
+              27
+            ]
+          ],
+          "label": "Hebrews 9:27"
+        },
+        {
+          "book": "GEN",
+          "chapter": 50,
+          "verses": [
+            [
+              3,
+              3
+            ],
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Genesis 50:3, 10"
+        },
+        {
+          "book": "JER",
+          "chapter": 9,
+          "verses": [
+            [
+              17,
+              20
+            ]
+          ],
+          "label": "Jeremiah 9:17–20"
+        }
+      ]
+    },
+    "ecc12-n18": {
+      "marker": "1",
+      "kind": "note",
+      "anchor": "cistern",
+      "html": "<p>A description of the circulation of the blood and nervous structure and energy.—C.</p>",
+      "citations": []
+    },
+    "ecc12-n19": {
+      "marker": "j",
+      "kind": "ref",
+      "anchor": "Then",
+      "html": "<p class=\"note-refs\">Ge. 3. 19; 18. 27. Job 4. 19; 30. 19. Ps. 146. 4. He. 9. 27. Is. 57. 2. Phi. 1. 23. 2 Co. 5. 8. Jn. 14. 2.</p>",
+      "citations": [
+        {
+          "book": "GEN",
+          "chapter": 3,
+          "verses": [
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Genesis 3:19"
+        },
+        {
+          "book": "GEN",
+          "chapter": 18,
+          "verses": [
+            [
+              27,
+              27
+            ]
+          ],
+          "label": "Genesis 18:27"
+        },
+        {
+          "book": "JOB",
+          "chapter": 4,
+          "verses": [
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Job 4:19"
+        },
+        {
+          "book": "JOB",
+          "chapter": 30,
+          "verses": [
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Job 30:19"
+        },
+        {
+          "book": "PSA",
+          "chapter": 146,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Psalms 146:4"
+        },
+        {
+          "book": "HEB",
+          "chapter": 9,
+          "verses": [
+            [
+              27,
+              27
+            ]
+          ],
+          "label": "Hebrews 9:27"
+        },
+        {
+          "book": "ISA",
+          "chapter": 57,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Isaiah 57:2"
+        },
+        {
+          "book": "PHP",
+          "chapter": 1,
+          "verses": [
+            [
+              23,
+              23
+            ]
+          ],
+          "label": "Philippians 1:23"
+        },
+        {
+          "book": "2CO",
+          "chapter": 5,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "2 Corinthians 5:8"
+        },
+        {
+          "book": "JHN",
+          "chapter": 14,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "John 14:2"
+        }
+      ]
+    },
+    "ecc12-n20": {
+      "marker": "k",
+      "kind": "ref",
+      "anchor": "who",
+      "html": "<p class=\"note-refs\">Ge. 2. 7. Is. 57. 16. Nu. 16. 22; 27. 16. Job 34. 14. Zec. 12. 1. He. 12. 9.</p>",
+      "citations": [
+        {
+          "book": "GEN",
+          "chapter": 2,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Genesis 2:7"
+        },
+        {
+          "book": "ISA",
+          "chapter": 57,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Isaiah 57:16"
+        },
+        {
+          "book": "NUM",
+          "chapter": 16,
+          "verses": [
+            [
+              22,
+              22
+            ]
+          ],
+          "label": "Numbers 16:22"
+        },
+        {
+          "book": "NUM",
+          "chapter": 27,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Numbers 27:16"
+        },
+        {
+          "book": "JOB",
+          "chapter": 34,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Job 34:14"
+        },
+        {
+          "book": "ZEC",
+          "chapter": 12,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Zechariah 12:1"
+        },
+        {
+          "book": "HEB",
+          "chapter": 12,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Hebrews 12:9"
+        }
+      ]
+    },
+    "ecc12-n21": {
+      "marker": "l",
+      "kind": "ref",
+      "anchor": "Vanity",
+      "html": "<p class=\"note-refs\">ch. 1. 2, 14, 17; 2. 1, 11, 15, 17, 23, 26; 4. 4, 8, 16; 5. 7, 10; 6. 2, 9; 8. 10, 14. Ps. 62. 9.</p>",
+      "citations": [
+        {
+          "book": "ECC",
+          "chapter": 1,
+          "verses": [
+            [
+              2,
+              2
+            ],
+            [
+              14,
+              14
+            ],
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Ecclesiastes 1:2, 14, 17"
+        },
+        {
+          "book": "ECC",
+          "chapter": 2,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              11,
+              11
+            ],
+            [
+              15,
+              15
+            ],
+            [
+              17,
+              17
+            ],
+            [
+              23,
+              23
+            ],
+            [
+              26,
+              26
+            ]
+          ],
+          "label": "Ecclesiastes 2:1, 11, 15, 17, 23, 26"
+        },
+        {
+          "book": "ECC",
+          "chapter": 4,
+          "verses": [
+            [
+              4,
+              4
+            ],
+            [
+              8,
+              8
+            ],
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Ecclesiastes 4:4, 8, 16"
+        },
+        {
+          "book": "ECC",
+          "chapter": 5,
+          "verses": [
+            [
+              7,
+              7
+            ],
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Ecclesiastes 5:7, 10"
+        },
+        {
+          "book": "ECC",
+          "chapter": 6,
+          "verses": [
+            [
+              2,
+              2
+            ],
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Ecclesiastes 6:2, 9"
+        },
+        {
+          "book": "ECC",
+          "chapter": 8,
+          "verses": [
+            [
+              10,
+              10
+            ],
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Ecclesiastes 8:10, 14"
+        },
+        {
+          "book": "PSA",
+          "chapter": 62,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Psalms 62:9"
+        }
+      ]
+    },
+    "ecc12-n22": {
+      "marker": "2",
+      "kind": "reading",
+      "anchor": "wise",
+      "html": "<p>Or, <i>the more wise the Preacher was, &amp;c. ch.i.–xii.</i></p>",
+      "citations": [
+        {
+          "book": "ECC",
+          "chapter": 12,
+          "verses": [
+            [
+              1,
+              14
+            ]
+          ],
+          "whole": true,
+          "label": "Ecclesiastes 12"
+        }
+      ]
+    },
+    "ecc12-n23": {
+      "marker": "n",
+      "kind": "ref",
+      "anchor": "set",
+      "html": "<p class=\"note-refs\">1 Ki. 4. 32. Pr. 1. 1; 10. 1; 25. 1.</p>",
+      "citations": [
+        {
+          "book": "1KI",
+          "chapter": 4,
+          "verses": [
+            [
+              32,
+              32
+            ]
+          ],
+          "label": "1 Kings 4:32"
+        },
+        {
+          "book": "PRO",
+          "chapter": 1,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Proverbs 1:1"
+        },
+        {
+          "book": "PRO",
+          "chapter": 10,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Proverbs 10:1"
+        },
+        {
+          "book": "PRO",
+          "chapter": 25,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Proverbs 25:1"
+        }
+      ]
+    },
+    "ecc12-n24": {
+      "marker": "o",
+      "kind": "ref",
+      "anchor": "out",
+      "html": "<p class=\"note-refs\">Pr. 1. 1–6; 8. 6; 22. 22. 1 Ti. 1. 15.</p>",
+      "citations": [
+        {
+          "book": "PRO",
+          "chapter": 1,
+          "verses": [
+            [
+              1,
+              6
+            ]
+          ],
+          "label": "Proverbs 1:1–6"
+        },
+        {
+          "book": "PRO",
+          "chapter": 8,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Proverbs 8:6"
+        },
+        {
+          "book": "PRO",
+          "chapter": 22,
+          "verses": [
+            [
+              22,
+              22
+            ]
+          ],
+          "label": "Proverbs 22:22"
+        },
+        {
+          "book": "1TI",
+          "chapter": 1,
+          "verses": [
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "1 Timothy 1:15"
+        }
+      ]
+    },
+    "ecc12-n25": {
+      "marker": "3",
+      "kind": "reading",
+      "anchor": "acceptable",
+      "html": "<p>Heb. <i>words of delight</i>.</p>",
+      "citations": []
+    },
+    "ecc12-n26": {
+      "marker": "4",
+      "kind": "note",
+      "anchor": "acceptable",
+      "html": "<p><i>Acceptable</i>, because intelligible and instructive.—C.</p>",
+      "citations": []
+    },
+    "ecc12-n27": {
+      "marker": "p",
+      "kind": "ref",
+      "anchor": "The",
+      "html": "<p class=\"note-refs\">Je. 23. 28. Mat. 3. 7. Ac. 2. 37. Jn. 6. 63. 1 Co. 2. 4, 13. 2 Co. 10. 4. He. 4. 12.</p>",
+      "citations": [
+        {
+          "book": "JER",
+          "chapter": 23,
+          "verses": [
+            [
+              28,
+              28
+            ]
+          ],
+          "label": "Jeremiah 23:28"
+        },
+        {
+          "book": "MAT",
+          "chapter": 3,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Matthew 3:7"
+        },
+        {
+          "book": "ACT",
+          "chapter": 2,
+          "verses": [
+            [
+              37,
+              37
+            ]
+          ],
+          "label": "Acts 2:37"
+        },
+        {
+          "book": "JHN",
+          "chapter": 6,
+          "verses": [
+            [
+              63,
+              63
+            ]
+          ],
+          "label": "John 6:63"
+        },
+        {
+          "book": "1CO",
+          "chapter": 2,
+          "verses": [
+            [
+              4,
+              4
+            ],
+            [
+              13,
+              13
+            ]
+          ],
+          "label": "1 Corinthians 2:4, 13"
+        },
+        {
+          "book": "2CO",
+          "chapter": 10,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "2 Corinthians 10:4"
+        },
+        {
+          "book": "HEB",
+          "chapter": 4,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Hebrews 4:12"
+        }
+      ]
+    },
+    "ecc12-n28": {
+      "marker": "5",
+      "kind": "note",
+      "anchor": "fastened",
+      "html": "<p><i>Fastened</i> in the memory and conscience.—C.</p>",
+      "citations": []
+    },
+    "ecc12-n29": {
+      "marker": "q",
+      "kind": "ref",
+      "anchor": "one",
+      "html": "<p class=\"note-refs\">Jn. 10. 18. 1 Pe. 2. 25; 5. 4. Mat. 28. 20. He. 13. 20.</p>",
+      "citations": [
+        {
+          "book": "JHN",
+          "chapter": 10,
+          "verses": [
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "John 10:18"
+        },
+        {
+          "book": "1PE",
+          "chapter": 2,
+          "verses": [
+            [
+              25,
+              25
+            ]
+          ],
+          "label": "1 Peter 2:25"
+        },
+        {
+          "book": "1PE",
+          "chapter": 5,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "1 Peter 5:4"
+        },
+        {
+          "book": "MAT",
+          "chapter": 28,
+          "verses": [
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Matthew 28:20"
+        },
+        {
+          "book": "HEB",
+          "chapter": 13,
+          "verses": [
+            [
+              20,
+              20
+            ]
+          ],
+          "label": "Hebrews 13:20"
+        }
+      ]
+    },
+    "ecc12-n30": {
+      "marker": "6",
+      "kind": "note",
+      "anchor": "shepherd",
+      "html": "<p><i>One Shepherd</i>. Christ the Lord, Ps. 23. 1. Jn. 10. 11.—C.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 23,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Psalms 23:1"
+        },
+        {
+          "book": "JHN",
+          "chapter": 10,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "John 10:11"
+        }
+      ]
+    },
+    "ecc12-n31": {
+      "marker": "r",
+      "kind": "ref",
+      "anchor": "these",
+      "html": "<p class=\"note-refs\">ver. 11. Jn. 5. 39. 2 Pe. 1. 19, 21. Lu. 16. 29.</p>",
+      "citations": [
+        {
+          "book": "ECC",
+          "chapter": 12,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Ecclesiastes 12:11"
+        },
+        {
+          "book": "JHN",
+          "chapter": 5,
+          "verses": [
+            [
+              39,
+              39
+            ]
+          ],
+          "label": "John 5:39"
+        },
+        {
+          "book": "2PE",
+          "chapter": 1,
+          "verses": [
+            [
+              19,
+              19
+            ],
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "2 Peter 1:19, 21"
+        },
+        {
+          "book": "LUK",
+          "chapter": 16,
+          "verses": [
+            [
+              29,
+              29
+            ]
+          ],
+          "label": "Luke 16:29"
+        }
+      ]
+    },
+    "ecc12-n32": {
+      "marker": "7",
+      "kind": "reading",
+      "anchor": "study",
+      "html": "<p>Or, <i>reading</i></p>",
+      "citations": []
+    },
+    "ecc12-n33": {
+      "marker": "8",
+      "kind": "reading",
+      "anchor": "matter",
+      "html": "<p>Or, <i>The end of the matter, even all that hath been heard, is</i>.</p>",
+      "citations": []
+    },
+    "ecc12-n34": {
+      "marker": "s",
+      "kind": "ref",
+      "anchor": "Fear",
+      "html": "<p class=\"note-refs\">De. 6. 2; 10. 12. 1 Jn. 3. 22, 23. Pr. 1. 7, 33; 23. 17.</p>",
+      "citations": [
+        {
+          "book": "DEU",
+          "chapter": 6,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Deuteronomy 6:2"
+        },
+        {
+          "book": "DEU",
+          "chapter": 10,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Deuteronomy 10:12"
+        },
+        {
+          "book": "1JN",
+          "chapter": 3,
+          "verses": [
+            [
+              22,
+              22
+            ],
+            [
+              23,
+              23
+            ]
+          ],
+          "label": "1 John 3:22, 23"
+        },
+        {
+          "book": "PRO",
+          "chapter": 1,
+          "verses": [
+            [
+              7,
+              7
+            ],
+            [
+              33,
+              33
+            ]
+          ],
+          "label": "Proverbs 1:7, 33"
+        },
+        {
+          "book": "PRO",
+          "chapter": 23,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Proverbs 23:17"
+        }
+      ]
+    },
+    "ecc12-n35": {
+      "marker": "9",
+      "kind": "note",
+      "anchor": "man",
+      "html": "<p><i>This is the whole of man</i>. The whole end of his creation, the whole dignity and happiness of his being.—C.</p>",
+      "citations": []
+    },
+    "ecc12-n36": {
+      "marker": "t",
+      "kind": "ref",
+      "anchor": "God",
+      "html": "<p class=\"note-refs\">Ro. 2. 16; 14. 10. 1 Co. 4. 5. 2 Co. 5. 10. Jn. 5. 29. Lu. 12. 2. Mat. 25. 31. Ac. 17. 31. Re. 20. 12.</p>",
+      "citations": [
+        {
+          "book": "ROM",
+          "chapter": 2,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Romans 2:16"
+        },
+        {
+          "book": "ROM",
+          "chapter": 14,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Romans 14:10"
+        },
+        {
+          "book": "1CO",
+          "chapter": 4,
+          "verses": [
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "1 Corinthians 4:5"
+        },
+        {
+          "book": "2CO",
+          "chapter": 5,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "2 Corinthians 5:10"
+        },
+        {
+          "book": "JHN",
+          "chapter": 5,
+          "verses": [
+            [
+              29,
+              29
+            ]
+          ],
+          "label": "John 5:29"
+        },
+        {
+          "book": "LUK",
+          "chapter": 12,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Luke 12:2"
+        },
+        {
+          "book": "MAT",
+          "chapter": 25,
+          "verses": [
+            [
+              31,
+              31
+            ]
+          ],
+          "label": "Matthew 25:31"
+        },
+        {
+          "book": "ACT",
+          "chapter": 17,
+          "verses": [
+            [
+              31,
+              31
+            ]
+          ],
+          "label": "Acts 17:31"
+        },
+        {
+          "book": "REV",
+          "chapter": 20,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Revelation 20:12"
+        }
+      ]
+    }
+  },
+  "verseCommentary": {
+    "title": "CHAPTER XII.",
+    "items": [
+      {
+        "heading": "Ver. 1–11.",
+        "paragraphs": [
+          "Now, in youth, seriously think of, believe in, and serve the Divine Persons, who made, preserve, and redeem men, before the disquieting and disqualifying infirmities of old age come upon you: 2. Before the comforts of life, which render it agreeable, be withdrawn, and the powers of your mind and senses of your body be rendered almost useless, and the calamities of old age rise successively one after another: 3. When your head, arms, and hands shall shake, through weakness or palsy; your once strong shoulders stoop, and your legs and thighs bow under their weight; your teeth be generally lost, and your eyes sunk in their sockets and become dim; 4. Before your lips be but a little opened to eat or talk, because of the loss or looseness of teeth; before you be incapable to walk in the streets; your rest broken, and every little noise awaken you; your lungs fail, your voice become inharmonious and harsh, and your ears dull and regardless of music; 5. Before you, unable to climb, become afraid to mount or move on high, nay, are afraid of falling in the common way; before your hair become white; the least noise or weight become burdensome, and the lightest food load your stomach; and there be no inclination to or delight in former pleasures, because you draw nigh to the grave and the other world, when your friends shall lament their loss, and the hired mourners publicly pour forth their pretended sorrows;—6. Remember your Creator, before the union between your soul and body be loosed, or the pith of your back and nerves be weakened; the vessel in which your brain and animal spirits are contained be rendered unfit for use; your veins and arteries, which convey the blood and vital spirits, be rendered unfit to convey them any more from the right or left ventricles of your heart; 7. And your body be laid in the grave, to moulder into dust, and your soul appear to be judged before God who formed it.—11. The words of the prophets, and other holy men of God, are fitted to excite men’s attention, awaken their conscience, and quicken their affections; and to make a powerful and lasting impression on their hearts, and so settle and establish them in the truth;—being inculcated by zealous teachers of the church, sent and qualified by Jesus Christ, the alone Head of his church."
+        ]
+      },
+      {
+        "heading": "Ver. 3.",
+        "paragraphs": [
+          "Keepers. The hands become more or less paralytic. Strong men—the vertebræ of the upright youth shall bend. The grinders—the teeth, a name by which the double-teeth are familiarly known. Those that look out of the windows—the optic nerves and humours of the eye. C."
+        ]
+      },
+      {
+        "heading": "Ver. 5.",
+        "paragraphs": [
+          "Afraid of ascents, because of debility. ‘The almond-tree shall flourish’—the hair shall become white as the almond-blossom; or rather, shall fall off. ‘The grasshopper’ or locust, almost light as air that needs not his support, and instantly flies away. ‘Desire’ of food, company, music, fair prospects, &c. C."
+        ]
+      },
+      {
+        "heading": "Ver. 11.",
+        "paragraphs": [
+          "In ver. 10 the Preacher bears testimony to the purity and truth, that is, the plenary inspiration of the book which he is now completing. In ver. 11 he takes in a wider range. He testifies to the perfection of ‘the words of the wise,’ that is, of the whole of the sacred books then in existence. They are as goads, piercing sharp and deep. The second clause of the verse is not so clear. It is probable that there is here an example of that parallelism which is characteristic of Hebrew poetry, and that this clause corresponds with the preceding. Its meaning may be: ‘The participators in the collection;’ i.e. those who wrote or compiled the collection of sacred books, ‘are as nails driven in.’ The last clause of the verse states the origin of both the sacred books and the sacred writers: ‘they are given by one Shepherd,’ by the Lord. P."
+        ]
+      }
+    ]
+  },
+  "reflections": {
+    "title": "Chapter XII. Reflections.",
+    "paragraphs": [
+      "Necessary and pleasant is an early acquaintance with Christ and his ways. But very absurd and dangerous are delays of spiritual concerns till old age, which may never be seen, and is a season very improper for commencing such care. Thrice happy are they who encounter the unnumbered infirmities and troubles of old age, and the fears and pangs of death, in the full assurance that Jesus loved them, and gave himself for them! But, alas! how difficult is it to persuade us of the emptiness of all created things! This truth needs to be inculcated a thousand times over. Nor will that avail, unless the Holy Ghost inscribe it on our heart. It is necessary then that all preachers should be sent and qualified by Christ and his Spirit; and that, by every possible mean, they should labour to fix the truths of God in the consciences, understandings, affections, and memories of their hearers. And let us, in our religious course, attend chiefly to the principal points; and always act under the awe, and in the faith and hope, of the last judgment."
+    ],
+    "continues": false
+  },
+  "bookConclusion": {
+    "title": "CONCLUDING REMARKS ON THE BOOK OF ECCLESIASTES.",
+    "paragraphs": [
+      "The most common view of the Book of Ecclesiastes represents it as ‘a philosophical inquiry after the summum bonum, or chief good of man; in which Solomon states the various opinions on the subject, the result of his own dear-bought experience in search of the respective enjoyments of human wisdom and human folly.’ Without altogether excluding this view, others think Solomon’s main design was to ‘prove the immortality of the soul, or rather the necessity of another state after this life, by such arguments as may be deduced from reason and experience.’",
+      "Now, in all this, it is not a little remarkable—it is not a little lamentable—that it never seems to have occurred to the learned authors of these opinions, that Christ and his church formed any direct object of Solomon’s investigation! Yet how strange if the wisest man could have written a book in which the ‘Wisdom of God’ obtained no place!",
+      "‘Much of the obscurity, it has been observed, which is generally admitted to exist in the book of Ecclesiastes, arises from not attending to the train of argument proposed by Solomon, which difficulty the ordinary division of chapters and verses is supposed to have contributed to increase’ (Horne’s Introduction).",
+      "Now that, like other portions of Scripture, the book of Ecclesiastes contains some or many things ‘hard to be understood,’ cannot be denied. But has not its peculiar obscurities arisen from neglecting the beams of ‘the Sun of Righteousness’ shining so brightly in all its pages, rather than from any inattention to the mere train of a philosophical argument? That Ecclesiastes is a book of argument is admitted; but not in any other sense than that in which the Epistles to the Romans, Galatians, and Hebrews are books of argument. That is, the statements, illustrations, and conclusions are never of man, but from the Spirit of God.",
+      "If by ‘wisdom’ is to be understood anything less than the knowledge that ‘God was in Christ, reconciling the world unto himself,’ 2 Co. 5. 19, then, indeed, is the book of Ecclesiastes not only obscure, but often unintelligible. But if the ‘wisdom’ sought and commended by Solomon be the knowledge of ‘Christ, the wisdom of God,’ then the obscurity of the book becomes illuminated, and ‘he may run that readeth it,’ Hab. 2. 2.",
+      "Another source of its obscurity may be found in the principle of interpretation ordinarily adopted—a principle neither warranted by anything in the book itself, nor by authority of any other book of Holy Scripture. This principle is the assumption that the book ‘was written by Solomon in his old age, after he had repented of his sinful practices; and when, having seen and observed much, as well as having enjoyed everything that he could wish, he was fully convinced of the vanity of everything but piety towards God’ (Horne’s Introduction). Now, that Solomon wrote the book at an advanced period of his reign, is obvious from ch. 2. 4–11; but though all his recorded labours terminate in ‘vexation,’ there is not one single reference to any special ‘sinfulness’ in his pursuits—an omission totally inconsistent with the genius of Scripture, which never fails in the most direct acknowledgment and condemnation of the sins of its chiefest characters. Had the book, therefore, been a confession of sin and retraction of error, these must have furnished its most plain and prominent statements. Sin would have been called sin, and not mere ‘vanity and vexation of spirit;’ for these words, however strong and expressive, come far short of that self-abasement and abhorrence which the consciousness of sin against God must produce, whenever his Spirit leads the sinner to repentance. The conclusion, therefore, is inevitable—Ecclesiastes is neither an acknowledgment nor retraction of sin in the inspired author, but an illustration of the insufficiency of all ‘treasures on earth’ for the purpose of inducing men to ‘lay up their treasures in heaven,’ to ‘set their affections on things above, where Christ sitteth on the right hand of God.’",
+      "But the chief source of obscurity may be detected in two principles that would reduce light itself into darkness,—the first, taking words in a sense the writer never intended,—the second, interpreting by figures of speech that he never employed. Examples of the first may be found in the meaning attached to ‘good’ in ch. 2. 24, and 3. 13, &c., where the real good intended is commonly referred to unlimited sensual indulgence; and the second is exemplified ch. 11. 9, where a plain and godly admonition is commonly interpreted as a bitter irony.",
+      "In the preceding notes these arbitrary principles of interpretation have been altogether rejected; and, in subordination to the teaching of the Spirit, the book has been treated as its own expositor.—C."
+    ]
+  },
+  "prev": 11,
+  "next": null,
+  "source": {
+    "pages": "1126-1127"
+  }
+}

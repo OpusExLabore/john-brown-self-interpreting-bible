@@ -1,0 +1,1012 @@
+{
+  "book": "Psalms",
+  "bookCode": "PSA",
+  "chapter": 29,
+  "chapterLabel": "XXIX",
+  "title": "Psalms 29",
+  "summary": "<b>1</b> David exhorteth princes to give glory to God, <b>3</b> by reason of his power, <b>11</b> and protection of his people.",
+  "verses": [
+    {
+      "n": 1,
+      "html": "Give unto[[psa29-n01]] the LORD, O ye mighty,[[psa29-n02]] give unto the LORD glory and strength."
+    },
+    {
+      "n": 2,
+      "html": "Give unto the LORD the glory due unto his name;[[psa29-n03]] worship [[psa29-n04]]the LORD in the beauty[[psa29-n05]] of holiness."
+    },
+    {
+      "n": 3,
+      "html": "The [[psa29-n06]]voice of the LORD <em class=\"supplied\">is</em> upon the waters: the God of glory thundereth: the LORD <em class=\"supplied\">is</em> upon many[[psa29-n07]] waters.[[psa29-n08]]"
+    },
+    {
+      "n": 4,
+      "html": "The voice of the LORD <em class=\"supplied\">is</em> powerful;[[psa29-n09]] the voice of the LORD <em class=\"supplied\">is</em> full of majesty.[[psa29-n10]]"
+    },
+    {
+      "n": 5,
+      "html": "The voice of the LORD breaketh the cedars; yea, the LORD breaketh the cedars of Lebanon."
+    },
+    {
+      "n": 6,
+      "html": "He maketh them also to skip like a calf; Lebanon[[psa29-n11]] and [[psa29-n12]]Sirion like a young unicorn."
+    },
+    {
+      "n": 7,
+      "html": "The voice of the LORD divideth[[psa29-n13]] the [[psa29-n14]]flames of fire."
+    },
+    {
+      "n": 8,
+      "html": "The voice of the LORD [[psa29-n15]]shaketh the wilderness; the LORD shaketh the wilderness of Kadesh."
+    },
+    {
+      "n": 9,
+      "html": "The voice of the LORD maketh the [[psa29-n16]]hinds to calve, and discovereth the forests:[[psa29-n17]] and [[psa29-n18]]in his temple doth every one speak of <em class=\"supplied\">his</em> glory.[[psa29-n19]]"
+    },
+    {
+      "n": 10,
+      "html": "The LORD [[psa29-n20]]sitteth upon the flood; [[psa29-n21]]yea, the LORD sitteth King for ever."
+    },
+    {
+      "n": 11,
+      "html": "The[[psa29-n22]] LORD will give strength unto his people; [[psa29-n23]]the LORD will bless his people with peace."
+    }
+  ],
+  "notes": {
+    "psa29-n01": {
+      "marker": "a",
+      "kind": "ref",
+      "anchor": "unto",
+      "html": "<p class=\"note-refs\">1 Ch. 16. 28, 29. Ps. 96. 7–9; 115. 1. Ac. 12. 23. Re. 5. 11–14.</p>",
+      "citations": [
+        {
+          "book": "1CH",
+          "chapter": 16,
+          "verses": [
+            [
+              28,
+              28
+            ],
+            [
+              29,
+              29
+            ]
+          ],
+          "label": "1 Chronicles 16:28, 29"
+        },
+        {
+          "book": "PSA",
+          "chapter": 96,
+          "verses": [
+            [
+              7,
+              9
+            ]
+          ],
+          "label": "Psalms 96:7–9"
+        },
+        {
+          "book": "PSA",
+          "chapter": 115,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Psalms 115:1"
+        },
+        {
+          "book": "ACT",
+          "chapter": 12,
+          "verses": [
+            [
+              23,
+              23
+            ]
+          ],
+          "label": "Acts 12:23"
+        },
+        {
+          "book": "REV",
+          "chapter": 5,
+          "verses": [
+            [
+              11,
+              14
+            ]
+          ],
+          "label": "Revelation 5:11–14"
+        }
+      ]
+    },
+    "psa29-n02": {
+      "marker": "1",
+      "kind": "reading",
+      "anchor": "mighty",
+      "html": "<p>Heb. <i>ye sons of the mighty</i>, Ps. 89. 6.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 89,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Psalms 89:6"
+        }
+      ]
+    },
+    "psa29-n03": {
+      "marker": "2",
+      "kind": "reading",
+      "anchor": "name",
+      "html": "<p>Heb. <i>the honour of his name</i>, Ps. 96. 8; 89. 7. [See note on Ps. 8. 1.—C.]</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 96,
+          "verses": [
+            [
+              8,
+              8
+            ]
+          ],
+          "label": "Psalms 96:8"
+        },
+        {
+          "book": "PSA",
+          "chapter": 89,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Psalms 89:7"
+        },
+        {
+          "book": "PSA",
+          "chapter": 8,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Psalms 8:1"
+        }
+      ]
+    },
+    "psa29-n04": {
+      "marker": "b",
+      "kind": "ref",
+      "anchor": "the",
+      "html": "<p class=\"note-refs\">2 Ch. 20. 21. Ps. 90. 17; 27. 4; 110. 3.</p>",
+      "citations": [
+        {
+          "book": "2CH",
+          "chapter": 20,
+          "verses": [
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "2 Chronicles 20:21"
+        },
+        {
+          "book": "PSA",
+          "chapter": 90,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Psalms 90:17"
+        },
+        {
+          "book": "PSA",
+          "chapter": 27,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Psalms 27:4"
+        },
+        {
+          "book": "PSA",
+          "chapter": 110,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Psalms 110:3"
+        }
+      ]
+    },
+    "psa29-n05": {
+      "marker": "3",
+      "kind": "reading",
+      "anchor": "beauty",
+      "html": "<p>Or, <i>in his glorious sanctuary</i>.</p>",
+      "citations": []
+    },
+    "psa29-n06": {
+      "marker": "c",
+      "kind": "ref",
+      "anchor": "voice",
+      "html": "<p class=\"note-refs\">Job 37. 4, 5. Ps. 18. 13, 15; 77. 17, 18. Ex. 9. 28.</p>",
+      "citations": [
+        {
+          "book": "JOB",
+          "chapter": 37,
+          "verses": [
+            [
+              4,
+              4
+            ],
+            [
+              5,
+              5
+            ]
+          ],
+          "label": "Job 37:4, 5"
+        },
+        {
+          "book": "PSA",
+          "chapter": 18,
+          "verses": [
+            [
+              13,
+              13
+            ],
+            [
+              15,
+              15
+            ]
+          ],
+          "label": "Psalms 18:13, 15"
+        },
+        {
+          "book": "PSA",
+          "chapter": 77,
+          "verses": [
+            [
+              17,
+              17
+            ],
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Psalms 77:17, 18"
+        },
+        {
+          "book": "EXO",
+          "chapter": 9,
+          "verses": [
+            [
+              28,
+              28
+            ]
+          ],
+          "label": "Exodus 9:28"
+        }
+      ]
+    },
+    "psa29-n07": {
+      "marker": "4",
+      "kind": "reading",
+      "anchor": "many",
+      "html": "<p>Or, <i>great</i>.</p>",
+      "citations": []
+    },
+    "psa29-n08": {
+      "marker": "5",
+      "kind": "note",
+      "anchor": "waters",
+      "html": "<p>It appears that on this occasion the psalmist’s religious fervour was awakened by one of those terrible storms which sometimes visit the shores of Palestine. His description of it is most graphic. It first appears upon the sea, where its roar is heard as it sweeps along from the west. It approaches the land. The thunder-clouds ascend the lofty sides of Lebanon, and the lightning and tempest rend the great cedar forests. It passes on eastward to the wilderness of Kadesh, where its fury is at length exhausted.—P.</p>",
+      "citations": []
+    },
+    "psa29-n09": {
+      "marker": "6",
+      "kind": "reading",
+      "anchor": "powerful",
+      "html": "<p>Heb. <i>in power</i>.</p>",
+      "citations": []
+    },
+    "psa29-n10": {
+      "marker": "7",
+      "kind": "reading",
+      "anchor": "majesty",
+      "html": "<p>Heb. <i>in majesty</i>, Ps. 102. 3.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 102,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Psalms 102:3"
+        }
+      ]
+    },
+    "psa29-n11": {
+      "marker": "d",
+      "kind": "ref",
+      "anchor": "Lebanon",
+      "html": "<p class=\"note-refs\">Ps. 114. 4; 18. 7–15. Hab. 3. 6, 7.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 114,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Psalms 114:4"
+        },
+        {
+          "book": "PSA",
+          "chapter": 18,
+          "verses": [
+            [
+              7,
+              15
+            ]
+          ],
+          "label": "Psalms 18:7–15"
+        },
+        {
+          "book": "HAB",
+          "chapter": 3,
+          "verses": [
+            [
+              6,
+              6
+            ],
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Habakkuk 3:6, 7"
+        }
+      ]
+    },
+    "psa29-n12": {
+      "marker": "e",
+      "kind": "ref",
+      "anchor": "Sirion",
+      "html": "<p class=\"note-refs\">De. 3. 9; 4. 48. Ps. 133. 3.</p>",
+      "citations": [
+        {
+          "book": "DEU",
+          "chapter": 3,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Deuteronomy 3:9"
+        },
+        {
+          "book": "DEU",
+          "chapter": 4,
+          "verses": [
+            [
+              48,
+              48
+            ]
+          ],
+          "label": "Deuteronomy 4:48"
+        },
+        {
+          "book": "PSA",
+          "chapter": 133,
+          "verses": [
+            [
+              3,
+              3
+            ]
+          ],
+          "label": "Psalms 133:3"
+        }
+      ]
+    },
+    "psa29-n13": {
+      "marker": "8",
+      "kind": "reading",
+      "anchor": "divideth",
+      "html": "<p>Heb. <i>cutteth out</i>.</p>",
+      "citations": []
+    },
+    "psa29-n14": {
+      "marker": "g",
+      "kind": "ref",
+      "anchor": "flames",
+      "html": "<p class=\"note-refs\">Ex. 9. 23; 19. 18. Job 37. 3, 4; 38. 35. Ps. 18. 14; 144. 6; 77. 18.</p>",
+      "citations": [
+        {
+          "book": "EXO",
+          "chapter": 9,
+          "verses": [
+            [
+              23,
+              23
+            ]
+          ],
+          "label": "Exodus 9:23"
+        },
+        {
+          "book": "EXO",
+          "chapter": 19,
+          "verses": [
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Exodus 19:18"
+        },
+        {
+          "book": "JOB",
+          "chapter": 37,
+          "verses": [
+            [
+              3,
+              3
+            ],
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Job 37:3, 4"
+        },
+        {
+          "book": "JOB",
+          "chapter": 38,
+          "verses": [
+            [
+              35,
+              35
+            ]
+          ],
+          "label": "Job 38:35"
+        },
+        {
+          "book": "PSA",
+          "chapter": 18,
+          "verses": [
+            [
+              14,
+              14
+            ]
+          ],
+          "label": "Psalms 18:14"
+        },
+        {
+          "book": "PSA",
+          "chapter": 144,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Psalms 144:6"
+        },
+        {
+          "book": "PSA",
+          "chapter": 77,
+          "verses": [
+            [
+              18,
+              18
+            ]
+          ],
+          "label": "Psalms 77:18"
+        }
+      ]
+    },
+    "psa29-n15": {
+      "marker": "h",
+      "kind": "ref",
+      "anchor": "shaketh",
+      "html": "<p class=\"note-refs\">Ne. 9. 19, 21. Ps. 78. 40, 52; 107. 4. Je. 2. 2. De. 1. 19; 32. 10.</p>",
+      "citations": [
+        {
+          "book": "NEH",
+          "chapter": 9,
+          "verses": [
+            [
+              19,
+              19
+            ],
+            [
+              21,
+              21
+            ]
+          ],
+          "label": "Nehemiah 9:19, 21"
+        },
+        {
+          "book": "PSA",
+          "chapter": 78,
+          "verses": [
+            [
+              40,
+              40
+            ],
+            [
+              52,
+              52
+            ]
+          ],
+          "label": "Psalms 78:40, 52"
+        },
+        {
+          "book": "PSA",
+          "chapter": 107,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Psalms 107:4"
+        },
+        {
+          "book": "JER",
+          "chapter": 2,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Jeremiah 2:2"
+        },
+        {
+          "book": "DEU",
+          "chapter": 1,
+          "verses": [
+            [
+              19,
+              19
+            ]
+          ],
+          "label": "Deuteronomy 1:19"
+        },
+        {
+          "book": "DEU",
+          "chapter": 32,
+          "verses": [
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Deuteronomy 32:10"
+        }
+      ]
+    },
+    "psa29-n16": {
+      "marker": "9",
+      "kind": "reading",
+      "anchor": "hinds",
+      "html": "<p>Or, <i>to be in pain, and so bring forth</i>, Job 39. 1–3.</p>",
+      "citations": [
+        {
+          "book": "JOB",
+          "chapter": 39,
+          "verses": [
+            [
+              1,
+              3
+            ]
+          ],
+          "label": "Job 39:1–3"
+        }
+      ]
+    },
+    "psa29-n17": {
+      "marker": "1",
+      "kind": "reading",
+      "anchor": "forests",
+      "html": "<p>‘The voice of the Lord maketh the oaks to tremble, and layeth bare the forests.’—<i>Lowth</i>, &amp;c.</p>",
+      "citations": []
+    },
+    "psa29-n18": {
+      "marker": "j",
+      "kind": "ref",
+      "anchor": "in",
+      "html": "<p class=\"note-refs\">Ps. 63. 2; 48. 9; 134. 1, 2; 135. 1, 2.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 63,
+          "verses": [
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Psalms 63:2"
+        },
+        {
+          "book": "PSA",
+          "chapter": 48,
+          "verses": [
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Psalms 48:9"
+        },
+        {
+          "book": "PSA",
+          "chapter": 134,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Psalms 134:1, 2"
+        },
+        {
+          "book": "PSA",
+          "chapter": 135,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Psalms 135:1, 2"
+        }
+      ]
+    },
+    "psa29-n19": {
+      "marker": "2",
+      "kind": "reading",
+      "anchor": "glory",
+      "html": "<p>Or, <i>every whit of it uttereth</i>, &amp;c.</p>",
+      "citations": []
+    },
+    "psa29-n20": {
+      "marker": "k",
+      "kind": "ref",
+      "anchor": "sitteth",
+      "html": "<p class=\"note-refs\">Ge. 8. 1, 2. Ps. 93. 4; 10. 16. Da. 2. 44. 1 Ti. 1. 17.</p>",
+      "citations": [
+        {
+          "book": "GEN",
+          "chapter": 8,
+          "verses": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "label": "Genesis 8:1, 2"
+        },
+        {
+          "book": "PSA",
+          "chapter": 93,
+          "verses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "label": "Psalms 93:4"
+        },
+        {
+          "book": "PSA",
+          "chapter": 10,
+          "verses": [
+            [
+              16,
+              16
+            ]
+          ],
+          "label": "Psalms 10:16"
+        },
+        {
+          "book": "DAN",
+          "chapter": 2,
+          "verses": [
+            [
+              44,
+              44
+            ]
+          ],
+          "label": "Daniel 2:44"
+        },
+        {
+          "book": "1TI",
+          "chapter": 1,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "1 Timothy 1:17"
+        }
+      ]
+    },
+    "psa29-n21": {
+      "marker": "l",
+      "kind": "ref",
+      "anchor": "yea",
+      "html": "<p class=\"note-refs\">Ps. 2. 6–9.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 2,
+          "verses": [
+            [
+              6,
+              9
+            ]
+          ],
+          "label": "Psalms 2:6–9"
+        }
+      ]
+    },
+    "psa29-n22": {
+      "marker": "n",
+      "kind": "ref",
+      "anchor": "The",
+      "html": "<p class=\"note-refs\">Ps. 28. 8, 9; 72. 3, 7; 37. 11. Je. 33. 6; 29. 11. Zec. 10. 12. Pr. 3. 17. Is. 9. 7; 26. 12; 40. 29–31. Ro. 5. 1; 14. 17. Phi. 4. 7.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 28,
+          "verses": [
+            [
+              8,
+              8
+            ],
+            [
+              9,
+              9
+            ]
+          ],
+          "label": "Psalms 28:8, 9"
+        },
+        {
+          "book": "PSA",
+          "chapter": 72,
+          "verses": [
+            [
+              3,
+              3
+            ],
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Psalms 72:3, 7"
+        },
+        {
+          "book": "PSA",
+          "chapter": 37,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Psalms 37:11"
+        },
+        {
+          "book": "JER",
+          "chapter": 33,
+          "verses": [
+            [
+              6,
+              6
+            ]
+          ],
+          "label": "Jeremiah 33:6"
+        },
+        {
+          "book": "JER",
+          "chapter": 29,
+          "verses": [
+            [
+              11,
+              11
+            ]
+          ],
+          "label": "Jeremiah 29:11"
+        },
+        {
+          "book": "ZEC",
+          "chapter": 10,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Zechariah 10:12"
+        },
+        {
+          "book": "PRO",
+          "chapter": 3,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Proverbs 3:17"
+        },
+        {
+          "book": "ISA",
+          "chapter": 9,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Isaiah 9:7"
+        },
+        {
+          "book": "ISA",
+          "chapter": 26,
+          "verses": [
+            [
+              12,
+              12
+            ]
+          ],
+          "label": "Isaiah 26:12"
+        },
+        {
+          "book": "ISA",
+          "chapter": 40,
+          "verses": [
+            [
+              29,
+              31
+            ]
+          ],
+          "label": "Isaiah 40:29–31"
+        },
+        {
+          "book": "ROM",
+          "chapter": 5,
+          "verses": [
+            [
+              1,
+              1
+            ]
+          ],
+          "label": "Romans 5:1"
+        },
+        {
+          "book": "ROM",
+          "chapter": 14,
+          "verses": [
+            [
+              17,
+              17
+            ]
+          ],
+          "label": "Romans 14:17"
+        },
+        {
+          "book": "PHP",
+          "chapter": 4,
+          "verses": [
+            [
+              7,
+              7
+            ]
+          ],
+          "label": "Philippians 4:7"
+        }
+      ]
+    },
+    "psa29-n23": {
+      "marker": "o",
+      "kind": "ref",
+      "anchor": "the",
+      "html": "<p class=\"note-refs\">Ps. 85. 8, 10.</p>",
+      "citations": [
+        {
+          "book": "PSA",
+          "chapter": 85,
+          "verses": [
+            [
+              8,
+              8
+            ],
+            [
+              10,
+              10
+            ]
+          ],
+          "label": "Psalms 85:8, 10"
+        }
+      ]
+    }
+  },
+  "verseCommentary": {
+    "title": "PSALM XXIX.",
+    "items": [
+      {
+        "heading": "Ver. 2.",
+        "paragraphs": [
+          "Beauty of holiness. A call to worship either in the beauty conferred by holiness, that is, by separation from worldly defilement, Ja. 1. 27; Ro. 12. 2, and dedication of body and spirit to God, Ro. 12. 1; or to worship him amidst the emblematic beauties of the holy place, in a ritual every jot of which was of divine appointment. C."
+        ]
+      },
+      {
+        "heading": "Ver. 3.",
+        "paragraphs": [
+          "Voice. Any voice in nature that God employs to manifest his power, may truly be called his, because all creation and its laws are his—a mere emanation of his will, sustained by the energies of eternal power. C."
+        ]
+      },
+      {
+        "heading": "Ver. 9.",
+        "paragraphs": [
+          "The worship and temple here are the same as in ver. 2; and the reference seems to be to the influence of storms, irresistibly to lead man to the only refuge of a weak creature—the bended knee, the earnest cry, the throne of grace, the arm of the Almighty. C.—By the ‘temple’ is here probably meant the world, which is God’s habitation. Everything in it declares the glory of his wisdom and power. P."
+        ]
+      },
+      {
+        "heading": "Ver. 11.",
+        "paragraphs": [
+          "The Lord will bless his people with peace. Life at best is a variable climate, and visited by many storms. Still the man justified by faith enjoys peace of conscience; and when the storms of life are over, all will be calm in heaven. C."
+        ]
+      }
+    ]
+  },
+  "reflections": {
+    "title": "Chapter XXIX. Reflections.",
+    "paragraphs": [
+      "Alas! how shameful it is that we should need repeated calls to the solemn worship and service of God; and that great men are but seldom shining examples of devotion! Formal ceremony of words is too often the whole of our worship, which is neither performed in Jesus’ holy name, nor in beautiful holiness of heart. But infinitely great is the glory of JEHOVAH! His voice in thunder, in stormy tempests, is not more awful and effective than his voice in his word is on my heart, and hath been, or shall be, in the gospel church. There he speaks to multitudes numerous as the waters; he awakens and seeks to convert the sinner, humble the proud, and draw the obstinate, fast rooted as the mountains, dart light and love into their heart, and bring forth many sons and daughters to glory, for the advancement of his own honour. He strengthens them against every danger and enemy, and blesses them with that peace which passeth all understanding."
+    ],
+    "continues": false
+  },
+  "prev": 28,
+  "next": 30,
+  "source": {
+    "pages": "1003-1004"
+  }
+}
